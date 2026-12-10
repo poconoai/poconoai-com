@@ -1,0 +1,71 @@
+Pocono AI v407 Release Manifest
+Date: 2026-12-09 (built 23:46 Eastern)
+Release: Hiring; Medical and Legal at the pilot stage; the move to Easton, PA; pilot card and back-to-top fixed;
+         master prompt (SEO/AEO repair) session 1: BAA withdrawn, crawler policy, canonical home page, sitemap
+Builds on: v406 (pocono-ai-v406-release-manifest.txt). The live site is v405; v406 was never deployed, so this
+           release carries v406 too.
+
+Owner instructions and decisions (2026-12-09, Eastern)
+- 23:21  Hiring a CEO, salespeople and a Business Development Executive. Micah Yoder is interim CEO and returns to
+         CTO once a CEO is hired; the CTO role is not open.
+- 23:24  BAA: withdraw from the public site and offer it on request. Governance whitepaper: keep public.
+         Inquiries: keep email (mailto) for now; make the wording exact.
+- 23:28  Medical Edition and Legal Edition: Preview -> Pilot.
+- 23:29  Fix the bottom of the homepage (floating pilot box).
+- 23:37  Founded in East Stroudsburg, PA; now in Easton, PA.
+
+What changed
+- careers.html:
+  - Three open roles, each with JobPosting data: Chief Executive Officer (equity-first), Sales Representative
+    (several; commission from the first sale and on the recurring monthly subscription), and the Sales & Business
+    Development Executive (existing post).
+  - The CEO role is "Now recruiting" and the CTO role is "Filled: Micah Yoder".
+  - E-mail subject lines added for each role.
+- team.html, about.html, investors.html: Micah Yoder shown as "Interim CEO · returns to CTO". "We're hiring" cards
+  added. index.html gains a hiring line under the hero.
+- Medical and Legal Edition Preview -> Pilot: solutions, for-physicians, for-attorneys, physicians-hub, pricing,
+  sentinel-node, videos, llms.txt. Each still says it has been tested on made-up records so far. The Physicians hero
+  badge reads "Pilot · BAA provided during scoping".
+- Easton, PA:
+  - Footers on 175 pages and the organization and job-posting addresses moved to Easton (the 18301 postal code
+    removed).
+  - Current-location sentences moved to Easton in about, careers, contact, privacy, compliance, executive brief,
+    how-we-hire, international, investors, paradox, resonance-mandala, the simulators, search and llms.txt.
+  - The founding history keeps East Stroudsburg; the homepage organization data gains foundingLocation.
+  - executive-brief: "Founded 2025" corrected to March 27, 2026.
+  - East Stroudsburg University (a real partner) and the fictional example practices are unchanged.
+- pilot-cta.js rewritten:
+  - It injects its own styles, so it is no longer raw text under the footer on 129 pages.
+  - Desktop shows a lower-right card; phones show a compact card. Copy is page-aware (contractor, legal, medical,
+    general) and names the open pilots; links are root-absolute.
+  - It is not shown on the pilot, contact or careers pages.
+- nav.js and nav-v2026.js: the back-to-top button now carries its own style. It is round, lower left, appears after
+  scrolling, and sits above the pilot card on phones.
+- BAA withdrawn: BAA_v3_0.pdf and PoconoAI_BAA_v2-1.docx deleted. for-physicians, trust and investors now offer the
+  BAA in writing during pilot scoping. strategic-ai-what-if no longer says "BAA v3.0 in place".
+- contact.html: the submit button reads "Open my email to send" (the form opens the visitor's email program).
+- sentinel-demo.html: "The Hardware Ships Next Week" replaced by a plain statement (sample, pre-computed answers;
+  each product starts with a paid pilot quoted in writing).
+- robots.txt:
+  - Search, answer and user-fetch agents allowed. GPTBot, ClaudeBot, Google-Extended, Applebot-Extended and CCBot
+    disallowed, matching the owner's Cloudflare-published preference (search yes, AI training no).
+  - Only fragments and build folders are blocked. playground, resonance-mandala and portal carry noindex instead,
+    so crawlers can read it.
+- Canonical home page https://poconoai.com/ (canonical, og:url, organization data, sitemap, header links).
+- sitemap.xml: breach-calculator, comparison and competitive-analysis removed (noindex kept); 174 URLs.
+- Search: "Bill What You Built", "bill what you build" and "BWYB" put the product page first; "contractors" puts the
+  contractors page first. Careers is found for ceo, sales jobs, business development and hiring.
+- Stamp: v407 page comments on every page, ?v=407 cache keys, "Transparency v407" footers, audit.html and
+  transparency.html entries. The v406 menu note is folded into a version-free note.
+
+Work log (outside the public tree): poconoai-refresh-work/MASTER-SEO-AEO/WORKLOG.md. It holds the issue register,
+crawler matrix, owner steps and the next session plan.
+
+Dependencies
+- No new third-party hosts. brand-v292.css not modified.
+
+After deploying (needs the owner's accounts)
+- Turn on Pages "Enforce HTTPS" and Cloudflare "Always Use HTTPS".
+- Purge the Cloudflare cache for /BAA_v3_0.pdf, /PoconoAI_BAA_v2-1.docx, /robots.txt, /sitemap.xml and /. Confirm
+  both BAA URLs return 404. git history still holds the files; rewriting history is the owner's call.
+- Resubmit sitemap.xml in Search Console and Bing. Test careers.html in Google's Rich Results Test (job postings).

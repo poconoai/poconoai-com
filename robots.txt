@@ -1,12 +1,17 @@
 # robots.txt — Pocono AI (poconoai.com)
-# v405 2026-12-09: search and answer engines welcome. One group for every crawler, so the utility-page rules below
-# apply to all of them. Named AI agents are listed so the choice is explicit:
-#   search / citation crawlers: OAI-SearchBot (ChatGPT search), Claude-SearchBot (Claude), PerplexityBot,
-#   Bingbot (Bing and Copilot), Googlebot (Google Search, AI Overviews and AI Mode)
-#   user-requested fetchers: ChatGPT-User, Claude-User, Perplexity-User
-#   training crawlers: GPTBot, ClaudeBot, Google-Extended, Applebot-Extended
-# To keep search citations but opt out of model training, move the four training crawlers into their own group
-# with "Disallow: /".
+# v407 2026-12-09. Crawler policy, kept in step with the owner's stated preference (search yes, AI training no),
+# which Cloudflare also publishes for this site (managed robots: "search=yes, ai-train=no"). Vendor behaviour as
+# documented by each vendor in December 2026:
+#   search / answer indexing - ALLOWED: Googlebot (Google Search, AI Overviews, AI Mode), Bingbot (Bing, Copilot),
+#     OAI-SearchBot (ChatGPT search), Claude-SearchBot (Claude search), PerplexityBot (Perplexity search)
+#   user-requested fetches - ALLOWED: ChatGPT-User, Claude-User, Perplexity-User (fetch a page when a person asks;
+#     OpenAI notes robots.txt may not apply to ChatGPT-User because the action is user-initiated)
+#   model training - DISALLOWED: GPTBot (OpenAI), ClaudeBot (Anthropic), Google-Extended (Gemini training and
+#     grounding control; does not affect Google Search), Applebot-Extended (Apple training control; Applebot
+#     search crawling is unaffected), CCBot (Common Crawl)
+# Blocking a training crawler does not remove the site from that vendor's search: each token is independent.
+# Pages that must stay out of search carry <meta name="robots" content="noindex"> and are NOT blocked here, so
+# crawlers can read that tag. Only fragments and build folders are blocked.
 
 User-agent: *
 User-agent: Googlebot
@@ -17,23 +22,17 @@ User-agent: Claude-SearchBot
 User-agent: Claude-User
 User-agent: PerplexityBot
 User-agent: Perplexity-User
+Allow: /
+Disallow: /header.html
+Disallow: /footer.html
+Disallow: /partials/
+Disallow: /tools/
+
 User-agent: GPTBot
 User-agent: ClaudeBot
 User-agent: Google-Extended
 User-agent: Applebot-Extended
-Allow: /
+User-agent: CCBot
+Disallow: /
 
-# Internal/utility pages not intended for public indexing
-Disallow: /404.html
-Disallow: /header.html
-Disallow: /footer.html
-Disallow: /playground.html
-Disallow: /resonance-mandala.html
-Disallow: /empire-v2.html
-Disallow: /portal.html
-Disallow: /search-console-checklist.html
-Disallow: /partials/
-Disallow: /tools/
-
-# Sitemaps
 Sitemap: https://poconoai.com/sitemap.xml

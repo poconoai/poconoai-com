@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en"><!-- v405 2026-12-09 search-SEO-AEO-full-site-stamp -->
+<html lang="en"><!-- v407 2026-12-09 hiring-pilots-easton-seo-aeo-s1-full-site-stamp -->
 <head>
     <meta charset="UTF-8">
     <meta name="referrer" content="strict-origin-when-cross-origin">
@@ -8,7 +8,7 @@
     <meta name="keywords" content="private AI for law firms, secure AI for law firms, on-premises legal AI, attorney-client privilege AI, confidential legal AI, legal AI without cloud exposure, local AI law firm, legal document review AI, paralegal workflow automation, AI audit trail legal, Sentinel Node, Pocono AI">
     <title>Legal Edition — Private AI for Law Firms | Pocono AI</title>
     <meta property="og:title" content="For Attorneys | Pocono AI">
-    <meta property="og:description" content="Legal Edition (preview): matter documents in, a cited chronology, memo or discovery summary out, approved by an attorney before export. Client data stays in your building.">
+    <meta property="og:description" content="Legal Edition (pilot): matter documents in, a cited chronology, memo or discovery summary out, approved by an attorney before export. Client data stays in your building.">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Pocono AI">
     <meta property="og:locale" content="en_US">
@@ -29,7 +29,8 @@
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
 <link rel="alternate icon" href="favicon.ico">
-    <link rel="stylesheet" href="styles.css?v=405">
+    <link rel="stylesheet" href="styles.css?v=407">
+  <link rel="stylesheet" href="/site-components.css?v=407">
     <link rel="sitemap" type="application/xml" href="/sitemap.xml">
     <link rel="canonical" href="https://poconoai.com/for-attorneys.html">
 
@@ -237,9 +238,9 @@
     .tco-summary-val   { font-size: 1.2em; }
   }
 </style>
-<link rel="stylesheet" href="nav-v2026.css?v=405">
-<link rel="stylesheet" href="brand-v292.css?v=405">
-<link rel="stylesheet" href="product-lanes.css?v=405">
+<link rel="stylesheet" href="nav-v2026.css?v=407">
+<link rel="stylesheet" href="brand-v292.css?v=407">
+<link rel="stylesheet" href="product-lanes.css?v=407">
 <script>
 // Pocono AI v169 — Zero-flash banner dismissal.
 // Strategy: inject <style> tag synchronously BEFORE banner HTML parses,
@@ -343,7 +344,7 @@
       "name": "What is Sentinel Node Legal Edition?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Legal Edition keeps each matter as its own record for a firm’s attorneys, paralegals and staff on a Sentinel Node in the office. It brings in the matter’s documents, drafts with a citation for every point, and exports only after an attorney approves. It is a preview, tested on a fictional demonstration matter."
+        "text": "Legal Edition keeps each matter as its own record for a firm’s attorneys, paralegals and staff on a Sentinel Node in the office. It brings in the matter’s documents, drafts with a citation for every point, and exports only after an attorney approves. It is at the pilot stage: ready for one law office under a written pilot agreement, tested on a fictional demonstration matter so far."
       }
     },
     {
@@ -375,19 +376,21 @@
 <!-- v396 full-site-optimization-pass (2026-06-19) -->
 <!-- INCLUDE:HEADER -->
 <!-- v399 desktop-nav normalization: 7 primary items + More dropdown (2026-06-19) -->
-<!-- v405 2026-12: Physicians · Attorneys · Contractors · Products · Sentinel Node · Living Echo · Contact + More (Marc 2026-12-09 21:16: keep "Contractors" in the bar; Bill What You Built is named in its tooltip, the More menu, the homepage quick links and search); full product list in More and the mobile panel -->
+<!-- menu (2026-12-09): Physicians · Attorneys · Contractors · Products ▾ · Sentinel Node · Living Echo · Contact · More ▾ (Marc 21:16: keep "Contractors" in the bar; 21:55: Bill What You Built / contractors and Founder Mode must be findable from the menu and search): Contractors opens /for-contractors.html (Bill What You Built for the trades); Products is now a dropdown naming all 12 products of the build's catalog; the phone menu lists all 12 too -->
 <div id="hitl-notice" style="background:#0a1929;padding:4px 16px;text-align:center;font-size:12px;color:#4a5568;border-bottom:1px solid rgba(255,255,255,0.06);letter-spacing:0.01em;">Human-in-the-Loop required: licensed professionals verify all outputs before clinical or legal action</div>
 <header role="banner">
   <div class="header-inner">
-    <a href="/index.html" class="logo" aria-label="Pocono AI Home">
-      <img src="/logo.svg?v=405" alt="" width="36" height="36" decoding="async" loading="eager" aria-hidden="true" style="display:inline-block;">
+    <a href="/" class="logo" aria-label="Pocono AI Home">
+      <img src="/logo.svg?v=407" alt="" width="36" height="36" decoding="async" loading="eager" aria-hidden="true" style="display:inline-block;">
       Pocono <span>AI</span>
     </a>
     <nav id="desktop-nav" aria-label="Main navigation">
       <div class="nav-item"><a href="/for-physicians.html" class="nav-direct">Physicians</a></div>
       <div class="nav-item"><a href="/for-attorneys.html" class="nav-direct">Attorneys</a></div>
-      <div class="nav-item"><a href="/bill-what-you-built.html" class="nav-direct" data-nav-contractors title="Bill What You Built — find work you did but did not bill (contractors and trades)">Contractors</a></div>
-      <div class="nav-item"><a href="/solutions.html#products" class="nav-direct">Products</a></div>
+      <div class="nav-item"><a href="/for-contractors.html" class="nav-direct" data-nav-contractors title="Bill What You Built — for contractors and the trades: find work you did but did not bill">Contractors</a></div>
+      <div class="nav-item" data-dropdown="menu-products">
+        <button type="button" class="nav-toggle" aria-haspopup="true" aria-expanded="false" aria-controls="menu-products">Products <span class="nav-chevron" aria-hidden="true">&#9662;</span></button>
+      </div>
       <div class="nav-item"><a href="/sentinel-node.html" class="nav-direct nav-hub" style="color:#d5a94f;border:1px solid rgba(213,169,79,0.45);border-radius:999px;padding:6px 13px;">Sentinel Node</a></div>
       <div class="nav-item"><a href="/living-memorials/" class="nav-direct">Living Echo</a></div>
       <div class="nav-item"><a href="/contact.html" class="nav-direct">Contact</a></div>
@@ -408,20 +411,42 @@
   </div>
 </header>
 
+<!-- "Products" dropdown (2026-12-09): the 12 products of the Sentinel Node catalog, by name (sibling of <header>, wired by nav.js via data-dropdown="menu-products"). -->
+<div class="nav-dropdown nav-mega" id="menu-products" data-cols="2" aria-label="Products">
+  <a href="/solutions.html#products" class="nav-mega-feature">All 12 products, compared <span aria-hidden="true">&rarr;</span></a>
+  <div class="nav-mega-inner">
+    <div class="nav-mega-col">
+      <p class="nav-dd-section">For businesses that bill for their work</p>
+      <a href="/for-physicians.html">Medical Edition &middot; physicians</a>
+      <a href="/for-attorneys.html">Legal Edition &middot; attorneys</a>
+      <a href="/for-contractors.html">Bill What You Built &middot; contractors</a>
+      <a href="/engineering-drafting/">Drafting &amp; Engineering</a>
+      <a href="/bail-pi.html">Bail &amp; PI Desk</a>
+      <a href="/enterprise.html">Enterprise team workspace</a>
+      <a href="/living-memorials/enterprise-estate-continuity.html">Estate Continuity</a>
+      <a href="/founder-node.html">Founder Mode &middot; Founder Node</a>
+    </div>
+    <div class="nav-mega-col">
+      <p class="nav-dd-section">For people and households</p>
+      <a href="/sentinel-home/">Home Node &middot; Home Mode</a>
+      <a href="/rehability/">Memory Helper &amp; Rehability</a>
+      <a href="/daylight.html">Daylight</a>
+      <a href="/living-memorials/">Your Living Echo</a>
+      <a href="/veteran-node/">Veteran Node</a>
+      <p class="nav-dd-section">Start here</p>
+      <a href="/pricing.html">Pricing</a>
+      <a href="/pilot-program.html">Pilot Program</a>
+      <a href="/sentinel-demo.html">See the demo</a>
+    </div>
+  </div>
+</div>
+
 <!-- "More" overflow dropdown — sibling of <header> so position:fixed escapes header's stacking context. Wired by nav.js via data-dropdown="menu-more". -->
 <div class="nav-dropdown" id="menu-more" aria-label="More navigation">
   <p class="nav-dd-section">Products</p>
-  <a href="/solutions.html#products" style="font-weight:700;">All products &rarr;</a>
-  <a href="/engineering-drafting/">Drafting &amp; Engineering</a>
-  <a href="/bill-what-you-built.html">Bill What You Built</a>
-  <a href="/bail-pi.html">Bail &amp; PI Desk</a>
-  <a href="/enterprise.html">Enterprise team workspace</a>
-  <a href="/living-memorials/enterprise-estate-continuity.html">Estate Continuity</a>
-  <a href="/founder-node.html">Founder Node</a>
-  <a href="/sentinel-home/">Home Node</a>
-  <a href="/rehability/" style="color:#a78bfa;font-weight:700;">Rehability &amp; Memory Helper &#x2605;</a>
-  <a href="/daylight.html">Daylight</a>
-  <a href="/veteran-node/">Veteran Node</a>
+  <a href="/solutions.html#products" style="font-weight:700;">All 12 products &rarr;</a>
+  <a href="/for-contractors.html">Contractors &middot; Bill What You Built</a>
+  <a href="/founder-node.html">Founder Mode</a>
   <p class="nav-dd-section">Capabilities</p>
   <a href="/evidence-room.html">Evidence Room</a>
   <a href="/push-button-deliverables.html">Push-Button Deliverables</a>
@@ -459,23 +484,33 @@
     </div>
   </div>
 
+  <!-- every product, by name (2026-12-09) -->
+  <div class="mob-static-links" aria-label="Products">
+    <p style="font-size:0.65em;font-weight:700;text-transform:uppercase;letter-spacing:0.15em;color:rgba(255,255,255,0.28);margin:0;padding:14px 22px 4px;">Products</p>
+    <a href="/solutions.html#products" style="font-weight:700;">All 12 products</a>
+    <a href="/for-physicians.html">Medical Edition (physicians)</a>
+    <a href="/for-attorneys.html">Legal Edition (attorneys)</a>
+    <a href="/for-contractors.html">Contractors (Bill What You Built)</a>
+    <a href="/engineering-drafting/">Drafting &amp; Engineering</a>
+    <a href="/bail-pi.html">Bail &amp; PI Desk</a>
+    <a href="/enterprise.html">Enterprise team workspace</a>
+    <a href="/living-memorials/enterprise-estate-continuity.html">Estate Continuity</a>
+    <a href="/founder-node.html">Founder Mode (Founder Node)</a>
+    <a href="/sentinel-home/">Home Node (Home Mode)</a>
+    <a href="/rehability/" style="color:#a78bfa;font-weight:700;">Memory Helper &amp; Rehability</a>
+    <a href="/daylight.html">Daylight</a>
+    <a href="/living-memorials/">Your Living Echo</a>
+    <a href="/veteran-node/">Veteran Node</a>
+  </div>
+
   <!-- Core paths -->
   <div class="mob-static-links">
-    <a href="/index.html">Home</a>
-    <a href="/solutions.html#products" style="font-weight:700;">All products</a>
-    <a href="/for-physicians.html">Physicians</a>
-    <a href="/for-attorneys.html">Attorneys</a>
-    <a href="/bill-what-you-built.html">Contractors (Bill What You Built)</a>
-    <a href="/engineering-drafting/">Engineering &amp; Drafting</a>
+    <a href="/">Home</a>
     <a href="/pilot-program.html">Pilot Program</a>
     <a href="/how-it-works.html">How It Works</a>
     <a href="/trust.html">Trust &amp; Audit</a>
     <a href="/pricing.html">Pricing</a>
     <a href="/contact.html">Contact</a>
-    <a href="/living-memorials/">Living Echo</a>
-    <a href="/sentinel-home/">Home Node</a>
-    <a href="/rehability/" style="color:#a78bfa;font-weight:700;">Rehability</a>
-    <a href="/veteran-node/">Veteran Node</a>
     <a href="/about.html">About</a>
     <a href="/videos.html">Films</a>
     <a href="/careers.html">Careers &middot; We&rsquo;re hiring</a>
@@ -577,9 +612,9 @@
          workflow_templates/legal_*.yaml + law_firm_chronology_prep.yaml, professional_exports.py, auth.DOMAIN_APPROVERS['legal'],
          product_status.py legal (claims_to_avoid: admissibility, privilege review). Test: test_merge_s3l_legal.py (15 passed). Claims L01–L03. -->
     <section id="legal-edition-today" class="pl-section pl-wrap" aria-labelledby="legal-today-h">
-      <p class="pl-eyebrow">Sentinel Node &middot; Legal Edition &middot; <span class="pl-stage pl-stage--preview">Preview</span></p>
+      <p class="pl-eyebrow">Sentinel Node &middot; Legal Edition &middot; <span class="pl-stage pl-stage--pilot">Pilot</span></p>
       <h2 class="pl-h2" id="legal-today-h">What Legal Edition does today</h2>
-      <p class="pl-lede">Legal Edition keeps each matter as its own record for the firm&rsquo;s attorneys, paralegals, legal assistants and records clerks. It runs on a Sentinel Node set up for a law office. Today it is a preview, tested on a fictional demonstration matter.</p>
+      <p class="pl-lede">Legal Edition keeps each matter as its own record for the firm&rsquo;s attorneys, paralegals, legal assistants and records clerks. It runs on a Sentinel Node set up for a law office. Today it is at the pilot stage: ready for one law office under a written pilot agreement, tested on a fictional demonstration matter so far.</p>
 
       <h3 style="color:var(--white);margin:28px 0 0;font-size:1.1em;">A matter, from intake to an approved export</h3>
       <ol class="pl-flow" aria-label="Legal Edition matter workflow">
@@ -602,7 +637,7 @@
         <div class="pl-panel pl-panel--limits">
           <h3>Plain limits</h3>
           <ul>
-            <li>A preview: no law office has used it for real work yet. Drafts come from the box&rsquo;s local AI model and can be wrong or incomplete; the citations show where each point came from.</li>
+            <li>At the pilot stage: no law office has used it for real work yet. Drafts come from the box&rsquo;s local AI model and can be wrong or incomplete; the citations show where each point came from.</li>
             <li>No links to iManage, NetDocuments, Clio or file shares. Old Word .doc and Excel .xls files, encrypted Outlook messages and attachments inside an e-mail are not read.</li>
             <li>PDF and Word files inside the export package are off by default.</li>
             <li>There is a privilege label on documents, not a privilege-review workflow. Nothing here guarantees privilege, and no output is legal advice.</li>
@@ -615,11 +650,11 @@
       </div>
     </section>
 
-  <!-- v405 quick-answers -->
+  <!-- quick-answers -->
   <section id="quick-answers" aria-labelledby="qa-h" style="max-width:860px;margin:0 auto;padding:28px 20px 12px;scroll-margin-top:110px;">
     <h2 id="qa-h" style="margin:0 0 4px;">Quick answers</h2>
     <h3 style="font-size:1.08em;margin:18px 0 6px;">What is Sentinel Node Legal Edition?</h3>
-    <p style="margin:0 0 6px;line-height:1.65;">Legal Edition keeps each matter as its own record for a firm’s attorneys, paralegals and staff on a Sentinel Node in the office. It brings in the matter’s documents, drafts with a citation for every point, and exports only after an attorney approves. It is a preview, tested on a fictional demonstration matter.</p>
+    <p style="margin:0 0 6px;line-height:1.65;">Legal Edition keeps each matter as its own record for a firm’s attorneys, paralegals and staff on a Sentinel Node in the office. It brings in the matter’s documents, drafts with a citation for every point, and exports only after an attorney approves. It is at the pilot stage: ready for one law office under a written pilot agreement, tested on a fictional demonstration matter so far.</p>
     <h3 style="font-size:1.08em;margin:18px 0 6px;">Do client documents leave the firm?</h3>
     <p style="margin:0 0 6px;line-height:1.65;">No. By default nothing leaves the building. Privilege decisions stay with the attorney; the software does not decide them.</p>
     <h3 style="font-size:1.08em;margin:18px 0 6px;">How does a firm start, and what does it cost?</h3>
@@ -1215,6 +1250,7 @@
 <!-- v397 visual-mobile-QA + interest-form integration (2026-06-19) -->
 <!-- INCLUDE:FOOTER -->
 <!-- v399 desktop-nav-normalization (2026-06-19) -->
+<!-- 2026-12-09: a Products column naming all 12 products; For Contractors opens /for-contractors.html -->
 <footer role="contentinfo" style="background:#051622;border-top:1px solid rgba(255,255,255,0.08);padding:40px 24px 28px;font-size:0.85em;color:#8899aa;">
   <div style="max-width:1180px;margin:0 auto;">
 
@@ -1232,12 +1268,32 @@
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:24px 32px;margin-bottom:32px;text-align:left;">
 
       <div>
+        <p style="margin:0 0 10px;font-size:0.72em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.35);">Products</p>
+        <div style="display:flex;flex-direction:column;gap:6px;">
+          <a href="/solutions.html#products" style="color:#00c2a8;text-decoration:none;font-weight:600;">All 12 Products</a>
+          <a href="/for-physicians.html" style="color:#8899aa;text-decoration:none;">Medical Edition</a>
+          <a href="/for-attorneys.html" style="color:#8899aa;text-decoration:none;">Legal Edition</a>
+          <a href="/bill-what-you-built.html" style="color:#8899aa;text-decoration:none;">Bill What You Built</a>
+          <a href="/engineering-drafting/" style="color:#8899aa;text-decoration:none;">Drafting &amp; Engineering</a>
+          <a href="/bail-pi.html" style="color:#8899aa;text-decoration:none;">Bail &amp; PI Desk</a>
+          <a href="/enterprise.html" style="color:#8899aa;text-decoration:none;">Enterprise</a>
+          <a href="/living-memorials/enterprise-estate-continuity.html" style="color:#8899aa;text-decoration:none;">Estate Continuity</a>
+          <a href="/founder-node.html" style="color:#8899aa;text-decoration:none;">Founder Mode</a>
+          <a href="/sentinel-home/" style="color:#8899aa;text-decoration:none;">Home Node</a>
+          <a href="/rehability/" style="color:#8899aa;text-decoration:none;">Memory Helper &amp; Rehability</a>
+          <a href="/daylight.html" style="color:#8899aa;text-decoration:none;">Daylight</a>
+          <a href="/living-memorials/" style="color:#8899aa;text-decoration:none;">Your Living Echo</a>
+          <a href="/veteran-node/" style="color:#8899aa;text-decoration:none;">Veteran Node</a>
+        </div>
+      </div>
+
+      <div>
         <p style="margin:0 0 10px;font-size:0.72em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.35);">For You</p>
         <div style="display:flex;flex-direction:column;gap:6px;">
           <a href="/start-here.html" style="color:#00c2a8;text-decoration:none;font-weight:600;">Start Here (3 min)</a>
           <a href="/for-physicians.html" style="color:#00c2a8;text-decoration:none;font-weight:600;">For Physicians</a>
           <a href="/for-attorneys.html" style="color:#00c2a8;text-decoration:none;font-weight:600;">For Attorneys</a>
-          <a href="/bill-what-you-built.html" style="color:#00c2a8;text-decoration:none;font-weight:600;">For Contractors</a>
+          <a href="/for-contractors.html" style="color:#00c2a8;text-decoration:none;font-weight:600;">For Contractors</a>
           <a href="/solutions.html#products" style="color:#00c2a8;text-decoration:none;font-weight:600;">All Products</a>
           <a href="/engineering-drafting/" style="color:#00c2a8;text-decoration:none;font-weight:600;">For Engineering &amp; Drafting Teams</a>
           <a href="/pilot-program.html" style="color:#00c2a8;text-decoration:none;font-weight:600;">Pilot Program</a>
@@ -1331,17 +1387,17 @@
     </div>
 
     <div style="border-top:1px solid rgba(255,255,255,0.07);padding-top:20px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;">
-      <p style="margin:0;font-size:0.9em;">&copy; 2026 Pocono AI, LLC &nbsp;&#183;&nbsp; East Stroudsburg, PA &nbsp;&#183;&nbsp; <a href="mailto:marcus@poconoai.com" style="color:#8899aa;">marcus@poconoai.com</a> &nbsp;&#183;&nbsp; <a href="tel:+15705340602" style="color:#8899aa;">(570) 534-0602</a></p>
-      <p style="margin:0;font-size:0.88em;"><a href="/audit.html" style="color:#5dade2;text-decoration:none;">Transparency v405</a></p>
+      <p style="margin:0;font-size:0.9em;">&copy; 2026 Pocono AI, LLC &nbsp;&#183;&nbsp; Easton, PA &nbsp;&#183;&nbsp; <a href="mailto:marcus@poconoai.com" style="color:#8899aa;">marcus@poconoai.com</a> &nbsp;&#183;&nbsp; <a href="tel:+15705340602" style="color:#8899aa;">(570) 534-0602</a></p>
+      <p style="margin:0;font-size:0.88em;"><a href="/audit.html" style="color:#5dade2;text-decoration:none;">Transparency v407</a></p>
     </div>
   </div>
 </footer>
-<script src="/search.js?v=405" defer></script>
+<script src="/search.js?v=407" defer></script>
 <!-- /INCLUDE:FOOTER -->
 
-<script src="search-index.js?v=405" defer></script>
-<script src="nav.js?v=405" defer></script>
-<script src="pilot-cta.js?v=405" defer></script>
+<script src="search-index.js?v=407" defer></script>
+<script src="nav.js?v=407" defer></script>
+<script src="pilot-cta.js?v=407" defer></script>
 
 <div style="position:fixed;bottom:0;left:0;right:0;background:#188B96;color:white;text-align:center;padding:12px;z-index:9999;display:none;" class="mobile-cta">Email Marcus: marcus@poconoai.com</div>
 

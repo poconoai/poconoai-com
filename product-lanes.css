@@ -104,3 +104,23 @@
 .pl-large .pl-flow li span, .pl-large .pl-panel ul { font-size: 1.02em; line-height: 1.75; }
 .pl-large .cta-button, .pl-large .cta-button-light { min-height: 52px; display: inline-flex; align-items: center; justify-content: center; padding-left: 26px; padding-right: 26px; }
 .pl-large .pl-faq summary { min-height: 48px; display: flex; align-items: center; }
+
+/* ── 2026-12-09: the audience hero (For Physicians, For Attorneys) ───────────────────────────────────────────
+   Its rules were lost in an earlier release: the heading sat on the left edge and the four figures read as plain
+   text (the live v402 site shows the same). Centred, readable width, the figures as four tiles (two on a phone). */
+.audience-hero { max-width: 1040px; margin: 0 auto; padding: 44px 24px 40px; text-align: center; }
+.audience-hero .sentinel-lockup { margin: 0 auto 18px; text-align: left; }
+.audience-hero h1 { margin: 0 auto 14px; max-width: 900px; font-size: clamp(1.9rem, 4.2vw, 3rem); line-height: 1.15; color: var(--white, #fff); }
+.audience-hero-sub { max-width: 780px; margin: 10px auto 24px; font-size: 1.02em; line-height: 1.75; color: var(--light-text, #C2CCD6); text-align: left; }
+.audience-stats-row { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; max-width: 900px; margin: 0 auto 26px; }
+.audience-stat { display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 16px 12px; background: var(--card-dark, #181D24); border: 1px solid var(--border, rgba(166,173,183,0.16)); border-radius: 12px; }
+.audience-stat-val { font-size: 1.7em; font-weight: 800; line-height: 1.1; color: var(--white, #fff); letter-spacing: -0.01em; }
+.audience-stat-val.teal { color: var(--teal, #00C2A8); }
+.audience-stat-lbl { font-size: 0.84em; line-height: 1.45; color: var(--light-text, #C2CCD6); }
+.audience-stat-lbl em { color: #8899aa; font-style: normal; font-size: 0.95em; }
+.audience-hero .hero-ctas { justify-content: center; }
+@media (max-width: 720px) {
+  .audience-hero { padding: 32px 18px 30px; }
+  .audience-stats-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .audience-hero-sub { font-size: 0.98em; }
+}

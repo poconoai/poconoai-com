@@ -588,6 +588,21 @@
       btn.type = 'button';
       btn.setAttribute('aria-label', 'Back to top');
       btn.innerHTML = '&#8593;';
+      // v407: the button's styles had been lost, so it showed as a bare box under the footer. It now brings its
+      // own small style: a round button at the lower left, hidden until the page is scrolled.
+      if (!document.getElementById('back-to-top-style')) {
+        var st = document.createElement('style');
+        st.id = 'back-to-top-style';
+        st.textContent = '#back-to-top{position:fixed;left:20px;bottom:20px;z-index:880;width:42px;height:42px;display:flex;align-items:center;' +
+          'justify-content:center;padding:0;margin:0;border-radius:50%;border:1px solid rgba(0,194,168,0.45);background:rgba(6,22,34,0.92);' +
+          'color:#e7f1f7;font:700 18px/1 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;cursor:pointer;box-shadow:0 8px 24px rgba(0,0,0,0.4);' +
+          'opacity:0;visibility:hidden;transform:translateY(8px);transition:opacity .2s ease,transform .2s ease,visibility 0s linear .2s;}' +
+          '#back-to-top.visible{opacity:1;visibility:visible;transform:none;transition:opacity .2s ease,transform .2s ease;}' +
+          '#back-to-top:hover,#back-to-top:focus-visible{border-color:#00c2a8;color:#00c2a8;outline:none;}' +
+          '@media (max-width:600px){#back-to-top{bottom:140px;left:12px;}}' +
+          '@media (prefers-reduced-motion:reduce){#back-to-top{transition:none;transform:none;}}@media print{#back-to-top{display:none!important;}}';
+        (document.head || document.documentElement).appendChild(st);
+      }
       document.body.appendChild(btn);
       btn.addEventListener('click', function() { window.scrollTo({ top: 0, behavior: 'smooth' }); });
       window.addEventListener('scroll', function() {

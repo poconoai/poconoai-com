@@ -1,18 +1,19 @@
 # Pocono AI
 
-> Pocono AI, LLC (East Stroudsburg, Pennsylvania; founded March 27, 2026 by Marcus O'Dell) builds the Sentinel Node: a local AI appliance that runs inside the customer's office, with a product for each kind of work. Drafts cite the documents they came from, a named person approves before anything is exported, and each step is written to a local audit record. By default nothing leaves the building.
+> Pocono AI, LLC (Easton, Pennsylvania; founded March 27, 2026 in East Stroudsburg, Pennsylvania, by Marcus O'Dell) builds the Sentinel Node: a local AI appliance that runs inside the customer's office, with a product for each kind of work. Drafts cite the documents they came from, a named person approves before anything is exported, and each step is written to a local audit record. By default nothing leaves the building.
 
 Fees for medical, legal and contractor pilots are quoted in writing; Your Living Echo publishes its plans. Stages: Preview = tested on made-up records; Beta = complete enough to try; Pilot = ready for one real office under a written pilot agreement.
 
 ## Products
 
-- [Medical Edition](https://poconoai.com/for-physicians.html): record and drafting workspace for a medical practice's staff (prior-authorization packets, chart summaries), every source cited, named approval. Preview. 60-day paid pilot, then month to month.
-- [Legal Edition](https://poconoai.com/for-attorneys.html): each matter as its own record for a law firm; drafts and chronologies with a citation for every point; attorney approves before export. Preview.
+- [Medical Edition](https://poconoai.com/for-physicians.html): record and drafting workspace for a medical practice's staff (prior-authorization packets, chart summaries), every source cited, named approval. Pilot stage (tested on made-up patients so far). 60-day paid pilot, then month to month.
+- [Legal Edition](https://poconoai.com/for-attorneys.html): each matter as its own record for a law firm; drafts and chronologies with a citation for every point; attorney approves before export. Pilot stage (tested on a fictional demonstration matter so far).
 - [Drafting & Engineering Edition](https://poconoai.com/engineering-drafting/): project records, documents and DXF drawings for an engineering office; cited drafts approved by a named engineer; never seals or certifies. Beta.
+- [For Contractors](https://poconoai.com/for-contractors.html): Pocono AI's page for contractors and the trades (electrical, plumbing, HVAC, remodeling); its product is Bill What You Built.
 - [Bill What You Built](https://poconoai.com/bill-what-you-built.html): finds work a contractor did but never billed (change orders, extras, add-ons) from one job's own paperwork, with evidence for each item; a named reviewer decides. For electrical, plumbing, HVAC and remodelling contractors first. Pilot: 30 days on 3 to 5 recent jobs.
 - [Bail & PI Desk](https://poconoai.com/bail-pi.html): bonds and investigation cases for a small bail agency or licensed PI firm; one Today list of court dates, deadlines, check-ins and payments; optional cited AI case review. Pilot.
 - [Sentinel Enterprise](https://poconoai.com/enterprise.html): team chat, tasks, calendar, files and calls for a small office, on the same appliance.
-- [Founder Node](https://poconoai.com/founder-node.html): a cited record of an organization's decisions, obligations and roles; no advice, no language model. Preview.
+- [Founder Mode (Founder Node)](https://poconoai.com/founder-node.html): Founder Mode is a Sentinel Node set up around Founder Node, for the founder of a small organization; a cited record of an organization's decisions, obligations and roles; no advice, no language model. Preview.
 - [Home Node](https://poconoai.com/sentinel-home/): Memory Helper with Rehability and Daylight for a household, as free software. Beta.
 - [Daylight](https://poconoai.com/daylight.html): a day planner sized to the energy, pain or focus a person has today. Beta; part of the free Home Node bundle.
 - [Your Living Echo](https://poconoai.com/living-memorials/): a person's own stories, voice, photos and writings kept on a box they control; shared item by item. Beta. [Plans](https://poconoai.com/living-memorials/pricing.html): Self-Service $149 + $14.95/month, Premium $299 + $29.95/month, White Glove Concierge from $999 + $49.95/month; billing ends when the owner passes; first 50 Founding Beta members free for life.
@@ -29,3 +30,4 @@ Fees for medical, legal and contractor pilots are quoted in writing; Your Living
 - [Investor relations](https://poconoai.com/investors.html): raising a $2 million pre-seed round
 - [Release audit log](https://poconoai.com/audit.html)
 - [Contact](https://poconoai.com/contact.html): marcus@poconoai.com
+- [Careers](https://poconoai.com/careers.html): now hiring a Chief Executive Officer (Micah Yoder is interim CEO and returns to CTO), sales representatives, and a Sales & Business Development Executive; pay stated openly.

@@ -99,7 +99,7 @@
   }
 
   /* ---------- scoring ---------- */
-  // v405 (2026-12): entries may carry "keywords" (synonyms, common misspellings, the words people actually type);
+  // 2026-12: entries may carry "keywords" (synonyms, common misspellings, the words people actually type);
   // tokens also match on a light stem ("billing" -> "bill") or a near-prefix ("build" -> "buil…" finds "built");
   // and when no page holds every word, pages holding most of them are shown instead of nothing.
   function stem(tk){
@@ -156,8 +156,9 @@
   }
 
   /* ---------- suggested when empty ---------- */
-  var SUGGEST = ["solutions.html","for-physicians.html","for-attorneys.html","bill-what-you-built.html",
-                 "bail-pi.html","living-memorials/","pricing.html","start-here.html","trust.html"];
+  // 2026-12-09: the contractors page and Founder Mode join the suggestions shown before anything is typed.
+  var SUGGEST = ["solutions.html","for-physicians.html","for-attorneys.html","for-contractors.html",
+                 "founder-node.html","bail-pi.html","living-memorials/","pricing.html","start-here.html","trust.html"];
   function suggestedItems(){
     var idx=window.POCONO_SEARCH_INDEX||[], byUrl={}; idx.forEach(function(it){byUrl[it.url]=it;});
     var out=[];

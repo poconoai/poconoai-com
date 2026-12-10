@@ -1,4 +1,4 @@
-/* POCONO AI — Search Index v405 | 179 entries. CURATED, not an exhaustive sitemap.
+/* POCONO AI — Search Index v407 | 180 entries. CURATED, not an exhaustive sitemap.
    This index lists the highest-value pages for on-site search. It intentionally
    does NOT include every public HTML page (see sitemap.xml / sitemap.html for the
    full set). To add a page to search, append an entry with url/title/desc/headings
@@ -26,13 +26,14 @@ window.POCONO_SEARCH_INDEX = [
       "disability",
       "capacity",
       "day planner",
-      "spoon theory"
+      "spoon theory",
+      "sentinel daylight"
     ]
   },
   {
     "url": "founder-node.html",
-    "title": "Founder Node — A Cited Record of Your Organization's Decisions | Pocono AI",
-    "desc": "For founders of small organizations, startup and small business owners: a cited record of decisions, obligations and roles; what stands out and what is missing; delegation packages the founder signs off; daily brief. No language model. Preview.",
+    "title": "Founder Mode (Founder Node) — A Cited Record for Founders | Pocono AI",
+    "desc": "Founder Mode on the Sentinel Node: Founder Node (preview) keeps a founder's record of the organization's decisions, obligations and roles, each with its source; shows what stands out and what is missing; and turns decisions into delegation packages the founder signs off. No AI model; the founder decides.",
     "headings": [
       "From your inputs to a step you approve",
       "What stays with the founder",
@@ -46,7 +47,15 @@ window.POCONO_SEARCH_INDEX = [
       "decisions",
       "board",
       "governance record",
-      "startup"
+      "startup",
+      "founder mode",
+      "sentinel founder",
+      "founder edition",
+      "delegation",
+      "delegation packages",
+      "daily brief",
+      "small business owner",
+      "owner"
     ]
   },
   {
@@ -73,7 +82,9 @@ window.POCONO_SEARCH_INDEX = [
       "calendar",
       "tasks",
       "bug tracker",
-      "small business"
+      "small business",
+      "sentinel enterprise",
+      "crm"
     ]
   },
   {
@@ -100,7 +111,50 @@ window.POCONO_SEARCH_INDEX = [
       "investigation",
       "skip trace",
       "case management",
-      "surety"
+      "surety",
+      "sentinel bail & pi",
+      "sentinel bail",
+      "bail and pi",
+      "bail & pi desk"
+    ]
+  },
+  {
+    "url": "for-contractors.html",
+    "title": "For Contractors & the Trades | Pocono AI",
+    "desc": "For electricians, plumbers, HVAC and remodeling contractors: Bill What You Built finds extras and change orders that never made the invoice, each with its proof. Your office decides every item; nothing leaves the office.",
+    "headings": [
+      "Contractors: bill for everything your crew built",
+      "Where unbilled work hides on a job",
+      "Built for the trades",
+      "How a contractor starts",
+      "Today's limits, plainly",
+      "Questions contractors ask"
+    ],
+    "keywords": [
+      "contractors",
+      "contractor",
+      "for contractors",
+      "trades",
+      "the trades",
+      "electrician",
+      "electricians",
+      "electrical contractor",
+      "plumber",
+      "plumbers",
+      "plumbing contractor",
+      "hvac",
+      "hvac contractor",
+      "remodeler",
+      "remodeling",
+      "finish carpentry",
+      "construction",
+      "change orders",
+      "extras",
+      "unbilled work",
+      "missed billing",
+      "billing recovery",
+      "invoice",
+      "contractor pilot"
     ]
   },
   {
@@ -141,7 +195,8 @@ window.POCONO_SEARCH_INDEX = [
       "lost revenue",
       "revenue leakage",
       "time and materials",
-      "daily logs"
+      "daily logs",
+      "sentinel bwyb"
     ]
   },
   {
@@ -282,7 +337,8 @@ window.POCONO_SEARCH_INDEX = [
       "key person",
       "continuity binder",
       "emergency runbook",
-      "family business"
+      "family business",
+      "sentinel estate continuity"
     ]
   },
   {
@@ -306,7 +362,9 @@ window.POCONO_SEARCH_INDEX = [
       "binder",
       "benefits",
       "transition",
-      "crisis line"
+      "crisis line",
+      "sentinel veteran",
+      "veteran node"
     ]
   },
   {
@@ -330,7 +388,11 @@ window.POCONO_SEARCH_INDEX = [
       "caregiver",
       "senior",
       "assistive",
-      "free software"
+      "free software",
+      "home mode",
+      "sentinel home",
+      "home edition",
+      "rehability"
     ]
   },
   {
@@ -925,7 +987,11 @@ window.POCONO_SEARCH_INDEX = [
       "product list",
       "solutions",
       "editions",
-      "which product"
+      "which product",
+      "12 products",
+      "all 12 products",
+      "product catalog",
+      "sentinel node products"
     ]
   },
   {
@@ -1221,7 +1287,7 @@ window.POCONO_SEARCH_INDEX = [
   },
   {
     "url": "for-physicians.html",
-    "title": "For Physicians | Reclaim Clinical Time | Pocono AI",
+    "title": "Medical Edition — Local AI for Independent Medical Practices | Pocono AI",
     "desc": "Eliminate 1.5–3 hours of daily EHR burden with on-premises, zero-exfiltration AI. No cloud. No BAA theater. Real HIPAA compliance.",
     "headings": [
       "physician doctor medical clinic practice healthcare clinical EHR chart notes physician burnout",
@@ -1246,12 +1312,16 @@ window.POCONO_SEARCH_INDEX = [
       "ehr",
       "hipaa",
       "patient records",
-      "scribe"
+      "scribe",
+      "sentinel medical",
+      "physicians",
+      "doctors",
+      "medical practice"
     ]
   },
   {
     "url": "for-attorneys.html",
-    "title": "For Attorneys | Sovereign AI for Law | Pocono AI",
+    "title": "Legal Edition — Private AI for Law Firms | Pocono AI",
     "desc": "Local AI for discovery review, case research, document analysis. Zero cloud exposure of privileged client communications. ABA ethics compliant.",
     "headings": [
       "attorney lawyer legal law firm litigation privilege discovery counsel",
@@ -1273,7 +1343,12 @@ window.POCONO_SEARCH_INDEX = [
       "case law",
       "citations",
       "matter",
-      "paralegal"
+      "paralegal",
+      "sentinel legal",
+      "attorneys",
+      "lawyers",
+      "law",
+      "legal ai"
     ]
   },
   {
@@ -1352,8 +1427,8 @@ window.POCONO_SEARCH_INDEX = [
   },
   {
     "url": "careers.html",
-    "title": "Careers | Pocono AI, LLC",
-    "desc": "Now hiring: Sales & Business Development Executive — full-time, hybrid, New York City metro. Equity, commission from the first sale and on the subscription, base salary once selling. Watch the 60-second film.",
+    "title": "Careers — Hiring a CEO, Salespeople & Business Development | Pocono AI",
+    "desc": "Now hiring: a Chief Executive Officer (Micah Yoder is interim CEO and returns to CTO), sales representatives, and a Sales & Business Development Executive. Equity and commission stated openly.",
     "headings": [
       "Open Roles",
       "Co-Founder Search",
@@ -1373,7 +1448,19 @@ window.POCONO_SEARCH_INDEX = [
       "now hiring",
       "we are hiring",
       "job",
-      "apply"
+      "apply",
+      "we're hiring",
+      "ceo",
+      "ceo job",
+      "chief executive officer",
+      "sales jobs",
+      "sales representative",
+      "salesperson",
+      "salespeople",
+      "business development executive",
+      "bd",
+      "commission",
+      "equity"
     ]
   },
   {
@@ -1402,7 +1489,7 @@ window.POCONO_SEARCH_INDEX = [
   {
     "url": "about.html",
     "title": "About the Founder | Pocono AI, LLC",
-    "desc": "Marcus O'Dell — Founder and Visionary Technologist. 20+ years enterprise database architecture, M.A. Psychology Duquesne 2002. Founder-led with strategic advisory support from Travis Vought and a focused team.",
+    "desc": "Marcus O'Dell — Founder and Chief Technology Wizard. 20+ years enterprise database architecture, M.A. Psychology Duquesne 2002. Founder-led with strategic advisory support from Travis Vought and a focused team.",
     "headings": [
       "The Architecture Came First",
       "Credentials & Technical Stack",
@@ -1439,7 +1526,7 @@ window.POCONO_SEARCH_INDEX = [
   {
     "url": "team.html",
     "title": "Team & Leadership | Pocono AI, LLC",
-    "desc": "The Pocono AI team: Marcus O'Dell (Founder & Visionary Technologist), Micah Yoder (CTO), Justin Hockin (CFO), Talia Teiuliyn (Executive / Operations), Jensen Wirth (Business Development), Brian Teague and Gwen Raub (AI Engineering), Travis Vought (Founding Strategic Advisor), Brian Wirth, Micky Dupree, Dr. Shreyash Kesarwani, and in memory of the late Kaylynn Weikel (VP Patient Relations).",
+    "desc": "The Pocono AI team: Marcus O'Dell (Founder & Chief Technology Wizard), Micah Yoder (interim CEO, returns to CTO), Justin Hockin (CFO), Talia Teiuliyn (Executive / Operations), Jensen Wirth (Business Development), Brian Teague and Gwen Raub (AI Engineering), Travis Vought (Founding Strategic Advisor), Brian Wirth, Micky Dupree, Dr. Shreyash Kesarwani, and in memory of the late Kaylynn Weikel (VP Patient Relations).",
     "headings": [
       "Founder / Leadership",
       "Patient Advocacy / Clinical Outreach",
@@ -1462,7 +1549,18 @@ window.POCONO_SEARCH_INDEX = [
       "jensen wirth",
       "brian teague",
       "gwen raub",
-      "engineering team"
+      "engineering team",
+      "ceo",
+      "chief executive officer",
+      "micah yoder ceo",
+      "marcus",
+      "marcus o'dell",
+      "marcus odell",
+      "marc",
+      "chief technology wizard",
+      "technology wizard",
+      "interim ceo",
+      "we're hiring"
     ]
   },
   {
@@ -1644,7 +1742,11 @@ window.POCONO_SEARCH_INDEX = [
       "spec",
       "submittal",
       "rfi",
-      "calculation"
+      "calculation",
+      "engineering / drafting",
+      "engineering and drafting",
+      "drafting & engineering",
+      "design-build"
     ]
   },
   {
@@ -1868,7 +1970,7 @@ window.POCONO_SEARCH_INDEX = [
   {
     "title": "Contact Pocono AI — Pilot, Partner, and Investor Conversations",
     "url": "contact.html",
-    "desc": "Founder-direct contact. Medical and law-firm pilot conversations, technical partnerships, investor materials, and the Pocono AI interest list. East Stroudsburg, PA — afternoons Eastern.",
+    "desc": "Founder-direct contact. Medical and law-firm pilot conversations, technical partnerships, investor materials, and the Pocono AI interest list. Easton, PA — afternoons Eastern.",
     "headings": [
       "Start a Serious Conversation",
       "Warm the Net — Pocono AI Interest List",
@@ -2045,7 +2147,10 @@ window.POCONO_SEARCH_INDEX = [
       "brain injury",
       "memory",
       "appointments",
-      "advocacy"
+      "advocacy",
+      "memory helper",
+      "marcus memory helper",
+      "home node"
     ]
   },
   {

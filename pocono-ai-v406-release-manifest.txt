@@ -1,0 +1,60 @@
+Pocono AI v406 Release Manifest
+Date: 2026-12-09
+Release: Contractors page, Founder Mode, a Products menu naming all 12 products, restored page styles
+Builds on: v405 (search, SEO and answer-engine pass, pocono-ai-v405-release-manifest.txt)
+
+Why
+- Marc (2026-12-09 21:55): Bill What You Built / contractors must be findable from the search bar and the menu,
+  with a contractors page built from the current build; Founder Mode is missing; "a few things missing".
+- Found first: the live poconoai.com was still v402 (search index v401, 163 entries, no Bill What You Built,
+  contractors or Founder page). v404 and v405 had not been uploaded.
+
+What changed
+- for-contractors.html (new): For Contractors, Bill What You Built for electrical, plumbing, HVAC and remodeling
+  contractors. Built from the shipped plugin's README, KNOWN_LIMITATIONS.md and paid-pilot web page
+  (plugins/bill_what_you_built/docs/), without the pilot or box fees (Dec 9 decision: amounts are quoted in writing).
+  FAQ, breadcrumb and page structured data.
+- Menu: "Contractors" opens /for-contractors.html; "Products" is a dropdown that names all 12 catalog products
+  (config/products/catalog.yaml); the phone menu lists all 12 (it lacked Bail & PI, Enterprise, Estate
+  Continuity, Founder and Daylight); the footer gains a Products column; the homepage "Go straight to" row names
+  all 12.
+- Founder Mode: founder-node.html title, heading area, structured data (alternateName) and a first question
+  "What is Founder Mode?"; solutions.html card "Founder Mode (Founder Node)". Home Node page names Home Mode.
+- Short addresses (noindex, forward): contractors.html, bill-what-you-build.html, bwyb.html, founder-mode.html,
+  founder.html, products.html.
+- Bill What You Built page: limits match the build (trade vocabulary: electrical, plumbing, HVAC, finish carpentry;
+  logged hours not yet compared with billed hours); a "Contractors start here" link.
+- Search: 180 entries (+ for-contractors); build names as keywords (Sentinel Founder, Sentinel BWYB, Home Mode,
+  Sentinel Medical/Legal/Enterprise/Daylight/Veteran, Estate Continuity); suggestions include the contractors page
+  and Founder Mode. Search grid 46/46 in the top three (tools/search_grid_v406.json in the refresh ledger).
+- Restored styles: site-components.css (new) restores the components that had lost their rules (cards, competitor
+  scorecards and table, vs-AirgapAI table, spec tiers and status card, research and white-paper cards, hub tiles,
+  related rails, breadcrumbs, back links, next-step bars, badge rows, stat tiles, workflow cards, research-brief
+  charts, simulation tallies, architecture egress rows). Linked on the 68 pages that use them, right after
+  styles.css so each page's own rules still win. Unstyled class uses: about 2,232 before, 84 after (two utility
+  pages). product-lanes.css: the audience hero (For Physicians, For Attorneys) restored.
+- Leadership (Marc 2026-12-09 23:03): Marcus O'Dell -> "Founder & Chief Technology Wizard" everywhere it appears
+  (team, about, investors, careers, homepage organization data, article bylines, search). Micah Yoder -> Chief
+  Executive Officer (CEO), listed directly under the founder on team.html, about.html, investors.html and
+  careers.html; photo renamed micah-yoder-ceo.jpg. Careers: CEO role "Filled"; the Fractional CEO opening and its
+  e-mail subject removed; the CTO block says "not being recruited". investors.html: founder degree M.A. Psychology.
+- Corrections: competitive-analysis.html "Founded 2024" -> 2026; "Requires 24-month contract commitment" -> "Starts
+  with a paid pilot (60 days for medical practices), then month to month".
+- sitemap.xml 177 URLs (+ for-contractors); sitemap.html 185 entries; llms.txt names the contractors page and
+  Founder Mode.
+- Stamp: v406 page comments on every page, ?v=406 cache keys, "Transparency v406" footers, audit.html + transparency.html
+  entries. Leftover v405 labels inside page sources folded into the v406 menu note or made version-free.
+
+Tests (this release)
+- Products menu 19/19 (three laptop widths + phone); search grid 46/46; v406 personas 19/19; earlier personas,
+  navigation, contact and layout suites re-run; layout at five widths on the 71 changed pages: no sideways scroll.
+
+Dependencies
+- No new third-party hosts. brand-v292.css not modified.
+
+After deploying
+- Upload the whole zip so the live site moves from v402 to v406, then hard-refresh (Ctrl+Shift+R). GitHub Pages can
+  take a few minutes. If deploying by copying over the old repository, also delete the files on the v404
+  removed-files list (pocono-ai-v404-release-manifest.txt).
+- Google Search Console and Bing Webmaster Tools: resubmit https://poconoai.com/sitemap.xml and request indexing of
+  /for-contractors.html, /bill-what-you-built.html, /founder-node.html and /solutions.html.
