@@ -124,3 +124,6 @@
   .audience-stats-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .audience-hero-sub { font-size: 0.98em; }
 }
+
+/* v410 links */
+.pl-wrap p a:not([class]), .pl-hero p a:not([class]), .pl-muted a:not([class]) { color: #5eead4; text-decoration: underline; text-underline-offset: 2px; }

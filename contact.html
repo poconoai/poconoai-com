@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en"><!-- v407 2026-12-09 hiring-pilots-easton-seo-aeo-s1-full-site-stamp -->
+<html lang="en"><!-- v410 2026-12-10 seo-aeo-s3-share-speed-answers-a11y-full-site-stamp -->
 <head>
   <meta charset="UTF-8">
   <meta name="referrer" content="strict-origin-when-cross-origin">
@@ -30,8 +30,8 @@
   <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
   <link rel="alternate icon" href="favicon.ico">
-  <link rel="stylesheet" href="styles.css?v=407">
-  <link rel="stylesheet" href="nav-v2026.css?v=407">
+  <link rel="stylesheet" href="styles.css?v=410">
+  <link rel="stylesheet" href="nav-v2026.css?v=410">
   <link rel="sitemap" type="application/xml" href="/sitemap.xml">
   <link rel="canonical" href="https://poconoai.com/contact.html">
 
@@ -229,7 +229,7 @@
 
     .ct-card-who {
       font-size: 0.78em;
-      color: rgba(136,153,170,0.75);
+      color: #93a3b3;
       margin: 0 0 14px;
       line-height: 1.55;
       font-style: italic;
@@ -446,6 +446,19 @@
     .ct-form-fallback a:hover {
       text-decoration: underline;
     }
+    /* v410: links inside sentences are underlined (WCAG 1.4.1) */
+    .ct-form-fallback a, .ct-direct p a, .ct-status a { text-decoration: underline; }
+    /* v409: inline errors, the "your email app is open" status and the copy fallback */
+    .ct-error { display:block; margin-top:6px; color:#ffb4a8; font-size:0.86em; font-weight:600; }
+    .ct-input[aria-invalid="true"], .ct-textarea[aria-invalid="true"] { border-color:#ff8a7a !important; }
+    .ct-hint { display:block; margin-top:6px; color:#9fb3c4; font-size:0.85em; line-height:1.45; }
+    .ct-status { margin-top:18px; padding:16px 18px; border:1px solid rgba(0,194,168,0.45); border-radius:10px; background:rgba(0,194,168,0.07); color:#d8e6ee; }
+    .ct-status[hidden] { display:none; }
+    .ct-status p { margin:0 0 10px; line-height:1.55; }
+    .ct-status textarea { width:100%; min-height:150px; box-sizing:border-box; background:#07131c; color:#d8e6ee; border:1px solid rgba(255,255,255,0.18); border-radius:8px; padding:10px; font:0.88em/1.5 ui-monospace,Menlo,monospace; }
+    .ct-status-actions { display:flex; gap:10px; flex-wrap:wrap; margin-top:10px; }
+    .ct-status-actions button, .ct-status-actions a { padding:10px 18px; border-radius:999px; font-weight:700; font-size:0.92em; cursor:pointer; text-decoration:none; border:1px solid rgba(0,194,168,0.6); background:transparent; color:#00c2a8; }
+
 
     /* ── Direct contact block ── */
     .ct-direct {
@@ -472,7 +485,7 @@
       font-weight: 700;
       letter-spacing: 0.18em;
       text-transform: uppercase;
-      color: rgba(136,153,170,0.6);
+      color: #93a3b3;
       margin-bottom: 8px;
       display: block;
     }
@@ -507,7 +520,7 @@
       font-weight: 700;
       letter-spacing: 0.2em;
       text-transform: uppercase;
-      color: rgba(136,153,170,0.5);
+      color: #93a3b3;
       display: block;
       margin-bottom: 14px;
     }
@@ -644,11 +657,11 @@
 <!-- INCLUDE:HEADER -->
 <!-- v399 desktop-nav normalization: 7 primary items + More dropdown (2026-06-19) -->
 <!-- menu (2026-12-09): Physicians · Attorneys · Contractors · Products ▾ · Sentinel Node · Living Echo · Contact · More ▾ (Marc 21:16: keep "Contractors" in the bar; 21:55: Bill What You Built / contractors and Founder Mode must be findable from the menu and search): Contractors opens /for-contractors.html (Bill What You Built for the trades); Products is now a dropdown naming all 12 products of the build's catalog; the phone menu lists all 12 too -->
-<div id="hitl-notice" style="background:#0a1929;padding:4px 16px;text-align:center;font-size:12px;color:#4a5568;border-bottom:1px solid rgba(255,255,255,0.06);letter-spacing:0.01em;">Human-in-the-Loop required: licensed professionals verify all outputs before clinical or legal action</div>
+<div id="hitl-notice" style="background:#0a1929;padding:4px 16px;text-align:center;font-size:12px;color:#a3b2c4;border-bottom:1px solid rgba(255,255,255,0.06);letter-spacing:0.01em;">Human-in-the-Loop required: licensed professionals verify all outputs before clinical or legal action</div>
 <header role="banner">
   <div class="header-inner">
     <a href="/" class="logo" aria-label="Pocono AI Home">
-      <img src="/logo.svg?v=407" alt="" width="36" height="36" decoding="async" loading="eager" aria-hidden="true" style="display:inline-block;">
+      <img src="/logo.svg?v=410" alt="" width="36" height="36" decoding="async" loading="eager" aria-hidden="true" style="display:inline-block;">
       Pocono <span>AI</span>
     </a>
     <nav id="desktop-nav" aria-label="Main navigation">
@@ -703,7 +716,7 @@
       <p class="nav-dd-section">Start here</p>
       <a href="/pricing.html">Pricing</a>
       <a href="/pilot-program.html">Pilot Program</a>
-      <a href="/sentinel-demo.html">See the demo</a>
+      <a href="https://yourlivingecho.com/golden-paths" target="_blank" rel="noopener" data-live-demo="all">Try it live (yourlivingecho.com)<span aria-hidden="true">&nbsp;&#8599;</span><span style="position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0;"> (opens yourlivingecho.com in a new tab)</span></a>
     </div>
   </div>
 </div>
@@ -738,7 +751,7 @@
 <!-- Site search is provided by the self-contained search.js asset (command palette: / or Ctrl/Cmd-K). -->
 
 <!-- Mobile panel: full-screen slide-in. v396 nav — hub tiles + grouped links + Sentinel Node + Engineering. -->
-<nav id="mobile-nav-panel" aria-label="Mobile navigation" aria-hidden="true" role="dialog" aria-modal="true">
+<nav id="mobile-nav-panel" aria-label="Mobile navigation" aria-hidden="true" inert role="dialog" aria-modal="true">
 
   <!-- Hub tiles: Sentinel Node, Documentation Hub, Training Hub, Global Hub -->
   <div style="padding:14px 16px 10px;border-bottom:1px solid rgba(255,255,255,0.07);">
@@ -783,7 +796,7 @@
     <a href="/careers.html">Careers &middot; We&rsquo;re hiring</a>
     <a href="/team.html" style="color:rgba(255,255,255,0.6);">Team &amp; Leadership</a>
     <a href="/valuation-dashboard.html" style="color:rgba(255,255,255,0.6);">Valuation Dashboard</a>
-    <a href="/sentinel-demo.html" style="color:rgba(255,255,255,0.6);">Demo</a>
+    <a href="https://yourlivingecho.com/golden-paths" target="_blank" rel="noopener" data-live-demo="all" style="color:rgba(255,255,255,0.6);">Live demonstrator<span aria-hidden="true">&nbsp;&#8599;</span><span style="position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0;"> (opens yourlivingecho.com in a new tab)</span></a>
     <a href="/sitemap.html" style="color:rgba(255,255,255,0.45);">Sitemap</a>
     <a href="/transparency.html" style="color:rgba(255,255,255,0.45);">Transparency</a>
     <a href="/privacy.html" style="color:rgba(255,255,255,0.45);">Privacy</a>
@@ -924,7 +937,7 @@
             method="get"
             enctype="text/plain"
             id="ct-contact-form"
-            aria-label="Contact form">
+            aria-label="Contact form" novalidate>
 
         <div class="ct-form-grid">
           <div class="ct-field">
@@ -932,7 +945,7 @@
             <input class="ct-input" type="text" id="ct-name" name="Name" placeholder="Dr. Jane Smith" autocomplete="name">
           </div>
           <div class="ct-field">
-            <label class="ct-label" for="ct-org">Organization or practice</label>
+            <label class="ct-label" for="ct-org" id="ct-org-label">Organization or practice</label>
             <input class="ct-input" type="text" id="ct-org" name="Organization" placeholder="Ridgeline Family Medicine">
           </div>
           <div class="ct-field">
@@ -940,8 +953,9 @@
             <input class="ct-input" type="text" id="ct-role" name="Role" placeholder="Physician, Attorney, Practice Manager…">
           </div>
           <div class="ct-field">
-            <label class="ct-label" for="ct-email">Email address</label>
-            <input class="ct-input" type="email" id="ct-email" name="Email" placeholder="you@yourpractice.com" autocomplete="email">
+            <label class="ct-label" for="ct-email">Work email address <span aria-hidden="true">*</span></label>
+            <input class="ct-input" type="email" id="ct-email" name="Email" placeholder="you@yourpractice.com" autocomplete="email" required aria-required="true" aria-describedby="ct-email-err">
+            <span class="ct-error" id="ct-email-err" hidden></span>
           </div>
           <div class="ct-field ct-field--full">
             <label class="ct-label" for="ct-inquiry-type">Type of inquiry</label>
@@ -963,19 +977,32 @@
             </select>
           </div>
           <div class="ct-field ct-field--full">
-            <label class="ct-label" for="ct-message">Message</label>
-            <textarea class="ct-textarea" id="ct-message" name="Message" placeholder="Briefly describe your practice or firm, your current documentation or workflow challenges, and what you'd like to explore with Pocono AI. No PHI or client-confidential details, please."></textarea>
+            <label class="ct-label" for="ct-message">Message <span aria-hidden="true">*</span></label>
+            <textarea class="ct-textarea" id="ct-message" required aria-required="true" aria-describedby="ct-message-hint ct-message-err" name="Message" placeholder="Briefly describe your practice or firm, your current documentation or workflow challenges, and what you'd like to explore with Pocono AI. No PHI or client-confidential details, please."></textarea>
+            <span class="ct-hint" id="ct-message-hint">No patient, client or customer details, and no job paperwork. First contact is upload-free.</span>
+            <span class="ct-error" id="ct-message-err" hidden></span>
           </div>
         </div>
 
         <div class="ct-form-submit">
           <button type="submit" class="ct-submit-btn">Open my email to send &rarr;</button>
+          <p class="ct-form-fallback" id="ct-required-note">Fields marked <span aria-hidden="true">*</span><span style="position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0;">with an asterisk</span> are needed so we can reply.</p>
           <p class="ct-form-fallback">
             This form opens your email client with a pre-filled message to <a href="mailto:marcus@poconoai.com">marcus@poconoai.com</a>. If it does not work, email directly: <a href="mailto:marcus@poconoai.com">marcus@poconoai.com</a> or call <a href="tel:+15705340602">(570) 534-0602</a>.
           </p>
         </div>
 
       </form>
+      <div class="ct-status" id="ct-status" role="status" aria-live="polite" tabindex="-1" hidden>
+        <p><strong>Your email app should now be open with this message filled in. Press Send there: nothing has been sent yet.</strong></p>
+        <p>If no email app opened, copy the message below and send it to <a href="mailto:marcus@poconoai.com">marcus@poconoai.com</a>, or call or text (570) 534-0602.</p>
+        <label class="ct-label" for="ct-status-text">Your message</label>
+        <textarea id="ct-status-text" readonly></textarea>
+        <div class="ct-status-actions">
+          <button type="button" id="ct-copy">Copy the message</button>
+          <a id="ct-open-again" href="mailto:marcus@poconoai.com">Open my email again</a>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -1068,15 +1095,15 @@
         <p style="margin:0;font-size:0.95em;line-height:1.5;">Drafts with citations. Human review required. Sensitive documents stay under practice control. Simple path, deep proof.</p>
       </div>
       <div style="display:flex;gap:10px;flex-wrap:wrap;">
-        <a href="/contact.html#pilot" style="display:inline-flex;align-items:center;padding:11px 22px;border-radius:999px;background:#00c2a8;color:#04111a;font-weight:700;text-decoration:none;font-size:0.95em;">Request Pilot</a>
-        <a href="/sentinel-demo.html" style="display:inline-flex;align-items:center;padding:11px 22px;border-radius:999px;border:1px solid rgba(0,194,168,0.55);color:#00c2a8;font-weight:700;text-decoration:none;font-size:0.95em;">Watch Demo</a>
+        <a href="/contact.html#pilot" style="display:inline-flex;align-items:center;padding:11px 22px;border-radius:999px;background:#00c2a8;color:#04111a !important;font-weight:700;text-decoration:none;font-size:0.95em;">Request Pilot</a>
+        <a href="https://yourlivingecho.com/golden-paths" target="_blank" rel="noopener" data-live-demo="all" style="display:inline-flex;align-items:center;padding:11px 22px;border-radius:999px;border:1px solid rgba(212,175,106,0.6);color:#e6c98a;font-weight:700;text-decoration:none;font-size:0.95em;">Try it live<span aria-hidden="true">&nbsp;&#8599;</span><span style="position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0;"> (opens yourlivingecho.com in a new tab)</span></a>
       </div>
     </div>
 
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:24px 32px;margin-bottom:32px;text-align:left;">
 
       <div>
-        <p style="margin:0 0 10px;font-size:0.72em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.35);">Products</p>
+        <p style="margin:0 0 10px;font-size:0.72em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.66);">Products</p>
         <div style="display:flex;flex-direction:column;gap:6px;">
           <a href="/solutions.html#products" style="color:#00c2a8;text-decoration:none;font-weight:600;">All 12 Products</a>
           <a href="/for-physicians.html" style="color:#8899aa;text-decoration:none;">Medical Edition</a>
@@ -1096,7 +1123,7 @@
       </div>
 
       <div>
-        <p style="margin:0 0 10px;font-size:0.72em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.35);">For You</p>
+        <p style="margin:0 0 10px;font-size:0.72em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.66);">For You</p>
         <div style="display:flex;flex-direction:column;gap:6px;">
           <a href="/start-here.html" style="color:#00c2a8;text-decoration:none;font-weight:600;">Start Here (3 min)</a>
           <a href="/for-physicians.html" style="color:#00c2a8;text-decoration:none;font-weight:600;">For Physicians</a>
@@ -1111,12 +1138,12 @@
           <a href="/how-it-works.html" style="color:#8899aa;text-decoration:none;">How It Works</a>
           <a href="/trust.html" style="color:#8899aa;text-decoration:none;">Trust &amp; Audit</a>
           <a href="/pricing.html" style="color:#8899aa;text-decoration:none;">Pricing</a>
-          <a href="/sentinel-demo.html" style="color:#8899aa;text-decoration:none;">See the Demo</a>
+          <a href="https://yourlivingecho.com/golden-paths" target="_blank" rel="noopener" data-live-demo="all" style="color:#8899aa;text-decoration:none;">Live demonstrator<span aria-hidden="true">&nbsp;&#8599;</span><span style="position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0;"> (opens yourlivingecho.com in a new tab)</span></a>
         </div>
       </div>
 
       <div>
-        <p style="margin:0 0 10px;font-size:0.72em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.35);">Documentation Hub</p>
+        <p style="margin:0 0 10px;font-size:0.72em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.66);">Documentation Hub</p>
         <div style="display:flex;flex-direction:column;gap:6px;">
           <a href="/documentation-hub/" style="color:#00c2a8;text-decoration:none;font-weight:600;">Hub Home &mdash; Deep Proof</a>
           <a href="/training.html" style="color:#a78bfa;text-decoration:none;font-weight:600;">Training Hub</a>
@@ -1134,7 +1161,7 @@
       </div>
 
       <div>
-        <p style="margin:0 0 10px;font-size:0.72em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.35);">Global Federated AI</p>
+        <p style="margin:0 0 10px;font-size:0.72em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.66);">Global Federated AI</p>
         <div style="display:flex;flex-direction:column;gap:6px;">
           <a href="/global/" style="color:#7af0dc;text-decoration:none;font-weight:600;">Global Federated Hub</a>
           <a href="/global/australia/" style="color:#00c2a8;text-decoration:none;font-weight:600;">Australia</a>
@@ -1146,7 +1173,7 @@
       </div>
 
       <div>
-        <p style="margin:0 0 10px;font-size:0.72em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.35);">Company</p>
+        <p style="margin:0 0 10px;font-size:0.72em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.66);">Company</p>
         <div style="display:flex;flex-direction:column;gap:6px;">
           <a href="/about.html" style="color:#8899aa;text-decoration:none;">About Pocono AI</a>
           <a href="/videos.html" style="color:#8899aa;text-decoration:none;">Films</a>
@@ -1163,7 +1190,7 @@
       </div>
 
       <div>
-        <p style="margin:0 0 10px;font-size:0.72em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.35);">Founder Projects</p>
+        <p style="margin:0 0 10px;font-size:0.72em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.66);">Founder Projects</p>
         <div style="display:flex;flex-direction:column;gap:6px;">
           <a href="/veteran-node/" style="color:#c9973f;text-decoration:none;font-weight:700;">Veteran Node &#x2605;</a>
           <a href="/rehability/" style="color:#a78bfa;text-decoration:none;font-weight:700;">Rehability &#x2605;</a>
@@ -1176,7 +1203,7 @@
       </div>
 
       <div>
-        <p style="margin:0 0 10px;font-size:0.72em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.35);">Resources &amp; Legal</p>
+        <p style="margin:0 0 10px;font-size:0.72em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.66);">Resources &amp; Legal</p>
         <div style="display:flex;flex-direction:column;gap:6px;">
           <a href="/sitemap.html" style="color:#8899aa;text-decoration:none;">All Pages (Sitemap)</a>
           <a href="/audit.html" style="color:#8899aa;text-decoration:none;">Transparency &amp; Audit Log</a>
@@ -1195,16 +1222,15 @@
     </div>
 
     <div style="border-top:1px solid rgba(255,255,255,0.07);padding-top:20px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;">
-      <p style="margin:0;font-size:0.9em;">&copy; 2026 Pocono AI, LLC &nbsp;&#183;&nbsp; Easton, PA &nbsp;&#183;&nbsp; <a href="mailto:marcus@poconoai.com" style="color:#8899aa;">marcus@poconoai.com</a> &nbsp;&#183;&nbsp; <a href="tel:+15705340602" style="color:#8899aa;">(570) 534-0602</a></p>
-      <p style="margin:0;font-size:0.88em;"><a href="/audit.html" style="color:#5dade2;text-decoration:none;">Transparency v407</a></p>
+      <p style="margin:0;font-size:0.9em;">&copy; 2026 Pocono AI, LLC &nbsp;&#183;&nbsp; Easton, PA &nbsp;&#183;&nbsp; <a href="mailto:marcus@poconoai.com" style="color:#8899aa;text-decoration:underline;">marcus@poconoai.com</a> &nbsp;&#183;&nbsp; <a href="tel:+15705340602" style="color:#8899aa;text-decoration:underline;">(570) 534-0602</a></p>
+      <p style="margin:0;font-size:0.88em;"><a href="/audit.html" style="color:#5dade2;text-decoration:none;">Transparency v410</a></p>
     </div>
   </div>
 </footer>
-<script src="/search.js?v=407" defer></script>
+<script src="/search.js?v=410" defer></script>
 <!-- /INCLUDE:FOOTER -->
 
-<script src="search-index.js?v=407" defer></script>
-<script src="nav.js?v=407" defer></script>
+<script src="nav.js?v=410" defer></script>
 
 <script>
 /* ── contact.html v317 ── */
@@ -1256,16 +1282,50 @@
     }
   } catch (err) { /* older browsers: the visitor picks the topic */ }
 
+  // v409 (session 2, packet 3): contractor wording, inline validation, and an honest "nothing sent yet" status
+  var TOPIC_COPY = {
+    contractor: { orgLabel: 'Company and trade', org: 'Kestrel Valley Electric · electrical', role: 'Owner, office manager, construction supervisor…',
+                  email: 'you@yourcompany.com', msg: 'Your trade, about how many jobs a month, and where extras usually slip through. Please leave out job files, customer names and invoices.' }
+  };
+  var DEFAULT_COPY = null;
+  function applyTopicCopy() {
+    var sel = document.getElementById('ct-inquiry-type'); if (!sel) return;
+    var f = { orgLabel: document.getElementById('ct-org-label'), org: document.getElementById('ct-org'), role: document.getElementById('ct-role'),
+              email: document.getElementById('ct-email'), msg: document.getElementById('ct-message') };
+    if (!f.orgLabel || !f.org || !f.role || !f.email || !f.msg) return;
+    if (!DEFAULT_COPY) DEFAULT_COPY = { orgLabel: f.orgLabel.textContent, org: f.org.placeholder, role: f.role.placeholder, email: f.email.placeholder, msg: f.msg.placeholder };
+    var c = TOPIC_COPY[sel.value] || DEFAULT_COPY;
+    f.orgLabel.textContent = c.orgLabel; f.org.placeholder = c.org; f.role.placeholder = c.role; f.email.placeholder = c.email; f.msg.placeholder = c.msg;
+  }
+  var topicSel = document.getElementById('ct-inquiry-type');
+  if (topicSel) { topicSel.addEventListener('change', applyTopicCopy); applyTopicCopy(); }
+  function showError(id, text) {
+    var input = document.getElementById(id), err = document.getElementById(id + '-err');
+    if (!input || !err) return;
+    if (text) { err.textContent = text; err.hidden = false; input.setAttribute('aria-invalid', 'true'); }
+    else { err.textContent = ''; err.hidden = true; input.removeAttribute('aria-invalid'); }
+  }
+
   // Build mailto href on form submit so fields populate subject/body
   var form = document.getElementById('ct-contact-form');
   if (form) {
     form.addEventListener('submit', function(e) {
       e.preventDefault();
+      var emailVal = (document.getElementById('ct-email').value || '').trim();
+      var msgVal = (document.getElementById('ct-message').value || '').trim();
+      var bad = [];
+      if (!emailVal) { showError('ct-email', 'Please enter an email address so we can reply.'); bad.push('ct-email'); }
+      else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(emailVal)) { showError('ct-email', 'That email address looks incomplete. Please check it.'); bad.push('ct-email'); }
+      else showError('ct-email', '');
+      if (!msgVal) { showError('ct-message', 'Please write a line or two about what you need.'); bad.push('ct-message'); }
+      else showError('ct-message', '');
+      if (bad.length) { document.getElementById(bad[0]).focus(); return; }
       var name = document.getElementById('ct-name').value || '(not provided)';
       var org  = document.getElementById('ct-org').value || '(not provided)';
       var role = document.getElementById('ct-role').value || '(not provided)';
       var email= document.getElementById('ct-email').value || '(not provided)';
-      var type = document.getElementById('ct-inquiry-type').value || '(not provided)';
+      var typeSel = document.getElementById('ct-inquiry-type');
+      var type = (typeSel && typeSel.value) ? typeSel.options[typeSel.selectedIndex].text : '(not provided)';
       var msg  = document.getElementById('ct-message').value || '(no message)';
 
       var subject = encodeURIComponent('Pocono AI Inquiry — ' + type + ' — ' + name);
@@ -1278,7 +1338,21 @@
         'Message:\n' + msg
       );
 
-      window.location.href = 'mailto:marcus@poconoai.com?subject=' + subject + '&body=' + body;
+      var href = 'mailto:marcus@poconoai.com?subject=' + subject + '&body=' + body;
+      var status = document.getElementById('ct-status');
+      if (status) {
+        document.getElementById('ct-status-text').value = 'To: marcus@poconoai.com\nSubject: ' + decodeURIComponent(subject) + '\n\n' + decodeURIComponent(body);
+        document.getElementById('ct-open-again').setAttribute('href', href);
+        status.hidden = false; status.focus();
+      }
+      window.location.href = href;
+    });
+    var copyBtn = document.getElementById('ct-copy');
+    if (copyBtn) copyBtn.addEventListener('click', function() {
+      var t = document.getElementById('ct-status-text'); t.focus(); t.select();
+      var done = function() { copyBtn.textContent = 'Copied'; };
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(t.value).then(done, function() { try { document.execCommand('copy'); done(); } catch (x) {} });
+      else { try { document.execCommand('copy'); done(); } catch (x) {} }
     });
   }
 })();

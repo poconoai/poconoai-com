@@ -1,0 +1,83 @@
+Pocono AI v408 Release Manifest
+Date: 2026-12-10 (built 07:31 Eastern)
+Release: Live demonstrators. Every demo link sends people to the real Sentinel Node software at yourlivingecho.com.
+Builds on: v407 (pocono-ai-v407-release-manifest.txt). The live site is v405, and v406 and v407 were never
+           deployed, so this release carries both.
+
+Owner instructions (2026-12-10, Eastern)
+- 07:18  Send people to the public demonstrator at https://yourlivingecho.com/ instead of merging demos into these
+         pages. Each audience should have one obvious place to test their product:
+         - physicians test Medical
+         - attorneys test Legal
+         - construction supervisors play with Bill What You Built
+         - families look at Your Living Echo
+- 07:22  yourlivingecho.com is the main product (the Sentinel Node software itself), so use its own pages.
+
+Demonstrator addresses (the app's own routes, in one place: add_live_demo.py, DEMO)
+- All 12 demonstrators       https://yourlivingecho.com/golden-paths
+- Medical Edition            https://yourlivingecho.com/medical
+- Legal Edition              https://yourlivingecho.com/law
+- Bill What You Built        https://yourlivingecho.com/bill-what-you-built/
+- Your Living Echo           https://yourlivingecho.com/living-echo
+
+How every demonstrator link behaves
+- Opens in a new tab (target=_blank, rel=noopener).
+- Carries data-live-demo="<product>" and a screen-reader note: "opens yourlivingecho.com in a new tab".
+- Says the demonstrator is fictional and asks people not to type real patient, client or customer information.
+
+What changed
+- for-physicians.html:
+  - a line under the headline: "Try it now, as a fictional physician: the live Medical demo"
+  - first hero button: "Try the live Medical demo"; the pilot request is now the second button
+  - a gold "Test Medical Edition yourself" band before the pilot band
+- physicians-hub.html: the same Medical band after the hero.
+- for-attorneys.html: the same pattern for Legal (line, first hero button, "Test Legal Edition yourself" band).
+- for-contractors.html and bill-what-you-built.html:
+  - first hero button: "Play with Bill What You Built"
+  - a band "for contractors, office managers and construction supervisors"
+  - the contractors page's jump list gains "Try it live"
+- living-memorials/index.html: "Visit Your Living Echo at yourlivingecho.com" under the hero buttons.
+- index.html:
+  - the hero's "Try the browser demo (sample answers)" line now jumps to a new section, "Try it yourself, on
+    made-up records"
+  - that section has four cards (Medical, Legal, Bill What You Built, Your Living Echo) and "See all 12
+    demonstrators"
+- solutions.html: "Try it live" on the Medical, Legal, Bill What You Built and Your Living Echo product cards.
+- Menu and footer (partials, copied into 153 pages):
+  - Products menu: "See the demo" becomes "Try it live (yourlivingecho.com)"
+  - More menu: "Demo" becomes "Live demonstrator"
+  - footer: "Watch Demo" becomes "Try it live"; "See the Demo" becomes "Live demonstrator"
+- sentinel-demo.html (the in-browser sample-answer page) opens with a band pointing to the live demonstrator for
+  each audience. The page itself is kept.
+- llms.txt: a "Live demonstrators" section.
+- search-index.js:
+  - new entry "Demo, live: try the real software at yourlivingecho.com" (181 entries); it ranks first for "demo"
+  - the sample page's description now says it is pre-computed
+- Stamp: v408 page comments on every page; public asset cache keys ?v=408; footer labels Transparency v408. New
+  v408 entries in audit.html and transparency.html. Version text updated on maturity-disclosure, simulation,
+  pilot-brief and sitemap.html.
+
+Tests (local server, Chrome)
+- persona_walk_v408.js: 24/24. The walk never reaches the real site; it checks address, new tab, noopener, and that
+  each link is visible and not covered.
+  - Physician (desktop): Medical link in the first screen.
+  - Attorney (phone): Legal link in the first phone screen.
+  - Construction supervisor (phone): from the menu to Bill What You Built.
+  - Family member: the home section and the Living Echo page.
+  - Menus, cards, footer, and search for "demo".
+- Earlier suites rerun:
+  - personas 16/16, 15/15, 19/19, 19/19, 16/16
+  - nav 14/14, contact 22/22, products menu 19/19
+  - search grid 46/46, Bill What You Built names 8/8
+- Layout: 45/45 (9 changed pages x 5 widths). 2-click reach: 12/12 products.
+- sitecheck: 204 pages, 0 broken links, 0 JSON-LD errors.
+- Every demonstrator link (625 on 154 pages): one of the five addresses, new tab, noopener. 0 problems.
+
+Not verified from here
+- yourlivingecho.com tells automated readers to stay away, so these tools could not open it. The five addresses come
+  from the Sentinel Node code (showcase /golden-paths; product start pages /medical, /law,
+  /bill-what-you-built/, /living-echo). Click each once on the live box after deploying.
+
+Rollback
+- Deploy the v407 zip (or v405, the live site) again. v408 changes no addresses on poconoai.com, so nothing breaks
+  on the way back.

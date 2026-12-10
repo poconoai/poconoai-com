@@ -456,14 +456,14 @@
        ════════════════════════════════════════════════ */
     function openMobilePanel() {
       mobileOpen = true;
-      if (mobilePanel) { mobilePanel.classList.add('is-open'); mobilePanel.setAttribute('aria-hidden','false'); }
+      if (mobilePanel) { mobilePanel.classList.add('is-open'); mobilePanel.setAttribute('aria-hidden','false'); mobilePanel.removeAttribute('inert'); }
       if (menuBtn) { menuBtn.classList.add('is-open'); menuBtn.setAttribute('aria-expanded','true'); }
       document.body.style.overflow = 'hidden';
       showBd();
     }
     function closeMobilePanel() {
       mobileOpen = false;
-      if (mobilePanel) { mobilePanel.classList.remove('is-open'); mobilePanel.setAttribute('aria-hidden','true'); }
+      if (mobilePanel) { mobilePanel.classList.remove('is-open'); mobilePanel.setAttribute('aria-hidden','true'); mobilePanel.setAttribute('inert',''); }
       if (menuBtn) { menuBtn.classList.remove('is-open'); menuBtn.setAttribute('aria-expanded','false'); }
       document.body.style.overflow = '';
     }

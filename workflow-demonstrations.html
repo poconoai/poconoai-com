@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en"><!-- v407 2026-12-09 hiring-pilots-easton-seo-aeo-s1-full-site-stamp -->
+<html lang="en"><!-- v410 2026-12-10 seo-aeo-s3-share-speed-answers-a11y-full-site-stamp -->
 <head>
 <meta charset="UTF-8">
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
@@ -29,9 +29,9 @@
 <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
 <link rel="alternate icon" href="favicon.ico">
 <link rel="canonical" href="https://poconoai.com/workflow-demonstrations.html">
-<link rel="stylesheet" href="styles.css?v=407">
-<link rel="stylesheet" href="nav-v2026.css?v=407">
-<link rel="stylesheet" href="brand-v292.css?v=407">
+<link rel="stylesheet" href="styles.css?v=410">
+<link rel="stylesheet" href="nav-v2026.css?v=410">
+<link rel="stylesheet" href="brand-v292.css?v=410">
 
 <style>
 /* ═══ Workflow Demonstrations — v274 ═══ */
@@ -260,11 +260,11 @@
 <!-- INCLUDE:HEADER -->
 <!-- v399 desktop-nav normalization: 7 primary items + More dropdown (2026-06-19) -->
 <!-- menu (2026-12-09): Physicians · Attorneys · Contractors · Products ▾ · Sentinel Node · Living Echo · Contact · More ▾ (Marc 21:16: keep "Contractors" in the bar; 21:55: Bill What You Built / contractors and Founder Mode must be findable from the menu and search): Contractors opens /for-contractors.html (Bill What You Built for the trades); Products is now a dropdown naming all 12 products of the build's catalog; the phone menu lists all 12 too -->
-<div id="hitl-notice" style="background:#0a1929;padding:4px 16px;text-align:center;font-size:12px;color:#4a5568;border-bottom:1px solid rgba(255,255,255,0.06);letter-spacing:0.01em;">Human-in-the-Loop required: licensed professionals verify all outputs before clinical or legal action</div>
+<div id="hitl-notice" style="background:#0a1929;padding:4px 16px;text-align:center;font-size:12px;color:#a3b2c4;border-bottom:1px solid rgba(255,255,255,0.06);letter-spacing:0.01em;">Human-in-the-Loop required: licensed professionals verify all outputs before clinical or legal action</div>
 <header role="banner">
   <div class="header-inner">
     <a href="/" class="logo" aria-label="Pocono AI Home">
-      <img src="/logo.svg?v=407" alt="" width="36" height="36" decoding="async" loading="eager" aria-hidden="true" style="display:inline-block;">
+      <img src="/logo.svg?v=410" alt="" width="36" height="36" decoding="async" loading="eager" aria-hidden="true" style="display:inline-block;">
       Pocono <span>AI</span>
     </a>
     <nav id="desktop-nav" aria-label="Main navigation">
@@ -319,7 +319,7 @@
       <p class="nav-dd-section">Start here</p>
       <a href="/pricing.html">Pricing</a>
       <a href="/pilot-program.html">Pilot Program</a>
-      <a href="/sentinel-demo.html">See the demo</a>
+      <a href="https://yourlivingecho.com/golden-paths" target="_blank" rel="noopener" data-live-demo="all">Try it live (yourlivingecho.com)<span aria-hidden="true">&nbsp;&#8599;</span><span style="position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0;"> (opens yourlivingecho.com in a new tab)</span></a>
     </div>
   </div>
 </div>
@@ -354,7 +354,7 @@
 <!-- Site search is provided by the self-contained search.js asset (command palette: / or Ctrl/Cmd-K). -->
 
 <!-- Mobile panel: full-screen slide-in. v396 nav — hub tiles + grouped links + Sentinel Node + Engineering. -->
-<nav id="mobile-nav-panel" aria-label="Mobile navigation" aria-hidden="true" role="dialog" aria-modal="true">
+<nav id="mobile-nav-panel" aria-label="Mobile navigation" aria-hidden="true" inert role="dialog" aria-modal="true">
 
   <!-- Hub tiles: Sentinel Node, Documentation Hub, Training Hub, Global Hub -->
   <div style="padding:14px 16px 10px;border-bottom:1px solid rgba(255,255,255,0.07);">
@@ -399,7 +399,7 @@
     <a href="/careers.html">Careers &middot; We&rsquo;re hiring</a>
     <a href="/team.html" style="color:rgba(255,255,255,0.6);">Team &amp; Leadership</a>
     <a href="/valuation-dashboard.html" style="color:rgba(255,255,255,0.6);">Valuation Dashboard</a>
-    <a href="/sentinel-demo.html" style="color:rgba(255,255,255,0.6);">Demo</a>
+    <a href="https://yourlivingecho.com/golden-paths" target="_blank" rel="noopener" data-live-demo="all" style="color:rgba(255,255,255,0.6);">Live demonstrator<span aria-hidden="true">&nbsp;&#8599;</span><span style="position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0;"> (opens yourlivingecho.com in a new tab)</span></a>
     <a href="/sitemap.html" style="color:rgba(255,255,255,0.45);">Sitemap</a>
     <a href="/transparency.html" style="color:rgba(255,255,255,0.45);">Transparency</a>
     <a href="/privacy.html" style="color:rgba(255,255,255,0.45);">Privacy</a>
@@ -455,14 +455,28 @@
   <div style="max-width:900px;margin:0 auto 48px;padding:0 24px;">
     <div style="position:relative;border-radius:16px;overflow:hidden;border:1px solid rgba(0,194,168,.2);background:#040e18;box-shadow:0 16px 48px rgba(0,0,0,.4);">
       <video
-        src="sentinel-workflow-loop.mp4"
-        autoplay muted loop playsinline
-        preload="metadata"
+        data-src="sentinel-workflow-loop.mp4" data-lazy-loop poster="assets/media/sentinel-workflow-loop-poster.jpg"
+        muted loop playsinline controls
+        preload="none"
         width="1280" height="720"
         aria-label="Sentinel Node workflow demonstration — prior authorization, retrieval, governance"
         style="width:100%;height:auto;display:block;">
         Your browser does not support HTML5 video.
       </video>
+<script>
+/* v410 (packet 6): this looping video starts only when it scrolls into view, so the page no longer downloads it on
+   arrival. Visitors who ask for reduced motion or data saving get the still poster and the play control instead. */
+(function(){
+  document.querySelectorAll('video[data-lazy-loop]').forEach(function(v){
+    var calm = (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) || (navigator.connection && navigator.connection.saveData);
+    function load(){ if(v.dataset.loaded) return; v.dataset.loaded='1'; v.src=v.getAttribute('data-src'); if(!calm){ var p=v.play(); if(p&&p.catch) p.catch(function(){}); } }
+    if(calm){ v.addEventListener('play', load, {once:true}); v.addEventListener('click', load, {once:true}); return; }
+    if(!('IntersectionObserver' in window)){ load(); return; }
+    var io=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ load(); io.disconnect(); } }); }, {rootMargin:'200px'});
+    io.observe(v);
+  });
+})();
+</script>
       <div style="position:absolute;bottom:0;left:0;right:0;padding:12px 18px;background:linear-gradient(transparent,rgba(4,14,24,.88));display:flex;align-items:center;gap:8px;">
         <span style="width:7px;height:7px;border-radius:50%;background:#00c2a8;flex-shrink:0;"></span>
         <span style="color:#9eb9cc;font-size:.79rem;font-weight:600;letter-spacing:.04em;">All six workflows share the same audit chain &mdash; every retrieval cited, every output reviewed</span>
@@ -493,7 +507,7 @@
     </div>
 
     <div class="wd-seq">
-      ('\n    <div class="wd-step">\n      <div class="wd-step-meta">\n        <span class="wd-step-num">01</span>\n        <span class="wd-step-actor">Front-office staff</span>\n        <span class="wd-step-time">T+0</span>\n      </div>\n      <div class="wd-step-body">\n        <h4>Denial ingested</h4>\n        <p>The denial letter is dropped into the case folder. The Sentinel Node ingests it locally &mdash; no upload, no email.</p>\n        <span class="wd-step-artifact">ingested: denial-letter.pdf &middot; hashed &middot; node-A</span>\n      </div>\n    </div>', '\n    <div class="wd-step">\n      <div class="wd-step-meta">\n        <span class="wd-step-num">02</span>\n        <span class="wd-step-actor">Sentinel Node</span>\n        <span class="wd-step-time">T+0:02</span>\n      </div>\n      <div class="wd-step-body">\n        <h4>Policy retrieval</h4>\n        <p>The node identifies the relevant medical policy from the practice&rsquo;s pre-ingested payer policy library and surfaces the controlling sections.</p>\n        <span class="wd-step-artifact gate">retrieved: 4 passages &middot; 2 sources &middot; rerank applied</span>\n      </div>\n    </div>', '\n    <div class="wd-step">\n      <div class="wd-step-meta">\n        <span class="wd-step-num">03</span>\n        <span class="wd-step-actor">Sentinel Node</span>\n        <span class="wd-step-time">T+0:03</span>\n      </div>\n      <div class="wd-step-body">\n        <h4>Citation-bound drafting</h4>\n        <p>A draft appeal is generated. Each clinical and procedural assertion is tagged with the source passage it relies on.</p>\n        <span class="wd-step-artifact">draft: 4 citations &middot; 0 uncited claims</span>\n      </div>\n    </div>', '\n    <div class="wd-step">\n      <div class="wd-step-meta">\n        <span class="wd-step-num">04</span>\n        <span class="wd-step-actor">Citation gate</span>\n        <span class="wd-step-time">T+0:03</span>\n      </div>\n      <div class="wd-step-body">\n        <h4>Verification</h4>\n        <p>Every sentence in the draft is checked against the retrieved evidence. Any claim without a source is suppressed and logged.</p>\n        <span class="wd-step-artifact gate">gate: passed &middot; 0 suppressions</span>\n      </div>\n    </div>', '\n    <div class="wd-step">\n      <div class="wd-step-meta">\n        <span class="wd-step-num">05</span>\n        <span class="wd-step-actor">Clinician</span>\n        <span class="wd-step-time">T+0:10</span>\n      </div>\n      <div class="wd-step-body">\n        <h4>Human review &amp; sign</h4>\n        <p>The clinician opens the case, reads the draft, inspects the cited passages, edits if needed, and signs. Nothing leaves the node before this.</p>\n        <span class="wd-step-artifact warn">reviewer: dr.r.taylor &middot; action: approve_sign</span>\n      </div>\n    </div>', '\n    <div class="wd-step">\n      <div class="wd-step-meta">\n        <span class="wd-step-num">06</span>\n        <span class="wd-step-actor">Sentinel Node</span>\n        <span class="wd-step-time">T+0:11</span>\n      </div>\n      <div class="wd-step-body">\n        <h4>Sealed receipt</h4>\n        <p>The case is sealed into an append-only audit record &mdash; question, evidence, draft, reviewer identity, signature, timestamp — reviewable today, hash-chained in the Stage 2 audit-layer.</p>\n        <span class="wd-step-artifact">sealed: case-4471 &middot; this_hash sha256:4ff7&hellip;d291</span>\n      </div>\n    </div>')
+      ('\n    <div class="wd-step">\n      <div class="wd-step-meta">\n        <span class="wd-step-num">01</span>\n        <span class="wd-step-actor">Front-office staff</span>\n        <span class="wd-step-time">T+0</span>\n      </div>\n      <div class="wd-step-body">\n        <h4>Denial ingested</h4>\n        <p>The denial letter is dropped into the case folder. The Sentinel Node ingests it locally &mdash; no upload, no email.</p>\n        <span class="wd-step-artifact">ingested: denial-letter.pdf &middot; hashed &middot; node-A</span>\n      </div>\n    </div>', '\n    <div class="wd-step">\n      <div class="wd-step-meta">\n        <span class="wd-step-num">02</span>\n        <span class="wd-step-actor">Sentinel Node</span>\n        <span class="wd-step-time">T+0:02</span>\n      </div>\n      <div class="wd-step-body">\n        <h4>Policy retrieval</h4>\n        <p>The node identifies the relevant medical policy from the practice&rsquo;s pre-ingested payer policy library and surfaces the controlling sections.</p>\n        <span class="wd-step-artifact gate">retrieved: 4 passages &middot; 2 sources &middot; rerank applied</span>\n      </div>\n    </div>', '\n    <div class="wd-step">\n      <div class="wd-step-meta">\n        <span class="wd-step-num">03</span>\n        <span class="wd-step-actor">Sentinel Node</span>\n        <span class="wd-step-time">T+0:03</span>\n      </div>\n      <div class="wd-step-body">\n        <h4>Citation-bound drafting</h4>\n        <p>A draft appeal is generated. Each clinical and procedural assertion is tagged with the source passage it relies on.</p>\n        <span class="wd-step-artifact">draft: 4 citations &middot; 0 uncited claims</span>\n      </div>\n    </div>', '\n    <div class="wd-step">\n      <div class="wd-step-meta">\n        <span class="wd-step-num">04</span>\n        <span class="wd-step-actor">Citation gate</span>\n        <span class="wd-step-time">T+0:03</span>\n      </div>\n      <div class="wd-step-body">\n        <h4>Verification</h4>\n        <p>Every sentence in the draft is checked against the retrieved evidence. Any claim without a source is suppressed and logged.</p>\n        <span class="wd-step-artifact gate">gate: passed &middot; 0 suppressions</span>\n      </div>\n    </div>', '\n    <div class="wd-step">\n      <div class="wd-step-meta">\n        <span class="wd-step-num">05</span>\n        <span class="wd-step-actor">Clinician</span>\n        <span class="wd-step-time">T+0:10</span>\n      </div>\n      <div class="wd-step-body">\n        <h4>Human review &amp; sign</h4>\n        <p>The clinician opens the case, reads the draft, inspects the cited passages, edits if needed, and signs. Nothing leaves the node before this.</p>\n        <span class="wd-step-artifact warn">reviewer: dr.r.taylor &middot; action: approve_sign</span>\n      </div>\n    </div>', '\n    <div class="wd-step">\n      <div class="wd-step-meta">\n        <span class="wd-step-num">06</span>\n        <span class="wd-step-actor">Sentinel Node</span>\n        <span class="wd-step-time">T+0:11</span>\n      </div>\n      <div class="wd-step-body">\n        <h4>Sealed receipt</h4>\n        <p>The case is sealed into an append-only audit record &mdash; question, evidence, draft, reviewer identity, signature, timestamp — reviewable and hash-chained today.</p>\n        <span class="wd-step-artifact">sealed: case-4471 &middot; this_hash sha256:4ff7&hellip;d291</span>\n      </div>\n    </div>')
     </div>
     <div class="wd-out">
       <p class="wd-out-label">Sealed artifact at end of flow</p>
@@ -621,7 +635,7 @@
     </div>
 
     <div class="wd-seq">
-      ('\n    <div class="wd-step">\n      <div class="wd-step-meta">\n        <span class="wd-step-num">01</span>\n        <span class="wd-step-actor">Compliance lead</span>\n        <span class="wd-step-time">T+0</span>\n      </div>\n      <div class="wd-step-body">\n        <h4>Request scoped</h4>\n        <p>An auditor asks for every AI-assisted prior auth appeal in Q2. The compliance lead opens the export tool on the node.</p>\n        \n      </div>\n    </div>', '\n    <div class="wd-step">\n      <div class="wd-step-meta">\n        <span class="wd-step-num">02</span>\n        <span class="wd-step-actor">Sentinel Node</span>\n        <span class="wd-step-time">T+0:01</span>\n      </div>\n      <div class="wd-step-body">\n        <h4>Filter &amp; export</h4>\n        <p>The node filters the reviewable audit log on workflow type and date range. The export bundles the matching entries with their reviewer signatures; the Stage 2 audit-layer adds the chain&rsquo;s cryptographic integrity proof.</p>\n        <span class="wd-step-artifact">export: q2-prior-auth-appeals.audit.json.signed</span>\n      </div>\n    </div>', '\n    <div class="wd-step">\n      <div class="wd-step-meta">\n        <span class="wd-step-num">03</span>\n        <span class="wd-step-actor">Sentinel Node</span>\n        <span class="wd-step-time">T+0:01</span>\n      </div>\n      <div class="wd-step-body">\n        <h4>Verification artifact</h4>\n        <p>Alongside the entries, the export includes a verifier &mdash; a small program that re-checks the Stage 2 hash chain offline.</p>\n        <span class="wd-step-artifact">artifact: verify-chain.bin</span>\n      </div>\n    </div>', '\n    <div class="wd-step">\n      <div class="wd-step-meta">\n        <span class="wd-step-num">04</span>\n        <span class="wd-step-actor">Auditor</span>\n        <span class="wd-step-time">T+later</span>\n      </div>\n      <div class="wd-step-body">\n        <h4>Independent verification</h4>\n        <p>The auditor runs the verifier on their own machine. Either the chain checks out, or it doesn&rsquo;t. There is no third party to trust.</p>\n        <span class="wd-step-artifact">verify: ok &middot; 412 entries &middot; chain head sha256:8a0f&hellip;</span>\n      </div>\n    </div>')
+      ('\n    <div class="wd-step">\n      <div class="wd-step-meta">\n        <span class="wd-step-num">01</span>\n        <span class="wd-step-actor">Compliance lead</span>\n        <span class="wd-step-time">T+0</span>\n      </div>\n      <div class="wd-step-body">\n        <h4>Request scoped</h4>\n        <p>An auditor asks for every AI-assisted prior auth appeal in Q2. The compliance lead opens the export tool on the node.</p>\n        \n      </div>\n    </div>', '\n    <div class="wd-step">\n      <div class="wd-step-meta">\n        <span class="wd-step-num">02</span>\n        <span class="wd-step-actor">Sentinel Node</span>\n        <span class="wd-step-time">T+0:01</span>\n      </div>\n      <div class="wd-step-body">\n        <h4>Filter &amp; export</h4>\n        <p>The node filters the reviewable audit log on workflow type and date range. The export bundles the matching entries with their reviewer signatures; the Stage 2 audit-layer adds the chain&rsquo;s cryptographic integrity proof.</p>\n        <span class="wd-step-artifact">export: q2-prior-auth-appeals.audit.json.signed</span>\n      </div>\n    </div>', '\n    <div class="wd-step">\n      <div class="wd-step-meta">\n        <span class="wd-step-num">03</span>\n        <span class="wd-step-actor">Sentinel Node</span>\n        <span class="wd-step-time">T+0:01</span>\n      </div>\n      <div class="wd-step-body">\n        <h4>Verification artifact</h4>\n        <p>Alongside the entries, the export includes a verifier &mdash; a small program that re-checks the hash chain offline.</p>\n        <span class="wd-step-artifact">artifact: verify-chain.bin</span>\n      </div>\n    </div>', '\n    <div class="wd-step">\n      <div class="wd-step-meta">\n        <span class="wd-step-num">04</span>\n        <span class="wd-step-actor">Auditor</span>\n        <span class="wd-step-time">T+later</span>\n      </div>\n      <div class="wd-step-body">\n        <h4>Independent verification</h4>\n        <p>The auditor runs the verifier on their own machine. Either the chain checks out, or it doesn&rsquo;t. There is no third party to trust.</p>\n        <span class="wd-step-artifact">verify: ok &middot; 412 entries &middot; chain head sha256:8a0f&hellip;</span>\n      </div>\n    </div>')
     </div>
     <div class="wd-out">
       <p class="wd-out-label">Sealed artifact at end of flow</p>
@@ -707,15 +721,15 @@
         <p style="margin:0;font-size:0.95em;line-height:1.5;">Drafts with citations. Human review required. Sensitive documents stay under practice control. Simple path, deep proof.</p>
       </div>
       <div style="display:flex;gap:10px;flex-wrap:wrap;">
-        <a href="/contact.html#pilot" style="display:inline-flex;align-items:center;padding:11px 22px;border-radius:999px;background:#00c2a8;color:#04111a;font-weight:700;text-decoration:none;font-size:0.95em;">Request Pilot</a>
-        <a href="/sentinel-demo.html" style="display:inline-flex;align-items:center;padding:11px 22px;border-radius:999px;border:1px solid rgba(0,194,168,0.55);color:#00c2a8;font-weight:700;text-decoration:none;font-size:0.95em;">Watch Demo</a>
+        <a href="/contact.html#pilot" style="display:inline-flex;align-items:center;padding:11px 22px;border-radius:999px;background:#00c2a8;color:#04111a !important;font-weight:700;text-decoration:none;font-size:0.95em;">Request Pilot</a>
+        <a href="https://yourlivingecho.com/golden-paths" target="_blank" rel="noopener" data-live-demo="all" style="display:inline-flex;align-items:center;padding:11px 22px;border-radius:999px;border:1px solid rgba(212,175,106,0.6);color:#e6c98a;font-weight:700;text-decoration:none;font-size:0.95em;">Try it live<span aria-hidden="true">&nbsp;&#8599;</span><span style="position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0;"> (opens yourlivingecho.com in a new tab)</span></a>
       </div>
     </div>
 
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:24px 32px;margin-bottom:32px;text-align:left;">
 
       <div>
-        <p style="margin:0 0 10px;font-size:0.72em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.35);">Products</p>
+        <p style="margin:0 0 10px;font-size:0.72em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.66);">Products</p>
         <div style="display:flex;flex-direction:column;gap:6px;">
           <a href="/solutions.html#products" style="color:#00c2a8;text-decoration:none;font-weight:600;">All 12 Products</a>
           <a href="/for-physicians.html" style="color:#8899aa;text-decoration:none;">Medical Edition</a>
@@ -735,7 +749,7 @@
       </div>
 
       <div>
-        <p style="margin:0 0 10px;font-size:0.72em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.35);">For You</p>
+        <p style="margin:0 0 10px;font-size:0.72em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.66);">For You</p>
         <div style="display:flex;flex-direction:column;gap:6px;">
           <a href="/start-here.html" style="color:#00c2a8;text-decoration:none;font-weight:600;">Start Here (3 min)</a>
           <a href="/for-physicians.html" style="color:#00c2a8;text-decoration:none;font-weight:600;">For Physicians</a>
@@ -750,12 +764,12 @@
           <a href="/how-it-works.html" style="color:#8899aa;text-decoration:none;">How It Works</a>
           <a href="/trust.html" style="color:#8899aa;text-decoration:none;">Trust &amp; Audit</a>
           <a href="/pricing.html" style="color:#8899aa;text-decoration:none;">Pricing</a>
-          <a href="/sentinel-demo.html" style="color:#8899aa;text-decoration:none;">See the Demo</a>
+          <a href="https://yourlivingecho.com/golden-paths" target="_blank" rel="noopener" data-live-demo="all" style="color:#8899aa;text-decoration:none;">Live demonstrator<span aria-hidden="true">&nbsp;&#8599;</span><span style="position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0;"> (opens yourlivingecho.com in a new tab)</span></a>
         </div>
       </div>
 
       <div>
-        <p style="margin:0 0 10px;font-size:0.72em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.35);">Documentation Hub</p>
+        <p style="margin:0 0 10px;font-size:0.72em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.66);">Documentation Hub</p>
         <div style="display:flex;flex-direction:column;gap:6px;">
           <a href="/documentation-hub/" style="color:#00c2a8;text-decoration:none;font-weight:600;">Hub Home &mdash; Deep Proof</a>
           <a href="/training.html" style="color:#a78bfa;text-decoration:none;font-weight:600;">Training Hub</a>
@@ -773,7 +787,7 @@
       </div>
 
       <div>
-        <p style="margin:0 0 10px;font-size:0.72em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.35);">Global Federated AI</p>
+        <p style="margin:0 0 10px;font-size:0.72em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.66);">Global Federated AI</p>
         <div style="display:flex;flex-direction:column;gap:6px;">
           <a href="/global/" style="color:#7af0dc;text-decoration:none;font-weight:600;">Global Federated Hub</a>
           <a href="/global/australia/" style="color:#00c2a8;text-decoration:none;font-weight:600;">Australia</a>
@@ -785,7 +799,7 @@
       </div>
 
       <div>
-        <p style="margin:0 0 10px;font-size:0.72em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.35);">Company</p>
+        <p style="margin:0 0 10px;font-size:0.72em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.66);">Company</p>
         <div style="display:flex;flex-direction:column;gap:6px;">
           <a href="/about.html" style="color:#8899aa;text-decoration:none;">About Pocono AI</a>
           <a href="/videos.html" style="color:#8899aa;text-decoration:none;">Films</a>
@@ -802,7 +816,7 @@
       </div>
 
       <div>
-        <p style="margin:0 0 10px;font-size:0.72em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.35);">Founder Projects</p>
+        <p style="margin:0 0 10px;font-size:0.72em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.66);">Founder Projects</p>
         <div style="display:flex;flex-direction:column;gap:6px;">
           <a href="/veteran-node/" style="color:#c9973f;text-decoration:none;font-weight:700;">Veteran Node &#x2605;</a>
           <a href="/rehability/" style="color:#a78bfa;text-decoration:none;font-weight:700;">Rehability &#x2605;</a>
@@ -815,7 +829,7 @@
       </div>
 
       <div>
-        <p style="margin:0 0 10px;font-size:0.72em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.35);">Resources &amp; Legal</p>
+        <p style="margin:0 0 10px;font-size:0.72em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.66);">Resources &amp; Legal</p>
         <div style="display:flex;flex-direction:column;gap:6px;">
           <a href="/sitemap.html" style="color:#8899aa;text-decoration:none;">All Pages (Sitemap)</a>
           <a href="/audit.html" style="color:#8899aa;text-decoration:none;">Transparency &amp; Audit Log</a>
@@ -834,18 +848,17 @@
     </div>
 
     <div style="border-top:1px solid rgba(255,255,255,0.07);padding-top:20px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;">
-      <p style="margin:0;font-size:0.9em;">&copy; 2026 Pocono AI, LLC &nbsp;&#183;&nbsp; Easton, PA &nbsp;&#183;&nbsp; <a href="mailto:marcus@poconoai.com" style="color:#8899aa;">marcus@poconoai.com</a> &nbsp;&#183;&nbsp; <a href="tel:+15705340602" style="color:#8899aa;">(570) 534-0602</a></p>
-      <p style="margin:0;font-size:0.88em;"><a href="/audit.html" style="color:#5dade2;text-decoration:none;">Transparency v407</a></p>
+      <p style="margin:0;font-size:0.9em;">&copy; 2026 Pocono AI, LLC &nbsp;&#183;&nbsp; Easton, PA &nbsp;&#183;&nbsp; <a href="mailto:marcus@poconoai.com" style="color:#8899aa;text-decoration:underline;">marcus@poconoai.com</a> &nbsp;&#183;&nbsp; <a href="tel:+15705340602" style="color:#8899aa;text-decoration:underline;">(570) 534-0602</a></p>
+      <p style="margin:0;font-size:0.88em;"><a href="/audit.html" style="color:#5dade2;text-decoration:none;">Transparency v410</a></p>
     </div>
   </div>
 </footer>
-<script src="/search.js?v=407" defer></script>
+<script src="/search.js?v=410" defer></script>
 <!-- /INCLUDE:FOOTER -->
 
 
-<script src="search-index.js?v=407" defer></script>
-<script src="nav.js?v=407" defer></script>
-<script src="pilot-cta.js?v=407" defer></script>
+<script src="nav.js?v=410" defer></script>
+<script src="pilot-cta.js?v=410" defer></script>
 
 </body>
 </html>

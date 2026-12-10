@@ -20,6 +20,14 @@ Fees for medical, legal and contractor pilots are quoted in writing; Your Living
 - [Veteran Node](https://poconoai.com/veteran-node/): a veteran's own binders with drafts that cite the papers; only the veteran approves; no connection to VA systems. Beta.
 - [Estate Continuity](https://poconoai.com/living-memorials/enterprise-estate-continuity.html): continuity binder, emergency runbook and succession map drafted from a business's own documents; not a will or legal document. Beta.
 
+## Live demonstrators (yourlivingecho.com: the real software, fictional records)
+
+- [All 12 demonstrators](https://yourlivingecho.com/golden-paths): one page, one product each
+- [Medical Edition demo](https://yourlivingecho.com/medical): as a fictional physician; a synthetic patient's records to a cited draft the physician approves
+- [Legal Edition demo](https://yourlivingecho.com/law): as a fictional attorney; a made-up matter to a cited chronology the attorney approves
+- [Bill What You Built demo](https://yourlivingecho.com/bill-what-you-built/): practice jobs for a fictional electrical contractor; extras done but never billed, each with its proof
+- [Your Living Echo](https://yourlivingecho.com/living-echo): the live Your Living Echo site
+
 ## Key pages
 
 - [All products](https://poconoai.com/solutions.html#products)

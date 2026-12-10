@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en"><!-- v407 2026-12-09 hiring-pilots-easton-seo-aeo-s1-full-site-stamp -->
+<html lang="en"><!-- v410 2026-12-10 seo-aeo-s3-share-speed-answers-a11y-full-site-stamp -->
 <head>
 <meta charset="UTF-8">
 <meta name="referrer" content="strict-origin-when-cross-origin">
@@ -27,9 +27,9 @@
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
 <link rel="alternate icon" href="favicon.ico">
-<link rel="stylesheet" href="styles.css?v=407">
-<link rel="stylesheet" href="nav-v2026.css?v=407">
-<link rel="stylesheet" href="brand-v292.css?v=407">
+<link rel="stylesheet" href="styles.css?v=410">
+<link rel="stylesheet" href="nav-v2026.css?v=410">
+<link rel="stylesheet" href="brand-v292.css?v=410">
 <link rel="sitemap" type="application/xml" href="/sitemap.xml">
 <link rel="canonical" href="https://poconoai.com/sentinel-audit-system.html">
 
@@ -331,11 +331,11 @@
 <!-- INCLUDE:HEADER -->
 <!-- v399 desktop-nav normalization: 7 primary items + More dropdown (2026-06-19) -->
 <!-- menu (2026-12-09): Physicians · Attorneys · Contractors · Products ▾ · Sentinel Node · Living Echo · Contact · More ▾ (Marc 21:16: keep "Contractors" in the bar; 21:55: Bill What You Built / contractors and Founder Mode must be findable from the menu and search): Contractors opens /for-contractors.html (Bill What You Built for the trades); Products is now a dropdown naming all 12 products of the build's catalog; the phone menu lists all 12 too -->
-<div id="hitl-notice" style="background:#0a1929;padding:4px 16px;text-align:center;font-size:12px;color:#4a5568;border-bottom:1px solid rgba(255,255,255,0.06);letter-spacing:0.01em;">Human-in-the-Loop required: licensed professionals verify all outputs before clinical or legal action</div>
+<div id="hitl-notice" style="background:#0a1929;padding:4px 16px;text-align:center;font-size:12px;color:#a3b2c4;border-bottom:1px solid rgba(255,255,255,0.06);letter-spacing:0.01em;">Human-in-the-Loop required: licensed professionals verify all outputs before clinical or legal action</div>
 <header role="banner">
   <div class="header-inner">
     <a href="/" class="logo" aria-label="Pocono AI Home">
-      <img src="/logo.svg?v=407" alt="" width="36" height="36" decoding="async" loading="eager" aria-hidden="true" style="display:inline-block;">
+      <img src="/logo.svg?v=410" alt="" width="36" height="36" decoding="async" loading="eager" aria-hidden="true" style="display:inline-block;">
       Pocono <span>AI</span>
     </a>
     <nav id="desktop-nav" aria-label="Main navigation">
@@ -390,7 +390,7 @@
       <p class="nav-dd-section">Start here</p>
       <a href="/pricing.html">Pricing</a>
       <a href="/pilot-program.html">Pilot Program</a>
-      <a href="/sentinel-demo.html">See the demo</a>
+      <a href="https://yourlivingecho.com/golden-paths" target="_blank" rel="noopener" data-live-demo="all">Try it live (yourlivingecho.com)<span aria-hidden="true">&nbsp;&#8599;</span><span style="position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0;"> (opens yourlivingecho.com in a new tab)</span></a>
     </div>
   </div>
 </div>
@@ -425,7 +425,7 @@
 <!-- Site search is provided by the self-contained search.js asset (command palette: / or Ctrl/Cmd-K). -->
 
 <!-- Mobile panel: full-screen slide-in. v396 nav — hub tiles + grouped links + Sentinel Node + Engineering. -->
-<nav id="mobile-nav-panel" aria-label="Mobile navigation" aria-hidden="true" role="dialog" aria-modal="true">
+<nav id="mobile-nav-panel" aria-label="Mobile navigation" aria-hidden="true" inert role="dialog" aria-modal="true">
 
   <!-- Hub tiles: Sentinel Node, Documentation Hub, Training Hub, Global Hub -->
   <div style="padding:14px 16px 10px;border-bottom:1px solid rgba(255,255,255,0.07);">
@@ -470,7 +470,7 @@
     <a href="/careers.html">Careers &middot; We&rsquo;re hiring</a>
     <a href="/team.html" style="color:rgba(255,255,255,0.6);">Team &amp; Leadership</a>
     <a href="/valuation-dashboard.html" style="color:rgba(255,255,255,0.6);">Valuation Dashboard</a>
-    <a href="/sentinel-demo.html" style="color:rgba(255,255,255,0.6);">Demo</a>
+    <a href="https://yourlivingecho.com/golden-paths" target="_blank" rel="noopener" data-live-demo="all" style="color:rgba(255,255,255,0.6);">Live demonstrator<span aria-hidden="true">&nbsp;&#8599;</span><span style="position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0;"> (opens yourlivingecho.com in a new tab)</span></a>
     <a href="/sitemap.html" style="color:rgba(255,255,255,0.45);">Sitemap</a>
     <a href="/transparency.html" style="color:rgba(255,255,255,0.45);">Transparency</a>
     <a href="/privacy.html" style="color:rgba(255,255,255,0.45);">Privacy</a>
@@ -568,7 +568,7 @@
         <div class="sas-step-num">6</div>
         <div class="sas-step-body">
           <strong>Full event written to an append-only, reviewable audit log</strong>
-          <span>The complete event — prompt, retrieved chunks, source references, response, session ID, user ID, and timestamp — is written to the local SQLite audit database as an append-only, reviewable record. The next audit-layer release (Stage 2) adds SHA-256 hash chaining and signed records so that altering a past entry breaks the chain and is detectable on verification.</span>
+          <span>The complete event — prompt, retrieved chunks, source references, response, session ID, user ID, and timestamp — is written to the local SQLite audit database as an append-only, reviewable, SHA-256 hash-chained record (build Z2.77.165 and later), so that altering a past entry breaks the chain and is detectable on verification.</span>
         </div>
       </div>
       <div class="sas-flow-step">
@@ -597,8 +597,8 @@
         <tr><td>Source References</td><td>Document ID, filename, page number, section heading</td></tr>
         <tr><td>Timestamp</td><td>Date and time of the event, to the second</td></tr>
         <tr><td>Session / User ID</td><td>Which staff member or session initiated the query</td></tr>
-        <tr><td>Prior Hash (chain)<sup>*</sup></td><td>The SHA-256 hash of the previous event &mdash; added in the Stage 2 hash-chained layer</td></tr>
-        <tr><td>Current Hash<sup>*</sup></td><td>SHA-256 hash of this event, sealing it into the chain &mdash; Stage 2 hash-chained layer</td></tr>
+        <tr><td>Prior Hash (chain)<sup>*</sup></td><td>The SHA-256 hash of the previous event</td></tr>
+        <tr><td>Current Hash<sup>*</sup></td><td>SHA-256 hash of this event, sealing it into the chain</td></tr>
       </tbody>
     </table>
     <p>The following is a simplified representation of a single log record structure:</p>
@@ -619,7 +619,7 @@
       &nbsp;&nbsp;<span class="log-key">current_hash</span>: <span class="log-hash">"sha256:8e3c71..."</span><br>
       }
     </div>
-    <p style="font-size:0.88em;color:var(--light-text,#8899aa);">This is an illustrative representation of the log structure. Actual field names and values will reflect your deployment configuration. <sup>*</sup>Hash-chain fields (prior/current hash) are part of the next audit-layer release (Stage 2); the current pilot keeps an append-only, reviewable log.</p>
+    <p style="font-size:0.88em;color:var(--light-text,#8899aa);">This is an illustrative representation of the log structure. Actual field names and values will reflect your deployment configuration. <sup>*</sup>Hash-chain fields (prior/current hash) are written on every entry since build Z2.77.165 (November 2026).</p>
   </section>
 
   <!-- SECTION 4: HASH CHAINING -->
@@ -627,15 +627,15 @@
     <p class="sas-section-label">Audit Integrity — Roadmap</p>
     <h2>Reviewable Today, Hash-Chained Next</h2>
     <p>A standard log file can be edited. Records can be deleted. Timestamps can be changed. That's a problem in any regulated environment where the integrity of documentation matters.</p>
-    <p><strong style="color:#d0dde8;">Today, in the pilot:</strong> the Sentinel Node&trade; audit log is <strong>append-only and reviewable</strong>. Every query, retrieval, draft, source reference, and human-review action is recorded locally and can be exported for review. We do not claim that the current local log is tamper-proof, or that citations prove correctness.</p>
-    <p><strong style="color:#d0dde8;">Next audit-layer release (Stage 2):</strong> the architecture adds <strong>SHA-256 hash chaining</strong> to make every record self-verifying. When an event is written, the system computes a hash of the current event and includes the hash of the previous event in that record. In that layer:</p>
+    <p><strong style="color:#d0dde8;">Today (build Z2.77.165 and later, November 2026):</strong> the Sentinel Node&trade; audit record is <strong>append-only, reviewable and hash-chained</strong>. Every query, retrieval, draft, source reference, and human-review action is recorded locally and can be exported for review. We do not claim the log is tamper-proof, or that citations prove correctness.</p>
+    <p><strong style="color:#d0dde8;">How the chain works:</strong> <strong>SHA-256 hash chaining</strong> makes every record self-verifying. When an event is written, the system computes a hash of the current event and includes the hash of the previous event in that record. As a result:</p>
     <ul style="padding-left:20px;line-height:1.8;color:var(--light-text,#8899aa);">
       <li><strong style="color:#d0dde8;">Any alteration to any past record breaks the chain.</strong> If someone modifies event #47, the hash of event #48 no longer matches, and the tampering becomes detectable on verification.</li>
-      <li><strong style="color:#d0dde8;">Records are only appended — never altered.</strong> The retention policy enforces append-only writes today; the Stage 2 hash-chained layer makes any in-place change cryptographically detectable.</li>
-      <li><strong style="color:#d0dde8;">The chain is verifiable (Stage 2).</strong> In the next audit-layer release, an administrator can re-compute the hash chain and confirm that every record from deployment to present is intact.</li>
+      <li><strong style="color:#d0dde8;">Records are only appended — never altered.</strong> Writes are append-only, and the hash chain makes any in-place change detectable.</li>
+      <li><strong style="color:#d0dde8;">The chain is verifiable.</strong> The audit page re-computes the chain from the first entry to the last, and a saved mark of where the chain ended catches a missing tail after a restore. An exported copy carries its own row hashes and can be checked on another computer.</li>
     </ul>
     <div class="sas-callout">
-      <p><strong>Tamper-evident by design (Stage 2):</strong> in the hash-chained layer, each event is sealed at write time, so a written record cannot be altered without breaking the cryptographic chain. &ldquo;Tamper-evident&rdquo; means alteration is <em>detectable</em>, not impossible. You can see a working demonstration of this mechanism today in the <a href="evidence-room.html">Evidence Room</a>.</p>
+      <p><strong>Tamper-evident today:</strong> each event is sealed at write time, so a written record cannot be altered without breaking the cryptographic chain. &ldquo;Tamper-evident&rdquo; means alteration is <em>detectable</em>, not impossible. You can see a working demonstration of this mechanism today in the <a href="evidence-room.html">Evidence Room</a>.</p>
     </div>
   </section>
 
@@ -701,7 +701,7 @@
         <tr><td>Vector Database</td><td>Qdrant (local)</td><td>Semantic retrieval — stores and queries document embeddings</td></tr>
         <tr><td>Inference Runtime</td><td>Ollama</td><td>Local model serving — runs the LLM on-premises hardware</td></tr>
         <tr><td>Clinical Model</td><td>Meditron (configurable)</td><td>Medical-domain language model; model is configurable per deployment</td></tr>
-        <tr><td>Audit Storage</td><td>SQLite</td><td>Append-only, reviewable log today; SHA-256 hash-chain integrity in Stage 2</td></tr>
+        <tr><td>Audit Storage</td><td>SQLite</td><td>Append-only, reviewable, SHA-256 hash-chained (SQLite or PostgreSQL)</td></tr>
         <tr><td>Operating System</td><td>Ubuntu 24.04 LTS</td><td>Stable, security-patched foundation</td></tr>
       </tbody>
     </table>
@@ -725,7 +725,7 @@
       <div class="sas-principle-card">
         <span class="pc-icon">🔗</span>
         <h3>Tamper-Evidence</h3>
-        <p>In the Stage 2 hash-chained layer, SHA-256 hash chaining seals each record at write time so alterations break the chain and are detectable on verification. The current pilot keeps an append-only, reviewable log.</p>
+        <p>SHA-256 hash chaining seals each record at write time so alterations break the chain and are detectable on verification. This has shipped since build Z2.77.165 (November 2026).</p>
       </div>
       <div class="sas-principle-card">
         <span class="pc-icon">👤</span>
@@ -789,15 +789,15 @@
         <p style="margin:0;font-size:0.95em;line-height:1.5;">Drafts with citations. Human review required. Sensitive documents stay under practice control. Simple path, deep proof.</p>
       </div>
       <div style="display:flex;gap:10px;flex-wrap:wrap;">
-        <a href="/contact.html#pilot" style="display:inline-flex;align-items:center;padding:11px 22px;border-radius:999px;background:#00c2a8;color:#04111a;font-weight:700;text-decoration:none;font-size:0.95em;">Request Pilot</a>
-        <a href="/sentinel-demo.html" style="display:inline-flex;align-items:center;padding:11px 22px;border-radius:999px;border:1px solid rgba(0,194,168,0.55);color:#00c2a8;font-weight:700;text-decoration:none;font-size:0.95em;">Watch Demo</a>
+        <a href="/contact.html#pilot" style="display:inline-flex;align-items:center;padding:11px 22px;border-radius:999px;background:#00c2a8;color:#04111a !important;font-weight:700;text-decoration:none;font-size:0.95em;">Request Pilot</a>
+        <a href="https://yourlivingecho.com/golden-paths" target="_blank" rel="noopener" data-live-demo="all" style="display:inline-flex;align-items:center;padding:11px 22px;border-radius:999px;border:1px solid rgba(212,175,106,0.6);color:#e6c98a;font-weight:700;text-decoration:none;font-size:0.95em;">Try it live<span aria-hidden="true">&nbsp;&#8599;</span><span style="position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0;"> (opens yourlivingecho.com in a new tab)</span></a>
       </div>
     </div>
 
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:24px 32px;margin-bottom:32px;text-align:left;">
 
       <div>
-        <p style="margin:0 0 10px;font-size:0.72em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.35);">Products</p>
+        <p style="margin:0 0 10px;font-size:0.72em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.66);">Products</p>
         <div style="display:flex;flex-direction:column;gap:6px;">
           <a href="/solutions.html#products" style="color:#00c2a8;text-decoration:none;font-weight:600;">All 12 Products</a>
           <a href="/for-physicians.html" style="color:#8899aa;text-decoration:none;">Medical Edition</a>
@@ -817,7 +817,7 @@
       </div>
 
       <div>
-        <p style="margin:0 0 10px;font-size:0.72em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.35);">For You</p>
+        <p style="margin:0 0 10px;font-size:0.72em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.66);">For You</p>
         <div style="display:flex;flex-direction:column;gap:6px;">
           <a href="/start-here.html" style="color:#00c2a8;text-decoration:none;font-weight:600;">Start Here (3 min)</a>
           <a href="/for-physicians.html" style="color:#00c2a8;text-decoration:none;font-weight:600;">For Physicians</a>
@@ -832,12 +832,12 @@
           <a href="/how-it-works.html" style="color:#8899aa;text-decoration:none;">How It Works</a>
           <a href="/trust.html" style="color:#8899aa;text-decoration:none;">Trust &amp; Audit</a>
           <a href="/pricing.html" style="color:#8899aa;text-decoration:none;">Pricing</a>
-          <a href="/sentinel-demo.html" style="color:#8899aa;text-decoration:none;">See the Demo</a>
+          <a href="https://yourlivingecho.com/golden-paths" target="_blank" rel="noopener" data-live-demo="all" style="color:#8899aa;text-decoration:none;">Live demonstrator<span aria-hidden="true">&nbsp;&#8599;</span><span style="position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0;"> (opens yourlivingecho.com in a new tab)</span></a>
         </div>
       </div>
 
       <div>
-        <p style="margin:0 0 10px;font-size:0.72em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.35);">Documentation Hub</p>
+        <p style="margin:0 0 10px;font-size:0.72em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.66);">Documentation Hub</p>
         <div style="display:flex;flex-direction:column;gap:6px;">
           <a href="/documentation-hub/" style="color:#00c2a8;text-decoration:none;font-weight:600;">Hub Home &mdash; Deep Proof</a>
           <a href="/training.html" style="color:#a78bfa;text-decoration:none;font-weight:600;">Training Hub</a>
@@ -855,7 +855,7 @@
       </div>
 
       <div>
-        <p style="margin:0 0 10px;font-size:0.72em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.35);">Global Federated AI</p>
+        <p style="margin:0 0 10px;font-size:0.72em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.66);">Global Federated AI</p>
         <div style="display:flex;flex-direction:column;gap:6px;">
           <a href="/global/" style="color:#7af0dc;text-decoration:none;font-weight:600;">Global Federated Hub</a>
           <a href="/global/australia/" style="color:#00c2a8;text-decoration:none;font-weight:600;">Australia</a>
@@ -867,7 +867,7 @@
       </div>
 
       <div>
-        <p style="margin:0 0 10px;font-size:0.72em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.35);">Company</p>
+        <p style="margin:0 0 10px;font-size:0.72em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.66);">Company</p>
         <div style="display:flex;flex-direction:column;gap:6px;">
           <a href="/about.html" style="color:#8899aa;text-decoration:none;">About Pocono AI</a>
           <a href="/videos.html" style="color:#8899aa;text-decoration:none;">Films</a>
@@ -884,7 +884,7 @@
       </div>
 
       <div>
-        <p style="margin:0 0 10px;font-size:0.72em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.35);">Founder Projects</p>
+        <p style="margin:0 0 10px;font-size:0.72em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.66);">Founder Projects</p>
         <div style="display:flex;flex-direction:column;gap:6px;">
           <a href="/veteran-node/" style="color:#c9973f;text-decoration:none;font-weight:700;">Veteran Node &#x2605;</a>
           <a href="/rehability/" style="color:#a78bfa;text-decoration:none;font-weight:700;">Rehability &#x2605;</a>
@@ -897,7 +897,7 @@
       </div>
 
       <div>
-        <p style="margin:0 0 10px;font-size:0.72em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.35);">Resources &amp; Legal</p>
+        <p style="margin:0 0 10px;font-size:0.72em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.66);">Resources &amp; Legal</p>
         <div style="display:flex;flex-direction:column;gap:6px;">
           <a href="/sitemap.html" style="color:#8899aa;text-decoration:none;">All Pages (Sitemap)</a>
           <a href="/audit.html" style="color:#8899aa;text-decoration:none;">Transparency &amp; Audit Log</a>
@@ -916,17 +916,16 @@
     </div>
 
     <div style="border-top:1px solid rgba(255,255,255,0.07);padding-top:20px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;">
-      <p style="margin:0;font-size:0.9em;">&copy; 2026 Pocono AI, LLC &nbsp;&#183;&nbsp; Easton, PA &nbsp;&#183;&nbsp; <a href="mailto:marcus@poconoai.com" style="color:#8899aa;">marcus@poconoai.com</a> &nbsp;&#183;&nbsp; <a href="tel:+15705340602" style="color:#8899aa;">(570) 534-0602</a></p>
-      <p style="margin:0;font-size:0.88em;"><a href="/audit.html" style="color:#5dade2;text-decoration:none;">Transparency v407</a></p>
+      <p style="margin:0;font-size:0.9em;">&copy; 2026 Pocono AI, LLC &nbsp;&#183;&nbsp; Easton, PA &nbsp;&#183;&nbsp; <a href="mailto:marcus@poconoai.com" style="color:#8899aa;text-decoration:underline;">marcus@poconoai.com</a> &nbsp;&#183;&nbsp; <a href="tel:+15705340602" style="color:#8899aa;text-decoration:underline;">(570) 534-0602</a></p>
+      <p style="margin:0;font-size:0.88em;"><a href="/audit.html" style="color:#5dade2;text-decoration:none;">Transparency v410</a></p>
     </div>
   </div>
 </footer>
-<script src="/search.js?v=407" defer></script>
+<script src="/search.js?v=410" defer></script>
 <!-- /INCLUDE:FOOTER -->
 
-<script src="search-index.js?v=407" defer></script>
-<script src="nav.js?v=407" defer></script>
-<script src="pilot-cta.js?v=407" defer></script>
+<script src="nav.js?v=410" defer></script>
+<script src="pilot-cta.js?v=410" defer></script>
 
 </body>
 </html>

@@ -145,6 +145,22 @@
     scored.sort(function(a,b){return b[0]-a[0];});
     return scored;
   }
+  /* v410 (packet 6): the index (about 110 KB) loads only when someone opens search, or points at / focuses the
+     search button, instead of on every page view. Same file, same version key as this script. */
+  var SELF_SRC = (document.currentScript && document.currentScript.src) || "";
+  var INDEX_URL = "/search-index.js" + ((SELF_SRC.match(/\?v=[^&#]+/) || [""])[0]);
+  var indexState = window.POCONO_SEARCH_INDEX ? "ready" : "idle", indexWaiters = [];
+  function ensureIndex(cb){
+    if(window.POCONO_SEARCH_INDEX){ indexState="ready"; if(cb) cb(); return; }
+    if(cb) indexWaiters.push(cb);
+    if(indexState==="loading") return;
+    indexState="loading";
+    var sc=document.createElement("script"); sc.src=INDEX_URL; sc.async=true;
+    sc.onload=function(){ indexState="ready"; var w=indexWaiters; indexWaiters=[]; w.forEach(function(f){ try{f();}catch(e){} }); };
+    sc.onerror=function(){ indexState="failed"; indexWaiters=[];
+      if(resultsEl) resultsEl.innerHTML='<div class="pa-search-empty">Search could not load. Browse the <a href="/sitemap.html" style="color:#00c2a8;">site map</a> instead.</div>'; };
+    document.head.appendChild(sc);
+  }
   function search(q){
     var idx = window.POCONO_SEARCH_INDEX || [];
     var qRaw=q.trim().toLowerCase(); if(!qRaw) return [];
@@ -228,6 +244,11 @@
 
   function render(){
     var q=inputEl.value.trim();
+    if(!window.POCONO_SEARCH_INDEX){
+      if(indexState!=="failed"){ resultsEl.innerHTML='<div class="pa-search-empty">Loading search…</div>'; announce("Loading search");
+        ensureIndex(function(){ if(overlay && overlay.classList.contains("pa-open")) render(); }); }
+      return;
+    }
     if(!q){ renderEmpty(); return; }
     var items=search(q);
     if(!items.length){
@@ -296,7 +317,7 @@
     lastFocus=document.activeElement;
     overlay.classList.add("pa-open");
     document.documentElement.style.overflow="hidden";
-    inputEl.value=""; renderEmpty();
+    inputEl.value=""; render();
     setTimeout(function(){ inputEl.focus(); }, 30);
     document.querySelectorAll("[data-search-open]").forEach(function(b){ b.setAttribute("aria-expanded","true"); });
   }
@@ -314,6 +335,7 @@
     document.querySelectorAll("[data-search-open]").forEach(function(btn){
       if(btn.__paBound) return; btn.__paBound=true;
       btn.addEventListener("click", function(e){ e.preventDefault(); open(); });
+      ["pointerenter","focus","touchstart"].forEach(function(ev){ btn.addEventListener(ev, function(){ ensureIndex(); }, {passive:true, once:true}); });
     });
   }
   document.addEventListener("keydown", function(e){
