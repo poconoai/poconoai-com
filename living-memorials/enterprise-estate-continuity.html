@@ -1,11 +1,13 @@
 <!DOCTYPE html>
-<html lang="en"><!-- v402 2026-07-06 CTO-COO-Valuation-Dashboard-full-site-stamp --><!-- Living Echo — Enterprise Estate Continuity, v399 2026-06-19. Added interest-list CTA. Prior: New page. The enterprise/professional continuity edition of Living Echo, for businesses, estates, fiduciaries, advisors, family enterprises, and key-person-risk situations. Self-contained; intentionally outside the main-site build (no partial markers). -->
+<html lang="en"><!-- v405 2026-12-09 search-SEO-AEO-full-site-stamp --><!-- Living Echo — Enterprise Estate Continuity, v399 2026-06-19. Added interest-list CTA. Prior: New page. The enterprise/professional continuity edition of Living Echo, for businesses, estates, fiduciaries, advisors, family enterprises, and key-person-risk situations. Self-contained; intentionally outside the main-site build (no partial markers). -->
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Enterprise Estate Continuity | Founder &amp; Institutional Memory Preservation | Living Echo</title>
-<meta name="description" content="Enterprise Estate Continuity preserves founder intent, institutional memory, succession context, and continuity instructions for businesses, estates, fiduciaries, and family enterprises. Governed, consent-first, steward-controlled.">
+<meta property="og:image" content="https://poconoai.com/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="description" content="Enterprise Estate Continuity preserves founder intent, institutional memory, succession context, and continuity instructions for businesses, estates, fiduciaries, and…">
 <link rel="canonical" href="https://poconoai.com/living-memorials/enterprise-estate-continuity.html">
 <link rel="icon" href="living-echo-logo.svg" type="image/svg+xml">
 
@@ -105,6 +107,30 @@ a.interest-list-cta{display:inline-flex;align-items:center;justify-content:cente
 a.interest-list-cta:hover{background:#e3bd6c;color:var(--le-navy,#12324a)}
 a.interest-list-cta:visited,a.interest-list-cta:active{color:var(--le-navy,#12324a)}
 </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is Estate Continuity?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Estate Continuity drafts a business’s continuity records — a continuity binder, an emergency runbook, or a succession and authority map — from the business’s own documents, with every point cited, and nothing is exported before an owner approves. It is a Sentinel Node product in beta."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is it a will or legal document?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Its drafts are not a will, power of attorney or corporate resolution, it gives no legal, tax or financial advice, and it never holds passwords or account numbers."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body class="lm-body">
 <a class="lm-skip" href="#main-content">Skip to content</a>
@@ -124,14 +150,42 @@ a.interest-list-cta:visited,a.interest-list-cta:active{color:var(--le-navy,#1232
     <div class="le-hero-inner">
       <p class="le-eyebrow">Continuity &middot; Enterprise Edition</p>
       <h1 class="le-h1" id="le-title">Enterprise Estate Continuity</h1>
-      <p class="le-sub">The enterprise continuity edition of Living Echo</p>
+      <p class="le-sub">A Sentinel Node product for a business&rsquo;s continuity records &mdash; separate from personal Living Echo memories &middot; Beta</p>
       <p class="le-lede">Businesses, estates, and family enterprises transfer assets and operating agreements. Enterprise Estate Continuity helps preserve the founder intent, institutional memory, succession context, and continuity instructions that documents alone cannot capture.</p>
       <div class="le-btnrow">
-        <a class="le-btn" href="mailto:marcus@poconoai.com?subject=Enterprise%20Estate%20Continuity%20Inquiry">Talk to Pocono AI</a>
+        <a class="le-btn" href="/contact.html?topic=estate#pilot">Talk to Pocono AI</a>
+        <a class="le-btn le-btn--soft" href="#today">What it does today</a>
         <a class="le-btn le-btn--soft" href="/living-memorials/estate-professionals.html">Estate &amp; Fiduciary Professionals</a>
         <a class="le-btn le-btn--soft" href="/living-memorials/">View the Continuity Platform</a>
       </div>
     </div>
+  </section>
+
+
+  <!-- v404 2026-12 refresh (S16): what Estate Continuity does today. Evidence: app core 4.23.163 —
+       sentinel/product_lanes.py CONTINUITY / CONTINUITY_PAGE, product_status.py estate_continuity (beta);
+       test_merge_product_lanes.py (28 passed). Claims EC01–EC02. -->
+  <section class="lm-section" id="today" aria-labelledby="le-today-h" style="scroll-margin-top:80px;">
+    <div class="lm-wrap">
+      <h2 class="lm-h2" id="le-today-h">What Estate Continuity does today</h2>
+      <p>A business&rsquo;s continuity plans, kept as records on its own Sentinel Node and drafted from its own documents.</p>
+      <div class="le-usecase-grid">
+        <div class="le-usecase-card"><h3>1 &middot; Gather the business&rsquo;s documents</h3><p>Operating documents, contacts by role, procedures and notes, each fingerprinted before it can be cited.</p></div>
+        <div class="le-usecase-card"><h3>2 &middot; Draft the plan</h3><p>A continuity binder, an emergency runbook, or a succession and authority map, with every point citing its source.</p></div>
+        <div class="le-usecase-card"><h3>3 &middot; An owner approves</h3><p>Nothing is exported before an owner approves it. Every step is written to the audit record.</p></div>
+        <div class="le-usecase-card"><h3>4 &middot; Keep it current</h3><p>Review and renewal dates are kept with the plan; with <a href="/enterprise.html">Sentinel Enterprise</a> on the same box they become the team&rsquo;s tasks (references and dates only).</p></div>
+      </div>
+      <p style="margin-top:16px;"><strong>Plain limits:</strong> a beta, tested on fictional businesses. Its drafts are not a will, power of attorney or corporate resolution, and nothing here is legal, tax or financial advice. It never holds passwords or account numbers. Business continuity records stay separate from a person&rsquo;s own Living Echo memories.</p>
+    </div>
+  </section>
+
+  <!-- v405 quick-answers -->
+  <section id="quick-answers" aria-labelledby="qa-h" style="max-width:860px;margin:0 auto;padding:28px 20px 12px;scroll-margin-top:110px;">
+    <h2 id="qa-h" style="margin:0 0 4px;">Quick answers</h2>
+    <h3 style="font-size:1.08em;margin:18px 0 6px;">What is Estate Continuity?</h3>
+    <p style="margin:0 0 6px;line-height:1.65;">Estate Continuity drafts a business’s continuity records — a continuity binder, an emergency runbook, or a succession and authority map — from the business’s own documents, with every point cited, and nothing is exported before an owner approves. It is a Sentinel Node product in beta.</p>
+    <h3 style="font-size:1.08em;margin:18px 0 6px;">Is it a will or legal document?</h3>
+    <p style="margin:0 0 6px;line-height:1.65;">No. Its drafts are not a will, power of attorney or corporate resolution, it gives no legal, tax or financial advice, and it never holds passwords or account numbers.</p>
   </section>
 
 
@@ -246,7 +300,7 @@ a.interest-list-cta:visited,a.interest-list-cta:active{color:var(--le-navy,#1232
 
 <div class="lm-foot" role="contentinfo">
   <hr class="lm-divider">
-  <p>Living Echo &mdash; The Continuity Platform. Enterprise Estate Continuity is a private venture built by Pocono AI, separate from Pocono AI&rsquo;s regulated medical and legal AI infrastructure work.</p>
+  <p>Living Echo &mdash; The Continuity Platform. Estate Continuity is a Sentinel Node product by Pocono AI, in beta, separate from Pocono AI&rsquo;s regulated medical and legal AI infrastructure work.</p>
   <p><a href="/living-memorials/">Living Echo Home</a> &nbsp;&middot;&nbsp; <a href="/living-memorials/estate-professionals.html">Estate Professionals</a> &nbsp;&middot;&nbsp; <a href="/living-memorials/celebration-of-life.html">Origin Story</a> &nbsp;&middot;&nbsp; <a href="/">Pocono AI &rarr;</a></p>
   <p style="margin-top:14px;font-size:.82rem;opacity:.8">Enterprise Estate Continuity is not a law firm, fiduciary, or financial advisory service. &copy; 2026 Pocono AI, LLC</p>
 </div>

@@ -1,17 +1,20 @@
 <!DOCTYPE html>
-<html lang="en"><!-- v402 2026-07-06 CTO-COO-Valuation-Dashboard-full-site-stamp --><!-- Living Echo — v399 2026-06-19. Desktop nav normalized via shared partial (mobile nav preserved). Prior: v398 trimmed memoir to origin page.
+<html lang="en"><!-- v405 2026-12-09 search-SEO-AEO-full-site-stamp --><!-- Living Echo — v399 2026-06-19. Desktop nav normalized via shared partial (mobile nav preserved). Prior: v398 trimmed memoir to origin page. -->
+<!-- v404 2026-12 refresh: closed the comment above; it had no closing marker, so browsers hid the title, metadata and all styles. -->
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 
 <title>Living Echo | Voices Live On — A Private, Source-Grounded Memory Archive</title>
-<meta name="description" content="Living Echo is a private, source-grounded memory archive with optional AI chat and synthetic voice response — a consent-first way to ensure the voices we love live on.">
+<meta property="og:image" content="https://poconoai.com/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="description" content="Your Living Echo (beta): a private, source-grounded memory archive on a box you control.">
 <link rel="canonical" href="https://poconoai.com/living-memorials/">
 <link rel="icon" href="living-echo-logo.svg" type="image/svg+xml">
 
 <meta property="og:title" content="Living Echo — Voices Live On">
-<meta property="og:description" content="A private, source-grounded memory archive with optional AI chat and synthetic voice response. Ethical remembrance, consent-first, built to last.">
+<meta property="og:description" content="A private, source-grounded memory archive. You choose what is shared, item by item; Ask Echo answers only from what you approved; generated voice is consent-only and labelled. Founding Beta now open.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://poconoai.com/living-memorials/">
 <meta property="og:site_name" content="Living Echo">
@@ -196,9 +199,41 @@ body.lm-body{
 .lm-body a.interest-list-cta:hover,.lm-body a.interest-list-cta:visited,.lm-body a.interest-list-cta:active{color:#FFF9EC}
 .lm-body a.interest-list-cta:hover{background:#74551b}
 </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is Your Living Echo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Your Living Echo keeps a person’s own stories, voice, photos and writings on a box they control. They choose what is shared, item by item, and Ask Echo answers only from material they approved. It is a Sentinel Node product in beta."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How much does Your Living Echo cost?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Self-Service is $149 setup plus $14.95 a month; Premium $299 plus $29.95; White Glove Concierge from $999 plus $49.95. When the owner passes, billing ends and the Echo stays, free, for the family. The first 50 Founding Beta members pay no setup or subscription for the core service during their lifetimes."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Your Living Echo recreate a person?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. It speaks only from the person’s own approved words, generated voice is always labelled, and it does not claim anyone is still present."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body class="lm-body">
-<a class="lm-skip" href="#vision">Skip to content</a>
+<a class="lm-skip" href="#today">Skip to content</a>
 
 <div class="lm-topbar" role="banner">
   <a href="/" style="display:flex;align-items:center;gap:8px;"><img src="living-echo-logo.svg" alt="" width="28" height="16" style="display:block;" aria-hidden="true"> &larr; Pocono AI</a>
@@ -222,7 +257,7 @@ body.lm-body{
       <p class="lm-lede">Living Echo helps families, veterans, fiduciaries, advisors, care teams, and organizations preserve human knowledge, stories, values, intent, and institutional memory through consent-first capture, secure preservation, controlled access, and governed retrieval.</p>
       <div class="lm-btnrow">
         <a class="lm-btn" href="pricing.html">Begin Your Living Echo</a>
-        <a class="lm-btn lm-btn--soft" href="#vision">Preserve a Family Story</a>
+        <a class="lm-btn lm-btn--soft" href="#today">Preserve a Family Story</a>
       </div>
       <div class="lm-btnrow" style="margin-top:8px;margin-bottom:8px;">
         <a class="lm-btn lm-btn--soft" href="estate-professionals.html">Explore Estate Professional Use</a>
@@ -378,39 +413,47 @@ body.lm-body{
     </div>
   </section>
 
-  <!-- PRICING PREVIEW — early participant section -->
+  <!-- v404 2026-12 refresh (S15): what Your Living Echo does today + Founding Beta (app-approved wording, verbatim:
+       app living_echo_content_registry.py APPROVED_FOUNDING_BETA_WORDING, POST_BETA_PRICING_STATUS).
+       Replaces the $99/$199/$995 + monthly preview, which the app marks as never approved for publication.
+       Evidence: product_status.py living_echo; living_echo_beta.py KNOWN_LIMITATIONS; CHANGELOG 2026-11-25-0710 (background photo). -->
+  <section class="lm-section" id="today" aria-labelledby="lm-today-h">
+    <div class="lm-wrap--wide">
+      <div class="lm-center"><h2 class="lm-h2" id="lm-today-h">What Your Living Echo does today</h2>
+      <p class="lm-soft" style="max-width:62ch;margin:0 auto 28px;">Your Living Echo is a Sentinel Node product in beta. It runs on a box you control, and it starts with what you choose to put in it.</p></div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;max-width:980px;margin:0 auto;">
+        <div style="background:var(--lm-paper-2);border:1px solid rgba(138,102,32,.18);border-radius:18px;padding:24px 22px;text-align:left;"><h3 style="margin:0 0 8px;font-size:1.05rem;">Record and gather</h3><p style="margin:0;font-size:.93rem;color:var(--lm-ink-soft);">Stories, your voice, photos and writings. Suggested transcripts are yours to correct and approve before anything uses them.</p></div>
+        <div style="background:var(--lm-paper-2);border:1px solid rgba(138,102,32,.18);border-radius:18px;padding:24px 22px;text-align:left;"><h3 style="margin:0 0 8px;font-size:1.05rem;">Choose who sees what</h3><p style="margin:0;font-size:.93rem;color:var(--lm-ink-soft);">Private or shared, item by item. If you choose a photograph as your public page&rsquo;s background, that photograph becomes public as the background only; photos in the Trash are never offered or made public.</p></div>
+        <div style="background:var(--lm-paper-2);border:1px solid rgba(138,102,32,.18);border-radius:18px;padding:24px 22px;text-align:left;"><h3 style="margin:0 0 8px;font-size:1.05rem;">Ask Echo</h3><p style="margin:0;font-size:.93rem;color:var(--lm-ink-soft);">Answers only from material you approved, and says when that material may be incomplete. It speaks only your own words.</p></div>
+        <div style="background:var(--lm-paper-2);border:1px solid rgba(138,102,32,.18);border-radius:18px;padding:24px 22px;text-align:left;"><h3 style="margin:0 0 8px;font-size:1.05rem;">Keep a family copy</h3><p style="margin:0;font-size:.93rem;color:var(--lm-ink-soft);">A family archive download that opens on an ordinary computer with no server.</p></div>
+      </div>
+      <p class="lm-soft" style="max-width:70ch;margin:24px auto 0;font-size:.9rem;"><strong>Plain limits:</strong> Natural Voice is experimental, used only with your recorded consent, and generated voice is always labelled. Online connectors (Google sign-in, social media, e-mail) are not live. Your Living Echo is not counselling, and it does not recreate a person.</p>
+    </div>
+  </section>
+
+  <!-- v405 quick-answers -->
+  <section id="quick-answers" aria-labelledby="qa-h" style="max-width:860px;margin:0 auto;padding:28px 20px 12px;scroll-margin-top:110px;">
+    <h2 id="qa-h" style="margin:0 0 4px;">Quick answers</h2>
+    <h3 style="font-size:1.08em;margin:18px 0 6px;">What is Your Living Echo?</h3>
+    <p style="margin:0 0 6px;line-height:1.65;">Your Living Echo keeps a person’s own stories, voice, photos and writings on a box they control. They choose what is shared, item by item, and Ask Echo answers only from material they approved. It is a Sentinel Node product in beta.</p>
+    <h3 style="font-size:1.08em;margin:18px 0 6px;">How much does Your Living Echo cost?</h3>
+    <p style="margin:0 0 6px;line-height:1.65;">Self-Service is $149 setup plus $14.95 a month; Premium $299 plus $29.95; White Glove Concierge from $999 plus $49.95. When the owner passes, billing ends and the Echo stays, free, for the family. The first 50 Founding Beta members pay no setup or subscription for the core service during their lifetimes.</p>
+    <h3 style="font-size:1.08em;margin:18px 0 6px;">Does Your Living Echo recreate a person?</h3>
+    <p style="margin:0 0 6px;line-height:1.65;">No. It speaks only from the person’s own approved words, generated voice is always labelled, and it does not claim anyone is still present.</p>
+  </section>
+
+  <!-- FOUNDING BETA -->
   <section class="lm-section lm-band--leaf" id="early-participant" aria-labelledby="lm-ep-h">
     <div class="lm-wrap--wide lm-center">
-      <span style="display:inline-flex;align-items:center;gap:7px;background:rgba(94,128,98,.15);border:1px solid rgba(94,128,98,.35);border-radius:999px;padding:5px 15px;font-family:system-ui,sans-serif;font-size:.78rem;font-weight:600;letter-spacing:.07em;color:var(--lm-leaf-deep);margin-bottom:18px;">&#x25CF;&nbsp; Founder Echo Program — Open</span>
-      <h2 class="lm-h2" id="lm-ep-h">Now accepting Founder Echo applications</h2>
-      <p style="max-width:58ch;margin:0 auto 12px;">After strong early interest and market signals around the Marcus O&rsquo;Dell Living Echo prototype, we are opening 10 Founder Echo slots for the first people who want to build their own consent-based Living Echo.</p>
-      <p class="lm-soft" style="max-width:54ch;margin:0 auto 36px;">Build it while you are here. Preserve it for the people you love.</p>
-
-      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;max-width:860px;margin:0 auto 36px;text-align:left;">
-        <div style="background:var(--lm-paper-2);border:1px solid rgba(138,102,32,.18);border-radius:18px;padding:24px 22px;">
-          <p style="font-family:system-ui,sans-serif;font-size:.72rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--lm-leaf-deep);margin:0 0 8px;">Personal Echo</p>
-          <p style="font-size:1.6rem;font-family:Georgia,serif;color:var(--lm-leaf-deep);margin:0;line-height:1;">$99 <span style="font-size:.9rem;color:var(--lm-ink-soft);"> setup</span></p>
-          <p style="font-family:system-ui,sans-serif;font-size:.88rem;color:var(--lm-ink-soft);margin:4px 0 10px;">+ $9.95 / month</p>
-          <p style="font-size:.91rem;margin:0;color:var(--lm-ink-soft);">Static page with stories, values, photos, and basic preservation.</p>
-        </div>
-        <div style="background:var(--lm-paper-2);border:1px solid rgba(199,127,147,.25);border-radius:18px;padding:24px 22px;">
-          <p style="font-family:system-ui,sans-serif;font-size:.72rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--lm-rose-deep);margin:0 0 8px;">Family Echo</p>
-          <p style="font-size:1.6rem;font-family:Georgia,serif;color:var(--lm-leaf-deep);margin:0;line-height:1;">$199 <span style="font-size:.9rem;color:var(--lm-ink-soft);"> setup</span></p>
-          <p style="font-family:system-ui,sans-serif;font-size:.88rem;color:var(--lm-ink-soft);margin:4px 0 10px;">+ $19.95 / month</p>
-          <p style="font-size:.91rem;margin:0;color:var(--lm-ink-soft);">Shared family archive, expanded materials, multiple reviewers or stewards.</p>
-        </div>
-        <div style="background:var(--lm-paper-2);border:1px solid rgba(157,143,190,.28);border-radius:18px;padding:24px 22px;">
-          <p style="font-family:system-ui,sans-serif;font-size:.72rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--lm-lav-deep);margin:0 0 8px;">Concierge Echo</p>
-          <p style="font-size:1.6rem;font-family:Georgia,serif;color:var(--lm-leaf-deep);margin:0;line-height:1;">$995 <span style="font-size:.9rem;color:var(--lm-ink-soft);"> setup</span></p>
-          <p style="font-family:system-ui,sans-serif;font-size:.88rem;color:var(--lm-ink-soft);margin:4px 0 10px;">+ $49.95 / month</p>
-          <p style="font-size:.91rem;margin:0;color:var(--lm-ink-soft);">Guided interviews, assisted story capture, expanded archive preparation, and optional approved voice layer. Synthetic voice or likeness requires separate explicit consent.</p>
-        </div>
+      <h2 class="lm-h2" id="lm-ep-h">Plans &amp; the Founding Beta</h2>
+      <div style="max-width:720px;margin:0 auto 22px;text-align:left;background:var(--lm-paper-2);border:1px solid rgba(94,128,98,.3);border-radius:18px;padding:24px 24px;">
+        <p style="margin:0 0 12px;">Founding Beta membership is limited to the first 50 approved users. Founding members will not be charged a setup fee or recurring software subscription fee for the core personal Your Living Echo service during their lifetimes. Optional hardware, premium concierge production, expanded storage, institutional services, third-party expenses, shipping, and custom work are not included unless specifically stated. Post-death continuity and long-term preservation features are being developed and will be governed by separate documented terms.</p>
+        <p style="margin:0;font-size:.92rem;color:var(--lm-ink-soft);"><strong>Plans after the first 50:</strong> Self-Service $149 setup + $14.95/month &middot; Premium $299 + $29.95/month &middot; White Glove Concierge from $999 + $49.95/month. When the owner passes, billing ends and the Echo stays, free, for the family.</p>
       </div>
-
       <div class="lm-btnrow" style="justify-content:center;">
-        <a class="lm-btn" href="pricing.html">See Full Pricing &amp; Begin</a>
+        <a class="lm-btn" href="/contact.html?topic=living-echo#pilot">Ask about the Founding Beta</a>
+        <a class="lm-btn lm-btn--soft" href="pricing.html#pricing">See plans &amp; terms</a>
       </div>
-      <p style="margin-top:18px;font-family:system-ui,sans-serif;font-size:.84rem;color:var(--lm-ink-soft);">Not sure where to start? <a href="mailto:marcus@poconoai.com?subject=Living%20Echo%20Founder%20Echo%20Application">Email Marcus directly</a> &mdash; no forms, no commitments.</p>
     </div>
   </section>
 
@@ -455,7 +498,7 @@ body.lm-body{
 
 <div class="lm-foot" role="contentinfo">
   <hr class="lm-divider">
-  <p>Living Echo &mdash; Voices Live On. A private venture built by Pocono AI. It is separate from Pocono AI’s regulated medical and legal AI infrastructure work.</p>
+  <p>Living Echo &mdash; Voices Live On. Your Living Echo is a Sentinel Node product by Pocono AI, in beta. It is separate from Pocono AI&rsquo;s medical and legal work, and no part of it is clinical, legal or financial advice.</p>
   <p><a href="pricing.html">Pricing</a> &nbsp;&middot;&nbsp; <a href="celebration-of-life.html">Origin Story</a> &nbsp;&middot;&nbsp; <a href="estate-professionals.html">Estate Professionals</a> &nbsp;&middot;&nbsp; <a href="enterprise-estate-continuity.html">Enterprise Continuity</a> &nbsp;&middot;&nbsp; <a href="/">&larr; Back to Pocono AI</a></p>
   <p style="margin-top:18px;font-size:.82rem;opacity:.8">Created with consent, while alive · © 2026 Marcus O’Dell</p>
 </div>

@@ -1,128 +1,43 @@
-# Pocono AI — Static Site Build System
+# Pocono AI — static site (poconoai.com)
 
-This is a static HTML site. There is no framework, no database, no build pipeline beyond a single Python script. The deployed site is the flat root directory of expanded `.html` files.
+A plain static site. The repo root is the publish directory (GitHub Pages: `CNAME` = poconoai.com, `.nojekyll`).
+There is no framework and no `src/` folder: pages are edited where they live, and one Node script injects the
+shared header and footer.
 
----
+> Corrected in the December 2026 refresh. Earlier versions of this file described `src/`, `build.py` and
+> `tools/*.py`. Those do not exist in this repository. `BUILD_NOTES.md` has the longer history of the partial system.
 
-## Quick edit workflow
+## Edit workflow
 
-1. **To change global navigation:** edit `header.html` (a single file).
-2. **To change global footer:** edit `footer.html` (a single file).
-3. **To change a page's content:** edit `src/<page>.html` — NOT the root-level `<page>.html`.
-4. **Run the build:** `python3 build.py`
-5. **Commit and push** the expanded files at the root.
+1. **Global navigation:** edit `partials/header.html` (desktop nav, the "More" dropdown, the search trigger and the
+   mobile panel).
+2. **Global footer:** edit `partials/footer.html`.
+3. **A page's own content:** edit the page itself (for example `for-physicians.html`). Never edit between
+   `<!-- INCLUDE:HEADER -->` … `<!-- /INCLUDE:HEADER -->` or the FOOTER markers; the build overwrites that region.
+4. **Build:** `node tools/build-partials.js` (Node.js, no `npm install`).
+5. **Confirm it is in sync:** `node tools/build-partials.js --check` must report `Files updated: 0` and exit 0.
+6. Commit the changed pages and partials together.
 
-The site source of truth is `src/`. The repo root contains the deployed output.
+`make build`, `make dry-run` and `make check` run the same commands.
 
----
+## Pages the build does not touch
 
-## Why source/output split
+Self-contained families keep their own header and footer and are edited by hand: `documentation-hub/`, `global/`,
+`living-memorials/`, `sentinel-home/`, `engineering-drafting/`, `games/`, `archive/`, `achive/`. Single files skipped on
+purpose: `404.html`, `header.html`, `plain.html`, `portal.html`, `playground.html`, `resonance-mandala.html`,
+`empire-v2.html`. The list lives in `SKIP_DIRS` / `SKIP_FILES` at the top of `tools/build-partials.js`.
 
-A pure in-place build (markers in the same file you edit) would require manually re-inserting the markers after every build run, because the build replaces the markers with their expanded content. That defeats the maintainability goal.
+Pages with no markers at all (one-pagers, simulators' own headers, `rehability/*` headers, `veteran-node/` header) are
+reported as warnings and left alone.
 
-`src/` holds the editorial source with `<!-- INCLUDE: ... -->` markers preserved. The root holds the deployable output that GitHub Pages serves. The two are kept in sync by `build.py`. GitHub Pages configuration does not change — the repo root is still publishable.
+## What the build does not do
 
----
+It does not minify anything or touch CSS, JS, images or PDFs. `sitemap.xml`, `sitemap.html`, `robots.txt` and
+`search-index.js` are maintained by hand: when you add a page, add it to all three. Cache-busting `?v=NNN` strings
+are part of the partials and of each page's own `<head>`.
 
-## Directory layout
+## Rules that never change
 
-```
-.
-├── header.html              shared header + nav (edit this for global nav changes)
-├── footer.html              shared footer (edit this for global footer changes)
-├── build.py                 the build script
-├── README.md                this file
-├── src/                     SOURCE files (edit these)
-│   ├── index.html
-│   ├── for-physicians.html
-│   └── ... (one file per page)
-├── *.html                   DEPLOYED files (generated — do not edit by hand)
-├── *.css, *.js, *.png, ...  static assets (edit directly; not part of the include system)
-└── build_backups/           timestamped backups of overwritten output (auto-created)
-```
-
----
-
-## Build commands
-
-```bash
-python3 build.py              # build src/*.html -> root *.html
-python3 build.py --check      # dry-run, report only, no writes
-python3 build.py --verbose    # show per-file action
-```
-
-The build:
-
-- Reads every `src/*.html` file.
-- Replaces `<!-- INCLUDE: header.html -->` with the contents of `header.html`.
-- Replaces `<!-- INCLUDE: footer.html -->` with the contents of `footer.html`.
-- Backs up any root-level page about to be overwritten into `build_backups/<timestamp>/`.
-- Writes the expanded HTML to the root.
-- Skips files whose expanded output is identical to the current output (idempotent re-run).
-- Prints warnings for pages missing expected markers — but does not block the build.
-
----
-
-## Pages with custom headers or footers
-
-Most pages use the shared header and footer. A small number do not, on purpose:
-
-**No header or footer (one-pagers, dev pages):**
-- `local-ai-empire-v2.html`
-- `nurses-one-pager.html`
-
-**Standard header, custom footer (intentional editorial choice):**
-- `404.html` — minimal error page footer
-- `empire-v2.html`, `playground.html`, `resonance-mandala.html` — internal/dev pages
-- `constitutional-question-of-ai.html` — institutional whitepaper footer
-- `research.html` — research-hub-specific footer
-
-These pages are listed in `build.py` constants (`EXEMPT_FROM_HEADER`, `EXEMPT_FROM_FOOTER`, `CUSTOM_FOOTER_OK`) and do not trigger missing-marker warnings.
-
----
-
-## Cache-busting version strings
-
-All CSS/JS includes use `?v=NNN` query strings for cache busting. The version is currently `v305`. When updating site assets:
-
-1. Edit the version inside `header.html` (this is the source of truth for the global version).
-2. Run `python3 build.py` to propagate.
-3. If any individual page links to a versioned asset outside the header, update it in that page's `src/` file too.
-
----
-
-## What the build does NOT do
-
-- It does not minify or transform HTML in any way.
-- It does not modify CSS, JS, images, PDFs, or other static assets.
-- It does not touch `sitemap.xml`, `robots.txt`, `search-index.js`, or `BUILD_MANIFEST.json` (those are maintained by hand or other scripts).
-- It does not add external dependencies. The expanded HTML is byte-for-byte what gets served — no client-side fetch, no JavaScript-based includes, no runtime template engine.
-
----
-
-## Safety
-
-- Every overwrite of a root-level page is backed up first to `build_backups/<YYYYMMDD_HHMMSS>/`.
-- Backups can be browsed or deleted manually; they are not committed to git (add `build_backups/` to `.gitignore` if you haven't already).
-- The build refuses to run if `header.html`, `footer.html`, or `src/` is missing.
-- Idempotent: running the build twice in a row produces no second-build changes.
-- Marker collisions (page contains both the marker and a raw `<header>` or `<footer>` element) are reported as warnings.
-
----
-
-## Rolling back
-
-If a build produced bad output, the previous version is in the most recent `build_backups/<timestamp>/`. Copy the backed-up file back to the root, fix the source in `src/`, and re-run the build.
-
----
-
-## Troubleshooting
-
-**"missing header include marker" warning on a page:**
-The page in `src/` has neither the `<!-- INCLUDE: header.html -->` marker nor an exemption. Either add the marker or add the page to `EXEMPT_FROM_HEADER` in `build.py`.
-
-**"page contains BOTH the header marker AND raw `<header role="banner">`" warning:**
-A previous in-place edit left both. Open the `src/` file and remove the duplicate raw `<header>` block.
-
-**Page styling broken after build:**
-Check that the page's `src/` file still has `<link rel="stylesheet" href="styles.css?v=306">` and the other CSS includes. The build does not insert these — they come from the page's own `<head>`.
+- Never edit `brand-v292.css`.
+- Site version numbers only go forward; keep historical entries in `audit.html` intact.
+- Anything in this folder is publicly downloadable once pushed. Keep private files out of it.

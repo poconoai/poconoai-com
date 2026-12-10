@@ -99,48 +99,65 @@
   }
 
   /* ---------- scoring ---------- */
-  function score(item, tokens, qRaw){
+  // v405 (2026-12): entries may carry "keywords" (synonyms, common misspellings, the words people actually type);
+  // tokens also match on a light stem ("billing" -> "bill") or a near-prefix ("build" -> "buil…" finds "built");
+  // and when no page holds every word, pages holding most of them are shown instead of nothing.
+  function stem(tk){
+    if (tk.length >= 6) { var m = tk.match(/^(.+?)(ing|ers|er|ed|es|s)$/); if (m && m[1].length >= 3) return m[1]; }
+    if (tk.length >= 4 && /s$/.test(tk)) return tk.slice(0, -1);
+    return tk;
+  }
+  function variants(tk){
+    var v=[tk], st=stem(tk); if (st!==tk) v.push(st);
+    if (tk.length >= 5) v.push(tk.slice(0, tk.length-1));
+    return v;
+  }
+  function has(hay, tk){ var v=variants(tk); for (var i=0;i<v.length;i++){ if (hay.indexOf(v[i])>=0) return v[i]; } return null; }
+  function score(item, tokens, qRaw, minHits){
     var title=(item.title||"").toLowerCase(), desc=(item.desc||"").toLowerCase(),
-        url=(item.url||"").toLowerCase(), heads=(item.headings||[]).join(" ").toLowerCase();
-    var hay = title+" "+heads+" "+desc+" "+url;
-    var s=0;
+        url=(item.url||"").toLowerCase(), heads=(item.headings||[]).join(" ").toLowerCase(),
+        keys=(Array.isArray(item.keywords)?item.keywords.join(" "):String(item.keywords||"")).toLowerCase();
+    var hay = title+" "+heads+" "+keys+" "+desc+" "+url;
+    var s=0, hits=0;
     for (var i=0;i<tokens.length;i++){
       var tk=tokens[i]; if(!tk) continue;
-      if (hay.indexOf(tk)<0) return 0;                 // AND: every token must appear somewhere
-      if (title.indexOf(tk)>=0) s+=40;
-      if (heads.indexOf(tk)>=0) s+=16;
-      if (desc.indexOf(tk)>=0)  s+=8;
-      if (url.indexOf(tk)>=0)   s+=6;
-      var wb = new RegExp("\\b"+tk.replace(/[.*+?^${}()|[\]\\]/g,"\\$&"));
-      if (wb.test(title)) s+=14;
+      var m=has(hay, tk); if (!m) continue;
+      hits++;
+      var exact = (m===tk) ? 1 : 0.7;
+      if (title.indexOf(m)>=0) s+=40*exact;
+      if (heads.indexOf(m)>=0) s+=16*exact;
+      if (keys.indexOf(m)>=0)  s+=22*exact;
+      if (desc.indexOf(m)>=0)  s+=8*exact;
+      if (url.indexOf(m)>=0)   s+=6*exact;
+      var wb = new RegExp("\\b"+m.replace(/[.*+?^${}()|[\]\\]/g,"\\$&"));
+      if (wb.test(title)) s+=14*exact;
     }
+    if (hits < minHits) return 0;
     if (qRaw && title.indexOf(qRaw)===0) s+=30;        // prefix match on full query
     if (qRaw && title.indexOf(qRaw)>=0)  s+=12;
+    if (qRaw && keys.indexOf(qRaw)>=0)   s+=40;        // the visitor typed one of the page's own phrases
     s += Math.max(0, 12 - title.length/8);             // mild preference for concise titles
-    return s;
+    return s * (hits / tokens.length);
+  }
+  function run(idx, tokens, qRaw, minHits){
+    var scored=[];
+    for (var i=0;i<idx.length;i++){ var sc=score(idx[i],tokens,qRaw,minHits); if(sc>0) scored.push([sc,idx[i]]); }
+    scored.sort(function(a,b){return b[0]-a[0];});
+    return scored;
   }
   function search(q){
     var idx = window.POCONO_SEARCH_INDEX || [];
     var qRaw=q.trim().toLowerCase(); if(!qRaw) return [];
-    var tokens=qRaw.split(/\s+/).filter(Boolean);
-    var scored=[];
-    for (var i=0;i<idx.length;i++){ var sc=score(idx[i],tokens,qRaw); if(sc>0) scored.push([sc,idx[i]]); }
-    scored.sort(function(a,b){return b[0]-a[0];});
+    var tokens=qRaw.split(/\s+/).filter(function(t){ return t && !/^(the|a|an|of|for|and|to|in|on|my|your|you|what|is|how|do|does|with)$/.test(t); });
+    if (!tokens.length) tokens=qRaw.split(/\s+/).filter(Boolean);
+    var scored=run(idx, tokens, qRaw, tokens.length);                       // every word
+    if (!scored.length && tokens.length > 1) scored=run(idx, tokens, qRaw, Math.ceil(tokens.length/2)); // most words
     return scored.slice(0,MAX_RESULTS).map(function(x){return x[1];});
   }
 
-  /* ---------- recents ---------- */
-  function getRecent(){ try{return JSON.parse(localStorage.getItem(LS_KEY))||[];}catch(e){return [];} }
-  function pushRecent(q){ q=q.trim(); if(!q) return; try{
-      var r=getRecent().filter(function(x){return x.toLowerCase()!==q.toLowerCase();});
-      r.unshift(q); localStorage.setItem(LS_KEY, JSON.stringify(r.slice(0,MAX_RECENT)));
-    }catch(e){} }
-  function clearRecent(){ try{localStorage.removeItem(LS_KEY);}catch(e){} }
-
   /* ---------- suggested when empty ---------- */
-  var SUGGEST = ["global/","start-here.html","for-physicians.html","for-attorneys.html","pricing.html",
-                 "trust.html","how-it-works.html","documentation-hub/",
-                 "assets/papers/pocono-ai-global-federated-rollout-white-paper.pdf"];
+  var SUGGEST = ["solutions.html","for-physicians.html","for-attorneys.html","bill-what-you-built.html",
+                 "bail-pi.html","living-memorials/","pricing.html","start-here.html","trust.html"];
   function suggestedItems(){
     var idx=window.POCONO_SEARCH_INDEX||[], byUrl={}; idx.forEach(function(it){byUrl[it.url]=it;});
     var out=[];
@@ -152,8 +169,14 @@
   var overlay, boxEl, inputEl, resultsEl, liveEl, opts=[], active=-1, lastFocus=null;
   var SVG_SEARCH='<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>';
 
-  function build(){
+  // v404 (2026-12): styles were injected only on first open, so the trigger's own rules (phone: icon only)
+  // never applied before a visitor opened search. Inject once at start-up; build() reuses it.
+  function injectStyle(){
+    if(document.getElementById("pa-search-style")) return;
     var s=document.createElement("style"); s.id="pa-search-style"; s.textContent=CSS; document.head.appendChild(s);
+  }
+  function build(){
+    injectStyle();
     overlay=document.createElement("div"); overlay.className="pa-search-overlay"; overlay.setAttribute("role","dialog");
     overlay.setAttribute("aria-modal","true"); overlay.setAttribute("aria-label","Search Pocono AI");
     overlay.innerHTML =
@@ -302,7 +325,7 @@
   });
 
   function fillKeyhints(){ document.querySelectorAll("[data-pa-keyhint]").forEach(function(k){ k.textContent=KEYHINT; }); }
-  function init(){ bindTriggers(); fillKeyhints(); }
+  function init(){ injectStyle(); bindTriggers(); fillKeyhints(); }
   if(document.readyState==="loading") document.addEventListener("DOMContentLoaded", init); else init();
   // re-bind in case triggers are injected after load
   setTimeout(bindTriggers, 800);

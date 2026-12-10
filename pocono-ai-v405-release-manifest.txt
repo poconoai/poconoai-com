@@ -1,0 +1,44 @@
+Pocono AI v405 Release Manifest
+Date: 2026-12-09
+Release: Search bar, SEO and answer-engine (AEO) pass, sitemaps, full-site stamp
+Builds on: v404 (Sentinel Node alignment refresh, pocono-ai-v404-release-manifest.txt)
+
+Why
+- Marc (2026-12-09): Bill What You Built was hard to find; "bill what you build" and "contractors" must work in
+  the search bar; search, SEO and AEO need to be strong; sitemaps and transparency pages updated.
+
+What changed
+- Search bar (search.js, search-index.js): keywords per page (the words people type), near-miss matching
+  ("billing" -> bill, "build" -> built), closest pages shown when no page holds every word, product suggestions
+  when the box is empty. 178 searchable pages (was 169). 26/26 everyday test phrases land on the right page.
+- Menu keeps "Contractors" (tooltip: Bill What You Built). Homepage hero: "Go straight to" product links.
+- Quick answers + FAQ structured data on all 12 product pages (what it is, who it is for, how to start / cost).
+- robots.txt welcomes Googlebot, Bingbot, OAI-SearchBot, ChatGPT-User, Claude-SearchBot, Claude-User,
+  PerplexityBot, Perplexity-User and the training crawlers (comment shows how to opt out of training only).
+- plain.html (plain-language Q&A) open to search; four overstated sentences corrected.
+- Homepage Organization data: founder, address, telephone, email; GitHub link -> github.com/poconoai.
+- llms.txt added (short product map; low-cost, not relied on).
+- sitemap.xml: 175 URLs (+14 missing public pages). sitemap.html: 183 entries (+ Veteran Node, plain language,
+  Day One Deployment Guide, games). Game pages got descriptions/canonicals; old simulator copies noindex.
+- Team (team.html, about.html, investors.html, careers.html, sitemap.html, search): the late Kaylynn Weikel,
+  Vice President of Patient Relations, in memoriam ("we cannot credit her enough"); added Justin Hockin (CFO),
+  Talia Teiuliyn (Executive / Operations), Jensen Wirth (Business Development), Brian Teague (AI Engineering),
+  Gwen Raub (AI Engineering Trainee & Testing); Marcus O'Dell -> Founder & Visionary Technologist sitewide.
+- Films: videos.html (Who Has Your Data? Ep. 3 re-encoded 12.8 -> 3.9 MB; We Are Hiring 60 s / 15 s), VideoObject
+  data; careers.html "Now hiring: Sales & Business Development Executive" + JobPosting data; menu/footer links.
+- Ten-expert review (tools/expert_audit.py in the refresh ledger; simulated reviewers as automated checks): scores
+  after fixes web 95/98/98/99/100, security 99/99/99/100/99. Fixes: descriptions, titles, social tags, structured
+  data, FAQ markup accuracy, form labels, youtube-nocookie, referrer policy, image dimensions, inline-script syntax
+  errors on 4 pages, broken history links; 66 PNGs compressed (105.9 -> 37.4 MB, same names); security.txt.
+- Stamp: v405 page comments, ?v=405 cache keys, "Transparency v405" footers, audit.html + transparency.html.
+
+Dependencies
+- No new third-party hosts. brand-v292.css not modified.
+
+After deploying (recommended, needs Marc's accounts)
+- Google Search Console and Bing Webmaster Tools: submit https://poconoai.com/sitemap.xml and request indexing of
+  /, /solutions.html, /bill-what-you-built.html, /plain.html. Bing's index also feeds Copilot and other assistants.
+
+Rollback
+- Revert the merge commit (GitHub "Revert" button, or: git revert -m 1 <merge-commit> && git push). v404's
+  manifest has the full rollback notes. No DNS or hosting change in this release.

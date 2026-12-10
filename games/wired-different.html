@@ -1,9 +1,16 @@
 <!DOCTYPE html>
-<html lang="en"><!-- v402 2026-07-06 CTO-COO-Valuation-Dashboard-full-site-stamp -->
+<html lang="en"><!-- v405 2026-12-09 search-SEO-AEO-full-site-stamp -->
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Wired Different — Life Sim</title>
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta property="og:title" content="Wired Different — Life Sim">
+<meta property="og:image" content="https://poconoai.com/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Wired Different — Life Sim", "url": "https://poconoai.com/games/wired-different.html", "isPartOf": {"@id": "https://poconoai.com/#website"}, "publisher": {"@id": "https://poconoai.com/#organization"}, "inLanguage": "en-US", "description": "Wired Different — a free browser life sim about adult working life with ADHD and autism: manage energy, focus and the day. From the Pocono AI game lab."}</script>
+<meta name="description" content="Wired Different — a free browser life sim about adult working life with ADHD and autism: manage energy, focus and the day. From the Pocono AI game lab.">
+<link rel="canonical" href="https://poconoai.com/games/wired-different.html">
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Syne:wght@400;600;700;800&display=swap');
 
@@ -1025,7 +1032,7 @@ body::before {
 
   <div class="form-group">
     <label class="form-label">Name</label>
-    <input class="form-input" id="char-name" placeholder="Enter your name..." maxlength="20">
+    <input class="form-input" id="char-name" placeholder="Enter your name..." maxlength="20" aria-label="Char name">
   </div>
 
   <div class="form-group">
@@ -1799,28 +1806,28 @@ function renderSensoryRegulate(scenario, choice) {
         <div class="sensory-knob">
           <div class="sensory-knob-label">💡 Light</div>
           <div class="sensory-knob-row">
-            <input type="range" class="sensory-slider" min="0" max="10" value="8" id="sl-light" oninput="updateSensory()">
+            <input type="range" class="sensory-slider" min="0" max="10" value="8" id="sl-light" oninput="updateSensory()" aria-label="Light">
             <span class="sensory-val" id="sv-light">8</span>
           </div>
         </div>
         <div class="sensory-knob">
           <div class="sensory-knob-label">🔊 Sound</div>
           <div class="sensory-knob-row">
-            <input type="range" class="sensory-slider" min="0" max="10" value="7" id="sl-sound" oninput="updateSensory()">
+            <input type="range" class="sensory-slider" min="0" max="10" value="7" id="sl-sound" oninput="updateSensory()" aria-label="Sound">
             <span class="sensory-val" id="sv-sound">7</span>
           </div>
         </div>
         <div class="sensory-knob">
           <div class="sensory-knob-label">🤝 Social</div>
           <div class="sensory-knob-row">
-            <input type="range" class="sensory-slider" min="0" max="10" value="6" id="sl-social-s" oninput="updateSensory()">
+            <input type="range" class="sensory-slider" min="0" max="10" value="6" id="sl-social-s" oninput="updateSensory()" aria-label="Social s">
             <span class="sensory-val" id="sv-social-s">6</span>
           </div>
         </div>
         <div class="sensory-knob">
           <div class="sensory-knob-label">🪀 Stim</div>
           <div class="sensory-knob-row">
-            <input type="range" class="sensory-slider" min="0" max="10" value="3" id="sl-stim" oninput="updateSensory()">
+            <input type="range" class="sensory-slider" min="0" max="10" value="3" id="sl-stim" oninput="updateSensory()" aria-label="Stim">
             <span class="sensory-val" id="sv-stim">3</span>
           </div>
         </div>

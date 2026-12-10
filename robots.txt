@@ -1,19 +1,39 @@
 # robots.txt — Pocono AI (poconoai.com)
-# v343 2026-06-01 mobile-contrast-repair
+# v405 2026-12-09: search and answer engines welcome. One group for every crawler, so the utility-page rules below
+# apply to all of them. Named AI agents are listed so the choice is explicit:
+#   search / citation crawlers: OAI-SearchBot (ChatGPT search), Claude-SearchBot (Claude), PerplexityBot,
+#   Bingbot (Bing and Copilot), Googlebot (Google Search, AI Overviews and AI Mode)
+#   user-requested fetchers: ChatGPT-User, Claude-User, Perplexity-User
+#   training crawlers: GPTBot, ClaudeBot, Google-Extended, Applebot-Extended
+# To keep search citations but opt out of model training, move the four training crawlers into their own group
+# with "Disallow: /".
 
 User-agent: *
+User-agent: Googlebot
+User-agent: Bingbot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
 Allow: /
 
-# Disallow internal/utility pages not intended for public indexing
+# Internal/utility pages not intended for public indexing
 Disallow: /404.html
 Disallow: /header.html
-Disallow: /plain.html
+Disallow: /footer.html
 Disallow: /playground.html
 Disallow: /resonance-mandala.html
 Disallow: /empire-v2.html
 Disallow: /portal.html
 Disallow: /search-console-checklist.html
+Disallow: /partials/
+Disallow: /tools/
 
 # Sitemaps
 Sitemap: https://poconoai.com/sitemap.xml
-Sitemap: https://poconoai.com/sitemap.html

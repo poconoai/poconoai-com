@@ -1,10 +1,149 @@
-/* POCONO AI — Search Index v401 | 163 entries. CURATED, not an exhaustive sitemap.
+/* POCONO AI — Search Index v405 | 179 entries. CURATED, not an exhaustive sitemap.
    This index lists the highest-value pages for on-site search. It intentionally
    does NOT include every public HTML page (see sitemap.xml / sitemap.html for the
    full set). To add a page to search, append an entry with url/title/desc/headings
    and bump the count above. Includes the v346 SEO/tool pages: ai-scribe-alternative,
    private-ai-for-law-firms, strategic-ai-what-if. v358 added evidence-room. v378 added installation-simulator. v383 upgraded the installation-simulator (splash, adjustable speed, manual mode, Configuration Practice, WatchGuard/Sophos/Palo Alto). v384 reconciled audit/citation language to "Reviewable Today, Tamper-Evident Next" (Stage 1 pilot vs Stage 2 audit-layer). v389 added push-button-deliverables (14 governed synthetic deliverables, Stage 2 expansion). v390 sitewide integration: homepage, physician path, attorney path, investor path, sentinel demo. v393 rebranded Living Memorials → Living Echo and added funding.html. v394 repositioned as Continuity Platform (Titan infographics) and added estate-professionals.html. v396 full-site optimization pass: removed funding.html entry (page noindexed, out of public funnel) and the stale duplicate living-memorials/index.html legacy-schema entry; corrected pricing.html tier names (Personal/Family/Concierge Echo, $199 Family price fix); added living-memorials/celebration-of-life.html, living-memorials/enterprise-estate-continuity.html, and engineering-drafting/ (Sentinel Node — Drafting & Engineering Edition) with full keyword coverage in desc/headings (NOTE: search.js reads title/desc/url/headings only — legacy "keywords" fields elsewhere in this file are not read by the live search and are historical/decorative). 159→160 net entries. v399: added search aliases/synonyms to 8 key entries (physician/doctor/medical, attorney/lawyer/legal, living echo/memory/continuity, sentinel/local AI/zero telemetry, engineering/drafting/CAD, estate/succession/key-person, evidence/audit/governance, interest list/warm the net); converted contact.html entry from unread description/keywords schema to read desc/headings schema. v400: added 3 Rehability entries (rehability/, rehability/marcus-memory-helper/, rehability/whos-who/); updated sentinel-home/ entry to reflect first layer available; 160→163. v401: added Travis Vought Founding Strategic Advisor context to About/Team search metadata and restamped public asset cache-busters. */
 window.POCONO_SEARCH_INDEX = [
+  {
+    "url": "daylight.html",
+    "title": "Daylight — A Plan That Fits the Energy You Have Today | Pocono AI",
+    "desc": "For chronic pain, fatigue, low energy, ADHD-style focus changes, disability and caregivers: a three-question check-in, a capacity plan of at most five actions, High-Pain mode, private journal, caregiver sharing. No internet. Free in the Home Node. Purpose and Capacity OS. Beta.",
+    "headings": [
+      "How a day works",
+      "What it includes",
+      "Yours to keep and share",
+      "Plain limits",
+      "How to get Daylight",
+      "Questions"
+    ],
+    "keywords": [
+      "daylight",
+      "chronic pain",
+      "fatigue",
+      "energy",
+      "low energy",
+      "disability",
+      "capacity",
+      "day planner",
+      "spoon theory"
+    ]
+  },
+  {
+    "url": "founder-node.html",
+    "title": "Founder Node — A Cited Record of Your Organization's Decisions | Pocono AI",
+    "desc": "For founders of small organizations, startup and small business owners: a cited record of decisions, obligations and roles; what stands out and what is missing; delegation packages the founder signs off; daily brief. No language model. Preview.",
+    "headings": [
+      "From your inputs to a step you approve",
+      "What stays with the founder",
+      "See the preview",
+      "Questions"
+    ],
+    "keywords": [
+      "founder",
+      "founder node",
+      "decision log",
+      "decisions",
+      "board",
+      "governance record",
+      "startup"
+    ]
+  },
+  {
+    "url": "enterprise.html",
+    "title": "Sentinel Enterprise — A Team Workspace on Your Own Appliance | Pocono AI",
+    "desc": "Team workspace for a small office on its own appliance: team chat, channels, @pm tasks, projects, hours log, bug tracker, tickets, team calendar, document library with versions, browser video and audio calls, consent-only recording, sales board. Enterprise edition. Collaboration, CRM-lite.",
+    "headings": [
+      "From a conversation to a task",
+      "What it includes",
+      "Working today",
+      "Plain limits",
+      "Works alongside your other products",
+      "See it on a configured box",
+      "Questions"
+    ],
+    "keywords": [
+      "enterprise",
+      "team",
+      "team workspace",
+      "chat",
+      "calls",
+      "video calls",
+      "files",
+      "calendar",
+      "tasks",
+      "bug tracker",
+      "small business"
+    ]
+  },
+  {
+    "url": "bail-pi.html",
+    "title": "Bail & PI Desk — Case Management for Bail Agencies and PI Firms | Pocono AI",
+    "desc": "For bail bond agencies, bail bondsmen and licensed private investigators (PI): bonds, co-signers, court dates and reminders, forfeiture deadlines, check-ins, payments and receipts, collateral; investigations with chain of custody, signed reports, investigator time and invoices; optional AI case review from the case's own records, every sentence cited. No tracking. Pilot.",
+    "headings": [
+      "One Today list across every case you may see",
+      "Both sides of the office",
+      "Bonds",
+      "Investigations",
+      "AI case review, from the case's own records",
+      "What it never does",
+      "A pilot with one agency at a time",
+      "Questions"
+    ],
+    "keywords": [
+      "bail",
+      "bail bonds",
+      "bondsman",
+      "bail agency",
+      "private investigator",
+      "pi",
+      "investigation",
+      "skip trace",
+      "case management",
+      "surety"
+    ]
+  },
+  {
+    "url": "bill-what-you-built.html",
+    "title": "Bill What You Built — Find the Extras That Never Made the Invoice | Pocono AI",
+    "desc": "For contractors (electrician, plumber, HVAC, remodelling) and any business that bills for its work: finds unbilled change orders, extras and add-ons in one job's paperwork, each with quoted proof from the contract, customer messages, work tickets and invoices. You decide every item. 30-day contractor pilot. BWYB.",
+    "headings": [
+      "The problem",
+      "How it works",
+      "An example, with made-up paperwork",
+      "What it reads",
+      "What stays with you",
+      "The contractor pilot",
+      "Questions"
+    ],
+    "keywords": [
+      "bill what you build",
+      "bill what you built",
+      "bwyb",
+      "unbilled work",
+      "unbilled change orders",
+      "change orders",
+      "extras",
+      "missed billing",
+      "billing",
+      "invoice",
+      "invoicing",
+      "contractor",
+      "contractors",
+      "trades",
+      "builder",
+      "construction",
+      "remodeling",
+      "plumber",
+      "electrician",
+      "hvac",
+      "job costing",
+      "lost revenue",
+      "revenue leakage",
+      "time and materials",
+      "daily logs"
+    ]
+  },
   {
     "url": "sample-60-day-evidence-report.html",
     "title": "Sample 60-Day Evidence Report | Pocono AI",
@@ -24,7 +163,7 @@ window.POCONO_SEARCH_INDEX = [
   {
     "url": "pilot-close-kit.html",
     "title": "Pilot Close Kit | Pocono AI",
-    "desc": "Everything a practice needs to evaluate a Sentinel Node pilot. One workflow, one reviewer, sixty days. Includes buyer checklist, IT checklist, reviewer responsibilities, measurement metrics, evidence report description, pricing ($5,000 implementation + $950/month), and decision options at day 60.",
+    "desc": "Everything a practice needs to evaluate a Sentinel Node pilot. One workflow, one reviewer, sixty days. Includes buyer checklist, IT checklist, reviewer responsibilities, measurement metrics, evidence report description, pricing (fees quoted in writing), and decision options at day 60.",
     "headings": [
       "What the pilot proves",
       "What is included",
@@ -40,17 +179,27 @@ window.POCONO_SEARCH_INDEX = [
   },
   {
     "url": "living-memorials/pricing.html",
-    "title": "Build Your Living Echo While You Are Still Here | Living Echo",
-    "desc": "Living Echo Founder Echo program pricing: Personal Echo ($99 setup + $9.95/month), Family Echo ($199 setup + $19.95/month), Concierge Echo ($995 setup + $49.95/month). A private, source-grounded memory archive with optional AI chat and synthetic voice response. Not resurrection. Not consciousness. Not a replacement for grief or care.",
+    "title": "Your Living Echo — Plans & Founding Beta | Living Echo",
+    "desc": "Your Living Echo plans: Self-Service $149 + $14.95/month, Premium $299 + $29.95/month, White Glove Concierge from $999 + $49.95/month. Billing ends when the owner passes. First 50 Founding Beta members free for life. Memorial, legacy, voice, family archive.",
     "headings": [
-      "Build Your Living Echo While You Are Still Here",
-      "What a Living Echo Is and Is Not",
-      "Early Participant Pricing",
-      "Personal",
-      "Family",
-      "Concierge",
-      "Disclaimer",
-      "Begin Your Living Echo"
+      "Plans",
+      "Self-Service",
+      "Premium",
+      "White Glove Concierge",
+      "After a Passing",
+      "Founding Beta"
+    ],
+    "keywords": [
+      "living echo price",
+      "living echo pricing",
+      "living echo cost",
+      "self-service",
+      "premium",
+      "white glove",
+      "concierge",
+      "founding beta",
+      "after a passing",
+      "memorial plan"
     ]
   },
   {
@@ -77,6 +226,19 @@ window.POCONO_SEARCH_INDEX = [
       "The Ethics",
       "Marcus’s Living Echo",
       "Why Living Echo Exists"
+    ],
+    "keywords": [
+      "your living echo",
+      "living echo",
+      "memorial",
+      "legacy",
+      "memories",
+      "life story",
+      "family archive",
+      "voice",
+      "grief",
+      "ask echo",
+      "digital legacy"
     ]
   },
   {
@@ -111,24 +273,64 @@ window.POCONO_SEARCH_INDEX = [
       "Family Enterprise Continuity",
       "Key-Person-Risk Documentation",
       "What This Does Not Replace"
+    ],
+    "keywords": [
+      "estate continuity",
+      "business continuity",
+      "succession",
+      "succession plan",
+      "key person",
+      "continuity binder",
+      "emergency runbook",
+      "family business"
+    ]
+  },
+  {
+    "url": "veteran-node/",
+    "title": "Veteran Node | Pocono AI",
+    "desc": "Veteran Node on a Sentinel Node (beta): a veteran's own binders, drafts that cite the papers, approval by the veteran only. No VA connection; Veterans Crisis Line 988, press 1.",
+    "headings": [
+      "Veteran Node",
+      "Your Binders",
+      "Only the Veteran Approves",
+      "Action Cards",
+      "Current State",
+      "Veterans Crisis Line"
+    ],
+    "keywords": [
+      "veteran",
+      "veterans",
+      "va",
+      "military",
+      "service member",
+      "binder",
+      "benefits",
+      "transition",
+      "crisis line"
     ]
   },
   {
     "url": "sentinel-home/",
-    "title": "Sentinel Home Edition | Pocono AI",
-    "desc": "Sentinel Home Edition is Pocono AI's private local AI platform for independence, communication, memory, and home control — built from lived experience. First layer now available through Rehability (Marcus's Memory Helper). Full appliance platform still in development. Designed for disabled people, chronically ill people, neurodivergent people, elders, caregivers, and families.",
+    "title": "Home Node — Memory Helper, Rehability & Daylight at Home | Pocono AI",
+    "desc": "Home Node (beta, free software): Memory Helper with Rehability, and Daylight, on a Sentinel Node at home. Household and carer, Who Is Who, daily log, appointments and reminders, memory packet and appointment sheet the person approves. Accessibility, disability, caregivers. The full Sentinel Home Edition smart-home appliance is a future concept.",
     "headings": [
-      "rehability assistive tools disability accessibility",
-      "Why This Matters",
-      "What Sentinel Home Edition Is",
-      "First Layer: Rehability and Marcus's Memory Helper",
-      "What It Could Help With",
-      "Privacy-First by Design",
-      "Safety Boundaries",
-      "Hardware Direction",
-      "Community Giveback Model",
-      "Development Status",
-      "Interest List"
+      "The Home Node: what a household can use today",
+      "A household and its people",
+      "Capture the day",
+      "A packet you approve",
+      "Rehability tools",
+      "Beyond the Home Node: the full Sentinel Home Edition"
+    ],
+    "keywords": [
+      "home node",
+      "home",
+      "household",
+      "family",
+      "memory helper",
+      "caregiver",
+      "senior",
+      "assistive",
+      "free software"
     ]
   },
   {
@@ -142,21 +344,6 @@ window.POCONO_SEARCH_INDEX = [
       "Start a pilot",
       "For physicians",
       "For attorneys"
-    ]
-  },
-  {
-    "url": "assets/papers/pocono-ai-global-federated-rollout-white-paper.pdf",
-    "title": "Global Federated Rollout White Paper (PDF)",
-    "desc": "Pocono AI, LLC public-policy and technical-architecture white paper: local leadership, local law, local trust, and governance-native infrastructure for regulated medicine and law. We are not exporting AI; we are federating it. Disciplined claims; seeking qualified regional partners.",
-    "headings": [
-      "Executive summary",
-      "Core thesis",
-      "Proposed governance structure",
-      "Technical architecture",
-      "Pilot model",
-      "Partnership and ownership models",
-      "Regulatory and legal risk",
-      "Public-policy position"
     ]
   },
   {
@@ -220,7 +407,7 @@ window.POCONO_SEARCH_INDEX = [
     "title": "Tools & Simulators | Pocono AI Docs",
     "desc": "Interactive, educational, synthetic tools: ROI simulator, liability simulator, breach calculator, operational impact model, what-if scenario engine, and live demonstrations.",
     "headings": [
-      "Live Demo — RAG Workflow",
+      "Sample Library — RAG Workflow (pre-computed)",
       "Sentinel Trial Room",
       "ROI Simulator",
       "Liability Simulator",
@@ -673,6 +860,15 @@ window.POCONO_SEARCH_INDEX = [
       "Audit Logging",
       "Encryption",
       "BAA Available"
+    ],
+    "keywords": [
+      "trust",
+      "security",
+      "privacy",
+      "data stays",
+      "nothing leaves the building",
+      "audit",
+      "compliance"
     ]
   },
   {
@@ -708,7 +904,8 @@ window.POCONO_SEARCH_INDEX = [
       "Software Stack",
       "Network Requirements",
       "Security Specifications",
-      "Compliance Certifications"
+      "Compliance Boundaries",
+      "Offline Update Custody"
     ]
   },
   {
@@ -721,18 +918,27 @@ window.POCONO_SEARCH_INDEX = [
       "For Health Systems",
       "Deployment Options",
       "Integration"
+    ],
+    "keywords": [
+      "products",
+      "all products",
+      "product list",
+      "solutions",
+      "editions",
+      "which product"
     ]
   },
   {
     "url": "sla.html",
     "title": "Service Level Agreement | Pocono AI, LLC",
-    "desc": "SLA for Sentinel Node deployments — hardware uptime guarantees, support response times, and remediation commitments.",
+    "desc": "Service summary for Sentinel Node deployments: hardware coverage, support response times, updates, licence and data export. Your written agreement governs.",
     "headings": [
-      "Uptime Commitment",
+      "Hardware Coverage",
       "Support Response Times",
-      "Hardware Remediation",
-      "Escalation Path",
-      "Enterprise SLA"
+      "What the Managed Service Includes",
+      "Contract Term, Fees & Licence",
+      "Data Export on Exit",
+      "Uptime & Availability"
     ]
   },
   {
@@ -772,7 +978,8 @@ window.POCONO_SEARCH_INDEX = [
       "Tier 3 Specs",
       "GPU Options",
       "Storage",
-      "Network Isolation"
+      "Network Isolation",
+      "Managed Appliance"
     ]
   },
   {
@@ -790,7 +997,7 @@ window.POCONO_SEARCH_INDEX = [
   },
   {
     "url": "sentinel-demo.html",
-    "title": "Live Demo — Sentinel Node RAG Workflow | Pocono AI",
+    "title": "Sample Library — Sentinel Node RAG Workflow (Pre-computed Demo) | Pocono AI",
     "desc": "Live Sentinel Node RAG workflow demonstration. Ask any question about a clinical note, legal memo, or compliance document.",
     "headings": [
       "Try the Demo",
@@ -798,6 +1005,15 @@ window.POCONO_SEARCH_INDEX = [
       "Legal Memo Query",
       "Compliance Query",
       "How RAG Works"
+    ],
+    "keywords": [
+      "demo",
+      "live demo",
+      "try it",
+      "sample",
+      "sample library",
+      "example answers",
+      "rag demo"
     ]
   },
   {
@@ -865,15 +1081,26 @@ window.POCONO_SEARCH_INDEX = [
   },
   {
     "url": "pricing.html",
-    "title": "Pricing & HaaS Tiers | Pocono AI, LLC",
-    "desc": "HaaS Pricing — Deploy a local AI employee for less than a part-time scribe. Three deployment tiers for practices of every size.",
+    "title": "Pilots & Pricing — Sentinel Node | Pocono AI",
+    "desc": "How Pocono AI engagements start: a short paid pilot per product. Medical Edition runs 60 days on a Pocono AI-owned managed Sentinel Node, then month to month. Fees quoted in writing.",
     "headings": [
-      "HaaS Pricing",
-      "Tier 1 — Essential",
-      "Tier 2 — Professional",
-      "Tier 3 — Enterprise",
-      "What's Included",
-      "Compare Tiers"
+      "Paid Pilot",
+      "Medical Edition: 60 Days, Then Month to Month",
+      "Other Products",
+      "Fees Quoted in Writing",
+      "Common Questions"
+    ],
+    "keywords": [
+      "price",
+      "prices",
+      "pricing",
+      "cost",
+      "how much",
+      "fee",
+      "fees",
+      "pilot price",
+      "quote",
+      "quoted in writing"
     ]
   },
   {
@@ -937,7 +1164,7 @@ window.POCONO_SEARCH_INDEX = [
   {
     "url": "investors.html",
     "title": "Investor Relations | Pocono AI, LLC",
-    "desc": "Pre-seed round open — $750K. Sovereign AI infrastructure for HIPAA-regulated industries. Traction, market data, use of funds.",
+    "desc": "Pre-seed round open — raising $2 million. Sovereign AI infrastructure for HIPAA-regulated industries. Traction, market data, use of funds.",
     "headings": [
       "Pre-Seed Round",
       "Market Opportunity",
@@ -945,6 +1172,20 @@ window.POCONO_SEARCH_INDEX = [
       "Use of Funds",
       "Founding Team",
       "Contact"
+    ],
+    "keywords": [
+      "investor",
+      "investors",
+      "invest",
+      "investment",
+      "pre-seed",
+      "pre seed",
+      "2 million",
+      "$2m",
+      "round",
+      "raise",
+      "fundraising",
+      "angel"
     ]
   },
   {
@@ -958,6 +1199,12 @@ window.POCONO_SEARCH_INDEX = [
       "Why Local AI",
       "How It Works",
       "Book a Call"
+    ],
+    "keywords": [
+      "home",
+      "pocono ai",
+      "homepage",
+      "about pocono ai"
     ]
   },
   {
@@ -984,6 +1231,22 @@ window.POCONO_SEARCH_INDEX = [
       "HIPAA Compliance",
       "How It Works",
       "Pricing"
+    ],
+    "keywords": [
+      "medical",
+      "medical edition",
+      "doctor",
+      "physician",
+      "practice",
+      "clinic",
+      "prior authorization",
+      "prior auth",
+      "denial appeal",
+      "chart summary",
+      "ehr",
+      "hipaa",
+      "patient records",
+      "scribe"
     ]
   },
   {
@@ -997,6 +1260,20 @@ window.POCONO_SEARCH_INDEX = [
       "Document Analysis",
       "Client Confidentiality",
       "ABA Ethics Compliance"
+    ],
+    "keywords": [
+      "legal",
+      "legal edition",
+      "lawyer",
+      "attorney",
+      "law firm",
+      "chronology",
+      "discovery",
+      "privilege",
+      "case law",
+      "citations",
+      "matter",
+      "paralegal"
     ]
   },
   {
@@ -1076,12 +1353,27 @@ window.POCONO_SEARCH_INDEX = [
   {
     "url": "careers.html",
     "title": "Careers | Pocono AI, LLC",
-    "desc": "Careers at Pocono AI, LLC — East Stroudsburg, PA. Building sovereign, zero-telemetry AI for healthcare and legal industries.",
+    "desc": "Now hiring: Sales & Business Development Executive — full-time, hybrid, New York City metro. Equity, commission from the first sale and on the subscription, base salary once selling. Watch the 60-second film.",
     "headings": [
       "Open Roles",
       "Co-Founder Search",
       "Deployment Engineers",
       "Clinical Workflow Specialists"
+    ],
+    "keywords": [
+      "jobs",
+      "careers",
+      "hiring",
+      "work at pocono ai",
+      "open roles",
+      "sales",
+      "sales job",
+      "business development",
+      "sales executive",
+      "now hiring",
+      "we are hiring",
+      "job",
+      "apply"
     ]
   },
   {
@@ -1110,7 +1402,7 @@ window.POCONO_SEARCH_INDEX = [
   {
     "url": "about.html",
     "title": "About the Founder | Pocono AI, LLC",
-    "desc": "Marcus O'Dell — Founder and Chief Technologist. 20+ years enterprise database architecture, M.A. Psychology Duquesne 2002. Founder-led with strategic advisory support from Travis Vought and a focused team.",
+    "desc": "Marcus O'Dell — Founder and Visionary Technologist. 20+ years enterprise database architecture, M.A. Psychology Duquesne 2002. Founder-led with strategic advisory support from Travis Vought and a focused team.",
     "headings": [
       "The Architecture Came First",
       "Credentials & Technical Stack",
@@ -1147,7 +1439,7 @@ window.POCONO_SEARCH_INDEX = [
   {
     "url": "team.html",
     "title": "Team & Leadership | Pocono AI, LLC",
-    "desc": "The Pocono AI team: Marcus O'Dell (Founder), Travis Vought (Founding Strategic Advisor), Kaylynn Weikel (VP Patient Relations), Brian Wirth (Fractional CEO), Micky Dupree (Director of Strategic Communication), Dr. Shreyash Kesarwani (Founding Clinical Innovation Partner). Founder-led, accuracy over titles.",
+    "desc": "The Pocono AI team: Marcus O'Dell (Founder & Visionary Technologist), Micah Yoder (CTO), Justin Hockin (CFO), Talia Teiuliyn (Executive / Operations), Jensen Wirth (Business Development), Brian Teague and Gwen Raub (AI Engineering), Travis Vought (Founding Strategic Advisor), Brian Wirth, Micky Dupree, Dr. Shreyash Kesarwani, and in memory of the late Kaylynn Weikel (VP Patient Relations).",
     "headings": [
       "Founder / Leadership",
       "Patient Advocacy / Clinical Outreach",
@@ -1155,6 +1447,22 @@ window.POCONO_SEARCH_INDEX = [
       "Founding Strategic Advisor",
       "Strategic Communications",
       "Clinical Innovation & Systems Partner"
+    ],
+    "keywords": [
+      "team",
+      "leadership",
+      "cfo",
+      "justin hockin",
+      "cto",
+      "micah yoder",
+      "kaylynn weikel",
+      "in memoriam",
+      "advisors",
+      "talia teiuliyn",
+      "jensen wirth",
+      "brian teague",
+      "gwen raub",
+      "engineering team"
     ]
   },
   {
@@ -1169,6 +1477,14 @@ window.POCONO_SEARCH_INDEX = [
       "The implementation timeline",
       "What success is measured by",
       "Pilot pricing — Founding Cohort (Phase 1)"
+    ],
+    "keywords": [
+      "pilot",
+      "paid pilot",
+      "60-day pilot",
+      "trial",
+      "proof of value",
+      "pov"
     ]
   },
   {
@@ -1286,7 +1602,17 @@ window.POCONO_SEARCH_INDEX = [
     "title": "Sentinel Node — Local AI Appliance for Healthcare and Law",
     "url": "sentinel-node.html",
     "description": "Sentinel Node is a locally deployed AI appliance for medical practices and law firms. Zero cloud routing, full audit trail, human review gating.",
-    "keywords": "Sentinel Node, local AI appliance, on-premises AI appliance, healthcare AI appliance, law firm AI appliance, local AI inference device, private AI healthcare, regulated AI hardware, Pocono AI Sentinel"
+    "keywords": [
+      "sentinel node",
+      "appliance",
+      "local ai",
+      "on-premises ai",
+      "private ai",
+      "box",
+      "server",
+      "hardware",
+      "Sentinel Node, local AI appliance, on-premises AI appliance, healthcare AI appliance, law firm AI appliance, local AI inference device, private AI healthcare, regulated AI hardware, Pocono AI Sentinel"
+    ]
   },
   {
     "title": "Sentinel Node — Drafting & Engineering Edition",
@@ -1308,13 +1634,32 @@ window.POCONO_SEARCH_INDEX = [
       "Project record custody",
       "What It Does Not Do",
       "Human Review and Responsible Charge"
+    ],
+    "keywords": [
+      "engineering",
+      "engineering edition",
+      "drafting",
+      "engineer",
+      "cad",
+      "spec",
+      "submittal",
+      "rfi",
+      "calculation"
     ]
   },
   {
     "title": "ROI Calculator",
     "url": "roi.html",
     "description": "Model your return on a 60-day Sentinel Node pilot using EHR burden, prior auth overhead, and legal admin time data. Practice-specific ROI calculator.",
-    "keywords": ""
+    "keywords": [
+      "roi",
+      "return on investment",
+      "calculator",
+      "savings",
+      "break-even",
+      "payback",
+      "cost calculator"
+    ]
   },
   {
     "title": "Regulated AI Infrastructure for Healthcare and Law",
@@ -1528,6 +1873,16 @@ window.POCONO_SEARCH_INDEX = [
       "Start a Serious Conversation",
       "Warm the Net — Pocono AI Interest List",
       "beta interest list warm the net contact inquiry pilot signup early access partner advisor investor lender referral"
+    ],
+    "keywords": [
+      "contact",
+      "email",
+      "phone",
+      "call",
+      "demo request",
+      "walkthrough",
+      "talk to sales",
+      "get in touch"
     ]
   },
   {
@@ -1643,8 +1998,7 @@ window.POCONO_SEARCH_INDEX = [
     "url": "sentinel-node/installation-simulator.html",
     "description": "Walk through how Sentinel Node deploys local-first AI into regulated practices: network discovery, isolated subnet/VLAN planning, firewall rules, approved-source loading, human review, audit verification, and go-live reporting. 26 interactive phases, plus a Configuration Practice mode that rehearses an install and runs a go-live readiness check (pass/warning/critical). Guided or manual walkthrough with adjustable pacing. Beta training artifact.",
     "keywords": "Sentinel Node Installation Simulator installation simulator network discovery DHCP discovery DHCP preflight isolated subnet VLAN router firewall UniFi Meraki FortiGate SonicWall pfSense Netgate firewall rules trust boundary appliance bootstrap approved-source loading approved source ingestion human review draft-only AI audit trail go-live report MSP training pilot deployment local AI deployment zero telemetry approved-source retrieval ingestion pipeline OCR chunking embedding vector database hybrid retrieval citation draft workspace reviewer roles approval states SHA-256 hash chain immutable audit log verification tests launch modes investor overview MSP training pilot site internal installer deployment rehearsal Configuration Practice Mode practice mode subnet planning VLAN planning DHCP reservation static IP audit verification go-live readiness readiness check pass warning critical do not deploy needs review guided walkthrough manual mode adjustable pacing slow speed controls pause WatchGuard Firebox Sophos Firewall Palo Alto Networks PAN-OS verification engine flat network safe baseline common failure"
-  }
-,
+  },
   {
     "url": "push-button-deliverables.html",
     "title": "Push-Button Deliverables — See Sentinel Node Work Product | Pocono AI",
@@ -1682,6 +2036,16 @@ window.POCONO_SEARCH_INDEX = [
       "Plugin architecture four rules",
       "What tool would help you regain ability",
       "Call for tools — suggest a plugin"
+    ],
+    "keywords": [
+      "rehability",
+      "rehab",
+      "accessibility",
+      "assistive",
+      "brain injury",
+      "memory",
+      "appointments",
+      "advocacy"
     ]
   },
   {
@@ -1703,6 +2067,12 @@ window.POCONO_SEARCH_INDEX = [
       "Who's Who planned next plugin",
       "Local AI your device your data",
       "Who should reach out"
+    ],
+    "keywords": [
+      "memory helper",
+      "marcus memory helper",
+      "memory aid",
+      "reminders"
     ]
   },
   {
@@ -1722,6 +2092,185 @@ window.POCONO_SEARCH_INDEX = [
       "Designed for people who need it not everyone",
       "Where this is right now planned not yet built",
       "We need to hear from you before we build it"
+    ]
+  },
+  {
+    "url": "plain.html",
+    "title": "Pocono AI, in plain language | poconoai.com",
+    "desc": "Pocono AI explained in plain language for investors, doctors, nurses, and lawyers. No jargon. No acronyms. Just what it does, how it works, and what it means...",
+    "headings": [
+      "Pocono AI, in plain language",
+      "What this business does, in plain English",
+      "What changes in your day — and what doesn’t",
+      "Privilege, data custody, and the audit trail",
+      "Frequently asked questions",
+      "Ready to see it for yourself?"
+    ],
+    "keywords": [
+      "plain language",
+      "plain english",
+      "simple explanation",
+      "faq",
+      "questions",
+      "what does pocono ai do",
+      "how it works",
+      "for investors",
+      "for doctors",
+      "for lawyers"
+    ]
+  },
+  {
+    "url": "sitemap.html",
+    "title": "Sitemap | Pocono AI, LLC",
+    "desc": "Full sitemap for Pocono AI — all pages, research briefs, whitepapers, and resources for sovereign on-premises AI infrastructure.",
+    "headings": [
+      "Site Directory",
+      "Home",
+      "Start Here",
+      "Documentation Hub",
+      "Solutions — Overview",
+      "Solutions — Medical Practices"
+    ],
+    "keywords": [
+      "sitemap",
+      "site map",
+      "all pages",
+      "every page",
+      "page list",
+      "directory"
+    ]
+  },
+  {
+    "url": "living-memorials/marcus-odell/",
+    "title": "Marcus O’Dell Celebration of Life | Living Echo",
+    "desc": "A living celebration-of-life page for Marcus O’Dell, created while he is still here, preserving voice, work, memory, and presence through Living Echo.",
+    "headings": [
+      "Marcus O’Dell Celebration of Life",
+      "Talk with Marcus’s Living Echo",
+      "Concept Video: Marcus’s Living Echo",
+      "I Am Still Here",
+      "Why This Page Exists",
+      "Before I Am Gone"
+    ],
+    "keywords": [
+      "marcus odell",
+      "marcus o'dell",
+      "founder living echo",
+      "living founder demo",
+      "celebration of life",
+      "living echo example"
+    ]
+  },
+  {
+    "url": "games/",
+    "title": "Games — Built for Fun · Pocono AI",
+    "desc": "A small collection of browser games built for fun by the people behind Pocono AI. No tracking, no accounts, no data collection — just games to play and share with friends.",
+    "headings": [
+      "Built for fun.",
+      "Wired Different",
+      "Sentinel Node: Breach Protocol",
+      "Homestead Survival",
+      "Blue’s Worry Walk"
+    ],
+    "keywords": [
+      "games",
+      "game lab",
+      "fun",
+      "play"
+    ]
+  },
+  {
+    "url": "games/sentinel-node-breach-protocol.html",
+    "title": "Sentinel Node: Breach Protocol",
+    "desc": "Sentinel Node: Breach Protocol — an original retro raycaster FPS. Defend the Sentinel Node from intrusion processes with the Audit Chain Blaster. Built for fun by Pocono AI.",
+    "headings": [
+      "SENTINEL NODE",
+      "SENTINEL NODE SECURED",
+      "NODE COMPROMISED"
+    ],
+    "keywords": [
+      "breach protocol",
+      "game",
+      "security game"
+    ]
+  },
+  {
+    "url": "games/homestead-survival.html",
+    "title": "Homestead Survival v2",
+    "desc": "by Tanya Weaver",
+    "headings": [
+      "HOMESTEAD",
+      "SURVIVAL",
+      "How to Play",
+      "CREDITS",
+      "💀 GAME OVER"
+    ],
+    "keywords": [
+      "homestead",
+      "survival",
+      "game"
+    ]
+  },
+  {
+    "url": "games/loopit-pop-your-fun.html",
+    "title": "Pop Your Fun — Pocono AI Game Lab",
+    "desc": "Blue's Worry Walk — an emotional speedrun. Help your friends heal from toxic energy. A Loopit playable game in the Pocono AI Game Lab. Not a product. Just play.",
+    "headings": [
+      "This is not the product. This is the playground.",
+      "About this game"
+    ],
+    "keywords": [
+      "pop your fun",
+      "loopit",
+      "game"
+    ]
+  },
+  {
+    "url": "games/wired-different.html",
+    "title": "Wired Different — Life Sim",
+    "desc": "Navigate adult working life with ADHD & autism. Manage your energy, find your flow, and build a life that works for you .",
+    "headings": [],
+    "keywords": [
+      "wired different",
+      "life sim",
+      "neurodivergent",
+      "game"
+    ]
+  },
+  {
+    "url": "local-ai-empire-v2.html",
+    "title": "Local AI Empire v3 — Pocono AI Sentinel Defense",
+    "desc": "Sovereign on-premises AI for independent medical practices and law firms. Zero data exfiltration. Zero telemetry. Hardware you own. Defend the Sentinel Node.",
+    "headings": [
+      "LOCAL AI EMPIRE"
+    ],
+    "keywords": [
+      "local ai empire",
+      "sentinel defense",
+      "game",
+      "strategy game"
+    ]
+  },
+  {
+    "url": "videos.html",
+    "title": "Films — Who Has Your Data? and We Are Hiring | Pocono AI",
+    "desc": "Short films from Pocono AI: Who Has Your Data? Episode 3, on keeping a practice’s records in its own office, and We Are Hiring for sales and business development.",
+    "headings": [
+      "Who has your data? You do.",
+      "Films",
+      "Who Has Your Data? — Episode 3",
+      "We Are Hiring — Sales & Business Development"
+    ],
+    "keywords": [
+      "films",
+      "videos",
+      "video",
+      "watch",
+      "who has your data",
+      "episode 3",
+      "we are hiring",
+      "commercial",
+      "marc odell"
     ]
   }
 ];

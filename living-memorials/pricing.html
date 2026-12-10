@@ -1,14 +1,17 @@
 <!DOCTYPE html>
-<html lang="en"><!-- v402 2026-07-06 CTO-COO-Valuation-Dashboard-full-site-stamp --><!-- Living Echo — pricing & Founder Echo program, v399 2026-06-19. Green-on-green CTA fix + interest-list CTA + funding ribbon/link removed. Prior: Funding ribbon removed; restamped. Self-contained; intentionally outside the main-site build (no partial markers). -->
+<html lang="en"><!-- v405 2026-12-09 search-SEO-AEO-full-site-stamp --><!-- Living Echo — pricing & Founder Echo program, v399 2026-06-19. Green-on-green CTA fix + interest-list CTA + funding ribbon/link removed. Prior: Funding ribbon removed; restamped. Self-contained; intentionally outside the main-site build (no partial markers). -->
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Build Your Living Echo While You Are Still Here | Living Echo</title>
-<meta name="description" content="Living Echo offers consent-based memory archives built from a person's own words, stories, values, photos, and preserved materials. Founder Echo program now open.">
+<meta property="og:image" content="https://poconoai.com/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Build Your Living Echo While You Are Still Here | Living Echo", "url": "https://poconoai.com/living-memorials/pricing.html", "isPartOf": {"@id": "https://poconoai.com/#website"}, "publisher": {"@id": "https://poconoai.com/#organization"}, "inLanguage": "en-US", "description": "Your Living Echo plans: Self-Service $149 setup + $14.95/month, Premium $299 + $29.95/month, White Glove Concierge from $999 + $49.95/month. Billing ends when the owner passes. First 50 Founding Beta members free for life."}</script>
+<meta name="description" content="Your Living Echo plans: Self-Service $149 setup + $14.95/month, Premium $299 + $29.95/month, White Glove Concierge from $999 + $49.95/month.">
 <link rel="canonical" href="https://poconoai.com/living-memorials/pricing.html">
 <meta property="og:title" content="Build Your Living Echo While You Are Still Here | Living Echo">
-<meta property="og:description" content="Living Echo is now accepting Founder Echo applications. Build a consent-based memory archive from your own words, stories, values, and preserved materials.">
+<meta property="og:description" content="Self-Service $149 + $14.95/month, Premium $299 + $29.95/month, White Glove from $999 + $49.95/month. Billing ends when the owner passes; the Echo stays free for the family.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://poconoai.com/living-memorials/pricing.html">
 <meta property="og:site_name" content="Living Echo">
@@ -226,7 +229,7 @@ body.lm-body{
     <p class="lm-sub">Preserve it for the people you love.</p>
     <p class="lm-lede">A Living Echo is built from your own words, stories, values, humor, grief, projects, photos, and preserved materials — created now, while you are present to shape it.</p>
     <div class="lm-btnrow">
-      <a class="lm-btn" href="/contact.html">Begin Your Living Echo</a>
+      <a class="lm-btn" href="/contact.html?topic=living-echo#pilot">Begin Your Living Echo</a>
       <a class="lm-btn lm-btn--soft" href="#pricing">See Pricing &amp; Tiers</a>
     </div>
     <p class="lm-backline"><a href="/living-memorials/">&larr; Back to Living Echo</a> &nbsp;·&nbsp; <a href="/living-memorials/marcus-odell/">See Marcus&rsquo;s Echo prototype</a></p>
@@ -278,88 +281,99 @@ body.lm-body{
   </div>
 </section>
 
-<!-- ── PRICING ───────────────────────────────────── -->
+<!-- ── PLANS & FOUNDING BETA (v404 2026-12 refresh, S18 — Marc 2026-12-09 20:31: "Go with the prices that are in
+     the Your Living Echo website") ─────────────────────────────────────────────────────────────────────────────
+     Source: the Your Living Echo order page served by the app (/living-echo/order), app
+     living_echo_order_page.py PLANS — "OFFICIAL YLE PRICING V2, verbatim from Marc (2026-07-24)", the designated
+     single source of price truth — including its "After a passing" terms and the Founding Beta promise. The Founding
+     Beta paragraph stays verbatim from living_echo_content_registry.py. Supersedes the S15 "post-beta pricing not
+     yet finalized" line (D05 -> D21). -->
 <section class="lm-section" id="pricing" aria-labelledby="lm-pricing-h">
   <div class="lm-wrap--wide">
     <div class="lm-center" style="margin-bottom:8px;">
-      <h2 class="lm-h2" id="lm-pricing-h">Early Participant Pricing</h2>
-      <p class="lm-soft" style="max-width:60ch;margin:0 auto 8px;">Three tiers, built for different needs and resources. Every tier begins with a guided conversation — not a form. We will not start building until we understand what you want to preserve.</p>
-      <p style="font-family:system-ui,sans-serif;font-size:.85rem;color:var(--lm-ink-soft);max-width:56ch;margin:0 auto;">Pricing is in USD. Early participant pricing may be revised as the program develops. No payment is processed until your early participant agreement is confirmed.</p>
+      <h2 class="lm-h2" id="lm-pricing-h">Plans</h2>
+      <p class="lm-soft" style="max-width:62ch;margin:0 auto 18px;">Every Living Echo begins with a guided conversation, not a form. Setup is billed once; the monthly service is billed each month and you may cancel it at any time &mdash; your memories remain yours and exportable, always.</p>
     </div>
-
     <div class="lm-price-cards">
-
-      <!-- Personal -->
       <div class="lm-price-card lm-price-card--personal">
-        <p class="lm-tier-label">Personal</p>
-        <h3 class="lm-tier-name">Living Echo Personal</h3>
+        <p class="lm-tier-label">Self-Service</p>
+        <h3 class="lm-tier-name">Self-Service</h3>
+        <p class="lm-soft" style="margin:0 0 10px;font-size:.95rem;">For people comfortable doing it themselves.</p>
         <div>
-          <div class="lm-price-setup">$99</div>
+          <div class="lm-price-setup">$149</div>
           <div class="lm-price-setup-label">one-time setup</div>
-          <div class="lm-price-monthly">+ $9.95 / month</div>
+          <div class="lm-price-monthly">+ $14.95 / month</div>
         </div>
         <hr class="lm-price-divider">
         <ul class="lm-price-features">
-          <li>Personal Living Echo page</li>
-          <li>Guided memory and profile builder</li>
-          <li>Upload your writings, photos, stories, values, and selected materials</li>
-          <li>Consent controls — you decide what is shared and with whom</li>
-          <li>Family access settings</li>
-          <li>Ongoing updates while active — add, revise, remove at any time</li>
-          <li>Preservation after death for up to 20 years</li>
-          <li>Family renewal options after the initial preservation period</li>
+          <li>Everything the product does, self-served</li>
+          <li>Voice, photographs, and stories</li>
+          <li>One flat monthly price</li>
+          <li>When the owner passes, billing ends &mdash; the Echo stays, free, for the family</li>
+          <li>The Rehability Suite included free &mdash; the memory, appointment and advocacy tools, on the same box</li>
         </ul>
-        <a class="lm-btn" href="/contact.html">Begin Your Living Echo</a>
+        <a class="lm-btn" href="/contact.html?topic=living-echo#pilot">Ask about Self-Service</a>
       </div>
 
-      <!-- Family -->
       <div class="lm-price-card lm-price-card--family">
-        <p class="lm-tier-label">Family</p>
-        <h3 class="lm-tier-name">Living Echo Family</h3>
+        <p class="lm-tier-label">Premium</p>
+        <h3 class="lm-tier-name">Premium</h3>
+        <p class="lm-soft" style="margin:0 0 10px;font-size:.95rem;">More hands-on help, whenever you want it.</p>
         <div>
-          <div class="lm-price-setup">$199</div>
+          <div class="lm-price-setup">$299</div>
           <div class="lm-price-setup-label">one-time setup</div>
-          <div class="lm-price-monthly">+ $19.95 / month</div>
+          <div class="lm-price-monthly">+ $29.95 / month</div>
         </div>
         <hr class="lm-price-divider">
         <ul class="lm-price-features">
-          <li class="lm-feat-plus">Everything in Personal, plus:</li>
-          <li>Expanded storage for a richer family archive</li>
-          <li>Multiple family reviewers — share stewardship with the people you trust</li>
-          <li>More structured family memory sections</li>
-          <li>Additional photos, writings, and story materials</li>
-          <li>Shared stewardship controls — family members can contribute to the archive with your permission</li>
+          <li class="lm-feat-plus">Everything in Self-Service, plus:</li>
+          <li>Priority help from our team when you want a hand</li>
+          <li>When the owner passes, billing ends &mdash; the Echo stays, free, for the family</li>
+          <li>The Rehability Suite included free &mdash; the memory, appointment and advocacy tools, on the same box</li>
         </ul>
-        <a class="lm-btn lm-btn--rose" href="/contact.html">Begin Your Living Echo</a>
+        <a class="lm-btn lm-btn--rose" href="/contact.html?topic=living-echo#pilot">Ask about Premium</a>
       </div>
 
-      <!-- Concierge -->
       <div class="lm-price-card lm-price-card--concierge">
-        <p class="lm-tier-label">Concierge</p>
-        <h3 class="lm-tier-name">Living Echo Concierge</h3>
+        <p class="lm-tier-label">White Glove</p>
+        <h3 class="lm-tier-name">White Glove Concierge</h3>
+        <p class="lm-soft" style="margin:0 0 10px;font-size:.95rem;">We do it with you, for as long as you want us.</p>
         <div>
-          <div class="lm-price-setup">$995</div>
-          <div class="lm-price-setup-label">one-time setup</div>
+          <div class="lm-price-setup">$999</div>
+          <div class="lm-price-setup-label">one-time setup, starting at</div>
           <div class="lm-price-monthly">+ $49.95 / month</div>
+          <div class="lm-price-setup-label" style="margin-top:6px;">Custom engagements may range to $1,499 and above.</div>
         </div>
         <hr class="lm-price-divider">
         <ul class="lm-price-features">
-          <li>Guided interviews — a real person helps you tell your story</li>
-          <li>Assisted writing and story collection</li>
-          <li>Help organizing documents, photos, values, and life themes</li>
-          <li>Curated Living Echo construction — built with you, shaped by your voice</li>
-          <li>Family handoff planning — preparing the people who will steward your echo</li>
-          <li class="lm-feat-plus">Everything in Family is also included</li>
+          <li>We walk you through creating the Echo, together, at your pace</li>
+          <li>We make any change you ever want &mdash; just call or write</li>
+          <li>Our primary offering for funeral homes, estate planners, and concierge partners</li>
+          <li>When the owner passes, billing ends &mdash; the Echo stays, free, for the family</li>
+          <li>The Rehability Suite included free &mdash; the memory, appointment and advocacy tools, on the same box</li>
         </ul>
-        <a class="lm-btn" style="background:var(--lm-lav-deep);border-color:var(--lm-lav-deep);" href="/contact.html">Begin Your Living Echo</a>
+        <a class="lm-btn" href="/contact.html?topic=living-echo#pilot">Ask about White Glove Concierge</a>
       </div>
-
     </div>
 
-    <p class="lm-center" style="margin-top:22px;font-family:system-ui,sans-serif;font-size:.85rem;color:var(--lm-ink-soft);">Not sure which tier is right? Start with a conversation. Contact Marcus directly at <a href="mailto:marcus@poconoai.com">marcus@poconoai.com</a> — no forms, no sales process.</p>
+    <div id="after-a-passing" style="max-width:760px;margin:26px auto 0;background:var(--lm-paper-2);border:1px solid rgba(138,98,24,.35);border-radius:18px;padding:24px 26px;scroll-margin-top:80px;">
+      <h3 style="margin:0 0 10px;">After a passing</h3>
+      <p style="margin:0 0 10px;"><strong>If the service was purchased in life:</strong> when the owner passes, the monthly service ends &mdash; on every plan. The Echo remains, free, for the family. Nobody bills a grieving family for memories already made.</p>
+      <p style="margin:0 0 10px;"><strong>If the service is purchased after a passing</strong> (a memorial Echo, built by the family): pay the plan&rsquo;s setup and its monthly price for <strong>36 months</strong> &mdash; then the Echo is kept <strong>free for the next 20 years</strong>. On Concierge the memorial monthly is $49.95 for those 36 months.</p>
+      <p style="margin:0;font-size:.95rem;color:var(--lm-ink-soft);">Want it kept longer than 20 years? We will write the longer term into your contract, with a one-time or monthly preservation fee agreed in advance &mdash; in writing, before you pay it.</p>
+    </div>
+
+    <div id="founding-beta" style="max-width:760px;margin:22px auto 0;background:var(--lm-paper-2);border:1px solid rgba(94,128,98,.3);border-radius:18px;padding:24px 26px;scroll-margin-top:80px;">
+      <h3 style="margin:0 0 10px;">Founding Beta &mdash; the first 50</h3>
+      <p style="margin:0 0 10px;">Founding Beta membership is limited to the first 50 approved users. Founding members will not be charged a setup fee or recurring software subscription fee for the core personal Your Living Echo service during their lifetimes. Optional hardware, premium concierge production, expanded storage, institutional services, third-party expenses, shipping, and custom work are not included unless specifically stated. Post-death continuity and long-term preservation features are being developed and will be governed by separate documented terms.</p>
+      <p style="margin:0;font-size:.95rem;color:var(--lm-ink-soft);">Our first 50 Founding Beta users keep their promised free-for-life benefits, always.</p>
+    </div>
+    <p class="lm-soft lm-center" style="max-width:62ch;margin:18px auto 0;font-size:.9rem;">Prices in US dollars. A written summary of the service terms comes with every order; a signed copy accompanies every Concierge engagement.</p>
+    <div class="lm-btnrow" style="justify-content:center;margin-top:18px;">
+      <a class="lm-btn" href="/contact.html?topic=living-echo#pilot">Talk to us about a plan</a>
+    </div>
   </div>
 </section>
-
 <!-- ── DISCLAIMER ────────────────────────────────── -->
 <section class="lm-section lm-band--gold" aria-labelledby="lm-disc-h" style="padding-top:0">
   <div class="lm-wrap lm-center" style="max-width:820px;margin:0 auto;">
@@ -370,7 +384,7 @@ body.lm-body{
       <p>It does not claim to recreate a person, preserve consciousness, or replace grief, family, faith, therapy, or human relationship.</p>
       <p>It is memorial technology built around <strong>consent, transparency, dignity, and remembrance.</strong></p>
       <p>A Living Echo is not a simulation of a living person and will not be presented as one. Every Living Echo experience includes clear, persistent disclosure that it is a curated echo — built from preserved materials, not a continuation of life.</p>
-      <p style="margin-bottom:0;">Living Echo is a founder side project. It is separate from Pocono AI&rsquo;s regulated medical and legal AI infrastructure work. No part of a Living Echo constitutes clinical advice, legal advice, grief counseling, or emergency assistance.</p>
+      <p style="margin-bottom:0;">Your Living Echo is a Sentinel Node product in beta. It is separate from Pocono AI&rsquo;s medical and legal work. No part of a Living Echo constitutes clinical advice, legal advice, grief counseling, or emergency assistance.</p>
     </div>
   </div>
 </section>
@@ -380,7 +394,7 @@ body.lm-body{
   <div class="lm-cta-box">
     <h2 class="lm-h2">We are looking for the first early participants.</h2>
     <p>If you would like to build your own Living Echo, or help a loved one begin theirs, contact Pocono AI to begin the early participant process. There are no forms and no commitments at this stage — just a conversation.</p>
-    <a class="lm-btn" href="/contact.html">Begin Your Living Echo</a>
+    <a class="lm-btn" href="/contact.html?topic=living-echo#pilot">Begin Your Living Echo</a>
     <p style="margin-top:18px;font-family:system-ui,sans-serif;font-size:.88rem;color:var(--lm-ink-soft);">Or write directly: <a href="mailto:marcus@poconoai.com?subject=Living%20Echo%20Early%20Participant">marcus@poconoai.com</a></p>
   </div>
 </section>
@@ -410,7 +424,7 @@ body.lm-body{
 
 <div class="lm-foot" role="contentinfo">
   <hr class="lm-divider">
-  <p>Living Echo is a personal side project. It is separate from Pocono AI&rsquo;s regulated medical and legal AI infrastructure work.</p>
+  <p>Your Living Echo is a Sentinel Node product by Pocono AI, in beta. It is separate from Pocono AI&rsquo;s medical and legal work.</p>
   <p>Living Echo is not a medical, legal, psychological, or spiritual service. It does not claim to recreate a person, preserve consciousness, or replace grief, family, faith, therapy, or human relationship.</p>
   <p><a href="/living-memorials/">&larr; Back to Living Echo</a> &nbsp;·&nbsp; <a href="/">Pocono AI</a></p>
   <p style="margin-top:18px;font-size:.82rem;opacity:.8">Created with consent, while alive · © 2026 Marcus O&rsquo;Dell</p>

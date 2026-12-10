@@ -1,0 +1,6 @@
+# Pocono AI — security contact (RFC 9116)
+Contact: mailto:marcus@poconoai.com
+Expires: 2027-12-09T00:00:00.000Z
+Preferred-Languages: en
+Canonical: https://poconoai.com/.well-known/security.txt
+Policy: https://poconoai.com/trust.html

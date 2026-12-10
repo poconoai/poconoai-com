@@ -1,9 +1,14 @@
 <!DOCTYPE html>
-<html><!-- v402 2026-07-06 CTO-COO-Valuation-Dashboard-full-site-stamp -->
+<html lang="en"><!-- v405 2026-12-09 search-SEO-AEO-full-site-stamp -->
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
 <title>Homestead Survival v2</title>
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta property="og:title" content="Homestead Survival v2">
+<meta property="og:image" content="https://poconoai.com/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Homestead Survival v2", "url": "https://poconoai.com/games/homestead-survival.html", "isPartOf": {"@id": "https://poconoai.com/#website"}, "publisher": {"@id": "https://poconoai.com/#organization"}, "inLanguage": "en-US", "description": "Homestead Survival — a browser survival game by Tanya Weaver in the Pocono AI game lab. Free to play, runs in your browser."}</script>
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 body{background:#0a150a;color:#fff;font-family:monospace;overflow:hidden}
@@ -129,6 +134,8 @@ body{background:#0a150a;color:#fff;font-family:monospace;overflow:hidden}
 
 .sectionHeader{color:#4f8;font-size:12px;margin:8px 0 4px;opacity:0.7;text-transform:uppercase;letter-spacing:1px;padding:0 2px}
 </style>
+<meta name="description" content="Homestead Survival — a browser survival game by Tanya Weaver in the Pocono AI game lab. Free to play, runs in your browser.">
+<link rel="canonical" href="https://poconoai.com/games/homestead-survival.html">
 </head>
 <body>
 
@@ -514,7 +521,7 @@ let clothUpgrades={curtains:false,bedroll:false,tent:false}
 
 const BRAM_X=720,BRAM_Y=920
 let bramEl=null,bramQuestMarkerEl=null
-let currentQuest=null 
+let currentQuest=null
 let questComplete=false
 
 const BRAM_IDLE=[
@@ -582,7 +589,7 @@ let gardenElements=[]
 let groundsBuilt={lanterns:false,path:false,fountain:false,statue:false}
 let interiorsBuilt={cozy:false,library:false,bakery:false,bell:false}
 let libraryTimer=0,bakeryTimer=0
-let ownedPaints=new Set() 
+let ownedPaints=new Set()
 
 const PAINT_COLORS={
   red:{emoji:'🔴',bg:'#f44',label:'Red'},
@@ -616,7 +623,7 @@ function spawnBram(){
 function generateQuest(){
   const types=['wood','metal','food','cloth']
   const icons={wood:'🪵',metal:'⚙️',food:'🍖',cloth:'🧵'}
-  
+
   if(Math.random()<0.3){
     const loc=EXPLORE_LOCATIONS[Math.floor(Math.random()*EXPLORE_LOCATIONS.length)]
     return {type:'explore',location:loc,reward:Math.floor(Math.random()*5)+5,accepted:false}
@@ -662,7 +669,7 @@ function questMet(){
 
 function openBramMenu(){
   const menu=document.getElementById('bramMenu')
-  if(menu.style.display==='flex')return 
+  if(menu.style.display==='flex')return
   const dialog=document.getElementById('bramDialog')
   const questArea=document.getElementById('bramQuestArea')
   const questText=document.getElementById('bramQuestText')
@@ -686,7 +693,7 @@ function openBramMenu(){
     turnInBtn.style.display='none'
     shopArea.style.display='none'
   }else if(currentQuest.accepted&&currentQuest.type==='explore'&&!activeExploreLocation){
-    
+
     dialog.textContent=`"${BRAM_COMPLETE[Math.floor(Math.random()*BRAM_COMPLETE.length)]}"`
     questText.textContent=`✅ You found the ${currentQuest.location.name}! Reward: ${currentQuest.reward}💰`
     questArea.style.display='block'
@@ -823,9 +830,9 @@ function updateSheep(){
       }
       return
     }
-    
+
     if(Math.random()<0.005)s.roamAngle+=(Math.random()-0.5)*0.8
-    
+
     const distFromSpawn=Math.hypot(s.x-s.spawnX,s.y-s.spawnY)
     if(distFromSpawn>100){
       const ax=s.spawnX-s.x,ay=s.spawnY-s.y
@@ -896,7 +903,7 @@ function spawnWolfAtDen(den){
 }
 
 function spawnRoamingWolf(){
-  
+
   const edge=Math.floor(Math.random()*4)
   let wx,wy
   if(edge===0){wx=Math.random()*WORLD_SIZE;wy=0}
@@ -933,7 +940,7 @@ function checkWolfRespawn(){
 setInterval(()=>{try{checkWolfRespawn()}catch(e){}},8000)
 
 function updateFog(){
-  const FOG_SCALE=0.5 
+  const FOG_SCALE=0.5
   const gridX=Math.floor(x/TILE_SIZE)
   const gridY=Math.floor(y/TILE_SIZE)
   const viewTiles=Math.ceil(VIEW_RADIUS/TILE_SIZE)
@@ -1120,7 +1127,7 @@ function updateWolves(){
     let shouldBeAggressive=false
     if(!isNight){
       const dayAggro=w.roaming?WOLF_DAY_AGGRO_DIST*1.5:WOLF_DAY_AGGRO_DIST
-      
+
       if(playerDist<dayAggro||playerDenDist<WOLF_DAY_DEN_AGGRO_DIST||playerDist<50){
         shouldBeAggressive=true;w.deaggroTimer=0
       }else if(w.aggressive){
@@ -1128,7 +1135,7 @@ function updateWolves(){
         if(w.deaggroTimer>=WOLF_DEAGGRO_TIME)w.aggressive=false
       }
     }else{
-      
+
       shouldBeAggressive=true
     }
     const wasAggressive=w.aggressive
@@ -1142,40 +1149,40 @@ function updateWolves(){
         w.stateEl.textContent='💤'
       }
     }
-    
+
     if(homeDist<wolfSafeRadius){
-      
+
       const hx=homeX-w.x,hy=homeY-w.y,hd=Math.hypot(hx,hy)
       if(hd>0){w.x-=hx/hd*WOLF_SPEED;w.y-=hy/hd*WOLF_SPEED}
     }else if(w.aggressive&&!playerInSafeZone&&!inOutpost&&playerDist>28){
-      
+
       const dx=x-w.x,dy=y-w.y
       if(playerDist>0){w.x+=dx/playerDist*WOLF_SPEED*1.1;w.y+=dy/playerDist*WOLF_SPEED*1.1}
     }else if(!w.roaming&&denDist>WOLF_PATROL_RADIUS){
-      
+
       const dx=w.denX-w.x,dy=w.denY-w.y,d=Math.hypot(dx,dy)
       if(d>0){w.x+=dx/d*WOLF_SPEED*0.7;w.y+=dy/d*WOLF_SPEED*0.7}
     }else if(w.roaming){
-      
+
       if(Math.random()<0.01)w.roamAngle+=(Math.random()-0.5)*1.5
       w.x+=Math.cos(w.roamAngle)*WOLF_SPEED*0.6
       w.y+=Math.sin(w.roamAngle)*WOLF_SPEED*0.6
       if(w.x<20||w.x>WORLD_SIZE-20)w.roamAngle=Math.PI-w.roamAngle
       if(w.y<20||w.y>WORLD_SIZE-20)w.roamAngle=-w.roamAngle
     }else{
-      
+
       w.patrolAngle+=0.02
       w.x+=Math.cos(w.patrolAngle)*w.patrolSpeed
       w.y+=Math.sin(w.patrolAngle)*w.patrolSpeed
     }
     w.el.style.left=w.x+'px'
     w.el.style.top=w.y+'px'
-    
+
     if(playerDist<40){
       w.aggressive=true
       w.deaggroTimer=0
     }
-    
+
     if(w.attackCooldown>0)w.attackCooldown--
     else if(playerDist<36&&w.aggressive&&!gameOver&&!playerInSafeZone&&!inOutpost){
       health=Math.max(0,health-WOLF_DAMAGE)
@@ -1187,7 +1194,7 @@ function updateWolves(){
     }
     w.x=Math.max(0,Math.min(WORLD_SIZE,w.x))
     w.y=Math.max(0,Math.min(WORLD_SIZE,w.y))
-    }catch(e){} 
+    }catch(e){}
   }
 }
 
@@ -1251,7 +1258,7 @@ function updateDayNight(){
       visionMask.classList.remove('night')
       sunMoon.textContent='☀️'
       updateFirelight()
-      
+
       wolves.forEach(w=>{
         w.aggressive=false
         w.deaggroTimer=0
@@ -1306,7 +1313,7 @@ function drawMinimap(){
   mCtx.beginPath()
   mCtx.arc(x*scale,y*scale,3,0,Math.PI*2)
   mCtx.fill()
-  
+
   sheep.forEach(s=>{
     mCtx.fillStyle=s.sheared?'#aaa':'#fff'
     mCtx.beginPath()
@@ -1315,7 +1322,7 @@ function drawMinimap(){
   })
   mCtx.font='10px serif'
   mCtx.fillText('🧔',BRAM_X*scale-5,BRAM_Y*scale+4)
-  
+
   if(activeExploreLocation){
     mCtx.font='10px serif'
     mCtx.fillText('📍',activeExploreLocation.x*scale-5,activeExploreLocation.y*scale+4)
@@ -1433,7 +1440,7 @@ function setVibe(vibe){
 }
 
 function updateVibeDecorations(){
-  
+
   if(currentVibe==='winter'){
     gardenElements.forEach(el=>{el.style.opacity='0.7';el.style.filter='brightness(0.8) saturate(0.5) hue-rotate(180deg)'})
   }else if(currentVibe==='autumn'){
@@ -1451,7 +1458,7 @@ function switchTab(tab){
   const tabEl=document.getElementById(contentId);if(tabEl)tabEl.classList.add('active')
   const btns=document.querySelectorAll('.tabBtn')
   const visibleBtns=Array.from(btns).filter(b=>b.style.display!=='none')
-  
+
   visibleBtns.forEach(b=>{if(b.getAttribute('onclick')===`switchTab('${tab}')`)b.classList.add('active')})
   if(tab==='interior')updateInteriorUI()
   if(tab==='grounds')updateGroundsUI()
@@ -1484,7 +1491,7 @@ function updateInteriorUI(){
       btn.textContent='Build'
     }
   })
-  
+
   const clothItems={curtains:{level:2,cloth:2,wood:2},bedroll:{level:3,cloth:4,wood:2},tent:{level:4,cloth:6,wood:4}}
   Object.keys(clothItems).forEach(key=>{
     const item=document.getElementById('item-'+key)
@@ -1517,7 +1524,7 @@ function updateGroundsUI(){
       btn.disabled=wood<c.wood||metal<c.metal
     }
   })
-  
+
   const gardenItem=document.getElementById('item-garden')
   if(gardenColor){
     if(gardenItem)gardenItem.classList.add('completed')
@@ -1529,7 +1536,7 @@ function updateGroundsUI(){
       btn.style.pointerEvents=canCraft?'auto':'none'
     })
   }
-  
+
   const moatItem=document.getElementById('item-moat')
   const moatBtn=moatItem.querySelector('button')
   if(hasMoat){
@@ -1551,7 +1558,7 @@ function updateCustomizationUI(){
     if(owned){item.classList.add('completed');btn.textContent='Owned ✅';btn.disabled=true}
     else{const c=upgrades[key];btn.disabled=wood<c.wood||metal<c.metal}
   })
-  
+
   document.querySelectorAll('.paintCraftBtn').forEach(btn=>{
     const color=btn.dataset.color
     if(color==='none'){
@@ -1686,7 +1693,7 @@ function craftGrounds(type){
     fountain.style.fontSize='40px'
     fountain.style.zIndex='8'
     world.appendChild(fountain)
-    
+
     const ripple=document.createElement('div')
     ripple.style.cssText=`position:absolute;width:70px;height:30px;border-radius:50%;border:2px solid rgba(100,180,255,0.4);left:${homeX-155}px;top:${homeY+55}px;z-index:7;animation:lanternPulse 2s ease-in-out infinite;`
     world.appendChild(ripple)
@@ -1741,12 +1748,12 @@ function craftOrApplyPaint(color){
     return
   }
   if(ownedPaints.has(color)){
-    
+
     houseColor=color
     applyPaintFilter()
     updateCustomizationUI()
   }else{
-    
+
     if(wood<3||metal<1)return
     wood-=3;metal-=1
     ownedPaints.add(color)
@@ -1857,10 +1864,10 @@ function attack(){
 
 document.getElementById('act').onclick=()=>{
   if(gameOver)return
-  
+
   const nearDen=dens.find(d=>d.cleared&&Math.hypot(d.x-x,d.y-y)<120)
   if(nearDen){openDenMenu();return}
-  
+
   const nearSheep=sheep.find(s=>!s.sheared&&Math.hypot(s.x-x,s.y-y)<90)
   if(nearSheep){
     nearSheep.sheared=true
@@ -1874,9 +1881,9 @@ document.getElementById('act').onclick=()=>{
     setTimeout(()=>{toast.style.display='none';toast.textContent='Den Captured! +50🪵 +20⚙️'},1500)
     return
   }
-  
+
   if(Math.hypot(BRAM_X-x,BRAM_Y-y)<70){openBramMenu();return}
-  
+
   if(activeExploreLocation&&Math.hypot(activeExploreLocation.x-x,activeExploreLocation.y-y)<80){
     removeExploreMarker()
     wood+=10;metal+=5
@@ -1886,7 +1893,7 @@ document.getElementById('act').onclick=()=>{
     setTimeout(()=>{toast.style.display='none';toast.textContent='Den Captured! +50🪵 +20⚙️'},2500)
     return
   }
-  
+
   let target=null
   for(const e of entities){if(Math.hypot(e.x-x,e.y-y)<80){target=e;break}}
   if(!target){checkHome();return}

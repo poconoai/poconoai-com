@@ -1,17 +1,19 @@
 <!DOCTYPE html>
-<html lang="en"><!-- v402 2026-07-06 CTO-COO-Valuation-Dashboard-full-site-stamp --><!-- Sentinel Node — Drafting & Engineering Edition — v399 2026-06-19. Added interest-list CTA. Prior: Repositioned into Sentinel Node product family per v396 full-site optimization pass. Expanded use cases: CAD/BIM-adjacent documentation, change-order support, discrepancy reports, SOPs, project record custody. Self-contained; uses Pocono AI / Sentinel Node dark sovereign aesthetic. -->
+<html lang="en"><!-- v405 2026-12-09 search-SEO-AEO-full-site-stamp --><!-- Sentinel Node — Drafting & Engineering Edition — v399 2026-06-19. Added interest-list CTA. Prior: Repositioned into Sentinel Node product family per v396 full-site optimization pass. Expanded use cases: CAD/BIM-adjacent documentation, change-order support, discrepancy reports, SOPs, project record custody. Self-contained; uses Pocono AI / Sentinel Node dark sovereign aesthetic. -->
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Sentinel Node — Drafting &amp; Engineering Edition | Governed AI for Drawings, Specs, and Project Knowledge</title>
-<meta name="description" content="Sentinel Node — Drafting &amp; Engineering Edition: governed AI support for drawings, specifications, redlines, RFIs, submittals, and project knowledge. Local-first custody, human review, zero telemetry, audit trails.">
+<meta property="og:image" content="https://poconoai.com/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="description" content="Sentinel Node — Drafting &amp; Engineering Edition (beta): project records with documents and DXF drawing text, drafts from three engineering templates with every point…">
 <link rel="canonical" href="https://poconoai.com/engineering-drafting/">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="alternate icon" href="/favicon.ico">
 
 <meta property="og:title" content="Sentinel Node — Drafting &amp; Engineering Edition | Governed AI for Technical Teams">
-<meta property="og:description" content="Local-first governed AI for engineering and drafting offices. Redline summaries, RFI drafts, spec lookup, QA/QC checklists — under human review, zero telemetry.">
+<meta property="og:description" content="Engineering Edition (beta): project documents and DXF drawing text in; a requirements spec, design change and risk review, or test plan drafted with citations; a named engineer approves.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://poconoai.com/engineering-drafting/">
 <meta property="og:site_name" content="Pocono AI">
@@ -231,6 +233,30 @@ a.interest-list-cta{display:inline-flex;align-items:center;justify-content:cente
 a.interest-list-cta:hover{background:var(--ed-gold-bright);color:var(--ed-navy)}
 a.interest-list-cta:visited,a.interest-list-cta:active{color:var(--ed-navy)}
 </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is the Sentinel Node Engineering Edition?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The Engineering Edition keeps each project as its own record for an engineering office — documents, drawings (including DXF), drafts and dates — on a Sentinel Node in the office, and drafts with every point cited. It is a beta tested on fictional projects."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does it stamp or certify drawings?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Drafters prepare; a named engineer or the office’s engineering administrator approves every draft before export. The software never seals, certifies or stamps anything, and never states that a design is safe or compliant."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body class="ed-body">
 <a class="ed-skip" href="#main-content">Skip to content</a>
@@ -242,7 +268,7 @@ a.interest-list-cta:visited,a.interest-list-cta:active{color:var(--ed-navy)}
     <a href="/sentinel-node.html">Sentinel Node</a>
     <a href="/for-physicians.html">Medical</a>
     <a href="/for-attorneys.html">Legal</a>
-    <a href="/living-memorials/">Living Echo</a>
+    <a href="/solutions.html#products">All products</a>
     <a href="/">Home</a>
   </nav>
 </div>
@@ -252,14 +278,14 @@ a.interest-list-cta:visited,a.interest-list-cta:active{color:var(--ed-navy)}
   <!-- ─── HERO ──────────────────────────────────────────── -->
   <section class="ed-hero" aria-labelledby="ed-title">
     <div class="ed-hero-inner">
-      <div class="ed-pilot-badge">Pilot Candidate &nbsp;&middot;&nbsp; Sentinel Node Product Family</div>
+      <div class="ed-pilot-badge">Beta &nbsp;&middot;&nbsp; Sentinel Node Product Family</div>
       <h1 class="ed-h1" id="ed-title">Sentinel Node <span>— Drafting &amp;<br>Engineering Edition</span></h1>
       <p class="ed-sub">Governed AI for drawings, specifications, redlines, RFIs, submittals, and project knowledge.</p>
       <p class="ed-lede">Engineering and drafting teams manage thousands of project details across drawings, specifications, redlines, RFIs, submittals, meeting notes, standards, and closeout documents. Pocono AI helps organize, retrieve, summarize, and draft from those materials while keeping professional judgment, review, and responsibility with human experts.</p>
       <div class="ed-btnrow">
-        <a class="ed-btn" href="mailto:marc@poconoai.com?subject=Engineering%20Workflow%20Review%20Request">Request an Engineering Workflow Review</a>
-        <a class="ed-btn ed-btn--outline" href="/sentinel-node.html">Explore Sentinel Node</a>
-        <a class="ed-btn ed-btn--teal" href="mailto:marc@poconoai.com?subject=Engineering%20%26%20Drafting%20Edition">Talk to Pocono AI</a>
+        <a class="ed-btn" href="/contact.html?topic=engineering#pilot">Request an Engineering Workflow Review</a>
+        <a class="ed-btn ed-btn--outline" href="#what-it-does-today">What it does today</a>
+        <a class="ed-btn ed-btn--teal" href="mailto:marcus@poconoai.com?subject=Engineering%20%26%20Drafting%20Edition">Talk to Pocono AI</a>
       </div>
     </div>
   </section>
@@ -302,6 +328,42 @@ a.interest-list-cta:visited,a.interest-list-cta:active{color:var(--ed-navy)}
         </details>
       </div>
     </div>
+  </section>
+
+
+  <!-- ─── v404 2026-12 refresh (S08): WHAT IT DOES TODAY ───────────────────────
+       Evidence: app core 4.23.163 — sentinel/product_lanes.py ENGINEERING / ENGINEERING_PAGE, sentinel/drawing_text.py,
+       workflow_templates/engineering_*.yaml, product_status.py drafting_engineering; test_merge_product_lanes.py (28 passed). -->
+  <section class="ed-section ed-band--card" id="what-it-does-today" aria-labelledby="ed-today-h" style="scroll-margin-top:140px;">
+    <div class="ed-wrap--wide">
+      <p class="ed-eyebrow">The product today &middot; Beta</p>
+      <h2 class="ed-h2" id="ed-today-h">What the Engineering Edition does today</h2>
+      <p style="max-width:66ch;color:rgba(237,240,244,.82);margin:0 0 4px;">Each project is its own record for the office&rsquo;s engineers and drafters: the client, the kind of work, the responsible engineer, its documents and drawings, its drafts and its dates. It runs on a Sentinel Node set up for an engineering office, and it is a beta tested on fictional projects.</p>
+      <div class="ed-grid">
+        <div class="ed-card"><div class="ed-h3">1 &middot; Bring in the project&rsquo;s documents</div><p style="font-size:.9rem;color:var(--ed-muted);margin:0;">PDF, Word, e-mail and Outlook messages, Excel (each row cited by sheet and row), text, photos of marked-up prints or site notes, and DXF drawings: notes by layer, the title block&rsquo;s number, revision and dates, and dimension and leader text.</p></div>
+        <div class="ed-card"><div class="ed-h3">2 &middot; Draft from a template</div><p style="font-size:.9rem;color:var(--ed-muted);margin:0;">A requirements or specification draft, a design change and risk review, or a test and validation plan, using only the project&rsquo;s documents and citing the passage behind each point.</p></div>
+        <div class="ed-card ed-card--gold"><div class="ed-h3" style="color:var(--ed-gold);">3 &middot; A named engineer approves</div><p style="font-size:.9rem;color:var(--ed-muted);margin:0;">Drafters prepare; an engineer or the office&rsquo;s engineering administrator approves. Nothing is exported before that, and each step is written to the audit record.</p></div>
+        <div class="ed-card"><div class="ed-h3">4 &middot; Export, and keep the dates</div><p style="font-size:.9rem;color:var(--ed-muted);margin:0;">The approved draft is exported. With Enterprise on the same box, the project&rsquo;s dates (design reviews, submittals, tests, releases) appear on the office&rsquo;s task list, with references and dates only.</p></div>
+      </div>
+      <div class="ed-card" style="margin-top:20px;border-style:dashed;">
+        <div class="ed-h3" style="color:var(--ed-gold);font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;">Fictional demonstration project</div>
+        <p style="font-size:.92rem;color:var(--ed-muted);margin:0;"><strong style="color:var(--ed-white);">Pump skid PS-200, revision C</strong> for Northgate Fabrication (fictional client), a design change. Its documents are a project brief, change request CR-003 and RFI-0007; its dates are a design review and a submittal to the client. From those, the office drafts a design change and risk review that cites the change request and the RFI, and the responsible engineer approves it. No real client, drawing or design.</p>
+      </div>
+      <p style="max-width:66ch;color:rgba(237,240,244,.72);margin-top:18px;font-size:.93rem;"><strong style="color:var(--ed-white);">Plain limits:</strong> only a drawing&rsquo;s words are read, not its geometry. DWG files are not read (save as DXF or PDF). Drafts can be wrong or incomplete; the citations show where each point came from. It never seals, certifies or stamps anything, and never states that a design is safe or compliant.</p>
+      <div class="ed-btnrow" style="margin-top:22px;">
+        <a class="ed-btn" href="/contact.html?topic=engineering#pilot">Request a walkthrough</a>
+        <a class="ed-btn ed-btn--outline" href="/solutions.html#products">All Sentinel Node products</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- v405 quick-answers -->
+  <section id="quick-answers" aria-labelledby="qa-h" style="max-width:860px;margin:0 auto;padding:28px 20px 12px;scroll-margin-top:110px;">
+    <h2 id="qa-h" style="margin:0 0 4px;">Quick answers</h2>
+    <h3 style="font-size:1.08em;margin:18px 0 6px;">What is the Sentinel Node Engineering Edition?</h3>
+    <p style="margin:0 0 6px;line-height:1.65;">The Engineering Edition keeps each project as its own record for an engineering office — documents, drawings (including DXF), drafts and dates — on a Sentinel Node in the office, and drafts with every point cited. It is a beta tested on fictional projects.</p>
+    <h3 style="font-size:1.08em;margin:18px 0 6px;">Does it stamp or certify drawings?</h3>
+    <p style="margin:0 0 6px;line-height:1.65;">No. Drafters prepare; a named engineer or the office’s engineering administrator approves every draft before export. The software never seals, certifies or stamps anything, and never states that a design is safe or compliant.</p>
   </section>
 
 
@@ -348,8 +410,8 @@ a.interest-list-cta:visited,a.interest-list-cta:active{color:var(--ed-navy)}
   <!-- ─── 3. WHAT IT CAN HELP WITH ─────────────────────── -->
   <section class="ed-section" id="what-it-helps" aria-labelledby="ed-helps-h">
     <div class="ed-wrap--wide">
-      <p class="ed-eyebrow">Pilot workflow candidates</p>
-      <h2 class="ed-h2" id="ed-helps-h">What Pocono AI Can Help With</h2>
+      <p class="ed-eyebrow">Pilot workflow candidates &middot; not all built yet</p>
+      <h2 class="ed-h2" id="ed-helps-h">Where Firms Want Help Next</h2>
       <p style="max-width:60ch;color:rgba(237,240,244,.78);margin:0 0 4px;">Start with low-risk, high-value documentation workflows. These are the categories where Sentinel Node — Drafting &amp; Engineering Edition adds the most leverage with the lowest risk to professional judgment.</p>
       <ul class="ed-workflow" aria-label="Supported workflow types">
         <li>Redline summaries</li>
@@ -451,7 +513,7 @@ a.interest-list-cta:visited,a.interest-list-cta:active{color:var(--ed-navy)}
     <div class="ed-wrap">
       <p class="ed-eyebrow">Where to start</p>
       <h2 class="ed-h2" id="ed-pilot-h">Recommended Pilot Workflow Starting Points</h2>
-      <p style="color:rgba(237,240,244,.78);margin:0 0 20px;">If you are evaluating Pocono AI for your engineering or drafting operation, these are the best entry points: high value, low risk, clear human oversight.</p>
+      <p style="color:rgba(237,240,244,.78);margin:0 0 20px;">These are the workflows offices ask about first. Today the product drafts the three template types above; the cards below are pilot candidates we scope with you, not finished features.</p>
       <div class="ed-grid">
         <div class="ed-card ed-card--gold">
           <div class="ed-h3" style="color:var(--ed-gold);">Redline Summary Assistant</div>
@@ -489,9 +551,9 @@ a.interest-list-cta:visited,a.interest-list-cta:active{color:var(--ed-navy)}
       <h2>Start with an Engineering Workflow Review</h2>
       <p>Tell us about your team&rsquo;s document workflows and we&rsquo;ll identify where Sentinel Node — Drafting &amp; Engineering Edition can add the most value with the least risk.</p>
       <div class="ed-cta-btnrow">
-        <a class="ed-btn" href="mailto:marc@poconoai.com?subject=Engineering%20Workflow%20Review%20Request">Request an Engineering Workflow Review</a>
+        <a class="ed-btn" href="/contact.html?topic=engineering#pilot">Request an Engineering Workflow Review</a>
         <a class="ed-btn ed-btn--outline" href="/sentinel-node.html">Explore Sentinel Node</a>
-        <a class="ed-btn ed-btn--teal" href="mailto:marc@poconoai.com?subject=Engineering%20%26%20Drafting%20Edition">Talk to Pocono AI</a>
+        <a class="ed-btn ed-btn--teal" href="mailto:marcus@poconoai.com?subject=Engineering%20%26%20Drafting%20Edition">Talk to Pocono AI</a>
       </div>
     </div>
   </section>
@@ -518,6 +580,8 @@ a.interest-list-cta:visited,a.interest-list-cta:active{color:var(--ed-navy)}
     <a href="/for-physicians.html">Medical</a>
     <a href="/for-attorneys.html">Legal</a>
     <a href="/living-memorials/">Living Echo</a>
+    <a href="/solutions.html#products">All products</a>
+    <a href="/contact.html?topic=engineering#pilot">Contact</a>
     <a href="/audit.html">Transparency</a>
     <a href="/about.html">About</a>
   </nav>

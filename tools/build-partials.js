@@ -5,7 +5,10 @@
  * Build-time partial injection + legacy migration for the Pocono AI static site.
  *
  * Usage:
- *   node tools/build-partials.js [--dry-run] [--verbose]
+ *   node tools/build-partials.js [--dry-run] [--check] [--verbose]
+ *
+ *   --check   dry run that exits 1 when any page is out of sync with the partials
+ *             (use after a build: a clean tree reports 0 updates). Added 2026-12 refresh.
  *
  * MODES OF OPERATION (per file, applied in order):
  *   1. LEGACY MIGRATION — if a page uses the old PARTIAL:* marker system, the
@@ -40,6 +43,7 @@ const PARTIALS_DIR = path.join(SITE_ROOT, 'partials');
 const SKIP_DIRS = new Set([
   'partials', 'tools', 'node_modules', '.git',
   'output', 'outputs', 'build', 'dist', 'archive', 'backup', '_site', 'packages',
+  'achive',             // 2026-12: misspelled archive folder, frozen like archive/
   'documentation-hub',  // v352: self-contained hub pages with their own Documentation-Hub nav
   'global',             // v353: self-contained Global Federated Rollout hub with its own header/footer
   'living-memorials',   // v359: self-contained Living Memorials (founder project), own header/footer
@@ -61,7 +65,8 @@ const SKIP_FILES = new Set([
   '404.html',               // GitHub Pages error page, minimal custom layout
 ]);
 
-const DRY_RUN = process.argv.includes('--dry-run');
+const CHECK   = process.argv.includes('--check');
+const DRY_RUN = process.argv.includes('--dry-run') || CHECK;
 const VERBOSE = process.argv.includes('--verbose');
 
 // ─── Load partials ───────────────────────────────────────────────
@@ -256,3 +261,7 @@ console.log('');
 console.log(DRY_RUN ? 'DRY RUN complete. No files modified.' :
             `Build complete. ${updated} file(s) updated.`);
 console.log('');
+if (CHECK && updated > 0) {
+  console.error(`CHECK FAILED: ${updated} page(s) out of sync with partials/. Run: node tools/build-partials.js`);
+  process.exit(1);
+}

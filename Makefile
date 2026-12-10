@@ -1,37 +1,15 @@
-.PHONY: build bump validate audit content-audit conversion-audit registry-guard release full clean-releases
+.PHONY: build dry-run check
+
+# The only build tool in this repository is tools/build-partials.js (Node.js, no npm install).
+# Earlier targets called tools/*.py scripts that are not in the repository; they were removed in the
+# December 2026 refresh so `make` never pretends to run a check that does not exist.
 
 build:
-	python3 tools/build.py
+	node tools/build-partials.js
 
-bump:
-	python3 tools/build.py --bump
+dry-run:
+	node tools/build-partials.js --dry-run --verbose
 
-validate:
-	python3 tools/validate.py
-
-audit:
-	python3 tools/site_audit.py
-
-content-audit:
-	python3 tools/content_audit.py
-
-registry-guard:
-	python3 tools/registry_guard.py
-
-release:
-	python3 tools/release.py
-
-full:
-	python3 tools/build.py --bump
-	python3 tools/validate.py
-	python3 tools/registry_guard.py
-	python3 tools/site_audit.py
-	python3 tools/content_audit.py
-	python3 tools/conversion_audit.py
-	python3 tools/release.py
-
-clean-releases:
-	rm -f releases/*.zip
-
-conversion-audit:
-	python3 tools/conversion_audit.py
+# Fails (exit 1) when any page is out of sync with partials/.
+check:
+	node tools/build-partials.js --check

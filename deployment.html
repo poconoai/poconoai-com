@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en"><!-- v402 2026-07-06 CTO-COO-Valuation-Dashboard-full-site-stamp -->
+<html lang="en"><!-- v405 2026-12-09 search-SEO-AEO-full-site-stamp -->
 <head>
     <meta charset="UTF-8">
     <meta name="referrer" content="strict-origin-when-cross-origin">
@@ -28,7 +28,7 @@
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
-<link rel="alternate icon" href="favicon.ico"><link rel="stylesheet" href="styles.css?v=402">
+<link rel="alternate icon" href="favicon.ico"><link rel="stylesheet" href="styles.css?v=405">
     <link rel="canonical" href="https://poconoai.com/deployment.html">
 
     <style>
@@ -372,8 +372,8 @@
             .timeline-item::before { left: -30px; }
         }
     </style>
-<link rel="stylesheet" href="nav-v2026.css?v=402">
-<link rel="stylesheet" href="brand-v292.css?v=402">
+<link rel="stylesheet" href="nav-v2026.css?v=405">
+<link rel="stylesheet" href="brand-v292.css?v=405">
 <script>
 // Pocono AI v169 — Zero-flash banner dismissal.
 // Strategy: inject <style> tag synchronously BEFORE banner HTML parses,
@@ -591,23 +591,21 @@
 <!-- v385 root-relative nav fix (2026-06-17) -->
 <!-- v396 full-site-optimization-pass (2026-06-19) -->
 <!-- v396 full-site-optimization-pass (2026-06-19) -->
-<!-- v399 desktop-nav normalization: 7 primary items + More dropdown (2026-06-19) -->
-<!-- v399 desktop-nav normalization: 7 primary items + More dropdown (2026-06-19) -->
-<!-- v399 desktop-nav normalization: 7 primary items + More dropdown (2026-06-19) -->
-<!-- v399 desktop-nav normalization: 7 primary items + More dropdown (2026-06-19) -->
-<!-- v399 desktop-nav normalization: 7 primary items + More dropdown (2026-06-19) -->
 <!-- INCLUDE:HEADER -->
+<!-- v399 desktop-nav normalization: 7 primary items + More dropdown (2026-06-19) -->
+<!-- v405 2026-12: Physicians · Attorneys · Contractors · Products · Sentinel Node · Living Echo · Contact + More (Marc 2026-12-09 21:16: keep "Contractors" in the bar; Bill What You Built is named in its tooltip, the More menu, the homepage quick links and search); full product list in More and the mobile panel -->
 <div id="hitl-notice" style="background:#0a1929;padding:4px 16px;text-align:center;font-size:12px;color:#4a5568;border-bottom:1px solid rgba(255,255,255,0.06);letter-spacing:0.01em;">Human-in-the-Loop required: licensed professionals verify all outputs before clinical or legal action</div>
 <header role="banner">
   <div class="header-inner">
     <a href="/index.html" class="logo" aria-label="Pocono AI Home">
-      <img src="/logo.svg?v=402" alt="" width="36" height="36" decoding="async" loading="eager" aria-hidden="true" style="display:inline-block;">
+      <img src="/logo.svg?v=405" alt="" width="36" height="36" decoding="async" loading="eager" aria-hidden="true" style="display:inline-block;">
       Pocono <span>AI</span>
     </a>
     <nav id="desktop-nav" aria-label="Main navigation">
-      <div class="nav-item"><a href="/index.html" class="nav-direct">Home</a></div>
       <div class="nav-item"><a href="/for-physicians.html" class="nav-direct">Physicians</a></div>
       <div class="nav-item"><a href="/for-attorneys.html" class="nav-direct">Attorneys</a></div>
+      <div class="nav-item"><a href="/bill-what-you-built.html" class="nav-direct" data-nav-contractors title="Bill What You Built — find work you did but did not bill (contractors and trades)">Contractors</a></div>
+      <div class="nav-item"><a href="/solutions.html#products" class="nav-direct">Products</a></div>
       <div class="nav-item"><a href="/sentinel-node.html" class="nav-direct nav-hub" style="color:#d5a94f;border:1px solid rgba(213,169,79,0.45);border-radius:999px;padding:6px 13px;">Sentinel Node</a></div>
       <div class="nav-item"><a href="/living-memorials/" class="nav-direct">Living Echo</a></div>
       <div class="nav-item"><a href="/contact.html" class="nav-direct">Contact</a></div>
@@ -631,10 +629,17 @@
 <!-- "More" overflow dropdown — sibling of <header> so position:fixed escapes header's stacking context. Wired by nav.js via data-dropdown="menu-more". -->
 <div class="nav-dropdown" id="menu-more" aria-label="More navigation">
   <p class="nav-dd-section">Products</p>
-  <a href="/engineering-drafting/">Drafting &amp; Engineering Edition</a>
-  <a href="/sentinel-home/">Sentinel Home Edition</a>
-  <a href="/rehability/" style="color:#a78bfa;font-weight:700;">Rehability — Assistive Tools &#x2605;</a>
-  <a href="/living-memorials/enterprise-estate-continuity.html">Enterprise Estate Continuity</a>
+  <a href="/solutions.html#products" style="font-weight:700;">All products &rarr;</a>
+  <a href="/engineering-drafting/">Drafting &amp; Engineering</a>
+  <a href="/bill-what-you-built.html">Bill What You Built</a>
+  <a href="/bail-pi.html">Bail &amp; PI Desk</a>
+  <a href="/enterprise.html">Enterprise team workspace</a>
+  <a href="/living-memorials/enterprise-estate-continuity.html">Estate Continuity</a>
+  <a href="/founder-node.html">Founder Node</a>
+  <a href="/sentinel-home/">Home Node</a>
+  <a href="/rehability/" style="color:#a78bfa;font-weight:700;">Rehability &amp; Memory Helper &#x2605;</a>
+  <a href="/daylight.html">Daylight</a>
+  <a href="/veteran-node/">Veteran Node</a>
   <p class="nav-dd-section">Capabilities</p>
   <a href="/evidence-room.html">Evidence Room</a>
   <a href="/push-button-deliverables.html">Push-Button Deliverables</a>
@@ -648,6 +653,8 @@
   <a href="/investors-hub.html">Investor Hub</a>
   <a href="/valuation-dashboard.html">Valuation Dashboard</a>
   <a href="/about.html">About</a>
+  <a href="/videos.html">Films</a>
+  <a href="/careers.html">Careers &middot; We&rsquo;re hiring</a>
   <p class="nav-dd-section">Trust &amp; Legal</p>
   <a href="/transparency.html">Transparency</a>
   <a href="/audit.html">Audit Log</a>
@@ -673,8 +680,10 @@
   <!-- Core paths -->
   <div class="mob-static-links">
     <a href="/index.html">Home</a>
+    <a href="/solutions.html#products" style="font-weight:700;">All products</a>
     <a href="/for-physicians.html">Physicians</a>
     <a href="/for-attorneys.html">Attorneys</a>
+    <a href="/bill-what-you-built.html">Contractors (Bill What You Built)</a>
     <a href="/engineering-drafting/">Engineering &amp; Drafting</a>
     <a href="/pilot-program.html">Pilot Program</a>
     <a href="/how-it-works.html">How It Works</a>
@@ -682,11 +691,14 @@
     <a href="/pricing.html">Pricing</a>
     <a href="/contact.html">Contact</a>
     <a href="/living-memorials/">Living Echo</a>
+    <a href="/sentinel-home/">Home Node</a>
     <a href="/rehability/" style="color:#a78bfa;font-weight:700;">Rehability</a>
+    <a href="/veteran-node/">Veteran Node</a>
     <a href="/about.html">About</a>
+    <a href="/videos.html">Films</a>
+    <a href="/careers.html">Careers &middot; We&rsquo;re hiring</a>
     <a href="/team.html" style="color:rgba(255,255,255,0.6);">Team &amp; Leadership</a>
     <a href="/valuation-dashboard.html" style="color:rgba(255,255,255,0.6);">Valuation Dashboard</a>
-    <a href="/careers.html" style="color:rgba(255,255,255,0.6);">Careers</a>
     <a href="/sentinel-demo.html" style="color:rgba(255,255,255,0.6);">Demo</a>
     <a href="/sitemap.html" style="color:rgba(255,255,255,0.45);">Sitemap</a>
     <a href="/transparency.html" style="color:rgba(255,255,255,0.45);">Transparency</a>
@@ -832,7 +844,7 @@
                         <span class="milestone-owner owner-joint">Joint</span>
                     </div>
                     <div class="milestone-detail">
-                        <p>Mutual NDA executed, Proof-of-Value agreement signed, $5,000 POV engagement fee processed. This fee applies toward your implementation cost at contract conversion. You receive a welcome packet, deployment checklist, and your dedicated deployment contact.</p>
+                        <p>Mutual NDA executed and the written pilot agreement signed, with the pilot fee quoted in writing beforehand. You receive a welcome packet, deployment checklist, and your dedicated deployment contact.</p>
                         <div class="milestone-deliverable">Signed POV Agreement + NDA</div>
                         <div class="milestone-deliverable">Welcome packet + deployment checklist sent to practice</div>
                         <div class="milestone-deliverable">BAA draft provided for attorney review (Pocono AI as Business Associate)</div>
@@ -956,7 +968,7 @@
                         <span class="milestone-owner owner-pocono">Pocono AI</span>
                     </div>
                     <div class="milestone-detail">
-                        <p>The Sentinel Node's document sanitization pipeline processes your exported PDFs: OCR (Tesseract + NVIDIA vision at 95% confidence threshold), chunking strategy calibration, metadata tagging, and quality verification. Chunking is tuned to your document types — clinical notes require different chunk boundaries than legal discovery documents. This is where the quality of your future queries is determined.</p>
+                        <p>The Sentinel Node's document sanitization pipeline processes your exported PDFs: OCR (Tesseract, with a confidence gate that starts at 92% and adjusts itself from staff corrections), chunking strategy calibration, metadata tagging, and quality verification. Chunking is tuned to your document types — clinical notes require different chunk boundaries than legal discovery documents. This is where the quality of your future queries is determined.</p>
                         <div class="milestone-deliverable">OCR quality report generated (per-document confidence scores)</div>
                         <div class="milestone-deliverable">Chunking strategy calibrated to your document structure</div>
                         <div class="milestone-deliverable">Documents flagged for re-export if below confidence threshold</div>
@@ -1138,9 +1150,9 @@
                         <span class="milestone-owner owner-joint">Joint</span>
                     </div>
                     <div class="milestone-detail">
-                        <p>Day 60 is the formal end of the Proof-of-Value period. Three paths: (1) Convert to a long-term managed service agreement — the $5,000 POV fee applies toward your implementation cost. (2) Extend the POV period by 30 days if you need more time. (3) End the engagement — a full data export is provided and the hardware is retrieved. All indexed data is exported before retrieval. After the minimum 12-month term, SSD data repositories containing practice-specific indexed documents are retained by your practice.</p>
+                        <p>Day 60 is the formal end of the Proof-of-Value period. Three paths: (1) Continue month to month on the same appliance, on the terms in your written agreement — there is no multi-year term. (2) Extend the pilot by agreement if you need more time. (3) End the engagement — a full data export is provided before the appliance is retrieved.</p>
                         <div class="milestone-deliverable">POV outcomes documented and signed off</div>
-                        <div class="milestone-deliverable">Conversion offer presented ($5,000 POV fee applies toward implementation)</div>
+                        <div class="milestone-deliverable">Continue, extend or end &mdash; your choice, in writing</div>
                         <div class="milestone-deliverable">Next steps agreed regardless of conversion decision</div>
                     </div>
                 </div>
@@ -1178,7 +1190,7 @@
     <!-- CTA -->
     <div class="timeline-cta">
         <h2 style="color:var(--white);margin:0 0 8px;border:none;">Ready to Start the Clock?</h2>
-        <p style="color:var(--light-text);max-width:520px;margin:0 auto 24px;line-height:1.8;">Q2 POV cohort has 3 slots available. The $5,000 engagement fee applies toward your implementation cost at contract conversion. Phase I Founding Deployment pricing is available to early partners during the initial rollout phase. Your data never leaves your building — from Day 1 to Day 60 and beyond.</p>
+        <p style="color:var(--light-text);max-width:520px;margin:0 auto 24px;line-height:1.8;">Each product starts with a short written pilot, and its fees are quoted in writing before you sign. Your data never leaves your building — from Day 1 to Day 60 and beyond.</p>
         <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;">
             <a href="mailto:marcus@poconoai.com?subject=60-Day%20POV%20Inquiry%20%E2%80%94%20PoconoAI.com&body=Hi%20Marcus%2C%0A%0AI%27m%20interested%20in%20the%2060-Day%20POV.%0A%0APractice%20type%3A%20%0ANumber%20of%20providers%3A%20%0AEHR%20system%3A%20%0ABest%20time%20to%20connect%3A%20" class="cta-button">&#9993; Start the Conversation</a>
             <a href="pricing.html" class="cta-button cta-button-light">See HaaS Pricing</a>
@@ -1192,21 +1204,18 @@
 <!-- v396 root-relative nav fix, Living Echo rebrand, Engineering & Drafting + Enterprise Estate Continuity links added (2026-06-19) -->
 <!-- v397 visual-mobile-QA + interest-form integration (2026-06-19) -->
 <!-- v397 visual-mobile-QA + interest-form integration (2026-06-19) -->
-<!-- v399 desktop-nav-normalization (2026-06-19) -->
-<!-- v399 desktop-nav-normalization (2026-06-19) -->
-<!-- v399 desktop-nav-normalization (2026-06-19) -->
-<!-- v399 desktop-nav-normalization (2026-06-19) -->
 <!-- INCLUDE:FOOTER -->
+<!-- v399 desktop-nav-normalization (2026-06-19) -->
 <footer role="contentinfo" style="background:#051622;border-top:1px solid rgba(255,255,255,0.08);padding:40px 24px 28px;font-size:0.85em;color:#8899aa;">
   <div style="max-width:1180px;margin:0 auto;">
 
     <div style="display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;padding:0 0 28px;margin-bottom:28px;border-bottom:1px solid rgba(255,255,255,0.07);">
       <div style="max-width:560px;">
-        <p style="margin:0 0 6px;font-size:1.05em;font-weight:700;color:#fff;">Local AI infrastructure for regulated practices.</p>
+        <p style="margin:0 0 6px;font-size:1.05em;font-weight:700;color:#fff;">Sentinel Node: local AI that stays in your building.</p>
         <p style="margin:0;font-size:0.95em;line-height:1.5;">Drafts with citations. Human review required. Sensitive documents stay under practice control. Simple path, deep proof.</p>
       </div>
       <div style="display:flex;gap:10px;flex-wrap:wrap;">
-        <a href="/contact.html" style="display:inline-flex;align-items:center;padding:11px 22px;border-radius:999px;background:#00c2a8;color:#04111a;font-weight:700;text-decoration:none;font-size:0.95em;">Request Pilot</a>
+        <a href="/contact.html#pilot" style="display:inline-flex;align-items:center;padding:11px 22px;border-radius:999px;background:#00c2a8;color:#04111a;font-weight:700;text-decoration:none;font-size:0.95em;">Request Pilot</a>
         <a href="/sentinel-demo.html" style="display:inline-flex;align-items:center;padding:11px 22px;border-radius:999px;border:1px solid rgba(0,194,168,0.55);color:#00c2a8;font-weight:700;text-decoration:none;font-size:0.95em;">Watch Demo</a>
       </div>
     </div>
@@ -1219,6 +1228,8 @@
           <a href="/start-here.html" style="color:#00c2a8;text-decoration:none;font-weight:600;">Start Here (3 min)</a>
           <a href="/for-physicians.html" style="color:#00c2a8;text-decoration:none;font-weight:600;">For Physicians</a>
           <a href="/for-attorneys.html" style="color:#00c2a8;text-decoration:none;font-weight:600;">For Attorneys</a>
+          <a href="/bill-what-you-built.html" style="color:#00c2a8;text-decoration:none;font-weight:600;">For Contractors</a>
+          <a href="/solutions.html#products" style="color:#00c2a8;text-decoration:none;font-weight:600;">All Products</a>
           <a href="/engineering-drafting/" style="color:#00c2a8;text-decoration:none;font-weight:600;">For Engineering &amp; Drafting Teams</a>
           <a href="/pilot-program.html" style="color:#00c2a8;text-decoration:none;font-weight:600;">Pilot Program</a>
           <a href="/training.html" style="color:#a78bfa;text-decoration:none;font-weight:600;">Training Hub</a>
@@ -1265,6 +1276,7 @@
         <p style="margin:0 0 10px;font-size:0.72em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.35);">Company</p>
         <div style="display:flex;flex-direction:column;gap:6px;">
           <a href="/about.html" style="color:#8899aa;text-decoration:none;">About Pocono AI</a>
+          <a href="/videos.html" style="color:#8899aa;text-decoration:none;">Films</a>
           <a href="/team.html" style="color:#8899aa;text-decoration:none;">Team &amp; Leadership</a>
           <a href="/why-pocono-ai.html" style="color:#8899aa;text-decoration:none;">Why Pocono AI</a>
           <a href="/founding-commercial-leadership.html" style="color:#00c2a8;text-decoration:none;font-weight:600;">Join Us</a>
@@ -1280,9 +1292,10 @@
       <div>
         <p style="margin:0 0 10px;font-size:0.72em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.35);">Founder Projects</p>
         <div style="display:flex;flex-direction:column;gap:6px;">
+          <a href="/veteran-node/" style="color:#c9973f;text-decoration:none;font-weight:700;">Veteran Node &#x2605;</a>
           <a href="/rehability/" style="color:#a78bfa;text-decoration:none;font-weight:700;">Rehability &#x2605;</a>
           <a href="/rehability/marcus-memory-helper/" style="color:#a78bfa;text-decoration:none;font-weight:600;">&#8627; Marcus's Memory Helper</a>
-          <a href="/sentinel-home/" style="color:#00c2a8;text-decoration:none;font-weight:600;">Sentinel Home Edition</a>
+          <a href="/sentinel-home/" style="color:#00c2a8;text-decoration:none;font-weight:600;">Home Node</a>
           <a href="/living-memorials/" style="color:#8899aa;text-decoration:none;">Living Echo</a>
           <a href="/living-memorials/marcus-odell/" style="color:#8899aa;text-decoration:none;">Marcus&rsquo;s Living Echo</a>
           <a href="/living-memorials/enterprise-estate-continuity.html" style="color:#8899aa;text-decoration:none;">Enterprise Estate Continuity</a>
@@ -1310,11 +1323,11 @@
 
     <div style="border-top:1px solid rgba(255,255,255,0.07);padding-top:20px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;">
       <p style="margin:0;font-size:0.9em;">&copy; 2026 Pocono AI, LLC &nbsp;&#183;&nbsp; East Stroudsburg, PA &nbsp;&#183;&nbsp; <a href="mailto:marcus@poconoai.com" style="color:#8899aa;">marcus@poconoai.com</a> &nbsp;&#183;&nbsp; <a href="tel:+15705340602" style="color:#8899aa;">(570) 534-0602</a></p>
-      <p style="margin:0;font-size:0.88em;"><a href="/audit.html" style="color:#5dade2;text-decoration:none;">Transparency v402</a></p>
+      <p style="margin:0;font-size:0.88em;"><a href="/audit.html" style="color:#5dade2;text-decoration:none;">Transparency v405</a></p>
     </div>
   </div>
 </footer>
-<script src="/search.js?v=402" defer></script>
+<script src="/search.js?v=405" defer></script>
 <!-- /INCLUDE:FOOTER -->
 
 <script>
@@ -1371,8 +1384,8 @@
     });
 </script>
 
-<script src="search-index.js?v=402" defer></script>
-<script src="nav.js?v=402" defer></script>
-<script src="pilot-cta.js?v=402" defer></script>
+<script src="search-index.js?v=405" defer></script>
+<script src="nav.js?v=405" defer></script>
+<script src="pilot-cta.js?v=405" defer></script>
 </body>
 </html>

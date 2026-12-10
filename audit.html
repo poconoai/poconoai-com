@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<html lang="en"><!-- v402 2026-07-06 CTO-COO-Valuation-Dashboard-full-site-stamp -->
+<html lang="en"><!-- v405 2026-12-09 search-SEO-AEO-full-site-stamp -->
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="description" content="Release audit log for poconoai.com. Zero third-party runtime dependencies. Structured data changelog. Link integrity and version history.">
-<title>Release Audit Log &amp; Transparency Report — v402 — Pocono AI</title>
+<title>Release Audit Log &amp; Transparency Report — v405 — Pocono AI</title>
 <meta property="og:title" content="Release Audit Log & Transparency Report — Pocono AI">
 <meta property="og:description" content="Complete release audit log for poconoai.com. Zero third-party runtime dependencies. Citation hardening changelog. Structured data release notes.">
 <meta property="og:type" content="website">
@@ -21,9 +21,9 @@
 <meta name="twitter:description" content="Release changelog and zero-telemetry transparency report for poconoai.com.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="alternate icon" href="favicon.ico">
-<link rel="stylesheet" href="styles.css?v=402">
-<link rel="stylesheet" href="nav-v2026.css?v=402">
-<link rel="stylesheet" href="brand-v292.css?v=402">
+<link rel="stylesheet" href="styles.css?v=405">
+<link rel="stylesheet" href="nav-v2026.css?v=405">
+<link rel="stylesheet" href="brand-v292.css?v=405">
 <link rel="canonical" href="https://poconoai.com/audit.html">
 <style>
 /* audit.html -- minimal, no external assets */
@@ -144,23 +144,21 @@ table.audit-tbl th { color: var(--teal,#00c2a8); font-weight: 600; }
 <!-- v385 root-relative nav fix (2026-06-17) -->
 <!-- v396 full-site-optimization-pass (2026-06-19) -->
 <!-- v396 full-site-optimization-pass (2026-06-19) -->
-<!-- v399 desktop-nav normalization: 7 primary items + More dropdown (2026-06-19) -->
-<!-- v399 desktop-nav normalization: 7 primary items + More dropdown (2026-06-19) -->
-<!-- v399 desktop-nav normalization: 7 primary items + More dropdown (2026-06-19) -->
-<!-- v399 desktop-nav normalization: 7 primary items + More dropdown (2026-06-19) -->
-<!-- v399 desktop-nav normalization: 7 primary items + More dropdown (2026-06-19) -->
 <!-- INCLUDE:HEADER -->
+<!-- v399 desktop-nav normalization: 7 primary items + More dropdown (2026-06-19) -->
+<!-- v405 2026-12: Physicians · Attorneys · Contractors · Products · Sentinel Node · Living Echo · Contact + More (Marc 2026-12-09 21:16: keep "Contractors" in the bar; Bill What You Built is named in its tooltip, the More menu, the homepage quick links and search); full product list in More and the mobile panel -->
 <div id="hitl-notice" style="background:#0a1929;padding:4px 16px;text-align:center;font-size:12px;color:#4a5568;border-bottom:1px solid rgba(255,255,255,0.06);letter-spacing:0.01em;">Human-in-the-Loop required: licensed professionals verify all outputs before clinical or legal action</div>
 <header role="banner">
   <div class="header-inner">
     <a href="/index.html" class="logo" aria-label="Pocono AI Home">
-      <img src="/logo.svg?v=402" alt="" width="36" height="36" decoding="async" loading="eager" aria-hidden="true" style="display:inline-block;">
+      <img src="/logo.svg?v=405" alt="" width="36" height="36" decoding="async" loading="eager" aria-hidden="true" style="display:inline-block;">
       Pocono <span>AI</span>
     </a>
     <nav id="desktop-nav" aria-label="Main navigation">
-      <div class="nav-item"><a href="/index.html" class="nav-direct">Home</a></div>
       <div class="nav-item"><a href="/for-physicians.html" class="nav-direct">Physicians</a></div>
       <div class="nav-item"><a href="/for-attorneys.html" class="nav-direct">Attorneys</a></div>
+      <div class="nav-item"><a href="/bill-what-you-built.html" class="nav-direct" data-nav-contractors title="Bill What You Built — find work you did but did not bill (contractors and trades)">Contractors</a></div>
+      <div class="nav-item"><a href="/solutions.html#products" class="nav-direct">Products</a></div>
       <div class="nav-item"><a href="/sentinel-node.html" class="nav-direct nav-hub" style="color:#d5a94f;border:1px solid rgba(213,169,79,0.45);border-radius:999px;padding:6px 13px;">Sentinel Node</a></div>
       <div class="nav-item"><a href="/living-memorials/" class="nav-direct">Living Echo</a></div>
       <div class="nav-item"><a href="/contact.html" class="nav-direct">Contact</a></div>
@@ -184,10 +182,17 @@ table.audit-tbl th { color: var(--teal,#00c2a8); font-weight: 600; }
 <!-- "More" overflow dropdown — sibling of <header> so position:fixed escapes header's stacking context. Wired by nav.js via data-dropdown="menu-more". -->
 <div class="nav-dropdown" id="menu-more" aria-label="More navigation">
   <p class="nav-dd-section">Products</p>
-  <a href="/engineering-drafting/">Drafting &amp; Engineering Edition</a>
-  <a href="/sentinel-home/">Sentinel Home Edition</a>
-  <a href="/rehability/" style="color:#a78bfa;font-weight:700;">Rehability — Assistive Tools &#x2605;</a>
-  <a href="/living-memorials/enterprise-estate-continuity.html">Enterprise Estate Continuity</a>
+  <a href="/solutions.html#products" style="font-weight:700;">All products &rarr;</a>
+  <a href="/engineering-drafting/">Drafting &amp; Engineering</a>
+  <a href="/bill-what-you-built.html">Bill What You Built</a>
+  <a href="/bail-pi.html">Bail &amp; PI Desk</a>
+  <a href="/enterprise.html">Enterprise team workspace</a>
+  <a href="/living-memorials/enterprise-estate-continuity.html">Estate Continuity</a>
+  <a href="/founder-node.html">Founder Node</a>
+  <a href="/sentinel-home/">Home Node</a>
+  <a href="/rehability/" style="color:#a78bfa;font-weight:700;">Rehability &amp; Memory Helper &#x2605;</a>
+  <a href="/daylight.html">Daylight</a>
+  <a href="/veteran-node/">Veteran Node</a>
   <p class="nav-dd-section">Capabilities</p>
   <a href="/evidence-room.html">Evidence Room</a>
   <a href="/push-button-deliverables.html">Push-Button Deliverables</a>
@@ -201,6 +206,8 @@ table.audit-tbl th { color: var(--teal,#00c2a8); font-weight: 600; }
   <a href="/investors-hub.html">Investor Hub</a>
   <a href="/valuation-dashboard.html">Valuation Dashboard</a>
   <a href="/about.html">About</a>
+  <a href="/videos.html">Films</a>
+  <a href="/careers.html">Careers &middot; We&rsquo;re hiring</a>
   <p class="nav-dd-section">Trust &amp; Legal</p>
   <a href="/transparency.html">Transparency</a>
   <a href="/audit.html">Audit Log</a>
@@ -226,8 +233,10 @@ table.audit-tbl th { color: var(--teal,#00c2a8); font-weight: 600; }
   <!-- Core paths -->
   <div class="mob-static-links">
     <a href="/index.html">Home</a>
+    <a href="/solutions.html#products" style="font-weight:700;">All products</a>
     <a href="/for-physicians.html">Physicians</a>
     <a href="/for-attorneys.html">Attorneys</a>
+    <a href="/bill-what-you-built.html">Contractors (Bill What You Built)</a>
     <a href="/engineering-drafting/">Engineering &amp; Drafting</a>
     <a href="/pilot-program.html">Pilot Program</a>
     <a href="/how-it-works.html">How It Works</a>
@@ -235,11 +244,14 @@ table.audit-tbl th { color: var(--teal,#00c2a8); font-weight: 600; }
     <a href="/pricing.html">Pricing</a>
     <a href="/contact.html">Contact</a>
     <a href="/living-memorials/">Living Echo</a>
+    <a href="/sentinel-home/">Home Node</a>
     <a href="/rehability/" style="color:#a78bfa;font-weight:700;">Rehability</a>
+    <a href="/veteran-node/">Veteran Node</a>
     <a href="/about.html">About</a>
+    <a href="/videos.html">Films</a>
+    <a href="/careers.html">Careers &middot; We&rsquo;re hiring</a>
     <a href="/team.html" style="color:rgba(255,255,255,0.6);">Team &amp; Leadership</a>
     <a href="/valuation-dashboard.html" style="color:rgba(255,255,255,0.6);">Valuation Dashboard</a>
-    <a href="/careers.html" style="color:rgba(255,255,255,0.6);">Careers</a>
     <a href="/sentinel-demo.html" style="color:rgba(255,255,255,0.6);">Demo</a>
     <a href="/sitemap.html" style="color:rgba(255,255,255,0.45);">Sitemap</a>
     <a href="/transparency.html" style="color:rgba(255,255,255,0.45);">Transparency</a>
@@ -270,14 +282,14 @@ table.audit-tbl th { color: var(--teal,#00c2a8); font-weight: 600; }
     </div>
   </div>
 
-  <h1>Release Audit Log &amp; Transparency Report — v402</h1>
+  <h1>Release Audit Log &amp; Transparency Report — v405</h1>
 
   <div class="audit-meta">
-    <strong>Audit date:</strong> July 6, 2026<br>
-    <strong>Site version:</strong> v402<br>
+    <strong>Audit date:</strong> December 9, 2026<br>
+    <strong>Site version:</strong> v405<br>
     <strong>Scope:</strong> The public Pocono AI marketing website (poconoai.com) &mdash; static HTML pages, CSS, JS, and assets served from this repository.<br>
     <strong>Out of scope:</strong> The Sentinel Node product itself, customer deployments, and any pilot installations. Product architecture is documented separately on <a href="architecture.html">architecture.html</a> and <a href="trust.html">trust.html</a>.<br>
-    <strong>Next audit:</strong> Q3 2026 or on next major release, whichever comes first.
+    <strong>Next audit:</strong> Q1 2027 or on next major release, whichever comes first.
   </div>
 
   <div class="disclaimer">
@@ -285,7 +297,33 @@ table.audit-tbl th { color: var(--teal,#00c2a8); font-weight: 600; }
   </div>
 
   <div class="disclaimer" style="border-left:4px solid var(--teal,#00c2a8);">
-    <strong>Current transparency posture (v402).</strong> Pocono AI is pre-pilot / pre-revenue unless otherwise updated by the founder. Sentinel Node is governed AI infrastructure, not autonomous decision-making. All outputs &mdash; medical, legal, engineering, or continuity-related &mdash; are drafts, packets, retrieval support, summaries, or decision-support artifacts that require human review before use. No medical, legal, engineering, estate, fiduciary, or financial decision is delegated to AI on this site or in the product as described. The site maintains a zero-telemetry, local-first, privacy-first posture for customer-facing product claims. The founder may use external cloud AI tools for his own planning, drafting, or development work; customer deployments are positioned around governed, local, private infrastructure where applicable, and the two postures are not conflated. Living Echo and its Enterprise Estate Continuity edition preserve knowledge, intent, memory, documentation, and continuity context &mdash; they do not replace lawyers, estate documents, fiduciaries, executors, or human stewards. Sentinel Node &mdash; Drafting &amp; Engineering Edition supports technical drafting and documentation workflows &mdash; it does not replace licensed engineers, architects, code officials, QA sign-off, or professional judgment.
+    <strong>Current transparency posture (v405).</strong> Pocono AI is pre-pilot / pre-revenue unless otherwise updated by the founder. Sentinel Node is governed AI infrastructure, not autonomous decision-making. All outputs &mdash; medical, legal, engineering, or continuity-related &mdash; are drafts, packets, retrieval support, summaries, or decision-support artifacts that require human review before use. No medical, legal, engineering, estate, fiduciary, or financial decision is delegated to AI on this site or in the product as described. The site maintains a zero-telemetry, local-first, privacy-first posture for customer-facing product claims. The founder may use external cloud AI tools for his own planning, drafting, or development work; customer deployments are positioned around governed, local, private infrastructure where applicable, and the two postures are not conflated. Living Echo and its Enterprise Estate Continuity edition preserve knowledge, intent, memory, documentation, and continuity context &mdash; they do not replace lawyers, estate documents, fiduciaries, executors, or human stewards. Sentinel Node &mdash; Drafting &amp; Engineering Edition supports technical drafting and documentation workflows &mdash; it does not replace licensed engineers, architects, code officials, QA sign-off, or professional judgment.
+  </div>
+
+  <div class="disclaimer" style="border-left:4px solid var(--gold,#d5a94f);">
+    <strong>v405 &mdash; 2026-12-09 &mdash; Search bar, SEO &amp; answer-engine (AEO) pass, sitemaps &amp; full-site version stamp.</strong><br>
+    <strong>Release summary:</strong> Made every product easy to find, both on the site and from search and answer engines (Google, Bing, ChatGPT, Claude, Perplexity). No product claims were strengthened; new answers repeat what each product page already says.<br>
+    <strong>Search bar:</strong> the on-site search now uses each page&rsquo;s keywords (the words people type, e.g. &ldquo;contractors&rdquo;, &ldquo;bill what you build&rdquo;, &ldquo;plumber&rdquo;, &ldquo;how much&rdquo;, &ldquo;pre-seed&rdquo;), tolerates near-misses (&ldquo;billing&rdquo; finds &ldquo;bill&rdquo;, &ldquo;build&rdquo; finds &ldquo;built&rdquo;), and shows the closest pages when no page holds every word. 178 pages are searchable (was 169). The empty search box suggests the products.<br>
+    <strong>Finding Bill What You Built:</strong> the menu keeps &ldquo;Contractors&rdquo;, now with a &ldquo;Bill What You Built&rdquo; tooltip; the homepage hero adds a &ldquo;Go straight to&rdquo; row naming Medical, Legal, Bill What You Built, Bail &amp; PI and Your Living Echo.<br>
+    <strong>Answer engines:</strong> each of the 12 product pages opens a &ldquo;Quick answers&rdquo; block (what it is, who it is for, how to start and what it costs) with matching FAQ structured data; <code>robots.txt</code> names and welcomes the search and answer crawlers; the plain-language Q&amp;A page (<a href="plain.html">plain.html</a>) is no longer hidden from search, after four overstated sentences on it were corrected; the organization record gains its founder, address and contact; a short <a href="llms.txt">llms.txt</a> lists the products.<br>
+    <strong>Sitemaps:</strong> <code>sitemap.xml</code> gains 14 public pages that were missing (175 URLs); <a href="sitemap.html">sitemap.html</a> gains Veteran Node, the plain-language page, the Day One Deployment Guide and the game lab (183 entries). Older copies of the installation simulator and a sound-test page are marked noindex.<br>
+    <strong>Team:</strong> the <a href="team.html">Team</a> and <a href="about.html">About</a> pages now honor the late Kaylynn Weikel, Vice President of Patient Relations, in memoriam &mdash; we cannot credit her enough. Added Justin Hockin (Chief Financial Officer), Talia Teiuliyn (Executive / Operations), Jensen Wirth (Business Development), Brian Teague (AI Engineering) and Gwen Raub (AI Engineering Trainee &amp; Testing); Marcus O&rsquo;Dell&rsquo;s title updated to Founder &amp; Visionary Technologist. Same updates on the investors, careers and sitemap pages.<br>
+    <strong>Films &amp; hiring:</strong> new <a href="videos.html">Films</a> page (&ldquo;Who Has Your Data?&rdquo; Episode 3; &ldquo;We Are Hiring&rdquo; 60 and 15 seconds), self-hosted with video structured data; <a href="careers.html#now-hiring">Careers</a> opens with the Sales &amp; Business Development Executive role and its pay structure. Each film&rsquo;s own disclosures (dramatization, fictional people, AI-assisted voices) are repeated in text.<br>
+    <strong>Ten-expert review:</strong> five web-development and five security reviewers (simulated, as automated checks over every public page, 100-point scorecards). Fixed: 40 over-long descriptions, 21 over-long titles, social-share tags on 25 pages, basic structured data on 30 pages, FAQ markup that did not match the visible page (13 questions removed from markup), 25 unlabeled form controls, privacy-enhanced YouTube embeds (youtube-nocookie.com) on 4 pages, a referrer policy on 19 pages, 4 broken links in this log&rsquo;s own history, image dimensions, and JavaScript syntax errors on 4 pages left from earlier banner removals. 66 PNG images were compressed losslessly in appearance (105.9 MB &rarr; 37.4 MB) without changing any file name. A <code>.well-known/security.txt</code> gives security researchers a contact. Scores after fixes: 95, 98, 98, 99, 100 (web) and 99, 99, 99, 100, 99 (security).<br>
+    <strong>Dependencies:</strong> no new third-party hosts. (The Veteran Node page&rsquo;s LinkedIn video embed and the game lab&rsquo;s Loopit embed predate this release and are noted for review.)<br>
+    <strong>Version-stamp pass:</strong> pages restamped to <code>v405</code>; public asset cache-busting references bumped to <code>?v=405</code>; footer labels read Transparency v405.
+  </div>
+
+  <div class="disclaimer" style="border-left:4px solid var(--gold,#d5a94f);">
+    <strong>v404 &mdash; 2026-12-09 &mdash; Sentinel Node alignment refresh (12 products), per-product pricing, $2M pre-seed round &amp; full-site version stamp.</strong><br>
+    <strong>Release summary:</strong> The public site was brought into line with the shipped Sentinel Node (core 4.23.163, release 2026-11-26-1300, Daylight 1.9.6). Every product claim was checked against the application&rsquo;s own status registry, code and tests; claims the software does not support were reworded or removed, and each product page now says what it does today and its plain limits.<br>
+    <strong>Products:</strong> new pages for <a href="bill-what-you-built.html">Bill What You Built</a>, <a href="bail-pi.html">Bail &amp; PI Desk</a>, <a href="enterprise.html">Sentinel Enterprise</a>, <a href="founder-node.html">Founder Node</a> and <a href="daylight.html">Daylight</a>; &ldquo;what it does today&rdquo; sections on Medical, Legal, Engineering, Home Node, Your Living Echo, Veteran Node and Estate Continuity; one product directory on <a href="solutions.html#products">solutions.html</a> and the homepage; navigation reaches all 12 products within two clicks.<br>
+    <strong>Pricing:</strong> practice fees for Medical, Legal and Bill What You Built are quoted in writing; Medical Edition is a 60-day paid pilot, then month to month. Your Living Echo shows its published plans (Self-Service, Premium, White Glove Concierge) and its after-a-passing terms. The ROI and simulation calculators now take the visitor&rsquo;s own quote or show the break-even fee.<br>
+    <strong>Investors:</strong> the round is a $2 million pre-seed round; the earlier $750K two-tranche figures were removed. Investor data-room files, the investor deck and the financial forecast are no longer served from this site.<br>
+    <strong>Trust &amp; technical pages:</strong> update custody, USB rules, disk encryption, operating system (Ubuntu 26.04 LTS), OCR confidence gate and failover now match the software&rsquo;s documented limits.<br>
+    <strong>Housekeeping:</strong> the Living Echo landing page&rsquo;s unclosed comment (which hid its title and styles) was fixed; &ldquo;Live Demo&rdquo; renamed &ldquo;Sample Library&rdquo; (pre-computed answers); duplicate working copies became noindex &ldquo;moved&rdquo; pages; unreferenced files removed; organization founding date corrected to 2026-03-27; sitemap dates and the search index refreshed.<br>
+    <strong>Dependencies:</strong> no new third-party hosts. External services remain Google Fonts, Umami, Cal.com and the disclosed Google Form.<br>
+    <strong>Version-stamp pass:</strong> pages restamped to <code>v404</code>; public asset cache-busting references bumped to <code>?v=404</code>; footer labels read Transparency v404. (v403 was used once, for the Veteran Node page in June 2026.)
   </div>
 
   <div class="disclaimer" style="border-left:4px solid var(--gold,#d5a94f);">
@@ -293,7 +331,7 @@ table.audit-tbl th { color: var(--teal,#00c2a8); font-weight: 600; }
     <strong>Release summary:</strong> Added <strong>Micah Yoder</strong> as Chief Technology Officer and updated <strong>Brian Wirth</strong> to Fractional COO / Critical Advisory Board Member on the public team presence. Published a new investor-facing <a href="valuation-dashboard.html">Valuation Dashboard</a> page describing the company&rsquo;s five-year, $1B+ valuation goal in terms of ARR, MRR, setup fees, retention, margins, and operating milestones &mdash; explicitly framed as a forward-looking goal, not a current-valuation claim.<br>
     <strong>Team/About updates:</strong> Updated <code>team.html</code> and <code>about.html</code> with a new &ldquo;Technology Leadership&rdquo; group for Micah Yoder (photo, provisional bio marked as incoming) and Brian Wirth&rsquo;s corrected title and photo. Updated <code>investors.html</code> team grid and closed the now-filled &ldquo;Fractional CTO&rdquo; open-role listing in <code>investors.html</code> and <code>careers.html</code>.<br>
     <strong>Navigation/sitemap:</strong> Added Valuation Dashboard and Investor Hub links to <code>partials/header.html</code> (More dropdown + mobile nav), propagated site-wide via <code>tools/build-partials.js</code>. Linked from <code>investors-hub.html</code> and <code>investors.html</code>. Added to <code>sitemap.html</code>, <code>sitemap.xml</code>, and <code>search-index.js</code>.<br>
-    <strong>Version-stamp pass:</strong> Restamped every full HTML page carrying an <code>&lt;html&gt;</code> document root to <code>v402</code> (187 pages), including pages that previously carried the v401 stamp. Bumped all public asset cache-busting references from <code>?v=401</code> to <code>?v=402</code> (1,253 references across HTML/CSS/JS) and refreshed visible footer transparency labels from <code>Transparency v401</code> to <code>Transparency v402</code> (167 pages).<br>
+    <strong>Version-stamp pass:</strong> Restamped every full HTML page carrying an <code>&lt;html&gt;</code> document root to <code>v402</code> (187 pages), including pages that previously carried the v401 stamp. Bumped all public asset cache-busting references from <code>?v=401</code> to <code>?v=402</code> (1,253 references across HTML/CSS/JS) and refreshed visible footer transparency labels from <code>Transparency v401</code> to <code>Transparency v405</code> (167 pages).<br>
     <strong>Dependency correction (undisclosed third-party calls removed):</strong> A site-wide dependency sweep for this release found that five orphaned, non-indexed draft pages &mdash; <code>solutions_updated.html</code>, <code>legal-admin-burden_updated.html</code>, <code>why-pocono-ai_updated.html</code>, <code>competitive-analysis_updated.html</code>, and <code>for-attorneys - Copy.html</code> &mdash; still carried a <strong>Umami cloud analytics script</strong> (<code>cloud.umami.is/script.js</code>) and <strong>Google Fonts preconnect hints</strong> left over from before the sitewide v186/v245 removal of those dependencies. This directly contradicted the site&rsquo;s standing &ldquo;YouTube is the only third-party dependency&rdquo; / zero-telemetry claim below. All five instances of the Umami script and all associated Google Fonts preconnect tags were removed from these pages; the stale &ldquo;we temporarily utilize Umami&rdquo; note on <code>why-pocono-ai_updated.html</code> was corrected to state the page carries zero third-party analytics, consistent with the rest of the site. These five pages remain orphaned (unlinked, not in the sitemap) per the standing non-destructive operating rule &mdash; not deleted, just brought back into line with the site&rsquo;s stated dependency posture. <strong>Noted but out of scope for this pass:</strong> the self-contained <code>games/</code> subdirectory (explicitly off-funnel, excluded from the standard header/footer/nav system by design) loads Google Fonts and one Loopit game embed; this was already disclosed at the time those games were added (see v363 entry below) and is not covered by the &ldquo;YouTube is the only third-party dependency&rdquo; claim, which applies to the core marketing funnel. Flagged here for founder awareness rather than silently left out.<br>
     <strong>Verification:</strong> A release scan confirms every full HTML page is stamped v402, no live public asset cache-buster remains at v401, and the current public footer/version labels resolve to v402. Ran a local link/image reference scan (~21,600 references across 194 pages) diffed against the pre-change baseline: zero new broken links or images introduced. HTML tag-balance and JS syntax checks passed on every file touched. Historical changelog prose remains preserved as release history where appropriate.<br>
     <strong>Files changed:</strong> <code>team.html</code>, <code>about.html</code>, <code>investors.html</code>, <code>investors-hub.html</code>, <code>careers.html</code>, <code>sitemap.html</code>, <code>sitemap.xml</code>, <code>search-index.js</code>, <code>partials/header.html</code>, <code>valuation-dashboard.html</code> (new), <code>solutions_updated.html</code>, <code>legal-admin-burden_updated.html</code>, <code>why-pocono-ai_updated.html</code>, <code>competitive-analysis_updated.html</code>, <code>for-attorneys - Copy.html</code>, this file, <code>transparency.html</code>, and all public HTML/CSS/JS files via the version-stamp and cache-bust pass.<br>
@@ -694,7 +732,7 @@ table.audit-tbl th { color: var(--teal,#00c2a8); font-weight: 600; }
   <p><strong>Release:</strong> v352 &mdash; Documentation Hub and navigation simplification (&ldquo;Simple path. Deep proof.&rdquo;). Information-architecture release; no product capabilities changed and claim strength was not increased. SCOPE: (1) DOCUMENTATION HUB &mdash; a new deep-proof library was created at <a href="documentation-hub/">/documentation-hub/</a> with a landing page and eight section indexes (Clinical, Legal, Technical, Governance, Tools, Investors, Research, Transparency). The hub pages are self-contained, carry their own Documentation-Hub navigation (Hub Home, the eight sections, and a link back to the main site), and route to the existing content pages by root-relative links; no existing page was moved or deleted, so all prior URLs are preserved and SEO is retained. The hub directory is excluded from the partial-injection build so it keeps its own navigation. (2) NAVIGATION SIMPLIFICATION &mdash; the main-site header was flattened from the prior eight mega-menu sections into nine direct buyer links: Start Here, Physicians, Attorneys, How It Works, Trust &amp; Audit, Pilot / Pricing, About, Contact, and a visually distinct Documentation Hub gateway. The deep pages that previously lived in the mega-menus remain reachable through the Documentation Hub, the footer, and the sitemap. The search panel and the two persistent CTAs (Request Pilot, See Demo) are retained; the mobile menu mirrors the nine links. (3) NEW PAGE &mdash; <a href="how-it-works.html">how-it-works.html</a>, a plain-language six-step workflow page (documents enter a controlled local environment; approved sources are indexed; the AI retrieves passages; a draft is produced with citations; a qualified human approves, edits, rejects, or escalates; an audit record is preserved) understandable to a non-technical office manager. (4) HOMEPAGE &mdash; the homepage body was rebuilt as a calm buyer page: one headline, a short Sentinel Node explainer, two audience cards (physicians, attorneys), a five-step how-it-works strip, a trust section, a 60-day pilot section, and explicit CTAs (start a physician pilot, start a law firm pilot, review the Documentation Hub); the prior research-archive-style homepage sections were removed from the homepage while the underlying pages they linked remain retained and reachable via the hub. (5) FOOTER &mdash; rebuilt as a calmer four-column directory (For You, Documentation Hub, Company, Resources &amp; Legal) led by the Documentation Hub, with a site-wide medical / legal disclaimer line added. (6) VERSION / CACHE-BUST &mdash; asset cache-bust strings normalised ?v=383 &rarr; ?v=383 site-wide (historical ?v= mentions inside this changelog prose intentionally preserved); HTML comment stamps and footer Transparency labels updated to v352. (7) SITEMAP / SEARCH &mdash; <a href="sitemap.html">sitemap.html</a>, sitemap.xml, and the on-site search index were updated to include how-it-works.html and the nine Documentation Hub URLs. CLAIMS SAFETY: this release reorganised navigation and presentation; no HIPAA, legal, privilege, clinical, or compliance claims were added or strengthened, the medical / legal disclaimers were expanded, and the hub uses the same &ldquo;designed to / intended to support&rdquo; framing as the rest of the site. Internal HTML link check: zero broken links across the main site and the Documentation Hub. No runtime JS includes beyond the existing nav script, no server-side includes, no framework; deployed HTML is fully static and crawlable. Zero new external dependencies.<br>
 
   <h2>Previous releases</h2>
-  <p><strong>Release:</strong> v351 &mdash; Pilot funnel, navigation restructure, trust polish, and diligence compression. Structural / UX / copy release; no product capabilities changed. SCOPE: (1) GLOBAL NAVIGATION &mdash; the header was restructured from the prior eight-section menu (Start Here, Solutions, Platform, Governance, Tools &amp; Demos, Evidence, Investors, Company) into a leaner buyer-priority architecture: Start Here, Physicians, Attorneys, Platform, Tools, Evidence, Investors, and Contact (Contact is a direct link). Governance was folded into Platform as a dedicated &ldquo;Governance &amp; Trust&rdquo; column; the Company section was demoted to the footer and the mobile menu. Physicians and Attorneys are now first-class top-level mega-menus so the two primary buyer journeys are reachable in one click. The two persistent calls to action (Request Pilot &rarr; <a href=\"contact.html\">contact.html</a>, See Demo &rarr; <a href=\"sentinel-demo.html\">sentinel-demo.html</a>) are retained. (2) PILOT FUNNEL &mdash; the homepage hero was rebuilt around explicit pilot CTAs (Start a Physician Pilot, Start a Law Firm Pilot, See the Demo, Investor Brief) and a new &ldquo;Choose your path&rdquo; routing band sends physicians, attorneys, IT / compliance, and investors to the right next page; the physician and attorney pages gained a clear pilot-start band near the top with first-workflow framing (physician: prior authorization, denials &amp; appeals, documentation packets, inbox relief; attorney: privileged review, discovery, deposition prep, matter chronology). (3) NEW PAGE &mdash; <a href=\"maturity-disclosure.html\">maturity-disclosure.html</a>, a candid &ldquo;What we have / What we do not yet claim&rdquo; page stating company stage (pre-seed, founder-led, no completed production pilot) and the claims boundary, surfaced from Start Here, Evidence, Investors, and the footer. (4) COMPLIANCE LANGUAGE HARDENING &mdash; buyer- and investor-facing absolutes were softened site-wide: &ldquo;liability removal / we sell liability removal&rdquo; &rarr; &ldquo;liability reduction&rdquo;; &ldquo;HIPAA-compliant document processing&rdquo; &rarr; &ldquo;HIPAA-aligned&rdquo;; &ldquo;impossible to audit&rdquo; &rarr; &ldquo;extremely difficult to audit&rdquo;; &ldquo;guaranteed MRR&rdquo; &rarr; &ldquo;contracted MRR (illustrative)&rdquo;; &ldquo;liability elimination&rdquo; &rarr; &ldquo;liability reduction&rdquo;; &ldquo;no risk&rdquo; &rarr; &ldquo;reduced risk&rdquo;; &ldquo;guaranteed from day one&rdquo; &rarr; &ldquo;from day one.&rdquo; On the investor page the unsubstantiated &ldquo;$2M E&amp;O insurance in place&rdquo; claim was removed, SOC 2 was reframed as planned (not in progress), and hard metrics were qualified as illustrative pre-pilot projections with explicit pre-seed / founder-led / no-completed-production-pilot framing. Honest negative examples and correctly qualified FAQ answers were left intact. (5) VERSION / TRUST FIX &mdash; the audit page&rsquo;s title, H1, and site-version fields were reconciled (they previously disagreed across v349 / v350) and all now read v351; asset cache-bust strings normalised ?v=383 &rarr; ?v=383 site-wide (historical ?v= mentions inside this changelog prose intentionally preserved); HTML comment stamps and footer Transparency labels updated to v351. (6) SITEMAP / SEARCH &mdash; <a href=\"sitemap.html\">sitemap.html</a>, sitemap.xml, and the on-site search index were updated to include maturity-disclosure.html with lastmod 2026-06-07. CLAIMS SAFETY: this release reduced claim strength rather than increasing it; no HIPAA, legal, privilege, or compliance claims were added, and the maturity-disclosure page makes the company&rsquo;s pre-production status explicit. Internal HTML link check: zero broken links. No runtime JS includes, no server-side includes, no framework; deployed HTML is fully static and crawlable. Zero new external dependencies.<br>
+  <p><strong>Release:</strong> v351 &mdash; Pilot funnel, navigation restructure, trust polish, and diligence compression. Structural / UX / copy release; no product capabilities changed. SCOPE: (1) GLOBAL NAVIGATION &mdash; the header was restructured from the prior eight-section menu (Start Here, Solutions, Platform, Governance, Tools &amp; Demos, Evidence, Investors, Company) into a leaner buyer-priority architecture: Start Here, Physicians, Attorneys, Platform, Tools, Evidence, Investors, and Contact (Contact is a direct link). Governance was folded into Platform as a dedicated &ldquo;Governance &amp; Trust&rdquo; column; the Company section was demoted to the footer and the mobile menu. Physicians and Attorneys are now first-class top-level mega-menus so the two primary buyer journeys are reachable in one click. The two persistent calls to action (Request Pilot &rarr; <a href="contact.html">contact.html</a>, See Demo &rarr; <a href="sentinel-demo.html">sentinel-demo.html</a>) are retained. (2) PILOT FUNNEL &mdash; the homepage hero was rebuilt around explicit pilot CTAs (Start a Physician Pilot, Start a Law Firm Pilot, See the Demo, Investor Brief) and a new &ldquo;Choose your path&rdquo; routing band sends physicians, attorneys, IT / compliance, and investors to the right next page; the physician and attorney pages gained a clear pilot-start band near the top with first-workflow framing (physician: prior authorization, denials &amp; appeals, documentation packets, inbox relief; attorney: privileged review, discovery, deposition prep, matter chronology). (3) NEW PAGE &mdash; <a href="maturity-disclosure.html">maturity-disclosure.html</a>, a candid &ldquo;What we have / What we do not yet claim&rdquo; page stating company stage (pre-seed, founder-led, no completed production pilot) and the claims boundary, surfaced from Start Here, Evidence, Investors, and the footer. (4) COMPLIANCE LANGUAGE HARDENING &mdash; buyer- and investor-facing absolutes were softened site-wide: &ldquo;liability removal / we sell liability removal&rdquo; &rarr; &ldquo;liability reduction&rdquo;; &ldquo;HIPAA-compliant document processing&rdquo; &rarr; &ldquo;HIPAA-aligned&rdquo;; &ldquo;impossible to audit&rdquo; &rarr; &ldquo;extremely difficult to audit&rdquo;; &ldquo;guaranteed MRR&rdquo; &rarr; &ldquo;contracted MRR (illustrative)&rdquo;; &ldquo;liability elimination&rdquo; &rarr; &ldquo;liability reduction&rdquo;; &ldquo;no risk&rdquo; &rarr; &ldquo;reduced risk&rdquo;; &ldquo;guaranteed from day one&rdquo; &rarr; &ldquo;from day one.&rdquo; On the investor page the unsubstantiated &ldquo;$2M E&amp;O insurance in place&rdquo; claim was removed, SOC 2 was reframed as planned (not in progress), and hard metrics were qualified as illustrative pre-pilot projections with explicit pre-seed / founder-led / no-completed-production-pilot framing. Honest negative examples and correctly qualified FAQ answers were left intact. (5) VERSION / TRUST FIX &mdash; the audit page&rsquo;s title, H1, and site-version fields were reconciled (they previously disagreed across v349 / v350) and all now read v351; asset cache-bust strings normalised ?v=383 &rarr; ?v=383 site-wide (historical ?v= mentions inside this changelog prose intentionally preserved); HTML comment stamps and footer Transparency labels updated to v351. (6) SITEMAP / SEARCH &mdash; <a href="sitemap.html">sitemap.html</a>, sitemap.xml, and the on-site search index were updated to include maturity-disclosure.html with lastmod 2026-06-07. CLAIMS SAFETY: this release reduced claim strength rather than increasing it; no HIPAA, legal, privilege, or compliance claims were added, and the maturity-disclosure page makes the company&rsquo;s pre-production status explicit. Internal HTML link check: zero broken links. No runtime JS includes, no server-side includes, no framework; deployed HTML is fully static and crawlable. Zero new external dependencies.<br>
   <strong>Audit date:</strong> June 7, 2026<br>
   <strong>Audited by:</strong> Pocono AI build process &mdash; navigation restructure, pilot-funnel build, compliance-language hardening, version reconciliation, maturity-disclosure page, sitemap / search update, link-integrity and claims review.</p>
 
@@ -894,21 +932,18 @@ table.audit-tbl th { color: var(--teal,#00c2a8); font-weight: 600; }
 <!-- v396 root-relative nav fix, Living Echo rebrand, Engineering & Drafting + Enterprise Estate Continuity links added (2026-06-19) -->
 <!-- v397 visual-mobile-QA + interest-form integration (2026-06-19) -->
 <!-- v397 visual-mobile-QA + interest-form integration (2026-06-19) -->
-<!-- v399 desktop-nav-normalization (2026-06-19) -->
-<!-- v399 desktop-nav-normalization (2026-06-19) -->
-<!-- v399 desktop-nav-normalization (2026-06-19) -->
-<!-- v399 desktop-nav-normalization (2026-06-19) -->
 <!-- INCLUDE:FOOTER -->
+<!-- v399 desktop-nav-normalization (2026-06-19) -->
 <footer role="contentinfo" style="background:#051622;border-top:1px solid rgba(255,255,255,0.08);padding:40px 24px 28px;font-size:0.85em;color:#8899aa;">
   <div style="max-width:1180px;margin:0 auto;">
 
     <div style="display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;padding:0 0 28px;margin-bottom:28px;border-bottom:1px solid rgba(255,255,255,0.07);">
       <div style="max-width:560px;">
-        <p style="margin:0 0 6px;font-size:1.05em;font-weight:700;color:#fff;">Local AI infrastructure for regulated practices.</p>
+        <p style="margin:0 0 6px;font-size:1.05em;font-weight:700;color:#fff;">Sentinel Node: local AI that stays in your building.</p>
         <p style="margin:0;font-size:0.95em;line-height:1.5;">Drafts with citations. Human review required. Sensitive documents stay under practice control. Simple path, deep proof.</p>
       </div>
       <div style="display:flex;gap:10px;flex-wrap:wrap;">
-        <a href="/contact.html" style="display:inline-flex;align-items:center;padding:11px 22px;border-radius:999px;background:#00c2a8;color:#04111a;font-weight:700;text-decoration:none;font-size:0.95em;">Request Pilot</a>
+        <a href="/contact.html#pilot" style="display:inline-flex;align-items:center;padding:11px 22px;border-radius:999px;background:#00c2a8;color:#04111a;font-weight:700;text-decoration:none;font-size:0.95em;">Request Pilot</a>
         <a href="/sentinel-demo.html" style="display:inline-flex;align-items:center;padding:11px 22px;border-radius:999px;border:1px solid rgba(0,194,168,0.55);color:#00c2a8;font-weight:700;text-decoration:none;font-size:0.95em;">Watch Demo</a>
       </div>
     </div>
@@ -921,6 +956,8 @@ table.audit-tbl th { color: var(--teal,#00c2a8); font-weight: 600; }
           <a href="/start-here.html" style="color:#00c2a8;text-decoration:none;font-weight:600;">Start Here (3 min)</a>
           <a href="/for-physicians.html" style="color:#00c2a8;text-decoration:none;font-weight:600;">For Physicians</a>
           <a href="/for-attorneys.html" style="color:#00c2a8;text-decoration:none;font-weight:600;">For Attorneys</a>
+          <a href="/bill-what-you-built.html" style="color:#00c2a8;text-decoration:none;font-weight:600;">For Contractors</a>
+          <a href="/solutions.html#products" style="color:#00c2a8;text-decoration:none;font-weight:600;">All Products</a>
           <a href="/engineering-drafting/" style="color:#00c2a8;text-decoration:none;font-weight:600;">For Engineering &amp; Drafting Teams</a>
           <a href="/pilot-program.html" style="color:#00c2a8;text-decoration:none;font-weight:600;">Pilot Program</a>
           <a href="/training.html" style="color:#a78bfa;text-decoration:none;font-weight:600;">Training Hub</a>
@@ -967,6 +1004,7 @@ table.audit-tbl th { color: var(--teal,#00c2a8); font-weight: 600; }
         <p style="margin:0 0 10px;font-size:0.72em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.35);">Company</p>
         <div style="display:flex;flex-direction:column;gap:6px;">
           <a href="/about.html" style="color:#8899aa;text-decoration:none;">About Pocono AI</a>
+          <a href="/videos.html" style="color:#8899aa;text-decoration:none;">Films</a>
           <a href="/team.html" style="color:#8899aa;text-decoration:none;">Team &amp; Leadership</a>
           <a href="/why-pocono-ai.html" style="color:#8899aa;text-decoration:none;">Why Pocono AI</a>
           <a href="/founding-commercial-leadership.html" style="color:#00c2a8;text-decoration:none;font-weight:600;">Join Us</a>
@@ -982,9 +1020,10 @@ table.audit-tbl th { color: var(--teal,#00c2a8); font-weight: 600; }
       <div>
         <p style="margin:0 0 10px;font-size:0.72em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.35);">Founder Projects</p>
         <div style="display:flex;flex-direction:column;gap:6px;">
+          <a href="/veteran-node/" style="color:#c9973f;text-decoration:none;font-weight:700;">Veteran Node &#x2605;</a>
           <a href="/rehability/" style="color:#a78bfa;text-decoration:none;font-weight:700;">Rehability &#x2605;</a>
           <a href="/rehability/marcus-memory-helper/" style="color:#a78bfa;text-decoration:none;font-weight:600;">&#8627; Marcus's Memory Helper</a>
-          <a href="/sentinel-home/" style="color:#00c2a8;text-decoration:none;font-weight:600;">Sentinel Home Edition</a>
+          <a href="/sentinel-home/" style="color:#00c2a8;text-decoration:none;font-weight:600;">Home Node</a>
           <a href="/living-memorials/" style="color:#8899aa;text-decoration:none;">Living Echo</a>
           <a href="/living-memorials/marcus-odell/" style="color:#8899aa;text-decoration:none;">Marcus&rsquo;s Living Echo</a>
           <a href="/living-memorials/enterprise-estate-continuity.html" style="color:#8899aa;text-decoration:none;">Enterprise Estate Continuity</a>
@@ -1012,15 +1051,15 @@ table.audit-tbl th { color: var(--teal,#00c2a8); font-weight: 600; }
 
     <div style="border-top:1px solid rgba(255,255,255,0.07);padding-top:20px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;">
       <p style="margin:0;font-size:0.9em;">&copy; 2026 Pocono AI, LLC &nbsp;&#183;&nbsp; East Stroudsburg, PA &nbsp;&#183;&nbsp; <a href="mailto:marcus@poconoai.com" style="color:#8899aa;">marcus@poconoai.com</a> &nbsp;&#183;&nbsp; <a href="tel:+15705340602" style="color:#8899aa;">(570) 534-0602</a></p>
-      <p style="margin:0;font-size:0.88em;"><a href="/audit.html" style="color:#5dade2;text-decoration:none;">Transparency v402</a></p>
+      <p style="margin:0;font-size:0.88em;"><a href="/audit.html" style="color:#5dade2;text-decoration:none;">Transparency v405</a></p>
     </div>
   </div>
 </footer>
-<script src="/search.js?v=402" defer></script>
+<script src="/search.js?v=405" defer></script>
 <!-- /INCLUDE:FOOTER -->
 
-<script src="search-index.js?v=402" defer></script>
-<script src="nav.js?v=402" defer></script>
-<script src="pilot-cta.js?v=402" defer></script>
+<script src="search-index.js?v=405" defer></script>
+<script src="nav.js?v=405" defer></script>
+<script src="pilot-cta.js?v=405" defer></script>
 </body>
 </html>
