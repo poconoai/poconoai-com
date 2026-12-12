@@ -845,3 +845,20 @@ header[role="banner"] a, header[role="banner"] button { text-decoration: none !i
 }
 /* Tighten link rows slightly inside the longer More menu */
 #menu-more a { padding-top: 7px; padding-bottom: 7px; }
+
+/* v424 (2026-12-12): an eleventh item, Dentists, in #desktop-nav. Tighten a little more where the row was already
+   compact, so no item is clipped at 1160–1260px or from 1321px up. */
+@media (min-width: 1160px) and (max-width: 1260px) {
+  #desktop-nav a.nav-direct,
+  .nav-direct {
+    padding: 7px 5px !important;
+    font-size: 0.76em !important;
+  }
+  #desktop-nav a.nav-direct.nav-hub,
+  .nav-direct.nav-hub {
+    padding: 5px 7px !important;
+  }
+}
+@media (min-width: 1321px) {
+  #desktop-nav { gap: 0 !important; }
+}
