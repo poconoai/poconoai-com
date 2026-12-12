@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<html lang="en"><!-- v410 2026-12-10 seo-aeo-s3-share-speed-answers-a11y-full-site-stamp -->
+<html lang="en"><!-- v421 2026-12-12 evidence-review-fixes-transparency-full-site-stamp -->
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="description" content="Release audit log for poconoai.com. Zero third-party runtime dependencies. Structured data changelog. Link integrity and version history.">
-<title>Release Audit Log &amp; Transparency Report — v410 — Pocono AI</title>
+<title>Release Audit Log &amp; Transparency Report — v421 — Pocono AI</title>
 <meta property="og:title" content="Release Audit Log & Transparency Report — Pocono AI">
 <meta property="og:description" content="Complete release audit log for poconoai.com. Zero third-party runtime dependencies. Citation hardening changelog. Structured data release notes.">
 <meta property="og:type" content="website">
@@ -21,9 +21,9 @@
 <meta name="twitter:description" content="Release changelog and zero-telemetry transparency report for poconoai.com.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="alternate icon" href="favicon.ico">
-<link rel="stylesheet" href="styles.css?v=410">
-<link rel="stylesheet" href="nav-v2026.css?v=410">
-<link rel="stylesheet" href="brand-v292.css?v=410">
+<link rel="stylesheet" href="styles.css?v=421">
+<link rel="stylesheet" href="nav-v2026.css?v=421">
+<link rel="stylesheet" href="brand-v292.css?v=421">
 <link rel="canonical" href="https://poconoai.com/audit.html">
 <style>
 /* audit.html -- minimal, no external assets */
@@ -151,7 +151,7 @@ table.audit-tbl th { color: var(--teal,#00c2a8); font-weight: 600; }
 <header role="banner">
   <div class="header-inner">
     <a href="/" class="logo" aria-label="Pocono AI Home">
-      <img src="/logo.svg?v=410" alt="" width="36" height="36" decoding="async" loading="eager" aria-hidden="true" style="display:inline-block;">
+      <img src="/logo.svg?v=421" alt="" width="36" height="36" decoding="async" loading="eager" aria-hidden="true" style="display:inline-block;">
       Pocono <span>AI</span>
     </a>
     <nav id="desktop-nav" aria-label="Main navigation">
@@ -317,7 +317,7 @@ table.audit-tbl th { color: var(--teal,#00c2a8); font-weight: 600; }
     </div>
   </div>
 
-  <h1>Release Audit Log &amp; Transparency Report — v410</h1>
+  <h1>Release Audit Log &amp; Transparency Report — v421</h1>
 
   <div class="audit-meta">
     <strong>Audit date:</strong> December 9, 2026<br>
@@ -332,7 +332,23 @@ table.audit-tbl th { color: var(--teal,#00c2a8); font-weight: 600; }
   </div>
 
   <div class="disclaimer" style="border-left:4px solid var(--teal,#00c2a8);">
-    <strong>Current transparency posture (v410).</strong> Pocono AI is pre-pilot / pre-revenue unless otherwise updated by the founder. Sentinel Node is governed AI infrastructure, not autonomous decision-making. All outputs &mdash; medical, legal, engineering, or continuity-related &mdash; are drafts, packets, retrieval support, summaries, or decision-support artifacts that require human review before use. No medical, legal, engineering, estate, fiduciary, or financial decision is delegated to AI on this site or in the product as described. The site maintains a zero-telemetry, local-first, privacy-first posture for customer-facing product claims. The founder may use external cloud AI tools for his own planning, drafting, or development work; customer deployments are positioned around governed, local, private infrastructure where applicable, and the two postures are not conflated. Living Echo and its Enterprise Estate Continuity edition preserve knowledge, intent, memory, documentation, and continuity context &mdash; they do not replace lawyers, estate documents, fiduciaries, executors, or human stewards. Sentinel Node &mdash; Drafting &amp; Engineering Edition supports technical drafting and documentation workflows &mdash; it does not replace licensed engineers, architects, code officials, QA sign-off, or professional judgment.
+    <strong>Current transparency posture (v421).</strong> Pocono AI is pre-pilot / pre-revenue unless otherwise updated by the founder. Sentinel Node is governed AI infrastructure, not autonomous decision-making. All outputs &mdash; medical, legal, engineering, or continuity-related &mdash; are drafts, packets, retrieval support, summaries, or decision-support artifacts that require human review before use. No medical, legal, engineering, estate, fiduciary, or financial decision is delegated to AI on this site or in the product as described. The site maintains a zero-telemetry, local-first, privacy-first posture for customer-facing product claims. The founder may use external cloud AI tools for his own planning, drafting, or development work; customer deployments are positioned around governed, local, private infrastructure where applicable, and the two postures are not conflated. Living Echo and its Enterprise Estate Continuity edition preserve knowledge, intent, memory, documentation, and continuity context &mdash; they do not replace lawyers, estate documents, fiduciaries, executors, or human stewards. Sentinel Node &mdash; Drafting &amp; Engineering Edition supports technical drafting and documentation workflows &mdash; it does not replace licensed engineers, architects, code officials, QA sign-off, or professional judgment.
+  </div>
+
+  <div class="disclaimer" style="border-left:4px solid var(--gold,#d5a94f);">
+    <strong>v421 &mdash; 2026-12-12 &mdash; Evidence samples rebuilt after an independent review; transparency page brought up to date; full-site stamp.</strong><br>
+    <strong>Review:</strong> an independent reviewer checked Sentinel Node build 4.23.174 and found the offline checker stopped with a Python error (exit 1) on most damaged packages instead of refusing them; build 4.23.175 refuses any package whose files were changed (exit 4, 5 or 6), and it did not crash on any of the 17,886 single-byte changes tried on a sample.<br>
+    <strong>Samples:</strong> the three fictional samples, the checker (1.2.0) and the demonstration key were rebuilt from build 4.23.175; new package ids and key fingerprint. Checks that do not apply (the Bail &amp; PI bond has no documents or evidence items yet) are shown as not applying, where the earlier sample showed them as passed; the Legal sample&rsquo;s empty audit chain is an open finding (7, was 6).<br>
+    <strong>Wording:</strong> the Evidence Packages page now says exactly what a changed byte does: any change to a file inside is refused; about one byte in 28 is the zip&rsquo;s own bookkeeping, and changing it leaves every file as it was.<br>
+    <strong>Transparency:</strong> the declaration had stopped at v410; it now lists v420 and v421 and says v411&ndash;v419 were never released as pages.<br>
+    <strong>Release:</strong> every page restamped to <code>v421</code>; public asset cache keys <code>?v=421</code>; footer labels read Transparency v421.
+  </div>
+
+  <div class="disclaimer" style="border-left:4px solid var(--gold,#d5a94f);">
+    <strong>v420 &mdash; 2026-12-12 &mdash; Evidence Packages page, fictional signed samples, claims check.</strong><br>
+    <strong>New:</strong> evidence-packages.html with three fictional signed samples (Bill What You Built, Legal, Bail &amp; PI Desk) and the offline checker; Medical held until a clinician reviews a sample; sample-end-of-pilot-review.html cites its package.<br>
+    <strong>Bounded:</strong> push-button-deliverables, pilot-close-kit (&ldquo;immutable&rdquo;), installation-simulator-v380 and v381, investors.<br>
+    <strong>Correction (v421):</strong> this release said a changed byte always gives exit 4, 5 or 6; the checker it shipped crashed on most damaged packages.
   </div>
 
   <div class="disclaimer" style="border-left:4px solid var(--gold,#d5a94f);">
@@ -1161,14 +1177,14 @@ table.audit-tbl th { color: var(--teal,#00c2a8); font-weight: 600; }
 
     <div style="border-top:1px solid rgba(255,255,255,0.07);padding-top:20px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;">
       <p style="margin:0;font-size:0.9em;">&copy; 2026 Pocono AI, LLC &nbsp;&#183;&nbsp; Easton, PA &nbsp;&#183;&nbsp; <a href="mailto:marcus@poconoai.com" style="color:#8899aa;text-decoration:underline;">marcus@poconoai.com</a> &nbsp;&#183;&nbsp; <a href="tel:+15705340602" style="color:#8899aa;text-decoration:underline;">(570) 534-0602</a></p>
-      <p style="margin:0;font-size:0.88em;"><a href="/audit.html" style="color:#5dade2;text-decoration:none;">Transparency v410</a></p>
+      <p style="margin:0;font-size:0.88em;"><a href="/audit.html" style="color:#5dade2;text-decoration:none;">Transparency v421</a></p>
     </div>
   </div>
 </footer>
-<script src="/search.js?v=410" defer></script>
+<script src="/search.js?v=421" defer></script>
 <!-- /INCLUDE:FOOTER -->
 
-<script src="nav.js?v=410" defer></script>
-<script src="pilot-cta.js?v=410" defer></script>
+<script src="nav.js?v=421" defer></script>
+<script src="pilot-cta.js?v=421" defer></script>
 </body>
 </html>

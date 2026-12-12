@@ -1,11 +1,11 @@
 {
  "build": [
-  "2026-12-12-0326",
-  "4.23.173"
+  "2026-12-12-0414",
+  "4.23.175"
  ],
  "checker": {
   "file": "verify.py",
-  "sha256": "c1419ebed1af854aa0f732da67e9ca8e9c5f4501493d5470fb3baa79fc0a3e5f"
+  "sha256": "e9f8b7e53f30ec5076f20469862d03da7c8c8f42cdbe5b25cb251a068836ac9c"
  },
  "held": {
   "medical": "Held until a clinician reviews a Medical sample; not published."
@@ -17,24 +17,24 @@
    "checker_result": "verified",
    "files": {
     ".manifest.sha256": {
-     "name": "bwyb-fictional-sample-ep-6b0e3a42f6ee7cd8.manifest.sha256",
-     "sha256": "b1c9799489b8ad6d95e580cf240065e7fd10f3aff4e2e1ec726dfee4438a7e78"
+     "name": "bwyb-fictional-sample-ep-83b3d5f0416ae78a.manifest.sha256",
+     "sha256": "ce7c7f079c255edf91b3e931650ba66b2c02e088b2dd3a1cdcf7d27651931a9a"
     },
     ".manifest.sig": {
-     "name": "bwyb-fictional-sample-ep-6b0e3a42f6ee7cd8.manifest.sig",
-     "sha256": "f39c478f701b73a0e7bb1c27eb398246e635228f64357c582847a54ad690ad6e"
+     "name": "bwyb-fictional-sample-ep-83b3d5f0416ae78a.manifest.sig",
+     "sha256": "d02a0fe015ee85d19d67c905e88a3ca94f7cd7e1993048446c8e05108e2c05f4"
     },
     ".zip": {
-     "name": "bwyb-fictional-sample-ep-6b0e3a42f6ee7cd8.zip",
-     "sha256": "af70b10aedae058a26ad22bfda0590ac233d17622f38167f862ad41f7787d122"
+     "name": "bwyb-fictional-sample-ep-83b3d5f0416ae78a.zip",
+     "sha256": "8a13d47b26cbf48a988a75849c2a2d4588c7baa834bb4b606f26383a4c527e6d"
     }
    },
    "is_fictional_sample": true,
-   "issued_at": "2026-12-12T08:38:05+00:00",
+   "issued_at": "2026-12-12T09:22:57+00:00",
    "lane": "bwyb",
-   "manifest_sha256": "9efce9db5c6e092dfc77be05da6fbd13c1ce0164cf884b97bcf6d8e5ea4f6466",
+   "manifest_sha256": "b153c28f35c84ea0feffa8230d5c21bdedd531f7e9484a06fcbc14b2cb365fed",
    "open_findings": 3,
-   "package_id": "ep-6b0e3a42f6ee7cd8",
+   "package_id": "ep-83b3d5f0416ae78a",
    "period": {
     "end": "2026-03-31",
     "start": "2026-03-01"
@@ -45,24 +45,24 @@
    "checker_result": "verified",
    "files": {
     ".manifest.sha256": {
-     "name": "legal-fictional-sample-ep-59591e6c4d5ab792.manifest.sha256",
-     "sha256": "a8ee0eb83ea4eced3f194973f640a6604b28cd620ebf438942f3a770f82efacd"
+     "name": "legal-fictional-sample-ep-a68dbdf1ff3845b1.manifest.sha256",
+     "sha256": "f38f1aaca134fb3643ca81a5f0d5c850361429e35a54695de77915eec45062ad"
     },
     ".manifest.sig": {
-     "name": "legal-fictional-sample-ep-59591e6c4d5ab792.manifest.sig",
-     "sha256": "36e9848a6f8e8c415ee4e736ba930dc84e8d9c979b6487889de30f245fa2dd73"
+     "name": "legal-fictional-sample-ep-a68dbdf1ff3845b1.manifest.sig",
+     "sha256": "3852b380e8c41c7d7c5eea3eee631da04de01a211fbfc6238e79ef5a4c06551d"
     },
     ".zip": {
-     "name": "legal-fictional-sample-ep-59591e6c4d5ab792.zip",
-     "sha256": "883a28aebd2b55417c7afa77c31cff01dea066aa2b668f6a60a8dff673b90674"
+     "name": "legal-fictional-sample-ep-a68dbdf1ff3845b1.zip",
+     "sha256": "ee00c7543b630201263008a697216c770ffb7368cdb56eb01fdaf27c42f25dc3"
     }
    },
    "is_fictional_sample": true,
-   "issued_at": "2026-12-12T08:38:08+00:00",
+   "issued_at": "2026-12-12T09:23:00+00:00",
    "lane": "legal",
-   "manifest_sha256": "411d74030328315deca7b1fdfdba9be43a901ae42dbc9a5e09c4718537dbf155",
-   "open_findings": 6,
-   "package_id": "ep-59591e6c4d5ab792",
+   "manifest_sha256": "dd33d3a531e25904a0337f34c61f4b96dc19dc2ecc201c91e8a4dd0d4de573aa",
+   "open_findings": 7,
+   "package_id": "ep-a68dbdf1ff3845b1",
    "period": {
     "end": "2026-12-31",
     "start": "2026-01-01"
@@ -73,24 +73,24 @@
    "checker_result": "verified",
    "files": {
     ".manifest.sha256": {
-     "name": "bail_pi-fictional-sample-ep-0b3ffbe66638357f.manifest.sha256",
-     "sha256": "3b3ea944dc1e94024edb4610f0c414e0418b1073d46fe3a0754e7ec4dc155604"
+     "name": "bail_pi-fictional-sample-ep-2949ed06d81b58c3.manifest.sha256",
+     "sha256": "efc73db5a261751cc28e4a1a243964d8ad703ce6059ac22b65bd263c75a83e35"
     },
     ".manifest.sig": {
-     "name": "bail_pi-fictional-sample-ep-0b3ffbe66638357f.manifest.sig",
-     "sha256": "b25d648de2c5b4804bead62190d8123b36a8bc1b2b952ab411dd856d7938ee61"
+     "name": "bail_pi-fictional-sample-ep-2949ed06d81b58c3.manifest.sig",
+     "sha256": "8cb73568c259c020d6feec23c44d5cebb38b318a79027598bb4baaaa165a564a"
     },
     ".zip": {
-     "name": "bail_pi-fictional-sample-ep-0b3ffbe66638357f.zip",
-     "sha256": "a0e2558ec239f26ccc98861fcb0bc9bab1e4a7d5240f8a29d0be2ef0cc16f4e6"
+     "name": "bail_pi-fictional-sample-ep-2949ed06d81b58c3.zip",
+     "sha256": "a25476635936753b58859279b741f173bda6fc49b84c8bae3b5c2b4e90552ef5"
     }
    },
    "is_fictional_sample": true,
-   "issued_at": "2026-12-12T08:38:09+00:00",
+   "issued_at": "2026-12-12T09:23:02+00:00",
    "lane": "bail_pi",
-   "manifest_sha256": "53c629a6c67ba973810555b1aae93df23086918c6224924421dac09eee5554f2",
+   "manifest_sha256": "100380a6d9dae31b62de4cd26fed324e19a3c5b39dfd45f208da8e05a6382cd4",
    "open_findings": 2,
-   "package_id": "ep-0b3ffbe66638357f",
+   "package_id": "ep-2949ed06d81b58c3",
    "period": {
     "end": "2026-12-12",
     "start": "2026-10-13"
@@ -99,9 +99,9 @@
  ],
  "signing_key": {
   "file": "sample-signing-key.pem",
-  "fingerprint": "9142 28f4 bf3b 34d3 a602 d043 56ec 92af",
+  "fingerprint": "9de5 939a 744e 6edc 7520 51a3 3e32 0eaf",
   "note": "A demonstration key made for these samples and retired once they were signed. A customer's box signs with its own key, and its owner gives the fingerprint by phone or in person.",
-  "sha256": "94174e1e35fe9dc1f303e46a7cb44921307cf83794d91a4d9d224cd912fded68"
+  "sha256": "935a6287743f771bb861f4dda58811dbd36e6fa1ccecb3929b0430f819343c4a"
  },
  "what": "Pocono AI fictional sample evidence packages: invented records only, never a customer's. The website serves only the files listed here, with these SHA-256s."
 }

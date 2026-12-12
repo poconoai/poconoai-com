@@ -48,12 +48,14 @@ import io
 import json
 import re
 import stat
+import struct
 import sys
 import zipfile
+import zlib
 from pathlib import Path
 from typing import Any
 
-VERIFIER_VERSION = "1.1.0"      # 4.23.173: issue time, period and key fingerprint reported
+VERIFIER_VERSION = "1.2.0"      # 4.23.175: a damaged archive never crashes the checker; exact key fingerprint
 SUPPORTED_SCHEMAS = ("pocono-ai/evidence-package/1",)
 
 MAX_MEMBERS = 500
@@ -100,7 +102,10 @@ RESULT_WORDS = {
                         "inconsistent": "The .manifest.sha256 file next to the package does NOT match.",
                         "absent": "No .manifest.sha256 file was given."},
     "origin": {"verified_signature": "The issuer's signature checks out against the key you trusted.",
-               "verified_fingerprint": "The manifest matches the fingerprint you obtained separately.",
+               "verified_fingerprint": "The manifest matches the fingerprint you gave. That shows who issued the "
+                                       "package only if you got that fingerprint from the issuer by phone or in "
+                                       "person: a fingerprint copied from a file that came with the package (such as "
+                                       "its .manifest.sha256) shows only that the files agree.",
                "unverified": "Who issued this package is NOT verified: no trusted signature or independent "
                              "fingerprint was given.",
                "failed_signature": "The signature does not match this manifest and key.",
@@ -176,6 +181,18 @@ def _key_fingerprint(trusted_key: Path) -> str | None:
     return " ".join(h[i:i + 4] for i in range(0, 32, 4))
 
 
+def _key_sha256_full(trusted_key: Path) -> str:
+    try:
+        from cryptography.hazmat.primitives import serialization
+        from cryptography.hazmat.primitives.serialization import load_pem_public_key
+
+        raw = load_pem_public_key(Path(trusted_key).read_bytes()).public_bytes(serialization.Encoding.Raw,
+                                                                              serialization.PublicFormat.Raw)
+    except Exception:  # noqa: BLE001
+        return ""
+    return hashlib.sha256(raw).hexdigest()
+
+
 def _norm_fp(text: str) -> str:
     return "".join(ch for ch in str(text or "").lower() if ch in "0123456789abcdef")
 
@@ -183,7 +200,34 @@ def _norm_fp(text: str) -> str:
 def verify(package: str | Path, *, fingerprint: str = "", signature: str | Path | None = None,
            trusted_key: str | Path | None = None, require_signature: bool = False,
            detached_digest_file: str | Path | None = None, key_fingerprint: str = "") -> dict[str, Any]:
-    """Check one package. Returns the result dict (stable keys; see RESULT_WORDS) with exit_code."""
+    """Check one package. Returns the result dict (stable keys; see RESULT_WORDS) with exit_code.
+
+    4.23.175 (independent review): a damaged archive used to crash the checker part-way (a zlib error, a bad zip
+    member, an unsupported compression) with Python's exit code 1, which this checker's own table means "verified,
+    coverage incomplete". Any failure to read the archive is now an unreadable archive, exit 6, with words, and
+    --json still prints JSON."""
+    try:
+        return _verify(package, fingerprint=fingerprint, signature=signature, trusted_key=trusted_key,
+                       require_signature=require_signature, detached_digest_file=detached_digest_file,
+                       key_fingerprint=key_fingerprint)
+    except (zipfile.BadZipFile, zlib.error, NotImplementedError, EOFError, OSError, RuntimeError, ValueError,
+            KeyError, IndexError, struct.error, UnicodeDecodeError) as exc:
+        results = {"archive": "unreadable", "manifest_format": "not_checked", "payload_integrity": "not_checked",
+                   "source_coverage": "unknown", "readable_agreement": "not_checked", "detached_digest": "absent",
+                   "origin": "not_checked"}
+        return {"verifier_version": VERIFIER_VERSION, "supported_schemas": list(SUPPORTED_SCHEMAS),
+                "package": Path(package).name, "package_id": None, "manifest_sha256": None, "results": results,
+                "problems": [f"Part of the archive could not be read ({type(exc).__name__}): it is damaged or was "
+                             "altered. Nothing in it can be relied on."],
+                "trust_assessed": TRUST_NOTE, "open_findings": None, "fictional_sample": None, "issued_at": None,
+                "review_period": None, "signing_key_fingerprint": None, "declared_signing_key": None,
+                "exit_code": EXIT["archive"], "overall": "archive",
+                "plain": [RESULT_WORDS["archive"]["unreadable"]]}
+
+
+def _verify(package: str | Path, *, fingerprint: str = "", signature: str | Path | None = None,
+            trusted_key: str | Path | None = None, require_signature: bool = False,
+            detached_digest_file: str | Path | None = None, key_fingerprint: str = "") -> dict[str, Any]:
     results = {"archive": "readable", "manifest_format": "not_checked", "payload_integrity": "not_checked",
                "source_coverage": "unknown", "readable_agreement": "not_checked", "detached_digest": "absent",
                "origin": "not_checked"}
@@ -198,6 +242,7 @@ def verify(package: str | Path, *, fingerprint: str = "", signature: str | Path 
                            "declared_signing_key": None}
 
     def finish(code_key: str) -> dict[str, Any]:
+        out.pop("_key_sha256_full", None)
         out["exit_code"] = EXIT[code_key]
         out["overall"] = code_key
         out["plain"] = [RESULT_WORDS[k][v] for k, v in results.items() if v in RESULT_WORDS.get(k, {})]
@@ -358,7 +403,9 @@ def verify(package: str | Path, *, fingerprint: str = "", signature: str | Path 
             results["readable_agreement"] = "agrees" if not bad and not extra else "disagrees"
             if bad or extra:
                 problems.append(f"Summary and controls.json disagree on: {', '.join(sorted(bad) + extra)}.")
-            out["open_findings"] = sum(1 for r in want.values() if r != "sufficient")
+            # 4.23.175: a control that does not apply to this scope is not an open finding (nor a pass)
+            out["open_findings"] = sum(1 for c in controls if c["evidence_result"] != "sufficient"
+                                       and c.get("applicability") != "not_applicable")
         except (KeyError, ValueError, TypeError, UnicodeDecodeError):
             results["readable_agreement"] = "disagrees"
             problems.append("The summary or controls.json is missing or unreadable.")
@@ -377,14 +424,17 @@ def verify(package: str | Path, *, fingerprint: str = "", signature: str | Path 
     # 7. Origin: only trust material obtained apart from the package counts.
     origin = "unverified"
     key_fp = _key_fingerprint(Path(trusted_key)) if trusted_key else None
+    if key_fp:
+        out["_key_sha256_full"] = _key_sha256_full(Path(trusted_key))
     if signature and trusted_key:
         origin = _check_signature(Path(signature), Path(trusted_key), mbytes)
         if origin == "verified_signature":
             want = _norm_fp(key_fingerprint)
             if not want:
                 origin = "key_unconfirmed"
-            elif not key_fp or len(want) < 32 or want[:32] != _norm_fp(key_fp)[:32]:
-                origin = "key_fingerprint_mismatch"         # all 32 characters, never a prefix the reader chose
+            elif not key_fp or want not in (_norm_fp(key_fp), out.get("_key_sha256_full", "")):
+                origin = "key_fingerprint_mismatch"         # exactly the 32 characters shown (or the full 64), never
+                #                                             a prefix the reader chose or extra characters added
     elif signature:
         origin = "untrusted_key"            # a signature with nothing trusted to check it against
     elif trusted_key or require_signature:
