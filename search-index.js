@@ -1593,6 +1593,28 @@ window.POCONO_SEARCH_INDEX = [
     ]
   },
   {
+    "url": "evidence-packages.html",
+    "title": "Evidence Packages: Fictional Samples to Check Offline | Pocono AI",
+    "desc": "What a Sentinel Node evidence package holds, what it proves and what it does not. Three fictional sample packages, signed, and the free offline checker.",
+    "headings": [
+      "evidence package audit offline verification signed fingerprint auditor proof",
+      "Evidence packages: proof a customer can hand to an auditor",
+      "The samples",
+      "Check one yourself",
+      "Keeping, holds and copies"
+    ]
+  },
+  {
+    "url": "sample-end-of-pilot-review.html",
+    "title": "Sample End-of-Pilot Review (Fictional) | Pocono AI",
+    "desc": "A fictional end-of-pilot review that cites its evidence package by id and fingerprint: what was measured, what is missing and who has to act.",
+    "headings": [
+      "end of pilot review pilot close evidence package",
+      "Sample end-of-pilot review",
+      "What is missing, and who acts"
+    ]
+  },
+  {
     "url": "evidence-room.html",
     "title": "The Evidence Room — Attack a Live Audit Chain | Pocono AI",
     "desc": "A working chain of custody records your visit, sealed locally with SHA-256. Alter a record, cover your tracks, forge the chain — content seals, link integrity, and witness anchors each catch an attack layer. Includes a reviewer attestation exercise and a locally generated evidence packet. Synthetic data; nothing leaves your device.",

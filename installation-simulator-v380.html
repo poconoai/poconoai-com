@@ -958,7 +958,7 @@ body.manual-mode .manual-hint { display: block; }
     <p>Sentinel produces draft-only outputs. The human review gate is a hard stop — no draft is finalized without reviewer action. The reviewer sees the draft, its source citations, and a risk warning before taking action.</p>
     <p><strong>Reviewer roles:</strong> Physician/Reviewer (clinical drafts), Attorney/Reviewer (legal drafts), Practice Administrator (operational drafts), Staff Drafter (may initiate but not approve). Approval states: Draft Generated → Reviewer Requested → Edits Required / Approved / Rejected → Audit Locked.</p>
     <p><strong>Draft-only means</strong> the AI may prepare work for review, but it does not make the final clinical, legal, or operational decision.</p>
-    <h2>Stage 9 — Immutable Audit Trail and Verification Tests</h2>
+    <h2>Stage 9 — Tamper-Evident Audit Trail and Verification Tests</h2>
     <p>Every event — query, draft generation, reviewer action, source load, blocked attempt — is logged by the local audit proxy before being displayed. SHA-256 hash chaining links each entry to the previous. Modifying any entry breaks the chain and is detectable. The audit log is local only and never transmitted externally.</p>
     <p><strong>Audit fields per event:</strong> timestamp, event type, draft ID, source IDs, source version, reviewer identity placeholder, approval status, SHA-256 hash, previous hash, system version.</p>
     <p><strong>Extended verification tests (20 total):</strong> network isolation (v1–v12), approved source loads (v13), unapproved source blocked (v14), source version recorded (v15), draft includes citations (v16), source trace in audit (v17), review gate enforced (v18), rejected draft logged (v19), approved draft audit-locked (v20).</p>
@@ -2766,12 +2766,12 @@ const INSTALL_SIMULATOR_DATA = {
 
     {
       id: "audit-trail", number: 16, group: "Operation", tag: "Governance",
-      name: "Immutable Audit Trail",
+      name: "Tamper-Evident Audit Trail",
       captionText: "Every step of every request is logged with SHA-256 hash chaining. The log is local, tamper-evident, and cannot be silently modified. The Practice Administrator can export logs for compliance review.",
-      transcriptText: "Phase 16: Immutable Audit Trail. The Audit Proxy logs every query, retrieved source, generated draft, reviewer decision, and identity with SHA-256 hash chaining. Each entry's hash includes the previous entry's hash — creating a tamper-evident chain. Any modification breaks the chain and is detectable. The log is stored locally, not transmitted externally. Exportable for compliance and pilot evidence review.",
+      transcriptText: "Phase 16: Tamper-Evident Audit Trail. The Audit Proxy logs every query, retrieved source, generated draft, reviewer decision, and identity with SHA-256 hash chaining. Each entry's hash includes the previous entry's hash — creating a tamper-evident chain. Any modification breaks the chain and is detectable. The log is stored locally, not transmitted externally. Exportable for compliance and pilot evidence review.",
       narrationText: null,
       eyebrow: "Phase 16 of 26 — Operation",
-      title: "Immutable Audit Trail",
+      title: "Tamper-Evident Audit Trail",
       body: "<p>The Audit Proxy logs every step of every request: query, retrieved sources, generated draft, reviewer identity, and approval or rejection decision. Entries are SHA-256 hash-chained — each entry's hash includes the previous entry's hash — creating a tamper-evident record that cannot be silently modified.</p><p>The audit log is stored locally on the Sentinel appliance. It is not transmitted to Pocono AI or any external service.</p>",
       techData: { label: "Audit Log Entry", rows: [
         ["Entry ID","Sequential + UUID"],["Timestamp","ISO 8601, local timezone"],
@@ -3112,7 +3112,7 @@ const INSTALL_SIMULATOR_DATA = {
     {
       number: 23, name: "Audit Trail Explorer",
       eyebrow: "Phase 23 of 26 — Audit Verification",
-      title: "Immutable Audit Trail: Every Event Logged and Hash-Chained",
+      title: "Tamper-Evident Audit Trail: Every Event Logged and Hash-Chained",
       group: "Stage 9: Audit Verification", tag: "AUDIT",
       body: "<p>Every Sentinel event — query, draft generation, source load, reviewer action, blocked source attempt — is written to the local audit log with a SHA-256 hash that chains to the previous entry. Modifying any entry breaks the chain and is detectable.</p><p>The audit trail is local only. No entries are sent to Pocono AI or any external service. The audit proxy runs independently of the model runtime — it cannot be bypassed by a model failure.</p>",
       callouts: [
@@ -4480,7 +4480,7 @@ document.addEventListener("DOMContentLoaded", () => {
     ✓ Phases 21–22 added
     ✓ "Draft-only" policy enforced throughout
 
-  Stage 9: Immutable Audit Trail & Verification Tests
+  Stage 9: Tamper-Evident Audit Trail & Verification Tests
     ✓ auditTrailFields (13 fields with examples)
     ✓ verificationTestsStage7to9 (v13–v20, 8 additional tests)
     ✓ AuditExplorerRenderer + VerificationPanelRenderer

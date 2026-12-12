@@ -238,6 +238,7 @@
   <a href="/founder-node.html">Founder Mode</a>
   <p class="nav-dd-section">Capabilities</p>
   <a href="/evidence-room.html">Evidence Room</a>
+  <a href="/evidence-packages.html">Evidence Packages</a>
   <a href="/push-button-deliverables.html">Push-Button Deliverables</a>
   <a href="/pilot-readiness-kit.html">Pilot Kit</a>
   <a href="/pilot-program.html">Pilot Program</a>
@@ -445,7 +446,7 @@
 
 
 <!-- INCLUDE:AUDIT-ROADMAP v384 — self-contained, inline-styled, zero external CSS deps.
-     Source of truth for the sitewide audit card (v409: "Reviewable and Tamper-Evident Today. Signed Next."; hash chain shipped in build Z2.77.165, Nov 2026).
+     Source of truth for the sitewide audit card (v409: "Reviewable and Tamper-Evident Today. Packages Signed; Entries Next."; hash chain shipped in build Z2.77.165, Nov 2026).
      If you change this, re-inject into evidence-room.html and architecture.html. -->
 <section class="audit-roadmap-card" aria-labelledby="audit-roadmap-h" style="max-width:1040px;margin:42px auto;padding:26px 26px 22px;background:linear-gradient(180deg,#101620,#0b0f13);border:1px solid rgba(0,194,168,0.28);border-radius:14px;box-shadow:0 1px 0 rgba(255,255,255,0.03) inset,0 18px 50px rgba(0,0,0,0.35);">
   <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:6px;">
@@ -453,9 +454,9 @@
     <span style="font:600 0.6rem/1 system-ui,sans-serif;letter-spacing:0.08em;text-transform:uppercase;color:#0B0F13;background:#00C2A8;padding:3px 8px;border-radius:999px;">Reviewable today</span>
     <span style="font:600 0.6rem/1 system-ui,sans-serif;letter-spacing:0.08em;text-transform:uppercase;color:#cfe9ee;background:rgba(10,165,255,0.16);border:1px solid rgba(10,165,255,0.4);padding:3px 8px;border-radius:999px;">Tamper-evident today</span>
   </div>
-  <h2 id="audit-roadmap-h" style="font:700 1.5rem/1.2 system-ui,sans-serif;color:#E6E9ED;margin:0 0 10px;">Reviewable and Tamper-Evident Today. Signed Next.</h2>
+  <h2 id="audit-roadmap-h" style="font:700 1.5rem/1.2 system-ui,sans-serif;color:#E6E9ED;margin:0 0 10px;">Reviewable and Tamper-Evident Today. Packages Signed; Entries Next.</h2>
   <p style="font:400 0.98rem/1.6 system-ui,sans-serif;color:#A6ADB7;margin:0 0 6px;max-width:78ch;">
-    Sentinel Node keeps a <strong style="color:#E6E9ED;">reviewable, hash-chained audit trail</strong> for approved-source retrieval, draft generation, human review, and go-live reporting. Since November 2026 (build Z2.77.165 and later) each audit entry carries the hash of the one before it; the chain is re-checked from the first entry to the last, a saved mark of where it ended catches a missing tail after a restore, and an exported copy can be verified on its own. Bill What You Built and Bail &amp; PI Desk keep chains of their own, shown in the same view. That makes alteration detectable, not impossible: we do not claim the log is tamper-proof, or that citations prove correctness. Signed verification bundles and off-box/WORM retention are not in the current build.
+    Sentinel Node keeps a <strong style="color:#E6E9ED;">reviewable, hash-chained audit trail</strong> for approved-source retrieval, draft generation, human review, and go-live reporting. Since November 2026 (build Z2.77.165 and later) each audit entry carries the hash of the one before it; the chain is re-checked from the first entry to the last, a saved mark of where it ended catches a missing tail after a restore, and an exported copy can be verified on its own. Bill What You Built and Bail &amp; PI Desk keep chains of their own, shown in the same view. That makes alteration detectable, not impossible: we do not claim the log is tamper-proof, or that citations prove correctness. From build 4.23.173 (December 2026) each evidence package a box issues is signed with that box&rsquo;s own key, and the person receiving it checks it offline against the key&rsquo;s fingerprint, given by phone or in person. Individual audit entries are not signed yet, and off-box/WORM retention is not in the current build.
   </p>
   <p style="font:400 0.82rem/1.5 system-ui,sans-serif;color:#8899aa;margin:0 0 18px;max-width:78ch;">
     Citations support human review &mdash; they do not prove the AI&rsquo;s interpretation is correct. Sentinel Node produces
@@ -485,7 +486,7 @@
     <div style="background:rgba(10,165,255,0.05);border:1px solid rgba(10,165,255,0.34);border-radius:11px;padding:16px;">
       <div style="display:flex;align-items:baseline;gap:8px;margin-bottom:8px;">
         <span style="font:700 0.7rem/1 system-ui;letter-spacing:0.06em;color:#0B0F13;background:#0AA5FF;padding:3px 7px;border-radius:6px;">STAGE 2</span>
-        <span style="font:600 0.7rem/1 system-ui;letter-spacing:0.04em;text-transform:uppercase;color:#5dade2;">Shipped Nov 2026 &middot; signing next</span>
+        <span style="font:600 0.7rem/1 system-ui;letter-spacing:0.04em;text-transform:uppercase;color:#5dade2;">Shipped Nov&ndash;Dec 2026 &middot; signed entries next</span>
       </div>
       <h3 style="font:700 1.02rem/1.3 system-ui;color:#E6E9ED;margin:0 0 8px;">Tamper-Evident Audit Layer</h3>
       <ul style="margin:0;padding-left:18px;font:400 0.86rem/1.55 system-ui;color:#A6ADB7;">
@@ -493,6 +494,7 @@
         <li>Signed audit entries &mdash; next</li>
         <li>Admin-action logging &mdash; next</li>
         <li>Verifiable audit export &mdash; shipped</li>
+        <li>Signed evidence packages, the box&rsquo;s own key &mdash; shipped Dec 2026</li>
         <li>Integrity check, first entry to last, with end-marks &mdash; shipped</li>
       </ul>
     </div>
