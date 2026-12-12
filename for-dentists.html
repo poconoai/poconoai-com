@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en"><!-- v422 2026-12-12 sentinel-dental-first-slice-full-site-stamp -->
+<html lang="en"><!-- v423 2026-12-12 sentinel-dental-second-slice-full-site-stamp -->
 <head>
 <meta charset="UTF-8">
 <meta name="referrer" content="strict-origin-when-cross-origin">
@@ -16,9 +16,9 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Sentinel Dental | Pocono AI">
 <meta name="twitter:description" content="Tooth and perio charts and dentist-approved insurance packets, kept in the practice.">
-<link rel="stylesheet" href="styles.css?v=422">
-<link rel="stylesheet" href="nav-v2026.css?v=422">
-<link rel="stylesheet" href="brand-v292.css?v=422">
+<link rel="stylesheet" href="styles.css?v=423">
+<link rel="stylesheet" href="nav-v2026.css?v=423">
+<link rel="stylesheet" href="brand-v292.css?v=423">
 <link rel="canonical" href="https://poconoai.com/for-dentists.html">
 <script type="application/ld+json">
 {
@@ -176,7 +176,7 @@
 <header role="banner">
   <div class="header-inner">
     <a href="/" class="logo" aria-label="Pocono AI Home">
-      <img src="/logo.svg?v=422" alt="" width="36" height="36" decoding="async" loading="eager" aria-hidden="true" style="display:inline-block;">
+      <img src="/logo.svg?v=423" alt="" width="36" height="36" decoding="async" loading="eager" aria-hidden="true" style="display:inline-block;">
       Pocono <span>AI</span>
     </a>
     <nav id="desktop-nav" aria-label="Main navigation">
@@ -331,7 +331,7 @@
       <span class="er-tag er-tag--teal">Runs on a box in your office</span>
     </div>
     <h1>Sentinel Dental: the chart and the insurance paperwork, on a box in your office.</h1>
-    <p class="er-sub">A tooth chart, a perio chart and coded procedures on the Sentinel Node's patient record, and pre-determination and appeal packets that cite the chart line by line. A dentist approves every packet; nothing is sent by the box.</p>
+    <p class="er-sub">A tooth chart, a perio chart and coded procedures on the Sentinel Node's patient record, typed in by your team, a finder for work that may not have been coded, and pre-determination and appeal packets that cite the chart line by line. A dentist approves every packet; nothing is sent by the box.</p>
     <div class="er-cta-row">
       <a class="er-btn er-btn--primary" href="#pilot">Ask about a dental pilot</a>
       <a class="er-btn er-btn--ghost" href="#today">What works today</a>
@@ -351,7 +351,7 @@
 <section class="er-section" id="today">
   <div class="er-wrap">
     <span class="er-label">What works today</span>
-    <h2 class="er-h2">Built in Sentinel Node 4.23.176, tested on invented records.</h2>
+    <h2 class="er-h2">Built in Sentinel Node 4.23.176 and 4.23.177, tested on invented records.</h2>
     <hr class="er-divider">
     <ul class="ep-list">
       <li><strong>A tooth chart.</strong> Universal numbering (1 to 32, and A to T for primary teeth). Each tooth's conditions, surfaces and materials: decay, existing fillings, crowns, missing teeth and more. A surface the tooth does not have is refused, never guessed, and an uncharted tooth is never shown as healthy.</li>
@@ -359,6 +359,8 @@
       <li><strong>Procedures with your codes.</strong> Planned, completed or declined, with tooth, surfaces or area. Codes are checked against your practice's own code list (see below).</li>
       <li><strong>Pre-determination and appeal packets.</strong> Each statement cites the chart row it came from, with its date and version: the finding, the perio measurements, the coded procedure, the radiograph report. The appeal includes a draft letter. A gap (no radiograph report, a code recorded without your list) is shown as a gap.</li>
       <li><strong>Only a dentist approves a dental packet.</strong> A hygienist can prepare one; a physician cannot approve one, and a dentist cannot approve a medical one. Nothing is deleted: a wrong entry is marked "entered in error" with a reason and stays in the history.</li>
+      <li><strong>Entry screens for the whole team.</strong> The dental chart page takes each entry: a finding, a procedure, a perio exam (one row per tooth, bleeding by site name), a resolution, a correction. Each person sees only the forms their role allows, and a perio row left blank counts as not measured.</li>
+      <li><strong>A missed-work finder.</strong> For a period, across the practice, it lists work the chart shows was done with no completed code for it: a perio exam with no perio-charting code that day, decay resolved with no filling coded on that tooth, a code never checked against your list. Each with its evidence and who decides. It never puts a price on anything, and it compares the chart with itself: it cannot see what was billed.</li>
       <li><strong>Imaging stays where it is.</strong> Radiographs stay in your imaging system. Their reports are filed on the patient's chart, and the packets cite them.</li>
     </ul>
   </div>
@@ -379,10 +381,9 @@
     <h2 class="er-h2">What this first slice does not do.</h2>
     <hr class="er-divider">
     <ul class="ep-list">
-      <li><strong>No entry screens yet.</strong> The dental chart page shows the tooth chart, the procedures and the perio exams, read-only. Typing screens for the charts come in the next slice.</li>
       <li><strong>No dental practice has used it.</strong> It has been tested on invented records only, and no dentist has reviewed its wording yet.</li>
       <li><strong>No claims are sent.</strong> No clearinghouse or payer connection, no electronic claim submission. The practice sends what a dentist approves.</li>
-      <li><strong>No unbilled-work finder yet.</strong> Finding work done but not billed (missed codes, perio maintenance) is the next slice.</li>
+      <li><strong>No comparison with what was billed.</strong> The finder compares the chart with itself; reading your billing export, and payer frequency limits, come later.</li>
       <li><strong>Not a certification.</strong> Sentinel Node is designed for HIPAA-aligned workflows, and Pocono AI is working toward HIPAA compliance. Nothing here is legal or coding advice.</li>
     </ul>
   </div>
@@ -543,14 +544,14 @@
 
     <div style="border-top:1px solid rgba(255,255,255,0.07);padding-top:20px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;">
       <p style="margin:0;font-size:0.9em;">&copy; 2026 Pocono AI, LLC &nbsp;&#183;&nbsp; Easton, PA &nbsp;&#183;&nbsp; <a href="mailto:marcus@poconoai.com" style="color:#8899aa;text-decoration:underline;">marcus@poconoai.com</a> &nbsp;&#183;&nbsp; <a href="tel:+15705340602" style="color:#8899aa;text-decoration:underline;">(570) 534-0602</a></p>
-      <p style="margin:0;font-size:0.88em;"><a href="/audit.html" style="color:#5dade2;text-decoration:none;">Transparency v422</a></p>
+      <p style="margin:0;font-size:0.88em;"><a href="/audit.html" style="color:#5dade2;text-decoration:none;">Transparency v423</a></p>
     </div>
   </div>
 </footer>
-<script src="/search.js?v=422" defer></script>
+<script src="/search.js?v=423" defer></script>
 <!-- /INCLUDE:FOOTER -->
 
-<script src="nav.js?v=422" defer></script>
-<script src="pilot-cta.js?v=422" defer></script>
+<script src="nav.js?v=423" defer></script>
+<script src="pilot-cta.js?v=423" defer></script>
 </body>
 </html>

@@ -1607,7 +1607,7 @@ window.POCONO_SEARCH_INDEX = [
   {
     "url": "for-dentists.html",
     "title": "Sentinel Dental: the Tooth Chart, Perio Chart and Insurance Packets, Local | Pocono AI",
-    "desc": "Sentinel Dental, first slice: a tooth chart, a perio chart and coded procedures on a box in the practice, and pre-determination and appeal packets a dentist approves. Not yet used in a practice.",
+    "desc": "Sentinel Dental: a tooth chart, a perio chart and coded procedures typed in by the dental team, a finder for work that may not have been coded, and pre-determination and appeal packets a dentist approves. Not yet used in a practice.",
     "headings": [
       "dental dentist dentistry perio periodontal tooth chart CDT pre-determination appeal denial hygienist",
       "Sentinel Dental: the chart and the insurance paperwork",
