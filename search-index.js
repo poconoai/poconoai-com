@@ -1605,6 +1605,18 @@ window.POCONO_SEARCH_INDEX = [
     ]
   },
   {
+    "url": "for-dentists.html",
+    "title": "Sentinel Dental: the Tooth Chart, Perio Chart and Insurance Packets, Local | Pocono AI",
+    "desc": "Sentinel Dental, first slice: a tooth chart, a perio chart and coded procedures on a box in the practice, and pre-determination and appeal packets a dentist approves. Not yet used in a practice.",
+    "headings": [
+      "dental dentist dentistry perio periodontal tooth chart CDT pre-determination appeal denial hygienist",
+      "Sentinel Dental: the chart and the insurance paperwork",
+      "Bring your own CDT list",
+      "What this first slice does not do",
+      "A first dental pilot"
+    ]
+  },
+  {
     "url": "sample-end-of-pilot-review.html",
     "title": "Sample End-of-Pilot Review (Fictional) | Pocono AI",
     "desc": "A fictional end-of-pilot review that cites its evidence package by id and fingerprint: what was measured, what is missing and who has to act.",
