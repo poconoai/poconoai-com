@@ -439,3 +439,6 @@ footer a { color: var(--teal); text-decoration: none; }
 
 /* General: prevent any flex child from expanding beyond its parent */
 .header-inner > * { min-width: 0; }
+
+/* v428 (simulation round 4): an embedded frame shows where the keyboard is; inset so a rounded, clipped box cannot hide it */
+iframe:focus-visible{outline:3px solid #f2c35a;outline-offset:-3px}
