@@ -1,0 +1,112 @@
+{
+ "schema": "pocono-ai.public-product-manifest.v1",
+ "source": "Pocono-AI sn/config/products/catalog.yaml, catalog_version 1; core 4.23.196",
+ "product_count": 12,
+ "products": [
+  {
+   "id": "bail_pi",
+   "name": "Sentinel Bail & PI",
+   "website_name": "Bail & PI Desk",
+   "stage": "pilot",
+   "stage_word": "Pilot",
+   "paid_pilot_offered": true
+  },
+  {
+   "id": "enterprise",
+   "name": "Sentinel Enterprise",
+   "website_name": "Enterprise team workspace",
+   "stage": "available",
+   "stage_word": "Working",
+   "paid_pilot_offered": false
+  },
+  {
+   "id": "bwyb",
+   "name": "Sentinel BWYB (Bill What You Built)",
+   "website_name": "Bill What You Built",
+   "stage": "pilot",
+   "stage_word": "Pilot",
+   "paid_pilot_offered": true
+  },
+  {
+   "id": "medical",
+   "name": "Sentinel Medical",
+   "website_name": "Medical Edition",
+   "stage": "pilot",
+   "stage_word": "Pilot",
+   "paid_pilot_offered": true
+  },
+  {
+   "id": "legal",
+   "name": "Sentinel Legal",
+   "website_name": "Legal Edition",
+   "stage": "pilot",
+   "stage_word": "Pilot",
+   "paid_pilot_offered": true
+  },
+  {
+   "id": "daylight",
+   "name": "Sentinel Daylight",
+   "website_name": "Daylight",
+   "stage": "beta",
+   "stage_word": "Beta",
+   "paid_pilot_offered": false
+  },
+  {
+   "id": "founder",
+   "name": "Sentinel Founder",
+   "website_name": "Founder Mode (Founder Node)",
+   "stage": "preview",
+   "stage_word": "Preview",
+   "paid_pilot_offered": false
+  },
+  {
+   "id": "living_echo",
+   "name": "Your Living Echo",
+   "website_name": "Your Living Echo",
+   "stage": "beta",
+   "stage_word": "Beta",
+   "paid_pilot_offered": false
+  },
+  {
+   "id": "memory_helper",
+   "name": "Memory Helper (with Rehability)",
+   "website_name": "Home Node: Memory Helper with Rehability",
+   "stage": "beta",
+   "stage_word": "Beta",
+   "paid_pilot_offered": false
+  },
+  {
+   "id": "veteran",
+   "name": "Sentinel Veteran",
+   "website_name": "Veteran Node",
+   "stage": "beta",
+   "stage_word": "Beta",
+   "paid_pilot_offered": false
+  },
+  {
+   "id": "estate_continuity",
+   "name": "Estate Continuity",
+   "website_name": "Estate Continuity",
+   "stage": "beta",
+   "stage_word": "Beta",
+   "paid_pilot_offered": false
+  },
+  {
+   "id": "engineering",
+   "name": "Engineering / Drafting",
+   "website_name": "Drafting & Engineering",
+   "stage": "beta",
+   "stage_word": "Beta",
+   "paid_pilot_offered": false
+  }
+ ],
+ "experiences": [
+  {
+   "id": "dental",
+   "within": "medical",
+   "website_name": "Sentinel Dental"
+  }
+ ],
+ "production_ready": [],
+ "public_demo": "soon"
+}

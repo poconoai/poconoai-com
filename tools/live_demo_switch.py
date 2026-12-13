@@ -10,6 +10,9 @@ coming soon, not live, until Micah's demo server is up). Nothing is lost: each r
 in an HTML comment right after its label (<!--sn-live-demo:BASE64-->), and `live` puts it back. The same holds for
 the Dental page's sign-in instructions and the search index's demo entry.
 
+v431 (repair Phase 4): more invitation phrases (TEXTS); the audit and transparency logs are never edited (HISTORY);
+run tools/check_live_copy.py after either direction — it fails if visible text still contradicts the mode.
+
 After either direction run `node tools/build-partials.js --check` (it must report Files updated: 0), then commit.
 Flip back only once https://demo.yourlivingecho.com/healthz answers from outside.
 """
@@ -29,7 +32,27 @@ TEXTS = [
      'be fictional. Until then, ask for a walkthrough.'),
     ('Try it now, as a fictional physician:', 'Coming soon, as a fictional physician:'),
     ('Try it now, as a fictional attorney:', 'Coming soon, as a fictional attorney:'),
+    # v431 (repair Phase 4): invitations the v430 switch missed — the homepage's jump link and FAQ answer, and the
+    # product pages' section headings and "it opens…" notes still invited readers to try it live.
+    ('Try it live on yourlivingecho.com: Medical, Legal, Bill What You Built, Living Echo',
+     'Live demos coming soon: Medical, Legal, Bill What You Built, Living Echo'),
+    ('Try the <a href="#try-it-live">live demonstrators</a> on made-up records, then',
+     'The <a href="#try-it-live">live demonstrators</a> on made-up records are coming soon; meanwhile, ask for a '
+     'walkthrough or'),
+    ('Play with Bill What You Built.', 'Bill What You Built demo: coming soon.'),
+    ('Test Legal Edition yourself.', 'Legal Edition demo: coming soon.'),
+    ('Test Medical Edition yourself.', 'Medical Edition demo: coming soon.'),
+    ('It opens yourlivingecho.com in a new tab.', 'When it opens, it will be at yourlivingecho.com.'),
+    ('Try it live &middot; public demonstrator &middot; yourlivingecho.com',
+     'Coming soon &middot; public demonstrator &middot; yourlivingecho.com'),
+    ('<a href="#try-it-live">Try it live</a>', '<a href="#try-it-live">Live demo: coming soon</a>'),
+    ('Try the real software at yourlivingecho.com', 'The real software at yourlivingecho.com: coming soon'),
+    ('The public demonstrator runs the actual Sentinel Node software on fictional records. Pick yours:',
+     'The public demonstrator will run the actual Sentinel Node software on fictional records. It is being set up:'),
 ]
+#: v431: pages whose text is the record of what the site said before (the audit and transparency logs): their
+#: phrases are never rewritten (their menus' links still switch like every page's)
+HISTORY = {'audit.html', 'transparency.html'}
 TEXT_KEPT = re.compile(r'<!--sn-ldt:([A-Za-z0-9+/=]+):([A-Za-z0-9+/=]+)-->')
 KEPT = re.compile(r'<span class="sn-demo-soon[^"]*"[^>]*>.*?</span><!--sn-live-demo:([A-Za-z0-9+/=]+)-->', re.S)
 # search-index.js: the one entry whose url is the demonstrator
@@ -83,6 +106,15 @@ def soon_howto(m):
             'Until it opens, ask for a walkthrough on the fictional practice.</span>'
             f'<!--sn-live-demo:{b64(m.group(0))}-->')
 
+def write_status(mode):
+    """v431: the deploy-controlled signal live-demo.js reads before offering the demo (never a guess from a fetch)."""
+    import json
+    with open(os.path.join(ROOT, 'demo-status.json'), 'w', encoding='utf-8') as fh:
+        json.dump({'mode': mode, 'set_by': 'tools/live_demo_switch.py',
+                   'meaning': 'live: the demo links are on and live-demo.js may open the demonstrator once its /readyz '
+                              'answers ready; soon: the demonstrator is not offered'}, fh, indent=1)
+        fh.write('\n')
+
 def pages():
     for f in sorted(glob.glob(os.path.join(ROOT, '**', '*.html'), recursive=True)):
         if '/.git/' not in f: yield f
@@ -92,7 +124,7 @@ def soon():
     for f in pages():
         s = open(f, encoding='utf-8').read()
         n = len(LINK.findall(s)) + len(HOWTO.findall(s))
-        for old, new in TEXTS:
+        for old, new in ([] if os.path.basename(f) in HISTORY else TEXTS):   # v431: the logs' words stay theirs
             if old in s: n += s.count(old); s = s.replace(old, f'<!--sn-ldt:{b64(old)}:{b64(new)}-->{new}')
         if not n: continue
         s = LINK.sub(soon_link, s); s = HOWTO.sub(soon_howto, s)
@@ -108,6 +140,7 @@ def soon():
                + (',' if m.group(0).endswith(',') else ''))
         s = s[:m.start()] + new + s[m.end():]; open(p, 'w', encoding='utf-8').write(s); links += 1
     print(f'coming soon: {links} links and notes in {files} pages and the search index')
+    write_status('soon')
 
 def live():
     files = n = 0
@@ -126,6 +159,7 @@ def live():
     m = SEARCH_KEPT.search(s)
     if m: s = s[:m.start()] + unb64(m.group(1)) + s[m.end():]; open(p, 'w', encoding='utf-8').write(s); n += 1
     print(f'live again: {n} links and notes restored in {files} pages and the search index')
+    write_status('live')
 
 def status():
     live_n = soon_n = 0

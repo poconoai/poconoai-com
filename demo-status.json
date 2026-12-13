@@ -1,0 +1,5 @@
+{
+ "mode": "soon",
+ "set_by": "tools/live_demo_switch.py",
+ "meaning": "live: the demo links are on and live-demo.js may open the demonstrator once its /readyz answers ready; soon: the demonstrator is not offered"
+}

@@ -20,6 +20,28 @@ shared header and footer.
 
 `make build`, `make dry-run` and `make check` run the same commands.
 
+## Checks before every commit (v431)
+
+Run from the site root; each exits 1 with the page and the reason when something is wrong:
+
+- `node tools/build-partials.js --check` — partials in sync (`Files updated: 0`). Its warnings are the pages this
+  file lists below as having no markers (redirect stubs of about 1 KB, simulators, `rehability/*`, `veteran-node/`,
+  `homestead.html`, the `*_updated.html` drafts and `footer.html` itself); they are expected.
+- `python3 tools/check_site_claims.py` — the claims rules below.
+- `python3 tools/live_demo_switch.py status`, then `python3 tools/check_live_copy.py` — in "coming soon" mode no
+  visible text (headings, buttons, metadata, accessible names) may still invite a visitor to the live demonstrator.
+  The link counter alone missed "Try it live" headings in v430.
+- `python3 tools/check_product_parity.py` — the product cards, stage words and product counts match
+  `data/product-manifest.json`, which the application exports from its catalog
+  (`sn/tools/public_product_manifest.py --out …/data/product-manifest.json`). Never edit the manifest by hand.
+- `node tools/test_live_demo_readiness.js` — `live-demo.js` decides correctly in every state (no status file, coming
+  soon, timeout, unreachable, wrong status, unexpected answer, ready).
+
+Switching the demo: `python3 tools/live_demo_switch.py soon|live` changes the links and phrases and writes
+`demo-status.json`, the deploy-controlled signal `live-demo.js` reads before it offers the demonstrator. Switch to
+`live` only once https://demo.yourlivingecho.com/readyz answers ready from outside and allows https://poconoai.com
+(the appliance does this on a public demo from 4.23.196).
+
 ## Pages the build does not touch
 
 Self-contained families keep their own header and footer and are edited by hand: `documentation-hub/`, `global/`,
