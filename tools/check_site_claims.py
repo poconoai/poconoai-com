@@ -35,7 +35,7 @@ SKIP_DIRS = {".git", "achive", "archive", "node_modules", "tools", "partials", "
 
 PROHIBITED = [
     r"hipaa[- ]compliant", r"hipaa[- ]certified", r"hipaa certification", r"guarantee[sd]? privilege",
-    r"eliminates? liability", r"audit[- ]proof\b", r"tamper[- ]proof", r"unhackable", r"100% secure",
+    r"eliminates? liability", r"audit[- ]proofs?\b", r"tamper[- ]proof", r"unhackable", r"100% secure",
     r"soc ?2 (?:certified|compliant)", r"certified (?:secure|compliant)", r"breach[- ]proof",
 ]
 ASSURANCE = [
@@ -135,6 +135,11 @@ def check_assets() -> list[str]:
             body = p.read_text(encoding="utf-8", errors="replace")
             for block in re.findall(r"-----BEGIN ([A-Z ]*)PRIVATE KEY-----\s*[A-Za-z0-9+/=\s]{40,}", body):
                 problems.append(f"{rel}: holds a private key")
+        # v427 (simulation round 1): investor material is never served. A data room, a deck or a forecast at the
+        # site's root (or in private/, which GitHub Pages serves like any other folder) is downloadable by anyone.
+        if rel.parts[0] == "private" or re.search(r"(data[_ -]?room|investor[_ -]?deck|financial[_ -]?forecast|"
+                                                  r"cap[_ -]?table|term[_ -]?sheet)", name):
+            problems.append(f"{rel}: investor material must never be on the site (it is served to anyone)")
         if p.suffix.lower() == ".zip" and rel.parts[0] != "evidence-samples":
             try:
                 with zipfile.ZipFile(p) as z:
