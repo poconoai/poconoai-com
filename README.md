@@ -34,6 +34,8 @@ Run from the site root; each exits 1 with the page and the reason when something
 - `python3 tools/check_product_parity.py` — the product cards, stage words and product counts match
   `data/product-manifest.json`, which the application exports from its catalog
   (`sn/tools/public_product_manifest.py --out …/data/product-manifest.json`). Never edit the manifest by hand.
+- `python3 tools/check_phone_layout.py` (v432; needs Python Playwright and Chrome) — no text runs past the side of
+  a 320 or 360 px phone, a tablet or a 200%-zoom screen on the main pages.
 - `node tools/test_live_demo_readiness.js` — `live-demo.js` decides correctly in every state (no status file, coming
   soon, timeout, unreachable, wrong status, unexpected answer, ready).
 

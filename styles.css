@@ -257,7 +257,7 @@ footer a { color: var(--teal); text-decoration: none; }
 @media (max-width: 899px) {
   .card-grid { grid-template-columns: 1fr; }
   .cta-row { flex-direction: column; }
-  .cta-row > * { width: 100%; }
+  .cta-row > * { width: 100%; box-sizing: border-box; max-width: 100%; justify-content: center; } /* v432: inside the screen */
   .hero-grid { grid-template-columns: 1fr; }
 }
 
@@ -350,6 +350,15 @@ footer a { color: var(--teal); text-decoration: none; }
   .hero-ctas .cta-button-light {
     width: 100%;
     padding: 14px 20px;
+  }
+  /* v432: a full-width button's padding and border stay inside the screen (box-sizing), and a stacked button,
+     link or "coming soon" label is never wider than the column. Before, on a 360 px phone, buttons ran 22-42 px
+     past the right edge and were cut off (pages using .hero-ctas). */
+  .hero-ctas > *,
+  .hero-ctas .cta-button,
+  .hero-ctas .cta-button-light {
+    box-sizing: border-box;
+    max-width: 100%;
   }
 }
 
