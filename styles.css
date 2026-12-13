@@ -450,4 +450,4 @@ footer a { color: var(--teal); text-decoration: none; }
 .header-inner > * { min-width: 0; }
 
 /* v428 (simulation round 4): an embedded frame shows where the keyboard is; inset so a rounded, clipped box cannot hide it */
-iframe:focus-visible{outline:3px solid #f2c35a;outline-offset:-3px}
+iframe:focus,iframe:focus-visible,iframe:focus-within{outline:3px solid #f2c35a;outline-offset:-3px}  /* v429: tabbing into a frame focuses the page inside it, so the frame itself only matches :focus-within (simulation round 6) */
