@@ -339,6 +339,13 @@ table.audit-tbl th { color: var(--teal,#00c2a8); font-weight: 600; }
   </div>
 
   <div class="disclaimer" style="border-left:4px solid var(--gold,#d5a94f);">
+    <strong>v433 &mdash; 2026-12-13 &mdash; &ldquo;Working toward ONC certification&rdquo;; Medical&rsquo;s limits brought up to date.</strong><br>
+    <strong>Changed:</strong> the physician page and the pricing page say Sentinel Medical is not a certified EHR and that Pocono AI is working toward ONC certification (Marc, 2026-12-13); never &ldquo;certified&rdquo;. The physician page&rsquo;s limits no longer say there is no billing and no way to bring in a lab report (both exist, against a stand-in clearinghouse marked MOCK and from a file); they say nothing is connected to an outside party yet.<br>
+    <strong>Checked:</strong> the site&rsquo;s claims, live-copy and product-parity checks pass.<br>
+    <strong>Release:</strong> pages are not restamped; asset cache keys stay <code>?v=426</code>.
+  </div>
+
+  <div class="disclaimer" style="border-left:4px solid var(--gold,#d5a94f);">
     <strong>v432 &mdash; 2026-12-13 &mdash; Buttons stay on a phone&rsquo;s screen.</strong><br>
     <strong>Found:</strong> checking the pages in a browser at phone, tablet, desktop and 200% zoom (repair Phase 4) showed buttons running past the right edge of a 320&ndash;360 px phone and cut off: the stacked buttons on the product, physician, attorney and contractor pages, the &ldquo;coming soon&rdquo; label, and the card buttons on the homepage, the physician hub and the demonstrator page. It was already so in v430; the page-width check alone did not see it, because the page itself did not scroll sideways.<br>
     <strong>Changed:</strong> <code>styles.css</code> keeps a full-width button&rsquo;s padding and border inside the column on phones (<code>.hero-ctas</code>, <code>.cta-row</code>); the card buttons on <code>index.html</code>, <code>sentinel-demo.html</code>, <code>for-physicians.html</code> and <code>for-attorneys.html</code> may wrap their words instead of overflowing. Desktop layout, wording, links and pilot offers are unchanged.<br>
