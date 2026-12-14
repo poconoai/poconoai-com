@@ -339,6 +339,13 @@ table.audit-tbl th { color: var(--teal,#00c2a8); font-weight: 600; }
   </div>
 
   <div class="disclaimer" style="border-left:4px solid var(--gold,#d5a94f);">
+    <strong>v434 &mdash; 2026-12-14 &mdash; The physician page says when an app can read the record.</strong><br>
+    <strong>Changed:</strong> Sentinel Node 4.23.207 adds a FHIR API for apps, off until the practice turns it on (Marc, 2026-12-14: &ldquo;the manifest and the website say plainly that a registered app can read records once it is on&rdquo;). The physician page&rsquo;s plain limits now say so: once it is on, an app the practice registers can read one patient&rsquo;s record, on the office&rsquo;s own network, after the patient, a guardian or a clinician approves it, and every read is recorded.<br>
+    <strong>Checked:</strong> the site&rsquo;s claims, live-copy and product-parity checks pass.<br>
+    <strong>Release:</strong> pages are not restamped; asset cache keys stay <code>?v=426</code>.
+  </div>
+
+  <div class="disclaimer" style="border-left:4px solid var(--gold,#d5a94f);">
     <strong>v433 &mdash; 2026-12-13 &mdash; &ldquo;Working toward ONC certification&rdquo;; Medical&rsquo;s limits brought up to date.</strong><br>
     <strong>Changed:</strong> the physician page and the pricing page say Sentinel Medical is not a certified EHR and that Pocono AI is working toward ONC certification (Marc, 2026-12-13); never &ldquo;certified&rdquo;. The physician page&rsquo;s limits no longer say there is no billing and no way to bring in a lab report (both exist, against a stand-in clearinghouse marked MOCK and from a file); they say nothing is connected to an outside party yet.<br>
     <strong>Checked:</strong> the site&rsquo;s claims, live-copy and product-parity checks pass.<br>
