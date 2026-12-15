@@ -339,6 +339,14 @@ table.audit-tbl th { color: var(--teal,#00c2a8); font-weight: 600; }
   </div>
 
   <div class="disclaimer" style="border-left:4px solid var(--gold,#d5a94f);">
+    <strong>v436 &mdash; 2026-12-15 &mdash; Medical Edition and Epic: the evidence for release 4.23.211.</strong><br>
+    <strong>Changed:</strong> a new page, <a href="medical-interoperability.html">Medical Edition and Epic</a>, sets out what Sentinel Node 4.23.211 does (a patient&rsquo;s record read from a practice&rsquo;s Epic system as a preview a person approves; records shared out over FHIR R4 with US Core 6.1.0, SMART sign-in and locked-down Bulk Data) and the evidence: build 2026-12-15-0107, 3,729 release-gate tests and 3,151 medical-record tests passed, none failed, all on synthetic patients, the Epic side against a stand-in Epic server in our own development sandbox. The home page and the Medical Edition page point to it (Marc, 2026-12-15 14:21).<br>
+    <strong>Said plainly there:</strong> not yet run against Epic&rsquo;s own servers; not a MyChart app; not tested with real patient records; not ONC certified (working toward it); in pilot; not affiliated with or endorsed by Epic Systems Corporation.<br>
+    <strong>Checked:</strong> the site&rsquo;s claims and partials checks pass.<br>
+    <strong>Release:</strong> pages are not restamped; asset cache keys stay <code>?v=426</code>.
+  </div>
+
+  <div class="disclaimer" style="border-left:4px solid var(--gold,#d5a94f);">
     <strong>v435 &mdash; 2026-12-15 &mdash; A temporary public key set for Epic sandbox development.</strong><br>
     <strong>Changed:</strong> <code>/.well-known/sentinel-node-epic-jwks.json</code> holds a development public key (RS384) for Sentinel Node&rsquo;s Epic connection, so Epic&rsquo;s sandbox can check the key a development box signs with (Marc, 2026-12-15: &ldquo;Use a temporary file on poconoai.com&rdquo;). Public keys only; its permanent home will be yourlivingecho.com. No page changed.<br>
     <strong>Checked:</strong> the file holds no private key; the site&rsquo;s claims check passes.<br>
