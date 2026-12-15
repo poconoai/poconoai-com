@@ -339,8 +339,15 @@ table.audit-tbl th { color: var(--teal,#00c2a8); font-weight: 600; }
   </div>
 
   <div class="disclaimer" style="border-left:4px solid var(--gold,#d5a94f);">
-    <strong>v436 &mdash; 2026-12-15 &mdash; Medical Edition and Epic: the evidence for release 4.23.211.</strong><br>
-    <strong>Changed:</strong> a new page, <a href="medical-interoperability.html">Medical Edition and Epic</a>, sets out what Sentinel Node 4.23.211 does (a patient&rsquo;s record read from a practice&rsquo;s Epic system as a preview a person approves; records shared out over FHIR R4 with US Core 6.1.0, SMART sign-in and locked-down Bulk Data) and the evidence: build 2026-12-15-0107, 3,729 release-gate tests and 3,151 medical-record tests passed, none failed, all on synthetic patients, the Epic side against a stand-in Epic server in our own development sandbox. The home page and the Medical Edition page point to it (Marc, 2026-12-15 14:21).<br>
+    <strong>v437 &mdash; 2026-12-15 &mdash; Titles follow Epic&rsquo;s rules for vendors.</strong><br>
+    <strong>Changed:</strong> Epic asks vendors who mention it to keep the product the focus and Epic out of titles, not to imply a partnership or approval, and to include its trademark statement. The Medical Edition evidence page&rsquo;s title, heading and sharing titles, and the home and Medical Edition notices&rsquo; headings, no longer put &ldquo;Epic&rdquo; in the title; Epic is still named in the text, factually; the page now carries &ldquo;Epic is a registered trademark of Epic Systems Corporation.&rdquo;<br>
+    <strong>Checked:</strong> the site&rsquo;s claims and partials checks pass.<br>
+    <strong>Release:</strong> pages are not restamped; asset cache keys stay <code>?v=426</code>.
+  </div>
+
+  <div class="disclaimer" style="border-left:4px solid var(--gold,#d5a94f);">
+    <strong>v436 &mdash; 2026-12-15 &mdash; Medical Edition 4.23.211: the evidence.</strong><br>
+    <strong>Changed:</strong> a new page, <a href="medical-interoperability.html">Medical Edition: Records In, Records Out</a>, sets out what Sentinel Node 4.23.211 does (a patient&rsquo;s record read from a practice&rsquo;s Epic system as a preview a person approves; records shared out over FHIR R4 with US Core 6.1.0, SMART sign-in and locked-down Bulk Data) and the evidence: build 2026-12-15-0107, 3,729 release-gate tests and 3,151 medical-record tests passed, none failed, all on synthetic patients, the Epic side against a stand-in Epic server in our own development sandbox. The home page and the Medical Edition page point to it (Marc, 2026-12-15 14:21).<br>
     <strong>Said plainly there:</strong> not yet run against Epic&rsquo;s own servers; not a MyChart app; not tested with real patient records; not ONC certified (working toward it); in pilot; not affiliated with or endorsed by Epic Systems Corporation.<br>
     <strong>Checked:</strong> the site&rsquo;s claims and partials checks pass.<br>
     <strong>Release:</strong> pages are not restamped; asset cache keys stay <code>?v=426</code>.
