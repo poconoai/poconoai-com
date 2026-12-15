@@ -339,6 +339,13 @@ table.audit-tbl th { color: var(--teal,#00c2a8); font-weight: 600; }
   </div>
 
   <div class="disclaimer" style="border-left:4px solid var(--gold,#d5a94f);">
+    <strong>v435 &mdash; 2026-12-15 &mdash; A temporary public key set for Epic sandbox development.</strong><br>
+    <strong>Changed:</strong> <code>/.well-known/sentinel-node-epic-jwks.json</code> holds a development public key (RS384) for Sentinel Node&rsquo;s Epic connection, so Epic&rsquo;s sandbox can check the key a development box signs with (Marc, 2026-12-15: &ldquo;Use a temporary file on poconoai.com&rdquo;). Public keys only; its permanent home will be yourlivingecho.com. No page changed.<br>
+    <strong>Checked:</strong> the file holds no private key; the site&rsquo;s claims check passes.<br>
+    <strong>Release:</strong> pages are not restamped; asset cache keys stay <code>?v=426</code>.
+  </div>
+
+  <div class="disclaimer" style="border-left:4px solid var(--gold,#d5a94f);">
     <strong>v434 &mdash; 2026-12-14 &mdash; The physician page says when an app can read the record.</strong><br>
     <strong>Changed:</strong> Sentinel Node 4.23.207 adds a FHIR API for apps, off until the practice turns it on (Marc, 2026-12-14: &ldquo;the manifest and the website say plainly that a registered app can read records once it is on&rdquo;). The physician page&rsquo;s plain limits now say so: once it is on, an app the practice registers can read one patient&rsquo;s record, on the office&rsquo;s own network, after the patient, a guardian or a clinician approves it, and every read is recorded.<br>
     <strong>Checked:</strong> the site&rsquo;s claims, live-copy and product-parity checks pass.<br>
