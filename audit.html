@@ -339,6 +339,13 @@ table.audit-tbl th { color: var(--teal,#00c2a8); font-weight: 600; }
   </div>
 
   <div class="disclaimer" style="border-left:4px solid var(--gold,#d5a94f);">
+    <strong>v438 &mdash; 2026-12-15 &mdash; A correction on the Medical Edition evidence page.</strong><br>
+    <strong>Changed:</strong> the page said a person approves each item before anything enters the chart. Our own synthetic-patient test found that in releases 4.23.211 and 4.23.212, approving an import&rsquo;s lab reports also filed its other entries without showing them on that page. The page now says so, and that release 4.23.213 files only what the approving page showed.<br>
+    <strong>Checked:</strong> the site&rsquo;s claims and partials checks pass.<br>
+    <strong>Release:</strong> pages are not restamped; asset cache keys stay <code>?v=426</code>.
+  </div>
+
+  <div class="disclaimer" style="border-left:4px solid var(--gold,#d5a94f);">
     <strong>v437 &mdash; 2026-12-15 &mdash; Titles follow Epic&rsquo;s rules for vendors.</strong><br>
     <strong>Changed:</strong> Epic asks vendors who mention it to keep the product the focus and Epic out of titles, not to imply a partnership or approval, and to include its trademark statement. The Medical Edition evidence page&rsquo;s title, heading and sharing titles, and the home and Medical Edition notices&rsquo; headings, no longer put &ldquo;Epic&rdquo; in the title; Epic is still named in the text, factually; the page now carries &ldquo;Epic is a registered trademark of Epic Systems Corporation.&rdquo;<br>
     <strong>Checked:</strong> the site&rsquo;s claims and partials checks pass.<br>

@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en"><!-- v437 2026-12-15 medical interoperability evidence (4.23.211); titles follow Epic's rules for vendors -->
+<html lang="en"><!-- v438 2026-12-15 medical interoperability evidence (4.23.211); correction: approval scope fixed in 4.23.213 -->
 <head>
 <meta charset="UTF-8">
 <meta name="referrer" content="strict-origin-when-cross-origin">
@@ -349,7 +349,7 @@
       <li><strong>The practice connects it.</strong> A practice manager or physician administrator chooses Epic&rsquo;s sandbox or the practice&rsquo;s own Epic server, enters the client id Epic gave the app, and has the box make its own key. It is off until they connect it.</li>
       <li><strong>The box signs in as a server app</strong>, the way Epic&rsquo;s documentation describes for SMART Backend Services: a one-time token signed with the box&rsquo;s private key (RS384), which never leaves the box. Epic checks it against the public key the practice registered.</li>
       <li><strong>One patient at a time.</strong> A records clerk or clinician enters the patient&rsquo;s Epic number. The box reads demographics, allergies, problems, immunizations, vital signs, lab results and reports, and medication orders, following Epic&rsquo;s pages.</li>
-      <li><strong>Nothing is filed on its own.</strong> The record arrives as an import preview, matched to a chart by identifier only. A person approves each item before anything enters the chart. Medication orders are shown and not filed.</li>
+      <li><strong>Nothing is filed on its own.</strong> The record arrives as an import preview, matched to a chart by identifier only. A person approves it on a page that shows exactly what will be filed: lab reports with their results on one page, every other entry on another (see the correction below). Medication orders are shown and not filed.</li>
       <li><strong>The box reaches out only when allowed.</strong> One part of the core is the only thing that talks to Epic: https to the one Epic server the practice named, no proxy, no redirect followed, and only while an administrator has opened the box&rsquo;s way to the internet at the box itself.</li>
     </ul>
 
@@ -397,6 +397,7 @@
     <h2 class="er-h2">What is not done yet.</h2>
     <hr class="er-divider">
     <ul class="er-risk-list">
+      <li><strong>Correction, 15 December 2026.</strong> Our own synthetic-patient test found that in releases 4.23.211 and 4.23.212, when one import held lab reports and other entries, approving the lab reports also filed the other entries (for example an allergy, a problem and a heart rate) without showing them on that page. Release 4.23.213 fixes it: each page files only what it showed, the rest waits for its own review, and a failure part-way files nothing. No real patient was involved; the Medical Edition is in pilot.</li>
       <li>Not yet run against Epic&rsquo;s own sandbox or any Epic customer&rsquo;s system. The app is registered with Epic on FHIR and its public key is published; the first real sign-in is next.</li>
       <li>Not a MyChart app. Connecting a patient&rsquo;s own MyChart account needs a separate patient-facing app at Epic, which is not built.</li>
       <li>Not yet tested with real patient records. Every test used synthetic patients.</li>
