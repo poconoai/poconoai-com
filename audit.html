@@ -339,6 +339,15 @@ table.audit-tbl th { color: var(--teal,#00c2a8); font-weight: 600; }
   </div>
 
   <div class="disclaimer" style="border-left:4px solid var(--gold,#d5a94f);">
+    <strong>v439 &mdash; 2026-12-18 &mdash; The Evidence Ledger: Sentinel Node 4.23.215 to 4.23.217.</strong><br>
+    <strong>Changed:</strong> a new page, <a href="evidence-ledger.html">The Evidence Ledger</a>, sets out what releases 4.23.215, 4.23.216 and 4.23.217 do. Every AI-assisted answer keeps a record of every passage its search found and what became of each, with the reason. A professional can restore a passage and compare versions. Sentinel Enterprise&rsquo;s assistant and the products&rsquo; searches are recorded. Contradictions judged by the box&rsquo;s model are labelled as such. In high-risk work the professional signs off. The pages are in Spanish and Quebec French as drafts under review by Brian Teague and Talia Teiuliyn. The page also gives the evidence for build 2026-12-17-2346: 38 of 38 release-gate suites; 6,086 tests passed across 285 files; the security self-check on 861 pages with no findings. The home, physicians and attorneys pages, the governance hub and both sitemaps point to it. On the About page, Brian Teague&rsquo;s and Talia Teiuliyn&rsquo;s entries now say they review the Spanish and Quebec French translations.<br>
+    <strong>Said plainly there:</strong> tested on synthetic records only. The gate&rsquo;s load test failed on the build machine (sign-ins just over 5 seconds; 4 of 6 later runs passed). A passage the search never found cannot be accounted for. Contradiction checks are not exhaustive. The translations are drafts. Not HIPAA certified; working toward HIPAA compliance. The Medical and Legal editions are in pilot.<br>
+    <strong>Also:</strong> the focus ring on embedded frames now shows when they are tabbed into (the v429 change, which had not reached the site).<br>
+    <strong>Checked:</strong> the site&rsquo;s claims and partials checks pass.<br>
+    <strong>Release:</strong> pages are not restamped; asset cache keys stay <code>?v=426</code>.
+  </div>
+
+  <div class="disclaimer" style="border-left:4px solid var(--gold,#d5a94f);">
     <strong>v438 &mdash; 2026-12-15 &mdash; A correction on the Medical Edition evidence page.</strong><br>
     <strong>Changed:</strong> the page said a person approves each item before anything enters the chart. Our own synthetic-patient test found that in releases 4.23.211 and 4.23.212, approving an import&rsquo;s lab reports also filed its other entries without showing them on that page. The page now says so, and that release 4.23.213 files only what the approving page showed.<br>
     <strong>Checked:</strong> the site&rsquo;s claims and partials checks pass.<br>
