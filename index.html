@@ -634,6 +634,96 @@
     </div>
   </section>
 
+  <!-- v441 (2026-12-19, Marc 11:54): Watch the film. The video is requested only when someone presses play. -->
+  <style>
+@font-face{font-family:'Fraunces Film';src:url(/assets/fonts/fraunces-regular.woff) format('woff');font-display:swap}
+@font-face{font-family:'Fraunces Film';src:url(/assets/fonts/fraunces-italic.woff) format('woff');font-style:italic;font-display:swap}
+.hf{padding:52px 24px 20px;scroll-margin-top:100px}
+.hf-wrap{max-width:980px;margin:0 auto}
+.hf-head{text-align:center;max-width:720px;margin:0 auto 24px}
+.hf-head span{display:block;color:#ffca7e;font-size:.76em;font-weight:800;letter-spacing:.18em;text-transform:uppercase;margin:0 0 10px}
+.hf-head h2{color:#fff;margin:0 0 12px;font-size:1.7em;line-height:1.25}
+.hf-head p{color:#c8d8e4;font-size:1.06em;line-height:1.65;margin:0}
+.hf-screen{position:relative;aspect-ratio:16/9;background:#01080b;border-radius:12px;overflow:hidden;container-type:inline-size;scroll-margin-top:112px;box-shadow:0 10px 40px rgba(0,0,0,.35)}
+.hf-screen video,.hf-cover,.hf-cover img{position:absolute;inset:0;width:100%;height:100%;display:block}
+.hf-cover{color:#fffaf0;text-decoration:none}
+.hf-cover img{object-fit:cover}
+.hf-shade{position:absolute;inset:0;background:linear-gradient(90deg,#0b202709 25%,#081f2630 43%,#06181eda 68%,#06181efa 99%)}
+.hf [hidden]{display:none!important}
+.hf-title{position:absolute;left:53%;top:50%;transform:translateY(-50%);width:46%;display:block}
+.hf-kicker{display:block;font-size:clamp(.62rem,1.36cqw,1rem);font-weight:700;text-transform:uppercase;letter-spacing:.17em;color:#ffca7e;margin-bottom:1.6cqw}
+.hf-name{font:7.65cqw/.99 'Fraunces Film',Georgia,serif!important;letter-spacing:-.039em;display:block}
+.hf-name i{display:block;color:#ffca7e;position:relative;width:fit-content;font-family:inherit!important}
+.hf-name svg{position:absolute;left:0;top:99%;width:102%;height:auto}
+.hf-play{display:flex;align-items:center;margin-top:5.2cqw;gap:1.35cqw;font-size:clamp(.88rem,2.1cqw,1.35rem);font-weight:700}
+.hf-round{display:grid;place-items:center;flex:none;background:#ffca7e;color:#0b2125;border-radius:50%;width:clamp(34px,5.6cqw,56px);aspect-ratio:1;transition:background-color .2s}
+.hf-round svg{width:45%;margin-left:6%}
+.hf-cover:hover .hf-round{background:#fffaf0}
+.hf-dur{font-weight:400;color:#d1dfdf;font-size:.87em;border-left:1px solid #a8c4c488;padding-left:1.35cqw}
+.hf-cover:focus-visible{outline:3px solid #ffca7e;outline-offset:-4px;border-radius:12px}
+.hf-foot{display:flex;justify-content:space-between;align-items:flex-start;gap:10px 32px;margin:16px 0 0}
+.hf-foot p{margin:0;color:#8899aa;font-size:.92em;line-height:1.6;max-width:62ch}
+.hf-foot a,.hf-problem a{color:#5eead4;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.hf-foot>a{flex:none;padding:2px 0}
+.hf-problem{color:#ffca7e;margin:12px 0 0}
+@media(max-width:700px){
+.hf{padding:40px 20px 12px}.hf-head{margin-bottom:18px}.hf-screen{border-radius:8px}
+.hf-title{left:51%;width:49%}.hf-name{font-size:8.4cqw!important}.hf-kicker{letter-spacing:.095em;font-size:clamp(.58rem,2.55cqw,.9rem)}
+.hf-play{margin-top:5cqw;gap:2cqw;font-size:clamp(.82rem,3.5cqw,1.1rem)}.hf-round{width:clamp(30px,9cqw,50px)}.hf-dur{padding-left:2cqw}
+.hf-foot{display:block}.hf-foot>a{display:inline-block;padding:12px 0}
+}
+@media(max-width:355px){.hf-dur{display:none}}
+@media(prefers-reduced-motion:reduce){.hf-round{transition:none}}
+  </style>
+  <section id="watch-the-film" class="hf" aria-labelledby="watch-the-film-heading">
+    <div class="hf-wrap">
+      <div class="hf-head">
+        <span>New film &middot; 4 minutes 28 seconds</span>
+        <h2 id="watch-the-film-heading">Watch the film</h2>
+        <p>One word in a chart. Two dates in a lawsuit. Three circuits missing from an invoice. And a place at the table. Four short stories about the detail that changes a decision.</p>
+      </div>
+      <div class="hf-screen" id="home-film">
+        <a class="hf-cover" href="/what-got-left-out.html" aria-label="Play the film: What Got Left Out? 4 minutes 28 seconds">
+          <img src="/assets/media/what-got-left-out-cover.jpg" alt="" width="1280" height="720" loading="lazy" decoding="async">
+          <span class="hf-shade"></span>
+          <span class="hf-title">
+            <span class="hf-kicker">A Pocono AI film</span>
+            <span class="hf-name">What got<i>left out?<svg viewBox="0 0 375 15" aria-hidden="true"><path d="M3 11 Q159 -2 371 10" fill="none" stroke="#e44b32" stroke-linecap="round" stroke-width="5"/></svg></i></span>
+            <span class="hf-play"><span class="hf-round"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5 2.9q0-2 2-1L22 11q1.5 1 0 2L7 22.1q-2 1-2-1Z"/></svg></span>Play film <span class="hf-dur">4:28</span></span>
+          </span>
+        </a>
+      </div>
+      <p role="status" class="hf-problem" hidden>Having trouble playing? <a href="/assets/media/what-got-left-out.mp4" download>Download the film</a>, or <a href="/what-got-left-out.html#transcript">read the transcript</a>.</p>
+      <div class="hf-foot">
+        <p>Dramatization: fictional people and records, and synthetic voices. The product screens are real Sentinel Node screens from a development preview. Captions are burned in.</p>
+        <a href="/what-got-left-out.html">Scenes and transcript &rarr;</a>
+      </div>
+    </div>
+  </section>
+  <script>
+  (function () {
+    var box = document.getElementById('home-film'), cover = box.querySelector('.hf-cover'),
+        problem = document.querySelector('#watch-the-film .hf-problem');
+    // Without JavaScript, or with a modified click (new tab), the cover is a plain link to the film's own page.
+    cover.addEventListener('click', function (e) {
+      if (e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+      e.preventDefault();
+      var v = document.createElement('video');
+      v.controls = true; v.playsInline = true; v.setAttribute('playsinline', ''); v.preload = 'auto';
+      v.setAttribute('aria-label', 'What Got Left Out? Full film with English captions');
+      v.addEventListener('error', function () { problem.hidden = false; });
+      v.addEventListener('playing', function () { problem.hidden = true; });
+      v.src = '/assets/media/what-got-left-out.mp4';
+      box.appendChild(v); cover.hidden = true;
+      var p = v.play();
+      if (p && p.catch) p.catch(function (err) { if (err.name !== 'AbortError') problem.hidden = false; });
+      v.focus({ preventScroll: true });
+      var r = box.getBoundingClientRect();
+      if (r.top < 100 || r.bottom > window.innerHeight) box.scrollIntoView({ block: 'nearest' });
+    });
+  })();
+  </script>
+
   <!-- v439 (2026-12-18): the Evidence Disposition Ledger, Sentinel Node 4.23.215 to 4.23.217 -->
   <section id="evidence-ledger" aria-labelledby="evidence-ledger-heading" style="padding:36px 24px 8px;">
     <div style="max-width:980px;margin:0 auto;background:linear-gradient(135deg,rgba(0,194,168,0.10),rgba(10,115,210,0.08));border:2px solid rgba(0,194,168,0.45);border-radius:16px;padding:24px 26px;">
