@@ -2400,11 +2400,12 @@ window.POCONO_SEARCH_INDEX = [
   },
   {
     "url": "videos.html",
-    "title": "Films — Who Has Your Data? and We Are Hiring | Pocono AI",
-    "desc": "Short films from Pocono AI: Who Has Your Data? Episode 3, on keeping a practice’s records in its own office, and We Are Hiring for sales and business development.",
+    "title": "Films — What Got Left Out?, Who Has Your Data? | Pocono AI",
+    "desc": "Short films from Pocono AI: What Got Left Out?, four stories about the detail that changes a decision; Who Has Your Data? Episode 3; and We Are Hiring.",
     "headings": [
       "Who has your data? You do.",
       "Films",
+      "What Got Left Out?",
       "Who Has Your Data? — Episode 3",
       "We Are Hiring — Sales & Business Development"
     ],
@@ -2418,6 +2419,30 @@ window.POCONO_SEARCH_INDEX = [
       "we are hiring",
       "commercial",
       "marc odell"
+    ]
+  },
+  {
+    "url": "what-got-left-out.html",
+    "title": "What Got Left Out? A Pocono AI Film | Pocono AI",
+    "desc": "A chart, a contract, an invoice and a family recording: four short stories about the detail that changes a decision. 4 minutes 28 seconds, with scenes and a full transcript.",
+    "headings": [
+      "What Got Left Out? A Pocono AI film",
+      "Jump to a scene",
+      "Read the transcript",
+      "What’s the one thing you can’t afford to miss?"
+    ],
+    "keywords": [
+      "what got left out",
+      "film",
+      "video",
+      "watch",
+      "movie",
+      "transcript",
+      "evidence ledger",
+      "medical edition",
+      "legal edition",
+      "bill what you built",
+      "living echo"
     ]
   }
 ];
