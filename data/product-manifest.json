@@ -1,7 +1,7 @@
 {
  "schema": "pocono-ai.public-product-manifest.v1",
- "source": "Pocono-AI sn/config/products/catalog.yaml, catalog_version 1; core 4.23.196",
- "product_count": 12,
+ "source": "Pocono-AI sn/config/products/catalog.yaml, catalog_version 1; core 4.23.219",
+ "product_count": 13,
  "products": [
   {
    "id": "bail_pi",
@@ -97,6 +97,14 @@
    "website_name": "Drafting & Engineering",
    "stage": "beta",
    "stage_word": "Beta",
+   "paid_pilot_offered": false
+  },
+  {
+   "id": "oil_gas",
+   "name": "Sentinel Oil & Gas (Industrial Edition)",
+   "website_name": "Oil & Gas Industrial Edition",
+   "stage": "preview",
+   "stage_word": "Preview",
    "paid_pilot_offered": false
   }
  ],

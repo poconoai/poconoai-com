@@ -1,4 +1,4 @@
-/* POCONO AI — Search Index v410 | 181 entries. CURATED, not an exhaustive sitemap.
+/* POCONO AI — Search Index v443 | 186 entries. CURATED, not an exhaustive sitemap.
    This index lists the highest-value pages for on-site search. It intentionally
    does NOT include every public HTML page (see sitemap.xml / sitemap.html for the
    full set). To add a page to search, append an entry with url/title/desc/headings
@@ -36,6 +36,39 @@ window.POCONO_SEARCH_INDEX = [
       "day planner",
       "spoon theory",
       "sentinel daylight"
+    ]
+  },
+  {
+    "url": "oil-gas.html",
+    "title": "Oil & Gas Industrial Edition — Engineering Study Review for Pipelines, Plants and Refineries | Pocono AI",
+    "desc": "Oil & Gas Industrial Edition on the Sentinel Node (preview): compare two runs of an engineering study, see every record that contradicts it, and keep a named two-person review. Change control, handover, maintenance and possible-release reviews for pipeline, pump station, gas plant, compressor station, terminal and refinery sites. Built and tested on fictional records. It has no connection to equipment.",
+    "headings": [
+      "From a study file to a reviewed document",
+      "Six kinds of site, each with a training exercise",
+      "Eight kinds of work in one product",
+      "What stays with your people",
+      "How this build was checked",
+      "See the preview",
+      "Questions"
+    ],
+    "keywords": [
+      "oil and gas",
+      "oil & gas",
+      "pipeline",
+      "pipelines",
+      "pump station",
+      "pumping station",
+      "compressor station",
+      "gas plant",
+      "terminal",
+      "refinery",
+      "refineries",
+      "midstream",
+      "engineering study",
+      "management of change",
+      "shift handover",
+      "industrial edition",
+      "sentinel oil and gas"
     ]
   },
   {

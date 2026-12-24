@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en"><!-- v426 2026-12-12 live-demo-address-full-site-stamp -->
+<html lang="en"><!-- v443 2026-12-23 oil-gas-industrial-edition-full-site-stamp -->
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -21,9 +21,9 @@
 <meta name="twitter:description" content="Release changelog and zero-telemetry transparency report for poconoai.com.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="alternate icon" href="favicon.ico">
-<link rel="stylesheet" href="styles.css?v=426">
-<link rel="stylesheet" href="nav-v2026.css?v=426">
-<link rel="stylesheet" href="brand-v292.css?v=426">
+<link rel="stylesheet" href="styles.css?v=443">
+<link rel="stylesheet" href="nav-v2026.css?v=443">
+<link rel="stylesheet" href="brand-v292.css?v=443">
 <link rel="canonical" href="https://poconoai.com/audit.html">
 <style>
 /* audit.html -- minimal, no external assets */
@@ -37,7 +37,8 @@
 .audit-meta strong { color: var(--teal,#00c2a8); }
 .disclaimer   { background: rgba(0,0,0,0.22); border-radius: 6px; padding: 14px 18px; margin: 18px 0 24px; font-size: 0.93em; line-height: 1.6; }
 .verify-block { background: rgba(255,255,255,0.04); border-radius: 5px; padding: 16px 20px; margin: 14px 0; }
-.verify-block code { background: rgba(0,0,0,0.35); padding: 2px 5px; border-radius: 3px; font-family: ui-monospace, monospace; font-size: 0.88em; }
+.verify-block code { background: rgba(0,0,0,0.35); padding: 2px 5px; border-radius: 3px; font-family: ui-monospace, monospace; font-size: 0.88em; overflow-wrap: anywhere; }
+.disclaimer code, .verify-block { overflow-wrap: anywhere; } /* v443: long commands and file names wrap on a phone */
 table.audit-tbl { width: 100%; border-collapse: collapse; margin: 14px 0; font-size: 0.91em; }
 table.audit-tbl th, table.audit-tbl td { text-align: left; padding: 7px 10px; border-bottom: 1px solid rgba(255,255,255,0.09); }
 table.audit-tbl th { color: var(--teal,#00c2a8); font-weight: 600; }
@@ -151,7 +152,7 @@ table.audit-tbl th { color: var(--teal,#00c2a8); font-weight: 600; }
 <header role="banner">
   <div class="header-inner">
     <a href="/" class="logo" aria-label="Pocono AI Home">
-      <img src="/logo.svg?v=426" alt="" width="36" height="36" decoding="async" loading="eager" aria-hidden="true" style="display:inline-block;">
+      <img src="/logo.svg?v=443" alt="" width="36" height="36" decoding="async" loading="eager" aria-hidden="true" style="display:inline-block;">
       Pocono <span>AI</span>
     </a>
     <nav id="desktop-nav" aria-label="Main navigation">
@@ -182,9 +183,10 @@ table.audit-tbl th { color: var(--teal,#00c2a8); font-weight: 600; }
   </div>
 </header>
 
-<!-- "Products" dropdown (2026-12-09): the 12 products of the Sentinel Node catalog, by name (sibling of <header>, wired by nav.js via data-dropdown="menu-products"). -->
+<!-- v443 (2026-12-23): 13 products: Oil & Gas Industrial Edition (preview) added to the Products menu, the More menu and the phone menu. -->
+<!-- "Products" dropdown (2026-12-09): the products of the Sentinel Node catalog, by name (sibling of <header>, wired by nav.js via data-dropdown="menu-products"). -->
 <div class="nav-dropdown nav-mega" id="menu-products" data-cols="2" aria-label="Products">
-  <a href="/solutions.html#products" class="nav-mega-feature">All 12 products, compared <span aria-hidden="true">&rarr;</span></a>
+  <a href="/solutions.html#products" class="nav-mega-feature">All 13 products, compared <span aria-hidden="true">&rarr;</span></a>
   <div class="nav-mega-inner">
     <div class="nav-mega-col">
       <p class="nav-dd-section">For businesses that bill for their work</p>
@@ -193,6 +195,7 @@ table.audit-tbl th { color: var(--teal,#00c2a8); font-weight: 600; }
       <a href="/for-attorneys.html">Legal Edition &middot; attorneys</a>
       <a href="/for-contractors.html">Bill What You Built &middot; contractors</a>
       <a href="/engineering-drafting/">Drafting &amp; Engineering</a>
+      <a href="/oil-gas.html">Oil &amp; Gas Industrial Edition</a>
       <a href="/bail-pi.html">Bail &amp; PI Desk</a>
       <a href="/enterprise.html">Enterprise team workspace</a>
       <a href="/living-memorials/enterprise-estate-continuity.html">Estate Continuity</a>
@@ -216,9 +219,10 @@ table.audit-tbl th { color: var(--teal,#00c2a8); font-weight: 600; }
 <!-- "More" overflow dropdown — sibling of <header> so position:fixed escapes header's stacking context. Wired by nav.js via data-dropdown="menu-more". -->
 <div class="nav-dropdown" id="menu-more" aria-label="More navigation">
   <p class="nav-dd-section">Products</p>
-  <a href="/solutions.html#products" style="font-weight:700;">All 12 products &rarr;</a>
+  <a href="/solutions.html#products" style="font-weight:700;">All 13 products &rarr;</a>
   <a href="/for-contractors.html">Contractors &middot; Bill What You Built</a>
   <a href="/founder-node.html">Founder Mode</a>
+  <a href="/oil-gas.html">Oil &amp; Gas Industrial Edition</a>
   <p class="nav-dd-section">Capabilities</p>
   <a href="/evidence-room.html">Evidence Room</a>
   <a href="/evidence-packages.html">Evidence Packages</a>
@@ -260,12 +264,13 @@ table.audit-tbl th { color: var(--teal,#00c2a8); font-weight: 600; }
   <!-- every product, by name (2026-12-09) -->
   <div class="mob-static-links" aria-label="Products">
     <p style="font-size:0.65em;font-weight:700;text-transform:uppercase;letter-spacing:0.15em;color:rgba(255,255,255,0.28);margin:0;padding:14px 22px 4px;">Products</p>
-    <a href="/solutions.html#products" style="font-weight:700;">All 12 products</a>
+    <a href="/solutions.html#products" style="font-weight:700;">All 13 products</a>
     <a href="/for-physicians.html">Medical Edition (physicians)</a>
     <a href="/for-dentists.html">Sentinel Dental (dentists)</a>
     <a href="/for-attorneys.html">Legal Edition (attorneys)</a>
     <a href="/for-contractors.html">Contractors (Bill What You Built)</a>
     <a href="/engineering-drafting/">Drafting &amp; Engineering</a>
+    <a href="/oil-gas.html">Oil &amp; Gas Industrial Edition</a>
     <a href="/bail-pi.html">Bail &amp; PI Desk</a>
     <a href="/enterprise.html">Enterprise team workspace</a>
     <a href="/living-memorials/enterprise-estate-continuity.html">Estate Continuity</a>
@@ -335,7 +340,16 @@ table.audit-tbl th { color: var(--teal,#00c2a8); font-weight: 600; }
   </div>
 
   <div class="disclaimer" style="border-left:4px solid var(--teal,#00c2a8);">
-    <strong>Current transparency posture (v426).</strong> Pocono AI is pre-pilot / pre-revenue unless otherwise updated by the founder. Sentinel Node is governed AI infrastructure, not autonomous decision-making. All outputs &mdash; medical, legal, engineering, or continuity-related &mdash; are drafts, packets, retrieval support, summaries, or decision-support artifacts that require human review before use. No medical, legal, engineering, estate, fiduciary, or financial decision is delegated to AI on this site or in the product as described. The site maintains a zero-telemetry, local-first, privacy-first posture for customer-facing product claims. The founder may use external cloud AI tools for his own planning, drafting, or development work; customer deployments are positioned around governed, local, private infrastructure where applicable, and the two postures are not conflated. Living Echo and its Enterprise Estate Continuity edition preserve knowledge, intent, memory, documentation, and continuity context &mdash; they do not replace lawyers, estate documents, fiduciaries, executors, or human stewards. Sentinel Node &mdash; Drafting &amp; Engineering Edition supports technical drafting and documentation workflows &mdash; it does not replace licensed engineers, architects, code officials, QA sign-off, or professional judgment.
+    <strong>Current transparency posture (v443).</strong> Pocono AI is pre-pilot / pre-revenue unless otherwise updated by the founder. Sentinel Node is governed AI infrastructure, not autonomous decision-making. All outputs &mdash; medical, legal, engineering, or continuity-related &mdash; are drafts, packets, retrieval support, summaries, or decision-support artifacts that require human review before use. No medical, legal, engineering, estate, fiduciary, or financial decision is delegated to AI on this site or in the product as described. The site maintains a zero-telemetry, local-first, privacy-first posture for customer-facing product claims. The founder may use external cloud AI tools for his own planning, drafting, or development work; customer deployments are positioned around governed, local, private infrastructure where applicable, and the two postures are not conflated. Living Echo and its Enterprise Estate Continuity edition preserve knowledge, intent, memory, documentation, and continuity context &mdash; they do not replace lawyers, estate documents, fiduciaries, executors, or human stewards. Sentinel Node &mdash; Drafting &amp; Engineering Edition supports technical drafting and documentation workflows &mdash; it does not replace licensed engineers, architects, code officials, QA sign-off, or professional judgment.
+  </div>
+
+  <div class="disclaimer" style="border-left:4px solid var(--gold,#d5a94f);">
+    <strong>v443 &mdash; 2026-12-23 &mdash; Oil &amp; Gas Industrial Edition (preview); 13 products; every page restamped.</strong><br>
+    <strong>Changed:</strong> a new page, <a href="oil-gas.html">Oil &amp; Gas Industrial Edition</a>, sets out what Sentinel Node 4.23.219 adds: a preview product for pipeline, pump station, gas plant, compressor station, terminal and refinery sites. It compares two runs of an engineering study the operator&rsquo;s own simulator produced, shows every record that contradicts it, and keeps a two-person review of the document, with a change register, handovers, maintenance and possible-release reviews and reconciliation after a communications loss. The Products menu, the More menu, the phone menu and the footer list it; <a href="solutions.html#products-industrial">the product directory</a> has a card for it marked Preview; the contact form takes <code>?topic=oil-gas</code>; both sitemaps and the site search list it. Every visible product count says 13, as <code>data/product-manifest.json</code> (regenerated from the catalog at core 4.23.219) does. The <a href="transparency.html">Transparency</a> change log, which had stopped at v432, now carries v433 to v443. The <a href="privacy.html">privacy page</a> names the product in sections 2 and 4 and is dated December 2026.<br>
+    <strong>Said plainly there:</strong> a preview, built and tested on fictional records only. No connection to SCADA, a historian, a simulator or any plant network; it never acts on an alarm. Not a leak detector, an interlock or a safety system; it calculates no hydraulics. The check against an asset owner&rsquo;s reference output waits for a reference. A real local model has not been run on the answer path. Upstream sites and a Founder Node hook are not built. Not in the public demonstration.<br>
+    <strong>Also:</strong> three older phone-layout faults are fixed. On a narrow phone the wide tables on the Transparency and audit pages now scroll sideways inside their own frame, long commands and file names wrap, and the site directory is one column (its 529 findings in the phone check are gone). The site directory&rsquo;s count is corrected to 192 entries.<br>
+    <strong>Checked:</strong> the site&rsquo;s claims, partials, product, demo-wording and phone-layout checks pass; the new page was opened in Chrome at desktop and phone sizes with no console errors.<br>
+    <strong>Release:</strong> every page restamped to <code>v443</code> and dated 2026-12-23 (the shared header and footer changed on every page); public asset cache keys <code>?v=443</code>; footer labels read Transparency v443; <code>sitemap.xml</code> dates every changed address 2026-12-23.
   </div>
 
   <div class="disclaimer" style="border-left:4px solid var(--gold,#d5a94f);">
@@ -905,7 +919,7 @@ table.audit-tbl th { color: var(--teal,#00c2a8); font-weight: 600; }
   <p>The site sets <strong>no cookies</strong>. <code>localStorage</code> and <code>sessionStorage</code> are used by <code>nav.js</code> and <code>pilot-cta.js</code> to remember banner dismissals (e.g. so the pilot cohort notice stays dismissed across sessions). These are first-party, browser-local, and contain only boolean flags. No personal information is stored.</p>
 
   <h2>Summary table</h2>
-  <table class="audit-tbl">
+  <div style="overflow-x:auto;-webkit-overflow-scrolling:touch;" tabindex="0" role="region" aria-label="Table: scroll sideways on a small screen"><table class="audit-tbl">
     <thead>
       <tr><th>Category</th><th>Status</th><th>Notes</th></tr>
     </thead>
@@ -922,7 +936,7 @@ table.audit-tbl th { color: var(--teal,#00c2a8); font-weight: 600; }
       <tr><td>External media (images, audio, fonts)</td><td>None</td><td>All assets local</td></tr>
       <tr><td>Outbound HTML links</td><td>Present</td><td>Citations &amp; references &mdash; user-initiated only</td></tr>
     </tbody>
-  </table>
+  </table></div>
 
   <h2>Verification</h2>
   <p>To verify any of this yourself:</p>
@@ -1193,12 +1207,13 @@ table.audit-tbl th { color: var(--teal,#00c2a8); font-weight: 600; }
       <div>
         <p style="margin:0 0 10px;font-size:0.72em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.66);">Products</p>
         <div style="display:flex;flex-direction:column;gap:6px;">
-          <a href="/solutions.html#products" style="color:#00c2a8;text-decoration:none;font-weight:600;">All 12 Products</a>
+          <a href="/solutions.html#products" style="color:#00c2a8;text-decoration:none;font-weight:600;">All 13 Products</a>
           <a href="/for-physicians.html" style="color:#8899aa;text-decoration:none;">Medical Edition</a>
           <a href="/for-dentists.html" style="color:#8899aa;text-decoration:none;">Sentinel Dental</a>
           <a href="/for-attorneys.html" style="color:#8899aa;text-decoration:none;">Legal Edition</a>
           <a href="/bill-what-you-built.html" style="color:#8899aa;text-decoration:none;">Bill What You Built</a>
           <a href="/engineering-drafting/" style="color:#8899aa;text-decoration:none;">Drafting &amp; Engineering</a>
+          <a href="/oil-gas.html" style="color:#8899aa;text-decoration:none;">Oil &amp; Gas</a>
           <a href="/bail-pi.html" style="color:#8899aa;text-decoration:none;">Bail &amp; PI Desk</a>
           <a href="/enterprise.html" style="color:#8899aa;text-decoration:none;">Enterprise</a>
           <a href="/living-memorials/enterprise-estate-continuity.html" style="color:#8899aa;text-decoration:none;">Estate Continuity</a>
@@ -1313,15 +1328,15 @@ table.audit-tbl th { color: var(--teal,#00c2a8); font-weight: 600; }
 
     <div style="border-top:1px solid rgba(255,255,255,0.07);padding-top:20px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;">
       <p style="margin:0;font-size:0.9em;">&copy; 2026 Pocono AI, LLC &nbsp;&#183;&nbsp; Easton, PA &nbsp;&#183;&nbsp; <a href="mailto:marcus@poconoai.com" style="color:#8899aa;text-decoration:underline;">marcus@poconoai.com</a> &nbsp;&#183;&nbsp; <a href="tel:+15705340602" style="color:#8899aa;text-decoration:underline;">(570) 534-0602</a></p>
-      <p style="margin:0;font-size:0.88em;"><a href="/audit.html" style="color:#5dade2;text-decoration:none;">Transparency v426</a></p>
+      <p style="margin:0;font-size:0.88em;"><a href="/audit.html" style="color:#5dade2;text-decoration:none;">Transparency v443</a></p>
     </div>
   </div>
 </footer>
-<script src="/search.js?v=426" defer></script>
-<script src="/live-demo.js?v=426" defer></script>
+<script src="/search.js?v=443" defer></script>
+<script src="/live-demo.js?v=443" defer></script>
 <!-- /INCLUDE:FOOTER -->
 
-<script src="nav.js?v=426" defer></script>
-<script src="pilot-cta.js?v=426" defer></script>
+<script src="nav.js?v=443" defer></script>
+<script src="pilot-cta.js?v=443" defer></script>
 </body>
 </html>

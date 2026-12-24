@@ -12,8 +12,8 @@ Checked:
   * solutions.html has one card per catalog product, and each card's stage chip is the catalog's word (Working,
     Pilot, Beta, Preview). A paid-pilot offer is shown as its own chip ("Paid pilot offered") beside a product's
     stage when the product is not itself at the Pilot stage — never in place of the stage.
-  * every visible "N products" on the site is the catalog's count; "13 products" never appears (Dental is an
-    experience inside Medical, not a thirteenth product).
+  * every visible "N products" on the site is the catalog's count (13 since Oil & Gas Industrial Edition, core
+    4.23.219). Dental is an experience inside Medical and is never counted as a product of its own.
   * the demo mode in the manifest matches demo-status.json (written by tools/live_demo_switch.py).
 """
 import glob, html, json, os, re, sys

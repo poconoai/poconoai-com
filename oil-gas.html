@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="en"><!-- v443 2026-12-23 oil-gas-industrial-edition-full-site-stamp --><!-- 2026-12-23: Oil & Gas Industrial Edition preview page. Source: app plugin oil_gas (plugin.yaml: preview, no network, no cloud model, binding_actions_allowed false), sentinel/product_status.py oil_gas (claims_to_avoid), plugins/oil_gas/docs/TRACEABILITY.md (what was tested), catalog status preview, opt_in. -->
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Oil &amp; Gas Industrial Edition — Engineering Study Review for Pipelines, Plants and Refineries</title>
+  <meta name="description" content="Oil &amp; Gas Industrial Edition on the Sentinel Node: compare two runs of an engineering study, see what contradicts it, and keep a two-person review. Preview. No connection to equipment.">
+  <link rel="canonical" href="https://poconoai.com/oil-gas.html">
+  <meta property="og:title" content="Oil &amp; Gas Industrial Edition — study review for pipelines, plants and refineries | Pocono AI">
+  <meta property="og:description" content="Compare two runs of an engineering study, see every record that contradicts it, and keep a named two-person review. Preview on fictional records. It has no connection to equipment.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Pocono AI">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://poconoai.com/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Pocono AI — Sentinel Node">
+  <meta property="og:url" content="https://poconoai.com/oil-gas.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Oil &amp; Gas Industrial Edition | Pocono AI">
+  <meta name="twitter:description" content="Engineering study review, change control, handover and training records for pipeline, plant and refinery sites. Preview on the Sentinel Node.">
+  <meta name="twitter:image" content="https://poconoai.com/og-image.jpg">
+  <meta name="theme-color" content="#0B0F13">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/favicon-180x180.png">
+  <link rel="stylesheet" href="/styles.css?v=443">
+  <link rel="stylesheet" href="/nav-v2026.css?v=443">
+  <link rel="stylesheet" href="/brand-v292.css?v=443">
+  <link rel="stylesheet" href="/product-lanes.css?v=443">
+  <script src="/nav.js?v=443" defer></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://poconoai.com/oil-gas.html",
+      "url": "https://poconoai.com/oil-gas.html",
+      "name": "Oil & Gas Industrial Edition — Engineering Study Review for Pipelines, Plants and Refineries | Pocono AI",
+      "alternateName": [
+        "Sentinel Oil & Gas",
+        "Oil & Gas Industrial Edition",
+        "Sentinel Node Oil & Gas"
+      ],
+      "description": "Oil & Gas Industrial Edition (preview) compares two runs of an engineering study, shows what contradicts it and keeps a two-person review, with change control, handover, maintenance and possible-release reviews. Built and tested on fictional records. It has no connection to equipment.",
+      "datePublished": "2026-12-23",
+      "dateModified": "2026-12-23",
+      "isPartOf": {
+        "@id": "https://poconoai.com/#website"
+      },
+      "publisher": {
+        "@id": "https://poconoai.com/#organization"
+      },
+      "inLanguage": "en-US"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is the Oil & Gas Industrial Edition?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It is a product on the Sentinel Node for pipeline, pump station, gas plant, compressor station, terminal and refinery sites. It compares two runs of an engineering study that your own simulator produced, shows every record that contradicts the study, and keeps a named two-person review of the document. It also keeps a change register, shift handovers, maintenance and possible-release reviews, and reconciles station records after a communications loss. It is a preview, built and tested on fictional records."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it operate anything at the site?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. It has no connection to equipment, to SCADA, to a historian or to any plant network, and it holds no credentials for any of them. Files come in when a person brings them. Every page and every report says: Document review only. No equipment action authorized."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it find leaks or predict failures?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. It lays out alarm copies, meter records and stock changes as they were sent and says what can and cannot be concluded from them. It calculates no hydraulics and forecasts no failures. Its maintenance findings are fixed rules over your own records: a calibration past its date, an inspection older than your interval, three readings outside a documented band."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it cover refineries and pumping stations?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The six training sites are a gas transmission corridor, a liquid pipeline pump station, a gas processing plant, an unattended compressor station, a terminal and transfer area, and a refinery crude unit. Upstream sites (wells and gathering) are not built yet."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it use AI?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Only if you connect a local model to the box, and only to word an answer from records already found. Every sentence is checked against the record it cites, and a draft that adds a number, cites something it was not given or reads like permission is thrown away whole. Without a model, every answer quotes the records. No cloud model is ever used. The model path has been tested with stand-in replies only."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who reviews a study?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Two different people with a qualification that is in date, neither of whom prepared the case or brought in the study. Each review is tied to the exact inputs that person saw, and stops counting when any of them changes. A reviewed document gives nobody permission to do anything at the site."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I try it in the public demo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not yet. It is off on every box until an administrator chooses it, and the public demonstration leaves it out. Ask for a walkthrough on a configured box with the fictional training sites."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it work with Sentinel Enterprise?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, when both run on the same box. A drafted follow-up can be handed to the Team workspace as a task in one press. Only its title, due date and a link back are passed; the records stay where they are. A hook into the Founder Node is not built yet."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a href="#main-content" class="skip-link">Skip to content</a>
+<div id="reading-progress" aria-hidden="true"></div>
+<!-- INCLUDE:HEADER -->
+<!-- v399 desktop-nav normalization: 7 primary items + More dropdown (2026-06-19) -->
+<!-- menu (2026-12-09): Physicians · Attorneys · Contractors · Products ▾ · Sentinel Node · Living Echo · Contact · More ▾ (Marc 21:16: keep "Contractors" in the bar; 21:55: Bill What You Built / contractors and Founder Mode must be findable from the menu and search): Contractors opens /for-contractors.html (Bill What You Built for the trades); Products is now a dropdown naming all 12 products of the build's catalog; the phone menu lists all 12 too -->
+<div id="hitl-notice" style="background:#0a1929;padding:4px 16px;text-align:center;font-size:12px;color:#a3b2c4;border-bottom:1px solid rgba(255,255,255,0.06);letter-spacing:0.01em;">Human-in-the-Loop required: licensed professionals verify all outputs before clinical or legal action</div>
+<header role="banner">
+  <div class="header-inner">
+    <a href="/" class="logo" aria-label="Pocono AI Home">
+      <img src="/logo.svg?v=443" alt="" width="36" height="36" decoding="async" loading="eager" aria-hidden="true" style="display:inline-block;">
+      Pocono <span>AI</span>
+    </a>
+    <nav id="desktop-nav" aria-label="Main navigation">
+      <div class="nav-item"><a href="/for-physicians.html" class="nav-direct">Physicians</a></div>
+      <div class="nav-item"><a href="/for-dentists.html" class="nav-direct" title="Sentinel Dental — the tooth chart, perio chart and insurance paperwork, on a box in your office">Dentists</a></div>
+      <div class="nav-item"><a href="/for-attorneys.html" class="nav-direct">Attorneys</a></div>
+      <div class="nav-item"><a href="/for-contractors.html" class="nav-direct" data-nav-contractors title="Bill What You Built — for contractors and the trades: find work you did but did not bill">Contractors</a></div>
+      <div class="nav-item" data-dropdown="menu-products">
+        <button type="button" class="nav-toggle" aria-haspopup="true" aria-expanded="false" aria-controls="menu-products">Products <span class="nav-chevron" aria-hidden="true">&#9662;</span></button>
+      </div>
+      <div class="nav-item"><a href="/sentinel-node.html" class="nav-direct nav-hub" style="color:#d5a94f;border:1px solid rgba(213,169,79,0.45);border-radius:999px;padding:6px 13px;">Sentinel Node</a></div>
+      <div class="nav-item"><a href="/living-memorials/" class="nav-direct">Living Echo</a></div>
+      <div class="nav-item"><a href="/contact.html" class="nav-direct">Contact</a></div>
+      <div class="nav-item" data-dropdown="menu-more">
+        <button type="button" class="nav-toggle" aria-haspopup="true" aria-expanded="false" aria-controls="menu-more">More <span class="nav-chevron" aria-hidden="true">&#9662;</span></button>
+      </div>
+    </nav>
+    <div class="header-actions">
+      <a href="/contact.html#pilot" class="nav-cta nav-cta-primary">Request a Pilot</a>
+      <button type="button" class="pa-search-trigger" data-search-open aria-label="Search (press / or Ctrl-K)" aria-haspopup="dialog" aria-expanded="false">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <span class="pa-st-label">Search</span><kbd data-pa-keyhint>Ctrl K</kbd>
+      </button>
+      <button type="button" class="header-icon-btn" id="mobile-menu" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-nav-panel">
+        <span class="hamburger" aria-hidden="true"><span></span><span></span><span></span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- v443 (2026-12-23): 13 products: Oil & Gas Industrial Edition (preview) added to the Products menu, the More menu and the phone menu. -->
+<!-- "Products" dropdown (2026-12-09): the products of the Sentinel Node catalog, by name (sibling of <header>, wired by nav.js via data-dropdown="menu-products"). -->
+<div class="nav-dropdown nav-mega" id="menu-products" data-cols="2" aria-label="Products">
+  <a href="/solutions.html#products" class="nav-mega-feature">All 13 products, compared <span aria-hidden="true">&rarr;</span></a>
+  <div class="nav-mega-inner">
+    <div class="nav-mega-col">
+      <p class="nav-dd-section">For businesses that bill for their work</p>
+      <a href="/for-physicians.html">Medical Edition &middot; physicians</a>
+      <a href="/for-dentists.html">Sentinel Dental &middot; dentists</a>
+      <a href="/for-attorneys.html">Legal Edition &middot; attorneys</a>
+      <a href="/for-contractors.html">Bill What You Built &middot; contractors</a>
+      <a href="/engineering-drafting/">Drafting &amp; Engineering</a>
+      <a href="/oil-gas.html">Oil &amp; Gas Industrial Edition</a>
+      <a href="/bail-pi.html">Bail &amp; PI Desk</a>
+      <a href="/enterprise.html">Enterprise team workspace</a>
+      <a href="/living-memorials/enterprise-estate-continuity.html">Estate Continuity</a>
+      <a href="/founder-node.html">Founder Mode &middot; Founder Node</a>
+    </div>
+    <div class="nav-mega-col">
+      <p class="nav-dd-section">For people and households</p>
+      <a href="/sentinel-home/">Home Node &middot; Home Mode</a>
+      <a href="/rehability/">Memory Helper &amp; Rehability</a>
+      <a href="/daylight.html">Daylight</a>
+      <a href="/living-memorials/">Your Living Echo</a>
+      <a href="/veteran-node/">Veteran Node</a>
+      <p class="nav-dd-section">Start here</p>
+      <a href="/pricing.html">Pricing</a>
+      <a href="/pilot-program.html">Pilot Program</a>
+      <span class="sn-demo-soon" style="cursor:default;opacity:0.85;text-decoration:none;" title="The live demonstrator is being set up">Live demo coming soon</span><!--sn-live-demo:PGEgaHJlZj0iaHR0cHM6Ly9kZW1vLnlvdXJsaXZpbmdlY2hvLmNvbS9nb2xkZW4tcGF0aHMiIHRhcmdldD0iX2JsYW5rIiByZWw9Im5vb3BlbmVyIiBkYXRhLWxpdmUtZGVtbz0iYWxsIj5UcnkgaXQgbGl2ZSAoeW91cmxpdmluZ2VjaG8uY29tKTxzcGFuIGFyaWEtaGlkZGVuPSJ0cnVlIj4mbmJzcDsmIzg1OTk7PC9zcGFuPjxzcGFuIHN0eWxlPSJwb3NpdGlvbjphYnNvbHV0ZTt3aWR0aDoxcHg7aGVpZ2h0OjFweDttYXJnaW46LTFweDtvdmVyZmxvdzpoaWRkZW47Y2xpcDpyZWN0KDAgMCAwIDApO3doaXRlLXNwYWNlOm5vd3JhcDtib3JkZXI6MDsiPiAob3BlbnMgeW91cmxpdmluZ2VjaG8uY29tIGluIGEgbmV3IHRhYik8L3NwYW4+PC9hPg==-->
+    </div>
+  </div>
+</div>
+
+<!-- "More" overflow dropdown — sibling of <header> so position:fixed escapes header's stacking context. Wired by nav.js via data-dropdown="menu-more". -->
+<div class="nav-dropdown" id="menu-more" aria-label="More navigation">
+  <p class="nav-dd-section">Products</p>
+  <a href="/solutions.html#products" style="font-weight:700;">All 13 products &rarr;</a>
+  <a href="/for-contractors.html">Contractors &middot; Bill What You Built</a>
+  <a href="/founder-node.html">Founder Mode</a>
+  <a href="/oil-gas.html">Oil &amp; Gas Industrial Edition</a>
+  <p class="nav-dd-section">Capabilities</p>
+  <a href="/evidence-room.html">Evidence Room</a>
+  <a href="/evidence-packages.html">Evidence Packages</a>
+  <a href="/push-button-deliverables.html">Push-Button Deliverables</a>
+  <a href="/pilot-readiness-kit.html">Pilot Kit</a>
+  <a href="/pilot-program.html">Pilot Program</a>
+  <a href="/how-it-works.html">How It Works</a>
+  <p class="nav-dd-section">Hubs &amp; Company</p>
+  <a href="/training.html">Training Hub</a>
+  <a href="/documentation-hub/">Document Hub</a>
+  <a href="/global/">Global Hub</a>
+  <a href="/investors-hub.html">Investor Hub</a>
+  <a href="/valuation-dashboard.html">Valuation Dashboard</a>
+  <a href="/about.html">About</a>
+  <a href="/videos.html">Films</a>
+  <a href="/careers.html">Careers &middot; We&rsquo;re hiring</a>
+  <p class="nav-dd-section">Trust &amp; Legal</p>
+  <a href="/transparency.html">Transparency</a>
+  <a href="/audit.html">Audit Log</a>
+  <a href="/privacy.html">Privacy</a>
+  <a href="/sitemap.html">Sitemap</a>
+</div>
+<!-- Site search is provided by the self-contained search.js asset (command palette: / or Ctrl/Cmd-K). -->
+
+<!-- Mobile panel: full-screen slide-in. v396 nav — hub tiles + grouped links + Sentinel Node + Engineering. -->
+<nav id="mobile-nav-panel" aria-label="Mobile navigation" aria-hidden="true" inert role="dialog" aria-modal="true">
+
+  <!-- Hub tiles: Sentinel Node, Documentation Hub, Training Hub, Global Hub -->
+  <div style="padding:14px 16px 10px;border-bottom:1px solid rgba(255,255,255,0.07);">
+    <p style="font-size:0.65em;font-weight:700;text-transform:uppercase;letter-spacing:0.15em;color:rgba(255,255,255,0.28);margin:0 0 10px;padding:0 2px;">Hubs</p>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">
+      <a href="/sentinel-node.html" style="display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:56px;background:rgba(213,169,79,0.1);border:1px solid rgba(213,169,79,0.35);border-radius:10px;color:#d5a94f;text-decoration:none;font-size:0.76em;font-weight:700;text-align:center;padding:8px 4px;line-height:1.3;">Sentinel Node</a>
+      <a href="/documentation-hub/" style="display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:56px;background:rgba(0,194,168,0.1);border:1px solid rgba(0,194,168,0.35);border-radius:10px;color:#00c2a8;text-decoration:none;font-size:0.76em;font-weight:700;text-align:center;padding:8px 4px;line-height:1.3;">Docs Hub</a>
+      <a href="/training.html" style="display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:56px;background:rgba(167,139,250,0.1);border:1px solid rgba(167,139,250,0.35);border-radius:10px;color:#a78bfa;text-decoration:none;font-size:0.76em;font-weight:700;text-align:center;padding:8px 4px;line-height:1.3;">Training Hub</a>
+      <a href="/global/" style="display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:56px;background:rgba(122,240,220,0.07);border:1px solid rgba(122,240,220,0.3);border-radius:10px;color:#7af0dc;text-decoration:none;font-size:0.76em;font-weight:700;text-align:center;padding:8px 4px;line-height:1.3;">Global Hub</a>
+    </div>
+  </div>
+
+  <!-- every product, by name (2026-12-09) -->
+  <div class="mob-static-links" aria-label="Products">
+    <p style="font-size:0.65em;font-weight:700;text-transform:uppercase;letter-spacing:0.15em;color:rgba(255,255,255,0.28);margin:0;padding:14px 22px 4px;">Products</p>
+    <a href="/solutions.html#products" style="font-weight:700;">All 13 products</a>
+    <a href="/for-physicians.html">Medical Edition (physicians)</a>
+    <a href="/for-dentists.html">Sentinel Dental (dentists)</a>
+    <a href="/for-attorneys.html">Legal Edition (attorneys)</a>
+    <a href="/for-contractors.html">Contractors (Bill What You Built)</a>
+    <a href="/engineering-drafting/">Drafting &amp; Engineering</a>
+    <a href="/oil-gas.html">Oil &amp; Gas Industrial Edition</a>
+    <a href="/bail-pi.html">Bail &amp; PI Desk</a>
+    <a href="/enterprise.html">Enterprise team workspace</a>
+    <a href="/living-memorials/enterprise-estate-continuity.html">Estate Continuity</a>
+    <a href="/founder-node.html">Founder Mode (Founder Node)</a>
+    <a href="/sentinel-home/">Home Node (Home Mode)</a>
+    <a href="/rehability/" style="color:#a78bfa;font-weight:700;">Memory Helper &amp; Rehability</a>
+    <a href="/daylight.html">Daylight</a>
+    <a href="/living-memorials/">Your Living Echo</a>
+    <a href="/veteran-node/">Veteran Node</a>
+  </div>
+
+  <!-- Core paths -->
+  <div class="mob-static-links">
+    <a href="/">Home</a>
+    <a href="/pilot-program.html">Pilot Program</a>
+    <a href="/how-it-works.html">How It Works</a>
+    <a href="/trust.html">Trust &amp; Audit</a>
+    <a href="/pricing.html">Pricing</a>
+    <a href="/contact.html">Contact</a>
+    <a href="/about.html">About</a>
+    <a href="/videos.html">Films</a>
+    <a href="/careers.html">Careers &middot; We&rsquo;re hiring</a>
+    <a href="/team.html" style="color:rgba(255,255,255,0.6);">Team &amp; Leadership</a>
+    <a href="/valuation-dashboard.html" style="color:rgba(255,255,255,0.6);">Valuation Dashboard</a>
+    <span class="sn-demo-soon" style="color:rgba(255,255,255,0.6);cursor:default;opacity:0.85;text-decoration:none;" title="The live demonstrator is being set up">Live demonstrator: coming soon</span><!--sn-live-demo:PGEgaHJlZj0iaHR0cHM6Ly9kZW1vLnlvdXJsaXZpbmdlY2hvLmNvbS9nb2xkZW4tcGF0aHMiIHRhcmdldD0iX2JsYW5rIiByZWw9Im5vb3BlbmVyIiBkYXRhLWxpdmUtZGVtbz0iYWxsIiBzdHlsZT0iY29sb3I6cmdiYSgyNTUsMjU1LDI1NSwwLjYpOyI+TGl2ZSBkZW1vbnN0cmF0b3I8c3BhbiBhcmlhLWhpZGRlbj0idHJ1ZSI+Jm5ic3A7JiM4NTk5Ozwvc3Bhbj48c3BhbiBzdHlsZT0icG9zaXRpb246YWJzb2x1dGU7d2lkdGg6MXB4O2hlaWdodDoxcHg7bWFyZ2luOi0xcHg7b3ZlcmZsb3c6aGlkZGVuO2NsaXA6cmVjdCgwIDAgMCAwKTt3aGl0ZS1zcGFjZTpub3dyYXA7Ym9yZGVyOjA7Ij4gKG9wZW5zIHlvdXJsaXZpbmdlY2hvLmNvbSBpbiBhIG5ldyB0YWIpPC9zcGFuPjwvYT4=-->
+    <a href="/sitemap.html" style="color:rgba(255,255,255,0.45);">Sitemap</a>
+    <a href="/transparency.html" style="color:rgba(255,255,255,0.45);">Transparency</a>
+    <a href="/privacy.html" style="color:rgba(255,255,255,0.45);">Privacy</a>
+  </div>
+
+  <a href="/contact.html#pilot" class="mob-cta">Request a Pilot</a>
+</nav>
+<!-- /INCLUDE:HEADER -->
+
+<main id="main-content" tabindex="-1">
+
+  <section class="pl-hero" aria-labelledby="page-h1">
+    <p class="pl-eyebrow">Sentinel Node &middot; Oil &amp; Gas Industrial Edition &middot; <span class="pl-stage pl-stage--preview">Preview</span></p>
+    <h1 id="page-h1">What the study predicts, what contradicts it, and who reviewed it.</h1>
+    <p class="hero-plain"><strong>Oil &amp; Gas Industrial Edition</strong> is decision support and training for pipeline, pump station, gas plant, compressor station, terminal and refinery sites. It compares two runs of an engineering study your own simulator produced, shows every record that contradicts it, and keeps a named two-person review of the document. It is a preview, built and tested on fictional records. It has no connection to equipment and no authority over it.</p>
+    <div class="hero-ctas">
+      <a href="/contact.html?topic=oil-gas#pilot" class="cta-button">Request a walkthrough</a>
+      <a href="#how-it-works" class="cta-button cta-button-light">How it works</a>
+    </div>
+  </section>
+
+  <div class="pl-wrap">
+  <section class="pl-section" id="how-it-works" aria-labelledby="og-flow-h">
+    <h2 class="pl-h2" id="og-flow-h">From a study file to a reviewed document</h2>
+    <ol class="pl-flow" aria-label="Oil and Gas Industrial Edition workflow">
+      <li><strong>Bring the study in</strong><span>A file your engineers export from their own simulator: two runs on one time base. Nothing on the box simulates. A person other than the one who brought it in confirms where it came from.</span></li>
+      <li><strong>See the two runs side by side</strong><span>The difference at each minute, the largest and the last, in a chart and a table. A missing sample stays missing, and a peak one sample long is not smoothed away.</span></li>
+      <li><strong>See what contradicts it</strong><span>A field note that disputes a reading, a permit or hold in force, an open change, a gap in station records, a reading that is too old. The comparison is withheld and the page says why and what evidence is needed.</span></li>
+      <li class="pl-human"><strong>Two qualified people review</strong><span>Never the person who prepared the case or brought in the study. Each review is tied to the exact inputs that person saw and stops counting when any of them changes.</span></li>
+    </ol>
+    <p class="pl-muted">Every page and every report carries one line: <strong>Document review only. No equipment action authorized.</strong></p>
+  </section>
+
+  <section class="pl-section" aria-labelledby="og-sites-h">
+    <h2 class="pl-h2" id="og-sites-h">Six kinds of site, each with a training exercise</h2>
+    <div class="pl-grid">
+      <article class="pl-card"><div class="pl-card-top"><h4>Gas transmission corridor</h4></div><p>Compare two runs for a mainline valve. A field note disputes the indicated position, the comparison is withheld, and a new study and a fresh review bring it back.</p></article>
+      <article class="pl-card"><div class="pl-card-top"><h4>Liquid pipeline and pump station</h4></div><p>A pressure peak one sample long at the pump discharge stays in the chart and the table. A study whose pressure unit does not say gauge or absolute is refused.</p></article>
+      <article class="pl-card"><div class="pl-card-top"><h4>Gas processing plant</h4></div><p>A work permit that a search ranked low still withholds the comparison. A drawing change reaches the exchanger it names and the one connected to it, and leaves the independent valve alone.</p></article>
+      <article class="pl-card"><div class="pl-card-top"><h4>Unattended compressor station</h4></div><p>After a communications loss, station records arrive late, twice and in conflict. Gaps stay gaps, and the next shift gets a correction beside the handover it was given.</p></article>
+      <article class="pl-card"><div class="pl-card-top"><h4>Terminal and transfer area</h4></div><p>Alarm copies as they were sent, each counted, with meters and stock on one timeline. The page says what cannot be concluded, and the site&rsquo;s own procedure comes first.</p></article>
+      <article class="pl-card"><div class="pl-card-top"><h4>Refinery process unit</h4></div><p>A temporary bypass ended on paper yesterday and nothing says what was found in the field. The pump changeover comparison waits for a field record, a second person and a new study.</p></article>
+    </div>
+  </section>
+
+  <section class="pl-section" aria-labelledby="og-work-h">
+    <h2 class="pl-h2" id="og-work-h">Eight kinds of work in one product</h2>
+    <div class="pl-split">
+      <div class="pl-panel">
+        <h3>At the desk</h3>
+        <ul>
+          <li><strong>Study comparison.</strong> Two runs, the differences, and whether today&rsquo;s records still match what the study assumed.</li>
+          <li><strong>Engineering change control.</strong> A change withholds what it reaches from the day it is proposed. One that has ended keeps withholding until someone other than its author records what was found.</li>
+          <li><strong>Evidence and review.</strong> Ask the site&rsquo;s records a question, see what the search left out, put a record back, and get a report with a manifest that shows whether a copy was altered.</li>
+          <li><strong>Handover and training.</strong> A handover kept as written, corrections as notices beside it, and exercises on a fixed clock.</li>
+        </ul>
+      </div>
+      <div class="pl-panel">
+        <h3>Across the site</h3>
+        <ul>
+          <li><strong>Reliability and maintenance.</strong> Fixed rules over your own records: what is overdue, and what is outside a documented band.</li>
+          <li><strong>Possible-release review.</strong> Alarm copies, meters and stock laid out as sent, with what is missing.</li>
+          <li><strong>Security and site integrity.</strong> Access and enclosure reports beside the work on record. A missing work order is a gap in the paperwork and nothing more.</li>
+          <li><strong>After a communications loss.</strong> What arrived, what is missing and what disagrees, with nothing filled in.</li>
+        </ul>
+      </div>
+    </div>
+    <p class="pl-muted">A research window on every page offers five ready questions and searches only that site&rsquo;s records you may read. On a box that also runs <a href="/enterprise.html" style="color:var(--teal);">Sentinel Enterprise</a>, a drafted follow-up becomes a Team workspace task in one press: its title, due date and a link back, and nothing else.</p>
+  </section>
+
+  <section class="pl-section" aria-labelledby="og-split-h">
+    <h2 class="pl-h2" id="og-split-h">What stays with your people</h2>
+    <div class="pl-split">
+      <div class="pl-panel">
+        <h3>Your people decide</h3>
+        <ul>
+          <li>Every study, limit and procedure is your engineers&rsquo; own. The box shows them and changes none of them.</li>
+          <li>Who holds which duty at which site, and whose qualification counts for review.</li>
+          <li>Whether a dispute is resolved, a change is verified or a gap in the record is accepted, each under a name.</li>
+          <li>What happens at the site. In an emergency your own plan governs, and nothing on any page stands in front of it.</li>
+        </ul>
+      </div>
+      <div class="pl-panel pl-panel--limits">
+        <h3>Plain limits</h3>
+        <ul>
+          <li>A preview: built and tested on fictional records only. No operator&rsquo;s data, limits or procedures have been used.</li>
+          <li>No connection to SCADA, a historian, a simulator or any plant network. It never acts on an alarm in the system it came from.</li>
+          <li>It is not a leak detector, an interlock or a safety system, and it calculates no hydraulics.</li>
+          <li>The check of a study against the asset owner&rsquo;s own reference output is built and waits for a reference: none has been supplied.</li>
+          <li>A real local model has not been run on the answer path. Upstream sites and a Founder Node hook are not built.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="pl-section" aria-labelledby="og-tested-h">
+    <h2 class="pl-h2" id="og-tested-h">How this build was checked</h2>
+    <p>Sentinel Node 4.23.219, build 2026-12-23-2356. The product&rsquo;s own suite ran 229 test cases on SQLite and PostgreSQL: 229 passed, none failed, none skipped. That includes seven walkthroughs in a real Chrome browser (one for each training site, and one for keyboard, zoom and use without colour), and a rehearsal of upgrading from the previous release, going back to it and coming forward again on the same records. One test runs a full working session with every outgoing network connection refused, and the product attempts none.</p>
+    <p class="pl-muted">These are the appliance&rsquo;s own tests on fictional records. They show the software does what is written here. They are not a field trial and not anyone&rsquo;s approval.</p>
+  </section>
+
+  <section class="pl-section pl-offer" aria-labelledby="og-start-h">
+    <h2 id="og-start-h">See the preview</h2>
+    <p>We walk you through the six training sites on a configured box. If you want to try it with your own engineers and your own records, we set out a preview arrangement in writing first.</p>
+    <div class="pl-actions">
+      <a href="/contact.html?topic=oil-gas#pilot" class="cta-button">Request a walkthrough</a>
+      <a href="/evidence-ledger.html" class="cta-button cta-button-light">The Evidence Ledger</a>
+    </div>
+  </section>
+
+  <section class="pl-section pl-faq" aria-labelledby="faq-h">
+    <h2 class="pl-h2" id="faq-h">Questions</h2>
+    <!-- quick-answers -->
+    <details open><summary>What is the Oil &amp; Gas Industrial Edition?</summary><p>It is a product on the Sentinel Node for pipeline, pump station, gas plant, compressor station, terminal and refinery sites. It compares two runs of an engineering study that your own simulator produced, shows every record that contradicts the study, and keeps a named two-person review of the document. It also keeps a change register, shift handovers, maintenance and possible-release reviews, and reconciles station records after a communications loss. It is a preview, built and tested on fictional records.</p></details>
+    <details><summary>Does it operate anything at the site?</summary><p>No. It has no connection to equipment, to SCADA, to a historian or to any plant network, and it holds no credentials for any of them. Files come in when a person brings them. Every page and every report says: Document review only. No equipment action authorized.</p></details>
+    <details><summary>Does it find leaks or predict failures?</summary><p>No. It lays out alarm copies, meter records and stock changes as they were sent and says what can and cannot be concluded from them. It calculates no hydraulics and forecasts no failures. Its maintenance findings are fixed rules over your own records: a calibration past its date, an inspection older than your interval, three readings outside a documented band.</p></details>
+    <details><summary>Does it cover refineries and pumping stations?</summary><p>Yes. The six training sites are a gas transmission corridor, a liquid pipeline pump station, a gas processing plant, an unattended compressor station, a terminal and transfer area, and a refinery crude unit. Upstream sites (wells and gathering) are not built yet.</p></details>
+    <details><summary>Does it use AI?</summary><p>Only if you connect a local model to the box, and only to word an answer from records already found. Every sentence is checked against the record it cites, and a draft that adds a number, cites something it was not given or reads like permission is thrown away whole. Without a model, every answer quotes the records. No cloud model is ever used. The model path has been tested with stand-in replies only.</p></details>
+    <details><summary>Who reviews a study?</summary><p>Two different people with a qualification that is in date, neither of whom prepared the case or brought in the study. Each review is tied to the exact inputs that person saw, and stops counting when any of them changes. A reviewed document gives nobody permission to do anything at the site.</p></details>
+    <details><summary>Can I try it in the public demo?</summary><p>Not yet. It is off on every box until an administrator chooses it, and the public demonstration leaves it out. Ask for a walkthrough on a configured box with the fictional training sites.</p></details>
+    <details><summary>Does it work with Sentinel Enterprise?</summary><p>Yes, when both run on the same box. A drafted follow-up can be handed to the Team workspace as a task in one press. Only its title, due date and a link back are passed; the records stay where they are. A hook into the Founder Node is not built yet.</p></details>
+  </section>
+
+  <p class="pl-muted" style="margin:8px 0 48px;">Oil &amp; Gas Industrial Edition is a <span class="pl-stage pl-stage--preview">Preview</span>: built and tested on made-up records, not yet used for real work. <a href="/solutions.html#products" style="color:var(--teal);">All products</a></p>
+
+  </div>
+</main>
+
+<!-- INCLUDE:FOOTER -->
+<!-- v399 desktop-nav-normalization (2026-06-19) -->
+<!-- 2026-12-09: a Products column naming all 12 products; For Contractors opens /for-contractors.html -->
+<footer role="contentinfo" style="background:#051622;border-top:1px solid rgba(255,255,255,0.08);padding:40px 24px 28px;font-size:0.85em;color:#8899aa;">
+  <div style="max-width:1180px;margin:0 auto;">
+
+    <div style="display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;padding:0 0 28px;margin-bottom:28px;border-bottom:1px solid rgba(255,255,255,0.07);">
+      <div style="max-width:560px;">
+        <p style="margin:0 0 6px;font-size:1.05em;font-weight:700;color:#fff;">Sentinel Node: local AI that stays in your building.</p>
+        <p style="margin:0;font-size:0.95em;line-height:1.5;">Drafts with citations. Human review required. Sensitive documents stay under practice control. Simple path, deep proof.</p>
+      </div>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;">
+        <a href="/contact.html#pilot" style="display:inline-flex;align-items:center;padding:11px 22px;border-radius:999px;background:#00c2a8;color:#04111a !important;font-weight:700;text-decoration:none;font-size:0.95em;">Request Pilot</a>
+        <span class="sn-demo-soon" style="display:inline-flex;align-items:center;padding:11px 22px;border-radius:999px;border:1px solid rgba(212,175,106,0.6);color:#e6c98a;font-weight:700;text-decoration:none;font-size:0.95em;cursor:default;background:transparent;border:1px dashed rgba(201,214,224,0.45);color:#c9d6e0;box-shadow:none;" title="The live demonstrator is being set up">Live demo coming soon</span><!--sn-live-demo:PGEgaHJlZj0iaHR0cHM6Ly9kZW1vLnlvdXJsaXZpbmdlY2hvLmNvbS9nb2xkZW4tcGF0aHMiIHRhcmdldD0iX2JsYW5rIiByZWw9Im5vb3BlbmVyIiBkYXRhLWxpdmUtZGVtbz0iYWxsIiBzdHlsZT0iZGlzcGxheTppbmxpbmUtZmxleDthbGlnbi1pdGVtczpjZW50ZXI7cGFkZGluZzoxMXB4IDIycHg7Ym9yZGVyLXJhZGl1czo5OTlweDtib3JkZXI6MXB4IHNvbGlkIHJnYmEoMjEyLDE3NSwxMDYsMC42KTtjb2xvcjojZTZjOThhO2ZvbnQtd2VpZ2h0OjcwMDt0ZXh0LWRlY29yYXRpb246bm9uZTtmb250LXNpemU6MC45NWVtOyI+VHJ5IGl0IGxpdmU8c3BhbiBhcmlhLWhpZGRlbj0idHJ1ZSI+Jm5ic3A7JiM4NTk5Ozwvc3Bhbj48c3BhbiBzdHlsZT0icG9zaXRpb246YWJzb2x1dGU7d2lkdGg6MXB4O2hlaWdodDoxcHg7bWFyZ2luOi0xcHg7b3ZlcmZsb3c6aGlkZGVuO2NsaXA6cmVjdCgwIDAgMCAwKTt3aGl0ZS1zcGFjZTpub3dyYXA7Ym9yZGVyOjA7Ij4gKG9wZW5zIHlvdXJsaXZpbmdlY2hvLmNvbSBpbiBhIG5ldyB0YWIpPC9zcGFuPjwvYT4=-->
+      </div>
+    </div>
+
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:24px 32px;margin-bottom:32px;text-align:left;">
+
+      <div>
+        <p style="margin:0 0 10px;font-size:0.72em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.66);">Products</p>
+        <div style="display:flex;flex-direction:column;gap:6px;">
+          <a href="/solutions.html#products" style="color:#00c2a8;text-decoration:none;font-weight:600;">All 13 Products</a>
+          <a href="/for-physicians.html" style="color:#8899aa;text-decoration:none;">Medical Edition</a>
+          <a href="/for-dentists.html" style="color:#8899aa;text-decoration:none;">Sentinel Dental</a>
+          <a href="/for-attorneys.html" style="color:#8899aa;text-decoration:none;">Legal Edition</a>
+          <a href="/bill-what-you-built.html" style="color:#8899aa;text-decoration:none;">Bill What You Built</a>
+          <a href="/engineering-drafting/" style="color:#8899aa;text-decoration:none;">Drafting &amp; Engineering</a>
+          <a href="/oil-gas.html" style="color:#8899aa;text-decoration:none;">Oil &amp; Gas</a>
+          <a href="/bail-pi.html" style="color:#8899aa;text-decoration:none;">Bail &amp; PI Desk</a>
+          <a href="/enterprise.html" style="color:#8899aa;text-decoration:none;">Enterprise</a>
+          <a href="/living-memorials/enterprise-estate-continuity.html" style="color:#8899aa;text-decoration:none;">Estate Continuity</a>
+          <a href="/founder-node.html" style="color:#8899aa;text-decoration:none;">Founder Mode</a>
+          <a href="/sentinel-home/" style="color:#8899aa;text-decoration:none;">Home Node</a>
+          <a href="/rehability/" style="color:#8899aa;text-decoration:none;">Memory Helper &amp; Rehability</a>
+          <a href="/daylight.html" style="color:#8899aa;text-decoration:none;">Daylight</a>
+          <a href="/living-memorials/" style="color:#8899aa;text-decoration:none;">Your Living Echo</a>
+          <a href="/veteran-node/" style="color:#8899aa;text-decoration:none;">Veteran Node</a>
+        </div>
+      </div>
+
+      <div>
+        <p style="margin:0 0 10px;font-size:0.72em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.66);">For You</p>
+        <div style="display:flex;flex-direction:column;gap:6px;">
+          <a href="/start-here.html" style="color:#00c2a8;text-decoration:none;font-weight:600;">Start Here (3 min)</a>
+          <a href="/for-physicians.html" style="color:#00c2a8;text-decoration:none;font-weight:600;">For Physicians</a>
+          <a href="/for-dentists.html" style="color:#00c2a8;text-decoration:none;font-weight:600;">For Dentists</a>
+          <a href="/for-attorneys.html" style="color:#00c2a8;text-decoration:none;font-weight:600;">For Attorneys</a>
+          <a href="/for-contractors.html" style="color:#00c2a8;text-decoration:none;font-weight:600;">For Contractors</a>
+          <a href="/solutions.html#products" style="color:#00c2a8;text-decoration:none;font-weight:600;">All Products</a>
+          <a href="/engineering-drafting/" style="color:#00c2a8;text-decoration:none;font-weight:600;">For Engineering &amp; Drafting Teams</a>
+          <a href="/pilot-program.html" style="color:#00c2a8;text-decoration:none;font-weight:600;">Pilot Program</a>
+          <a href="/training.html" style="color:#a78bfa;text-decoration:none;font-weight:600;">Training Hub</a>
+          <a href="/customer-training.html" style="color:#8899aa;text-decoration:none;">&#8627; Customer Training</a>
+          <a href="/installer-training.html" style="color:#8899aa;text-decoration:none;">&#8627; Installer Training</a>
+          <a href="/how-it-works.html" style="color:#8899aa;text-decoration:none;">How It Works</a>
+          <a href="/trust.html" style="color:#8899aa;text-decoration:none;">Trust &amp; Audit</a>
+          <a href="/pricing.html" style="color:#8899aa;text-decoration:none;">Pricing</a>
+          <span class="sn-demo-soon" style="color:#8899aa;text-decoration:none;cursor:default;opacity:0.85;text-decoration:none;" title="The live demonstrator is being set up">Live demonstrator: coming soon</span><!--sn-live-demo:PGEgaHJlZj0iaHR0cHM6Ly9kZW1vLnlvdXJsaXZpbmdlY2hvLmNvbS9nb2xkZW4tcGF0aHMiIHRhcmdldD0iX2JsYW5rIiByZWw9Im5vb3BlbmVyIiBkYXRhLWxpdmUtZGVtbz0iYWxsIiBzdHlsZT0iY29sb3I6Izg4OTlhYTt0ZXh0LWRlY29yYXRpb246bm9uZTsiPkxpdmUgZGVtb25zdHJhdG9yPHNwYW4gYXJpYS1oaWRkZW49InRydWUiPiZuYnNwOyYjODU5OTs8L3NwYW4+PHNwYW4gc3R5bGU9InBvc2l0aW9uOmFic29sdXRlO3dpZHRoOjFweDtoZWlnaHQ6MXB4O21hcmdpbjotMXB4O292ZXJmbG93OmhpZGRlbjtjbGlwOnJlY3QoMCAwIDAgMCk7d2hpdGUtc3BhY2U6bm93cmFwO2JvcmRlcjowOyI+IChvcGVucyB5b3VybGl2aW5nZWNoby5jb20gaW4gYSBuZXcgdGFiKTwvc3Bhbj48L2E+-->
+        </div>
+      </div>
+
+      <div>
+        <p style="margin:0 0 10px;font-size:0.72em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.66);">Documentation Hub</p>
+        <div style="display:flex;flex-direction:column;gap:6px;">
+          <a href="/documentation-hub/" style="color:#00c2a8;text-decoration:none;font-weight:600;">Hub Home &mdash; Deep Proof</a>
+          <a href="/training.html" style="color:#a78bfa;text-decoration:none;font-weight:600;">Training Hub</a>
+          <a href="/customer-training.html" style="color:#8899aa;text-decoration:none;">Customer Training</a>
+          <a href="/installer-training.html" style="color:#8899aa;text-decoration:none;">Installer Training</a>
+          <a href="/sentinel-node/installation-simulator.html" style="color:#8899aa;text-decoration:none;">&#8627; Installation Simulator</a>
+          <a href="/documentation-hub/clinical/" style="color:#8899aa;text-decoration:none;">Clinical Documentation</a>
+          <a href="/documentation-hub/legal/" style="color:#8899aa;text-decoration:none;">Legal Documentation</a>
+          <a href="/documentation-hub/technical/" style="color:#8899aa;text-decoration:none;">Technical Documentation</a>
+          <a href="/documentation-hub/governance/" style="color:#8899aa;text-decoration:none;">Governance &amp; Audit</a>
+          <a href="/documentation-hub/tools/" style="color:#8899aa;text-decoration:none;">Tools &amp; Simulators</a>
+          <a href="/documentation-hub/research/" style="color:#8899aa;text-decoration:none;">Research &amp; Essays</a>
+          <a href="/documentation-hub/transparency/" style="color:#8899aa;text-decoration:none;">Transparency</a>
+        </div>
+      </div>
+
+      <div>
+        <p style="margin:0 0 10px;font-size:0.72em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.66);">Global Federated AI</p>
+        <div style="display:flex;flex-direction:column;gap:6px;">
+          <a href="/global/" style="color:#7af0dc;text-decoration:none;font-weight:600;">Global Federated Hub</a>
+          <a href="/global/australia/" style="color:#00c2a8;text-decoration:none;font-weight:600;">Australia</a>
+          <a href="/global/singapore/" style="color:#00c2a8;text-decoration:none;font-weight:600;">Singapore</a>
+          <a href="/global/taiwan/" style="color:#00c2a8;text-decoration:none;font-weight:600;">Taiwan</a>
+          <a href="/global/europe/" style="color:#00c2a8;text-decoration:none;font-weight:600;">Europe</a>
+          <a href="/contact.html" style="color:#8899aa;text-decoration:none;">Partner Inquiry</a>
+        </div>
+      </div>
+
+      <div>
+        <p style="margin:0 0 10px;font-size:0.72em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.66);">Company</p>
+        <div style="display:flex;flex-direction:column;gap:6px;">
+          <a href="/about.html" style="color:#8899aa;text-decoration:none;">About Pocono AI</a>
+          <a href="/videos.html" style="color:#8899aa;text-decoration:none;">Films</a>
+          <a href="/team.html" style="color:#8899aa;text-decoration:none;">Team &amp; Leadership</a>
+          <a href="/why-pocono-ai.html" style="color:#8899aa;text-decoration:none;">Why Pocono AI</a>
+          <a href="/founding-commercial-leadership.html" style="color:#00c2a8;text-decoration:none;font-weight:600;">Join Us</a>
+          <a href="/careers.html" style="color:#8899aa;text-decoration:none;">Careers</a>
+          <a href="/how-we-hire.html" style="color:#8899aa;text-decoration:none;">How We Hire</a>
+          <a href="/channel-partners.html" style="color:#8899aa;text-decoration:none;">Technical Partners (MSPs)</a>
+          <a href="/partners.html" style="color:#8899aa;text-decoration:none;">Academic Partnerships</a>
+          <a href="/contact.html" style="color:#00c2a8;text-decoration:none;font-weight:600;">Contact</a>
+          <a href="https://forms.gle/VQahnkjMfY6QNEMy8" target="_blank" rel="noopener noreferrer" style="color:#d5a94f;text-decoration:none;font-weight:600;">Interest List &#8599;</a>
+        </div>
+      </div>
+
+      <div>
+        <p style="margin:0 0 10px;font-size:0.72em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.66);">Founder Projects</p>
+        <div style="display:flex;flex-direction:column;gap:6px;">
+          <a href="/veteran-node/" style="color:#c9973f;text-decoration:none;font-weight:700;">Veteran Node &#x2605;</a>
+          <a href="/rehability/" style="color:#a78bfa;text-decoration:none;font-weight:700;">Rehability &#x2605;</a>
+          <a href="/rehability/marcus-memory-helper/" style="color:#a78bfa;text-decoration:none;font-weight:600;">&#8627; Marcus's Memory Helper</a>
+          <a href="/sentinel-home/" style="color:#00c2a8;text-decoration:none;font-weight:600;">Home Node</a>
+          <a href="/living-memorials/" style="color:#8899aa;text-decoration:none;">Living Echo</a>
+          <a href="/living-memorials/marcus-odell/" style="color:#8899aa;text-decoration:none;">Marcus&rsquo;s Living Echo</a>
+          <a href="/living-memorials/enterprise-estate-continuity.html" style="color:#8899aa;text-decoration:none;">Enterprise Estate Continuity</a>
+        </div>
+      </div>
+
+      <div>
+        <p style="margin:0 0 10px;font-size:0.72em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.66);">Resources &amp; Legal</p>
+        <div style="display:flex;flex-direction:column;gap:6px;">
+          <a href="/sitemap.html" style="color:#8899aa;text-decoration:none;">All Pages (Sitemap)</a>
+          <a href="/audit.html" style="color:#8899aa;text-decoration:none;">Transparency &amp; Audit Log</a>
+          <a href="/maturity-disclosure.html" style="color:#8899aa;text-decoration:none;">What We Have / Don&rsquo;t Claim</a>
+          <a href="/plain.html" style="color:#8899aa;text-decoration:none;">Plain Language Guide</a>
+          <a href="/privacy.html" style="color:#8899aa;text-decoration:none;">Privacy</a>
+          <a href="/terms.html" style="color:#8899aa;text-decoration:none;">Terms</a>
+          <a href="/sla.html" style="color:#8899aa;text-decoration:none;">SLA</a>
+        </div>
+      </div>
+
+    </div>
+
+    <div style="border-top:1px solid rgba(255,255,255,0.07);padding-top:18px;margin-bottom:14px;">
+      <p style="margin:0;font-size:0.82em;line-height:1.6;color:#6f8295;max-width:1000px;">Pocono AI does not provide medical, legal, or engineering advice, does not practice medicine, law, or licensed engineering, and does not make clinical, legal, or engineering decisions. Outputs are drafts or support materials that require review by a qualified professional; final professional judgment remains with the licensed physician, attorney, or engineer. Tools and simulations on this site are educational and use synthetic data.</p>
+    </div>
+
+    <div style="border-top:1px solid rgba(255,255,255,0.07);padding-top:20px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;">
+      <p style="margin:0;font-size:0.9em;">&copy; 2026 Pocono AI, LLC &nbsp;&#183;&nbsp; Easton, PA &nbsp;&#183;&nbsp; <a href="mailto:marcus@poconoai.com" style="color:#8899aa;text-decoration:underline;">marcus@poconoai.com</a> &nbsp;&#183;&nbsp; <a href="tel:+15705340602" style="color:#8899aa;text-decoration:underline;">(570) 534-0602</a></p>
+      <p style="margin:0;font-size:0.88em;"><a href="/audit.html" style="color:#5dade2;text-decoration:none;">Transparency v443</a></p>
+    </div>
+  </div>
+</footer>
+<script src="/search.js?v=443" defer></script>
+<script src="/live-demo.js?v=443" defer></script>
+<!-- /INCLUDE:FOOTER -->
+</body>
+</html>
