@@ -1,6 +1,6 @@
 {
  "schema": "pocono-ai.public-product-manifest.v1",
- "source": "Pocono-AI sn/config/products/catalog.yaml, catalog_version 1; core 4.23.219",
+ "source": "Pocono-AI sn/config/products/catalog.yaml, catalog_version 1; core 4.23.220",
  "product_count": 13,
  "products": [
   {

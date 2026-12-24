@@ -1,35 +1,37 @@
 <!DOCTYPE html>
-<html lang="en"><!-- v443 2026-12-23 oil-gas-industrial-edition-full-site-stamp --><!-- 2026-12-23: Oil & Gas Industrial Edition preview page. Source: app plugin oil_gas (plugin.yaml: preview, no network, no cloud model, binding_actions_allowed false), sentinel/product_status.py oil_gas (claims_to_avoid), plugins/oil_gas/docs/TRACEABILITY.md (what was tested), catalog status preview, opt_in. -->
+<html lang="en"><!-- v444 2026-12-24 oil-gas-220-privacy-full-site-stamp --><!-- 2026-12-23: Oil & Gas Industrial Edition preview page. Source: app plugin oil_gas (plugin.yaml: preview, no network, no cloud model, binding_actions_allowed false), sentinel/product_status.py oil_gas (claims_to_avoid), plugins/oil_gas/docs/TRACEABILITY.md (what was tested), catalog status preview, opt_in. -->
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="referrer" content="strict-origin-when-cross-origin">
-  <title>Oil &amp; Gas Industrial Edition — Engineering Study Review for Pipelines, Plants and Refineries</title>
-  <meta name="description" content="Oil &amp; Gas Industrial Edition on the Sentinel Node: compare two runs of an engineering study, see what contradicts it, and keep a two-person review. Preview. No connection to equipment.">
+  <title>Oil &amp; Gas Industrial Edition — Engineering Study Review from the Well Pad to the Refinery</title>
+  <meta name="description" content="Oil &amp; Gas Industrial Edition on the Sentinel Node: compare two runs of an engineering study, flag what conflicts with it, and record each qualified review. Preview. No connection to equipment.">
   <link rel="canonical" href="https://poconoai.com/oil-gas.html">
-  <meta property="og:title" content="Oil &amp; Gas Industrial Edition — study review for pipelines, plants and refineries | Pocono AI">
-  <meta property="og:description" content="Watch two 23-second training films about a disputed valve reading and a pump station pressure peak. Mexico City, Mexico · Ciudad de México, México · Coming soon · Próximamente.">
+  <meta property="og:title" content="Oil &amp; Gas Industrial Edition — study review from the well pad to the refinery | Pocono AI">
+  <meta property="og:description" content="Compare two runs of an engineering study, flag what conflicts with it, and record each qualified review. Preview on fictional records. It has no connection to equipment.">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Pocono AI">
   <meta property="og:locale" content="en_US">
-  <meta property="og:image" content="https://poconoai.com/assets/films/Valve_219_CDMX.jpg">
-  <meta property="og:image:width" content="1920">
-  <meta property="og:image:height" content="1080">
-  <meta property="og:image:alt" content="A controller looks up as a field note arrives in a fictional valve study. Film still from Pocono AI.">
+  <meta property="og:image" content="https://poconoai.com/oil-gas-og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Oil &amp; Gas Industrial Edition: The study was right. The plant had changed.">
   <meta property="og:url" content="https://poconoai.com/oil-gas.html">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Oil &amp; Gas Industrial Edition | Pocono AI">
-  <meta name="twitter:description" content="Watch two 23-second training films about a disputed valve reading and a pump station pressure peak. Mexico City, Mexico · Ciudad de México, México · Coming soon · Próximamente.">
-  <meta name="twitter:image" content="https://poconoai.com/assets/films/Valve_219_CDMX.jpg">
+  <meta name="twitter:description" content="Engineering study review, change control, handover and training records from the well pad to the refinery. Preview on the Sentinel Node.">
+  <meta name="twitter:image" content="https://poconoai.com/oil-gas-og.jpg">
   <meta name="theme-color" content="#0B0F13">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
   <link rel="apple-touch-icon" sizes="180x180" href="/favicon-180x180.png">
-  <link rel="stylesheet" href="/styles.css?v=443">
-  <link rel="stylesheet" href="/nav-v2026.css?v=443">
-  <link rel="stylesheet" href="/brand-v292.css?v=443">
-  <link rel="stylesheet" href="/product-lanes.css?v=443">
-  <script src="/nav.js?v=443" defer></script>
+  <link rel="stylesheet" href="/styles.css?v=444">
+  <link rel="stylesheet" href="/nav-v2026.css?v=444">
+  <link rel="stylesheet" href="/brand-v292.css?v=444">
+  <link rel="stylesheet" href="/product-lanes.css?v=444">
+  <link rel="stylesheet" href="/oil-gas.css?v=444">
+  <script src="/nav.js?v=444" defer></script>
+  <script src="/oil-gas-demo.js?v=444" defer></script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -38,13 +40,13 @@
       "@type": "WebPage",
       "@id": "https://poconoai.com/oil-gas.html",
       "url": "https://poconoai.com/oil-gas.html",
-      "name": "Oil & Gas Industrial Edition — Engineering Study Review for Pipelines, Plants and Refineries | Pocono AI",
+      "name": "Oil & Gas Industrial Edition — Engineering Study Review from the Well Pad to the Refinery | Pocono AI",
       "alternateName": [
         "Sentinel Oil & Gas",
         "Oil & Gas Industrial Edition",
         "Sentinel Node Oil & Gas"
       ],
-      "description": "Oil & Gas Industrial Edition (preview) compares two runs of an engineering study, shows what contradicts it and keeps a two-person review, with change control, handover, maintenance and possible-release reviews. Built and tested on fictional records. It has no connection to equipment.",
+      "description": "Oil & Gas Industrial Edition (preview) compares two runs of an engineering study, flags what conflicts with it and records each qualified review, with change control, handover, maintenance and possible-release reviews. Built and tested on fictional records. It has no connection to equipment.",
       "datePublished": "2026-12-23",
       "dateModified": "2026-12-24",
       "isPartOf": {
@@ -63,7 +65,7 @@
           "name": "What is the Oil & Gas Industrial Edition?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It is a product on the Sentinel Node for pipeline, pump station, gas plant, compressor station, terminal and refinery sites. It compares two runs of an engineering study that your own simulator produced, shows every record that contradicts the study, and keeps a named two-person review of the document. It also keeps a change register, shift handovers, maintenance and possible-release reviews, and reconciles station records after a communications loss. It is a preview, built and tested on fictional records."
+            "text": "It is a product on the Sentinel Node for well pad, gathering, pipeline, pump station, gas plant, compressor station, terminal and refinery sites. It compares two runs of an engineering study that your own simulator produced, flags what conflicts with the study, shows the supporting records your role permits you to see, and records who reviewed the document. It also keeps a change register, shift handovers, maintenance and possible-release reviews, and reconciles station records after a communications loss. It is a preview, built and tested on fictional records."
           }
         },
         {
@@ -87,7 +89,7 @@
           "name": "Does it cover refineries and pumping stations?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. The six training sites are a gas transmission corridor, a liquid pipeline pump station, a gas processing plant, an unattended compressor station, a terminal and transfer area, and a refinery crude unit. Upstream sites (wells and gathering) are not built yet."
+            "text": "Yes. The eight training sites run from the well to the refinery: a well pad, a gathering system with its slug catcher, a gas transmission corridor, a liquid pipeline pump station, a gas processing plant, an unattended compressor station, a terminal and transfer area, and a refinery crude unit. Drilling, offshore, LNG and local distribution are not represented."
           }
         },
         {
@@ -103,7 +105,7 @@
           "name": "Who reviews a study?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Two different people with a qualification that is in date, neither of whom prepared the case or brought in the study. Each review is tied to the exact inputs that person saw, and stops counting when any of them changes. A reviewed document gives nobody permission to do anything at the site."
+            "text": "Two qualified reviewers are required unless the study itself states that the case is not high-consequence; then one is enough. Nobody who prepared the case or brought in the study can review it. Each review is tied to the exact inputs that person saw, and stops counting when any of them changes. A reviewed document gives nobody permission to do anything at the site."
           }
         },
         {
@@ -119,7 +121,7 @@
           "name": "Does it work with Sentinel Enterprise?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes, when both run on the same box. A drafted follow-up can be handed to the Team workspace as a task in one press. Only its title, due date and a link back are passed; the records stay where they are. A hook into the Founder Node is not built yet."
+            "text": "Yes, when both run on the same box. A drafted follow-up can be handed to the Team workspace as a task in one press. Only its title, due date and a link back are passed; the records stay where they are. On a box that also runs the Founder Node, somebody with a place in both products can hand a case, a change or a draft on in the same way. It is kept there once, as a claim nobody has checked yet."
           }
         }
       ]
@@ -138,7 +140,7 @@
 <header role="banner">
   <div class="header-inner">
     <a href="/" class="logo" aria-label="Pocono AI Home">
-      <img src="/logo.svg?v=443" alt="" width="36" height="36" decoding="async" loading="eager" aria-hidden="true" style="display:inline-block;">
+      <img src="/logo.svg?v=444" alt="" width="36" height="36" decoding="async" loading="eager" aria-hidden="true" style="display:inline-block;">
       Pocono <span>AI</span>
     </a>
     <nav id="desktop-nav" aria-label="Main navigation">
@@ -293,25 +295,74 @@
 
 <main id="main-content" tabindex="-1">
 
-  <section class="pl-hero" aria-labelledby="page-h1">
+  <section class="pl-hero og-hero" aria-labelledby="page-h1">
     <p class="pl-eyebrow">Sentinel Node &middot; Oil &amp; Gas Industrial Edition &middot; <span class="pl-stage pl-stage--preview">Preview</span></p>
+    <h1 id="page-h1"><span>The study was right.</span><span class="og-turn">The plant had changed.</span></h1>
+    <p class="hero-plain"><strong>Oil &amp; Gas Industrial Edition</strong> keeps an engineering study honest after it is signed. It shows what the study predicts, flags what at the site now conflicts with it, and records who reviewed it and on which inputs. From the well pad to the refinery.</p>
+    <ul class="og-facts" aria-label="What to know first">
+      <li>A preview, on fictional records</li>
+      <li>Connects to no equipment</li>
+      <li>Runs on a box in your own building</li>
+    </ul>
+    <div class="hero-ctas">
+      <a href="/contact.html?topic=oil-gas#pilot" class="cta-button">Request a walkthrough</a>
+      <a href="#og-try" class="cta-button cta-button-light">Try it on this page</a>
+      <a href="#films" class="cta-button cta-button-light">Watch &middot; <span lang="es-MX">Ver videos</span></a>
+    </div>
+  </section>
+
+  <nav class="og-line" aria-label="The eight kinds of site, from the well to the refinery">
+    <ol>
+      <li style="--i:0"><a href="#m-well"><span class="og-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d='M12 21V8M8 8h8M9 12h6M12 8V4M10 4h4M7 21h10'/></svg></span>Well pad</a></li>
+      <li style="--i:1"><a href="#m-gathering"><span class="og-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d='M3 5c5 0 5 7 9 7M3 12h9M3 19c5 0 5-7 9-7M12 12h9'/></svg></span>Gathering system</a></li>
+      <li style="--i:2"><a href="#m-transmission"><span class="og-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d='M2 9h20M2 15h20M6 7v10M18 7v10'/></svg></span>Gas transmission</a></li>
+      <li style="--i:3"><a href="#m-pump"><span class="og-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx='12' cy='12' r='7'/><path d='M9.5 8.5l6 3.5-6 3.5zM19 12h3M2 12h3'/></svg></span>Pump station</a></li>
+      <li style="--i:4"><a href="#m-plant"><span class="og-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d='M9 21V6a3 3 0 0 1 6 0v15M6 21h12M9 10h6M9 14h6M9 18h6'/></svg></span>Gas plant</a></li>
+      <li style="--i:5"><a href="#m-compressor"><span class="og-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d='M5 6l14 4v4L5 18zM2 12h3M19 12h3'/></svg></span>Compressor station</a></li>
+      <li style="--i:6"><a href="#m-terminal"><span class="og-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d='M5 9c0-2 3-3 7-3s7 1 7 3v9c0 1-3 2-7 2s-7-1-7-2zM5 9c0 2 3 3 7 3s7-1 7-3'/></svg></span>Terminal</a></li>
+      <li style="--i:7"><a href="#m-refinery"><span class="og-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d='M7 21V7a2 2 0 0 1 4 0v14M15 21V11h4v10M4 21h17M7 11h4M7 15h4M17 11V5'/></svg></span>Refinery unit</a></li>
+    </ol>
+  </nav>
+
+  <ul class="og-stats" aria-label="The product in four numbers">
+    <li><strong>8</strong>kinds of site, from the well to the refinery</li>
+    <li><strong>8</strong>kinds of work in one product</li>
+    <li><strong>2</strong>qualified reviewers by default, each tied to the exact inputs they saw</li>
+    <li><strong>0</strong>connections to equipment, SCADA or a cloud</li>
+  </ul>
+
+  <div class="pl-wrap">
+  <section class="pl-section" id="og-moments" aria-labelledby="og-sites-h">
+    <h2 class="pl-h2" id="og-sites-h">Eight moments you have lived through</h2>
+    <p class="og-lede">One for each kind of site in the product. Each is a training exercise on fictional records, with a task of its own for every job on the site.</p>
+    <div class="og-moments">
+      <article class="og-moment" id="m-well"><p class="og-where">Well pad</p><h3>&ldquo;The choke was swapped last week. The study on file is for the old one.&rdquo;</h3><p class="og-then">the comparison is withheld until there is a study for the choke that is fitted. The old choke&rsquo;s inspection stops counting, and the two studies side by side show how far apart the answers are.</p></article>
+      <article class="og-moment" id="m-gathering"><p class="og-where">Gathering system</p><h3>&ldquo;The transmitter was out, so somebody typed the level in from memory.&rdquo;</h3><p class="og-then">a typed number is kept as what it is: a statement, not a measurement. The comparison waits for a measured level.</p></article>
+      <article class="og-moment" id="m-transmission"><p class="og-where">Gas transmission</p><h3>&ldquo;The control room says closed. The technician at the valve says forty percent.&rdquo;</h3><p class="og-then">a field note that disputes a reading withholds the comparison, and both reviews stop counting until it is resolved and there is a matching study.</p></article>
+      <article class="og-moment" id="m-pump"><p class="og-where">Pump station</p><h3>&ldquo;The surge peak lasted one sample. The chart in the report smoothed it away.&rdquo;</h3><p class="og-then">a peak one sample long stays in the chart and in the table. A pressure that does not say gauge or absolute is refused, not guessed.</p></article>
+      <article class="og-moment" id="m-plant"><p class="og-where">Gas plant</p><h3>&ldquo;The permit was in the system. The search put it on page two.&rdquo;</h3><p class="og-then">a permit or hold in force withholds the comparison because of what it is, not where a search ranked it. The page shows what the search left out.</p></article>
+      <article class="og-moment" id="m-compressor"><p class="og-where">Compressor station</p><h3>&ldquo;The station came back after the outage and sent the same hour twice, with different numbers.&rdquo;</h3><p class="og-then">gaps stay gaps and nothing is filled in. The second copy is set aside until a qualified person tells the two apart, and the next shift gets a correction beside the handover it was given.</p></article>
+      <article class="og-moment" id="m-terminal"><p class="og-where">Terminal</p><h3>&ldquo;Three alarm copies and two meters that disagree. One event, or three?&rdquo;</h3><p class="og-then">alarm copies are shown as they were sent, each one counted. The page says what cannot be concluded, and your own procedure comes first.</p></article>
+      <article class="og-moment" id="m-refinery"><p class="og-where">Refinery unit</p><h3>&ldquo;The bypass was due off at 02:00. Nobody wrote down that it came off.&rdquo;</h3><p class="og-then">an end date proves nothing about the equipment. The change keeps withholding until someone other than its author records what was found in the field.</p></article>
+    </div>
+    <p class="pl-muted" style="margin-top:16px;">Field technician, controller, reviewer, site security, HR, auditor and executive each get a task of their own at every site. The page keeps two things apart: what the records show a person did, and the mark they made themselves. Neither is a qualification.</p>
+  </section>
+
+  <section class="pl-section" id="og-try" aria-labelledby="og-try-h">
+    <h2 class="pl-h2" id="og-try-h">Try it: watch a comparison get pulled</h2>
+    <p class="og-lede">This panel follows the product&rsquo;s own rule, with fictional numbers. Press what happens at the well and see what the page does about it.</p>
+    <div class="og-demo" id="og-demo"></div>
+    <noscript><div class="og-noscript"><p>The try-it panel needs JavaScript. Here is the same page as a picture: the comparison for the choke that is fitted, as this build shows it.</p><img src="/oil-gas-shot-current.webp?v=444" width="1096" height="1075" alt="The product&rsquo;s Current comparison view for a fictional well: test separator pressure, baseline against the proposed change, largest difference plus 510 kPag at minute 10."></div></noscript>
+    <p class="pl-muted og-demo-note">An illustration. It runs in your browser, sends nothing anywhere and keeps nothing. The sentences in the amber box are the product&rsquo;s own.</p>
+  </section>
+
+  <section class="pl-section" id="films" style="scroll-margin-top:130px" aria-labelledby="og-film-title">
+    <h2 class="pl-h2" id="og-film-title">Two field stories · <span lang="es-MX">Dos historias de campo</span></h2>
     <div class="og-city" style="background:#0b2934;color:#fff;border:1px solid #30505a;border-radius:14px;padding:16px 18px;display:flex;gap:12px;align-items:center;justify-content:center;flex-wrap:wrap;text-align:center;margin:0 auto 22px;line-height:1.25">
       <span aria-hidden="true" style="font-size:2.2rem;color:#ffca62">★</span>
       <strong style="font-size:clamp(1.18rem,3vw,1.65rem);color:white">Mexico City, Mexico<br><span lang="es-MX" style="color:#8bf1dc">Ciudad de México, México</span></strong>
       <strong style="font-size:1.05rem;color:#ffca62;letter-spacing:.06em;text-transform:uppercase">Coming soon<br><span lang="es-MX">Próximamente</span></strong>
     </div>
-    <h1 id="page-h1">What the study predicts, what contradicts it, and who reviewed it.</h1>
-    <p class="hero-plain"><strong>Oil &amp; Gas Industrial Edition</strong> is decision support and training for pipeline, pump station, gas plant, compressor station, terminal and refinery sites. It compares two runs of an engineering study your own simulator produced, shows every record that contradicts it, and keeps a named two-person review of the document. It is a preview, built and tested on fictional records. It has no connection to equipment and no authority over it.</p>
-    <div class="hero-ctas">
-      <a href="/contact.html?topic=oil-gas#pilot" class="cta-button">Request a walkthrough</a>
-      <a href="#films" class="cta-button cta-button-light">Watch · <span lang="es-MX">Ver videos</span></a>
-      <a href="#how-it-works" class="cta-button cta-button-light">How it works</a>
-    </div>
-  </section>
-
-  <div class="pl-wrap">
-  <section class="pl-section" id="films" style="scroll-margin-top:130px" aria-labelledby="og-film-title">
-    <h2 class="pl-h2" id="og-film-title">Two field stories · <span lang="es-MX">Dos historias de campo</span></h2>
     <p class="pl-muted">Sentinel Node 4.23.219 · 23 seconds each · Silent films with AI-generated actors and fictional training records.<br>
     <span lang="es-MX">Cada video dura 23 segundos. Sin audio. Actores generados con IA y datos ficticios de capacitación.</span></p>
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,390px),1fr));gap:24px">
@@ -349,15 +400,16 @@
     <p class="pl-muted">Every page and every report carries one line: <strong>Document review only. No equipment action authorized.</strong></p>
   </section>
 
-  <section class="pl-section" aria-labelledby="og-sites-h">
-    <h2 class="pl-h2" id="og-sites-h">Six kinds of site, each with a training exercise</h2>
-    <div class="pl-grid">
-      <article class="pl-card"><div class="pl-card-top"><h4>Gas transmission corridor</h4></div><p>Compare two runs for a mainline valve. A field note disputes the indicated position, the comparison is withheld, and a new study and a fresh review bring it back.</p></article>
-      <article class="pl-card"><div class="pl-card-top"><h4>Liquid pipeline and pump station</h4></div><p>A pressure peak one sample long at the pump discharge stays in the chart and the table. A study whose pressure unit does not say gauge or absolute is refused.</p></article>
-      <article class="pl-card"><div class="pl-card-top"><h4>Gas processing plant</h4></div><p>A work permit that a search ranked low still withholds the comparison. A drawing change reaches the exchanger it names and the one connected to it, and leaves the independent valve alone.</p></article>
-      <article class="pl-card"><div class="pl-card-top"><h4>Unattended compressor station</h4></div><p>After a communications loss, station records arrive late, twice and in conflict. Gaps stay gaps, and the next shift gets a correction beside the handover it was given.</p></article>
-      <article class="pl-card"><div class="pl-card-top"><h4>Terminal and transfer area</h4></div><p>Alarm copies as they were sent, each counted, with meters and stock on one timeline. The page says what cannot be concluded, and the site&rsquo;s own procedure comes first.</p></article>
-      <article class="pl-card"><div class="pl-card-top"><h4>Refinery process unit</h4></div><p>A temporary bypass ended on paper yesterday and nothing says what was found in the field. The pump changeover comparison waits for a field record, a second person and a new study.</p></article>
+  <section class="pl-section" id="og-screens" aria-labelledby="og-screens-h">
+    <h2 class="pl-h2" id="og-screens-h">The product itself</h2>
+    <p class="og-lede">Not mock-ups. These are screenshots of this build, running on a throwaway box. Every site, tag and number in them is fictional.</p>
+    <div class="og-shots">
+      <figure class="og-shot"><a href="/oil-gas-shot-withheld.webp?v=444" aria-label="Withheld, with the reason: open the full screenshot"><img src="/oil-gas-shot-withheld.webp?v=444" width="1096" height="1232" loading="lazy" decoding="async" alt="The product on a fictional well: Comparison withheld, because CHK-702 has been replaced or revised since the study. Evidence needed: a study of CHK-702 as it is now."></a><figcaption><strong>Withheld, with the reason</strong>The study is for a choke that is no longer on the well. The page says so, and says what evidence would change it.</figcaption></figure>
+      <figure class="og-shot"><a href="/oil-gas-shot-current.webp?v=444" aria-label="Current, for the choke that is fitted: open the full screenshot"><img src="/oil-gas-shot-current.webp?v=444" width="1096" height="1075" loading="lazy" decoding="async" alt="The product&rsquo;s Current comparison view: test separator pressure over 30 minutes, largest difference plus 510 kPag at minute 10."></a><figcaption><strong>Current, for the choke that is fitted</strong>A new study, its source confirmed by a second person. Baseline against the proposed change, with the largest difference marked.</figcaption></figure>
+      <figure class="og-shot"><a href="/oil-gas-shot-side-by-side.webp?v=444" aria-label="Old and new, side by side: open the full screenshot"><img src="/oil-gas-shot-side-by-side.webp?v=444" width="1216" height="1818" loading="lazy" decoding="async" alt="Two versions of one case side by side: version 1 superseded and withheld at plus 280 kPag, version 2 at plus 510 kPag."></a><figcaption><strong>Old and new, side by side</strong>The superseded study said +280 kPag. The one for the fitted choke says +510.</figcaption></figure>
+      <figure class="og-shot"><a href="/oil-gas-shot-closing-list.webp?v=444" aria-label="A bypass that ended on paper: open the full screenshot"><img src="/oil-gas-shot-closing-list.webp?v=444" width="1096" height="1592" loading="lazy" decoding="async" alt="The change register: temporary bypass TB-0612 has expired, which proves nothing about the equipment. A list offers the one field record that can close it."></a><figcaption><strong>A bypass that ended on paper</strong>It keeps withholding until a reviewer picks the field record that shows what was found, written by somebody else.</figcaption></figure>
+      <figure class="og-shot"><a href="/oil-gas-shot-exercise.webp?v=444" aria-label="One exercise for each job: open the full screenshot"><img src="/oil-gas-shot-exercise.webp?v=444" width="1096" height="953" loading="lazy" decoding="async" alt="A training exercise page for field or maintenance staff, marked Seen in the records."></a><figcaption><strong>One exercise for each job</strong>The field technician&rsquo;s task at the refinery. &ldquo;Seen in the records&rdquo; appears only when the records show it was done.</figcaption></figure>
+      <figure class="og-shot"><a href="/oil-gas-shot-founder.webp?v=444" aria-label="A follow-up, handed on: open the full screenshot"><img src="/oil-gas-shot-founder.webp?v=444" width="1086" height="1091" loading="lazy" decoding="async" alt="An item in the Founder Node: TRAINING EXAMPLE, NOT REAL, handed over from Oil and Gas, marked as an outside claim not yet checked."></a><figcaption><strong>A follow-up, handed on</strong>What arrives in the Founder Node: a title marked as a training example, a link back, and the words &ldquo;not yet checked&rdquo;. No record crosses.</figcaption></figure>
     </div>
   </section>
 
@@ -368,9 +420,9 @@
         <h3>At the desk</h3>
         <ul>
           <li><strong>Study comparison.</strong> Two runs, the differences, and whether today&rsquo;s records still match what the study assumed.</li>
-          <li><strong>Engineering change control.</strong> A change withholds what it reaches from the day it is proposed. One that has ended keeps withholding until someone other than its author records what was found.</li>
+          <li><strong>Engineering change control.</strong> A change withholds what it reaches from the day it is proposed. One that has ended keeps withholding until someone other than its author records what was found, picked from a list of the field records that could show it.</li>
           <li><strong>Evidence and review.</strong> Ask the site&rsquo;s records a question, see what the search left out, put a record back, and get a report with a manifest that shows whether a copy was altered.</li>
-          <li><strong>Handover and training.</strong> A handover kept as written, corrections as notices beside it, and exercises on a fixed clock.</li>
+          <li><strong>Handover and training.</strong> A handover kept as written, corrections as notices beside it, and one exercise for each job at each site, on a fixed clock.</li>
         </ul>
       </div>
       <div class="pl-panel">
@@ -383,7 +435,29 @@
         </ul>
       </div>
     </div>
-    <p class="pl-muted">A research window on every page offers five ready questions and searches only that site&rsquo;s records you may read. On a box that also runs <a href="/enterprise.html" style="color:var(--teal);">Sentinel Enterprise</a>, a drafted follow-up becomes a Team workspace task in one press: its title, due date and a link back, and nothing else.</p>
+    <p class="pl-muted">A research window on every page offers five ready questions and searches only that site&rsquo;s records you may read. On a box that also runs <a href="/enterprise.html" style="color:var(--teal);">Sentinel Enterprise</a>, a drafted follow-up becomes a Team workspace task in one press: its title, due date and a link back, and nothing else. On a box that also runs the <a href="/founder-node.html" style="color:var(--teal);">Founder Node</a>, somebody with a place in both can hand a case, a change or a draft on as a follow-up. The appliance checks both sides first. Only a title, a date and a link cross, and anything from a training site is marked as not real.</p>
+  </section>
+
+  <section class="pl-section" aria-labelledby="og-sign-h">
+    <h2 class="pl-h2" id="og-sign-h">For the person who signs for it</h2>
+    <div class="og-three">
+      <div><h3>Nothing to connect</h3><p>It reads files that a person brings to it. It holds no credentials for anything at the site, and trying it changes nothing there.</p></div>
+      <div><h3>A record you can hand over</h3><p>Every review names who, in what duty, and the exact inputs they saw. A review report carries a manifest that shows whether a copy was altered afterwards.</p></div>
+      <div><h3>Totals without names</h3><p>Leadership sees counts: how many comparisons were withheld and why, and how long reviews take. Nobody is scored or ranked.</p></div>
+    </div>
+  </section>
+
+  <section class="pl-section" id="og-why" aria-labelledby="og-why-h">
+    <h2 class="pl-h2" id="og-why-h">Why this problem</h2>
+    <p class="og-lede">Public investigations describe the same gap again and again. The paper said one thing, the site was another, and the people deciding could not see the difference.</p>
+    <ul class="og-cases">
+      <li><p class="og-when">Piper Alpha<span>North Sea, 1988</span></p><div><p>A condensate pump&rsquo;s pressure safety valve had been removed for recertification, and a blank flange fitted where it had been. The night shift did not know. When the running pump tripped, they started that one. 167 people died. Lord Cullen&rsquo;s inquiry found shortcomings in the permit-to-work system and in the handover between shifts.</p><p class="og-in"><strong>In the product:</strong> a permit or hold in force withholds the comparison whatever a search ranked it, and a handover is kept as written with corrections beside it.</p><p class="og-src">Source: Lord Cullen, <cite>The Public Inquiry into the Piper Alpha Disaster</cite> (1990). <a href="https://www.icheme.org/media/14084/piper-alpha-incident-summary-06-jul-88.pdf" rel="noopener">Summary by the Institution of Chemical Engineers</a>.</p></div></li>
+      <li><p class="og-when">Texas City<span>Texas, 2005</span></p><div><p>A refinery tower was started up despite known problems with its level transmitter and its high-level alarms. It overfilled while the level reading drifted down. Fifteen people died and 180 were injured. The U.S. Chemical Safety Board also found that the condition of the equipment was not passed from one shift to the next.</p><p class="og-in"><strong>In the product:</strong> a reading that is stale, typed in or marked invalid withholds the comparison, and an overdue calibration is a finding beside the record it came from.</p><p class="og-src">Source: U.S. Chemical Safety and Hazard Investigation Board, report 2005-04-I-TX (2007). <a href="https://www.csb.gov/bp-america-texas-city-refinery-explosion/" rel="noopener">The board&rsquo;s investigation page</a>.</p></div></li>
+      <li><p class="og-when">Buncefield<span>England, 2005</span></p><div><p>A tank was being filled with petrol overnight. Its level gauge stuck, as it had repeatedly since a service four months earlier, and the independent high-level switch that should have stopped the transfer was not working. Petrol overflowed and the vapour cloud exploded. The fire burned for five days.</p><p class="og-in"><strong>In the product:</strong> what an instrument indicates and what a person saw are kept as two different things, and a bypass or test state that ended on paper keeps withholding until someone records what was found.</p><p class="og-src">Source: COMAH Competent Authority, <cite>Buncefield: Why did it happen?</cite> (2011). <a href="https://www.icheme.org/media/10706/buncefield-report.pdf" rel="noopener">The report</a>.</p></div></li>
+      <li><p class="og-when">San Bruno<span>California, 2010</span></p><div><p>The operator&rsquo;s records listed a gas transmission segment as seamless pipe. The section that ruptured had a welded seam. The National Transportation Safety Board&rsquo;s chairman said that decisions about inspections and operating pressures had been based on facts that were wrong.</p><p class="og-in"><strong>In the product:</strong> a study made for an item that has since been replaced or revised is withheld, and records of the old item are set aside instead of being counted for the new one.</p><p class="og-src">Source: National Transportation Safety Board, pipeline accident report NTSB/PAR-11/01 (2011). <a href="https://www.ntsb.gov/investigations/AccidentReports/Reports/PAR1101.pdf" rel="noopener">The report</a>.</p></div></li>
+      <li><p class="og-when">Marshall<span>Michigan, 2010</span></p><div><p>A crude oil pipeline ruptured during a planned shutdown. For more than 17 hours the control center took the alarms for a known operating condition, and restarted the line twice. The board found that those two startups pumped 81 percent of the oil that was released.</p><p class="og-in"><strong>In the product:</strong> alarm copies are shown as they were sent, each one counted, with what cannot be concluded written beside them. Nothing on the box explains an alarm away.</p><p class="og-src">Source: National Transportation Safety Board, pipeline accident report NTSB/PAR-12/01 (2012). <a href="https://www.ntsb.gov/investigations/pages/dca10mp007.aspx" rel="noopener">The board&rsquo;s investigation page</a>.</p></div></li>
+    </ul>
+    <p class="og-plain"><strong>Said plainly:</strong> we do not say this software would have changed any of these events. Nobody has used it at a site, and the training situations in it were written by us, not taken from these reports. The reports are why the product is built around one question: does the paper still match the plant, and who checked?</p>
   </section>
 
   <section class="pl-section" aria-labelledby="og-split-h">
@@ -405,7 +479,8 @@
           <li>No connection to SCADA, a historian, a simulator or any plant network. It never acts on an alarm in the system it came from.</li>
           <li>It is not a leak detector, an interlock or a safety system, and it calculates no hydraulics.</li>
           <li>The check of a study against the asset owner&rsquo;s own reference output is built and waits for a reference: none has been supplied.</li>
-          <li>A real local model has not been run on the answer path. Upstream sites and a Founder Node hook are not built.</li>
+          <li>A real local model has not been run on the answer path.</li>
+          <li>No working engineer outside the company has reviewed it yet. The training situations were written by us; they are not taken from the public reports on this page, and no operator has checked them. Drilling, offshore, LNG and local distribution are not represented.</li>
         </ul>
       </div>
     </div>
@@ -413,30 +488,38 @@
 
   <section class="pl-section" aria-labelledby="og-tested-h">
     <h2 class="pl-h2" id="og-tested-h">How this build was checked</h2>
-    <p>Sentinel Node 4.23.219, build 2026-12-23-2356. The product&rsquo;s own suite ran 229 test cases on SQLite and PostgreSQL: 229 passed, none failed, none skipped. That includes seven walkthroughs in a real Chrome browser (one for each training site, and one for keyboard, zoom and use without colour), and a rehearsal of upgrading from the previous release, going back to it and coming forward again on the same records. One test runs a full working session with every outgoing network connection refused, and the product attempts none.</p>
+    <p>This is Sentinel Node 4.23.220, build 2026-12-24-0529. The product&rsquo;s own suite ran 274 test cases and all of them passed. It runs on both databases the appliance supports, walks through the product in a real browser, and rehearses updating from each of the two previous releases and going back.</p>
+    <p>The appliance&rsquo;s full release gate, which includes that suite, ran on the same code: 41 of 41 groups of tests passed. 6,592 test cases passed, none failed and 40 were skipped. A skipped test is not a passed one, and the release notes list each of them.</p>
+    <p>The previous release, 4.23.219, had a fault: turning the product on from the Products page saved the choice and did not start it. This release fixes it, and its tests now press the same button a person presses.</p>
     <p class="pl-muted">These are the appliance&rsquo;s own tests on fictional records. They show the software does what is written here. They are not a field trial and not anyone&rsquo;s approval.</p>
   </section>
 
   <section class="pl-section pl-offer" aria-labelledby="og-start-h">
-    <h2 id="og-start-h">See the preview</h2>
-    <p>We walk you through the six training sites on a configured box. If you want to try it with your own engineers and your own records, we set out a preview arrangement in writing first.</p>
+    <h2 id="og-start-h">See it in an hour</h2>
+    <ol class="pl-flow" aria-label="What a walkthrough looks like">
+      <li><strong>Fifteen minutes: the eight sites</strong><span>We show them on a configured box, with the fictional records. Nothing of yours is needed.</span></li>
+      <li><strong>Thirty minutes: your people drive</strong><span>One engineer and one controller do two exercises themselves: the choke that was replaced, and the bypass that ended on paper.</span></li>
+      <li><strong>Fifteen minutes: your questions</strong><span>Including what it would take to try it with your own studies. We put that in writing before anything starts.</span></li>
+    </ol>
+    <p>What we ask of you: an hour and a screen. What we do not ask for: your network, your data, or a connection to anything.</p>
     <div class="pl-actions">
       <a href="/contact.html?topic=oil-gas#pilot" class="cta-button">Request a walkthrough</a>
       <a href="/evidence-ledger.html" class="cta-button cta-button-light">The Evidence Ledger</a>
     </div>
   </section>
 
+
   <section class="pl-section pl-faq" aria-labelledby="faq-h">
     <h2 class="pl-h2" id="faq-h">Questions</h2>
     <!-- quick-answers -->
-    <details open><summary>What is the Oil &amp; Gas Industrial Edition?</summary><p>It is a product on the Sentinel Node for pipeline, pump station, gas plant, compressor station, terminal and refinery sites. It compares two runs of an engineering study that your own simulator produced, shows every record that contradicts the study, and keeps a named two-person review of the document. It also keeps a change register, shift handovers, maintenance and possible-release reviews, and reconciles station records after a communications loss. It is a preview, built and tested on fictional records.</p></details>
+    <details open><summary>What is the Oil &amp; Gas Industrial Edition?</summary><p>It is a product on the Sentinel Node for well pad, gathering, pipeline, pump station, gas plant, compressor station, terminal and refinery sites. It compares two runs of an engineering study that your own simulator produced, flags what conflicts with the study, shows the supporting records your role permits you to see, and records who reviewed the document. It also keeps a change register, shift handovers, maintenance and possible-release reviews, and reconciles station records after a communications loss. It is a preview, built and tested on fictional records.</p></details>
     <details><summary>Does it operate anything at the site?</summary><p>No. It has no connection to equipment, to SCADA, to a historian or to any plant network, and it holds no credentials for any of them. Files come in when a person brings them. Every page and every report says: Document review only. No equipment action authorized.</p></details>
     <details><summary>Does it find leaks or predict failures?</summary><p>No. It lays out alarm copies, meter records and stock changes as they were sent and says what can and cannot be concluded from them. It calculates no hydraulics and forecasts no failures. Its maintenance findings are fixed rules over your own records: a calibration past its date, an inspection older than your interval, three readings outside a documented band.</p></details>
-    <details><summary>Does it cover refineries and pumping stations?</summary><p>Yes. The six training sites are a gas transmission corridor, a liquid pipeline pump station, a gas processing plant, an unattended compressor station, a terminal and transfer area, and a refinery crude unit. Upstream sites (wells and gathering) are not built yet.</p></details>
+    <details><summary>Does it cover refineries and pumping stations?</summary><p>Yes. The eight training sites run from the well to the refinery: a well pad, a gathering system with its slug catcher, a gas transmission corridor, a liquid pipeline pump station, a gas processing plant, an unattended compressor station, a terminal and transfer area, and a refinery crude unit. Drilling, offshore, LNG and local distribution are not represented.</p></details>
     <details><summary>Does it use AI?</summary><p>Only if you connect a local model to the box, and only to word an answer from records already found. Every sentence is checked against the record it cites, and a draft that adds a number, cites something it was not given or reads like permission is thrown away whole. Without a model, every answer quotes the records. No cloud model is ever used. The model path has been tested with stand-in replies only.</p></details>
-    <details><summary>Who reviews a study?</summary><p>Two different people with a qualification that is in date, neither of whom prepared the case or brought in the study. Each review is tied to the exact inputs that person saw, and stops counting when any of them changes. A reviewed document gives nobody permission to do anything at the site.</p></details>
+    <details><summary>Who reviews a study?</summary><p>Two qualified reviewers are required unless the study itself states that the case is not high-consequence; then one is enough. Nobody who prepared the case or brought in the study can review it. Each review is tied to the exact inputs that person saw, and stops counting when any of them changes. A reviewed document gives nobody permission to do anything at the site.</p></details>
     <details><summary>Can I try it in the public demo?</summary><p>Not yet. It is off on every box until an administrator chooses it, and the public demonstration leaves it out. Ask for a walkthrough on a configured box with the fictional training sites.</p></details>
-    <details><summary>Does it work with Sentinel Enterprise?</summary><p>Yes, when both run on the same box. A drafted follow-up can be handed to the Team workspace as a task in one press. Only its title, due date and a link back are passed; the records stay where they are. A hook into the Founder Node is not built yet.</p></details>
+    <details><summary>Does it work with Sentinel Enterprise?</summary><p>Yes, when both run on the same box. A drafted follow-up can be handed to the Team workspace as a task in one press. Only its title, due date and a link back are passed; the records stay where they are. On a box that also runs the Founder Node, somebody with a place in both products can hand a case, a change or a draft on in the same way. It is kept there once, as a claim nobody has checked yet.</p></details>
   </section>
 
   <p class="pl-muted" style="margin:8px 0 48px;">Oil &amp; Gas Industrial Edition is a <span class="pl-stage pl-stage--preview">Preview</span>: built and tested on made-up records, not yet used for real work. <a href="/solutions.html#products" style="color:var(--teal);">All products</a></p>
@@ -587,12 +670,12 @@
 
     <div style="border-top:1px solid rgba(255,255,255,0.07);padding-top:20px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;">
       <p style="margin:0;font-size:0.9em;">&copy; 2026 Pocono AI, LLC &nbsp;&#183;&nbsp; Easton, PA &nbsp;&#183;&nbsp; <a href="mailto:marcus@poconoai.com" style="color:#8899aa;text-decoration:underline;">marcus@poconoai.com</a> &nbsp;&#183;&nbsp; <a href="tel:+15705340602" style="color:#8899aa;text-decoration:underline;">(570) 534-0602</a></p>
-      <p style="margin:0;font-size:0.88em;"><a href="/audit.html" style="color:#5dade2;text-decoration:none;">Transparency v443</a></p>
+      <p style="margin:0;font-size:0.88em;"><a href="/audit.html" style="color:#5dade2;text-decoration:none;">Transparency v444</a></p>
     </div>
   </div>
 </footer>
-<script src="/search.js?v=443" defer></script>
-<script src="/live-demo.js?v=443" defer></script>
+<script src="/search.js?v=444" defer></script>
+<script src="/live-demo.js?v=444" defer></script>
 <!-- /INCLUDE:FOOTER -->
 </body>
 </html>

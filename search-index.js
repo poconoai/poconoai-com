@@ -1,4 +1,4 @@
-/* POCONO AI — Search Index v443 | 186 entries. CURATED, not an exhaustive sitemap.
+/* POCONO AI — Search Index v444 | 186 entries. CURATED, not an exhaustive sitemap.
    This index lists the highest-value pages for on-site search. It intentionally
    does NOT include every public HTML page (see sitemap.xml / sitemap.html for the
    full set). To add a page to search, append an entry with url/title/desc/headings
@@ -40,15 +40,19 @@ window.POCONO_SEARCH_INDEX = [
   },
   {
     "url": "oil-gas.html",
-    "title": "Oil & Gas Industrial Edition — Engineering Study Review for Pipelines, Plants and Refineries | Pocono AI",
-    "desc": "Oil & Gas Industrial Edition on the Sentinel Node (preview): compare two runs of an engineering study, see every record that contradicts it, and keep a named two-person review. Change control, handover, maintenance and possible-release reviews for pipeline, pump station, gas plant, compressor station, terminal and refinery sites. Built and tested on fictional records. It has no connection to equipment.",
+    "title": "Oil & Gas Industrial Edition — Engineering Study Review from the Well Pad to the Refinery | Pocono AI",
+    "desc": "Oil & Gas Industrial Edition on the Sentinel Node (preview): compare two runs of an engineering study, flag what conflicts with it, and record each qualified review, from the well pad to the refinery. Change control, handover, maintenance and possible-release reviews for pipeline, pump station, gas plant, compressor station, terminal and refinery sites. Built and tested on fictional records. It has no connection to equipment.",
     "headings": [
+      "Eight moments you have lived through",
+      "Try it: watch a comparison get pulled",
       "From a study file to a reviewed document",
-      "Six kinds of site, each with a training exercise",
+      "The product itself",
       "Eight kinds of work in one product",
+      "For the person who signs for it",
+      "Why this problem",
       "What stays with your people",
       "How this build was checked",
-      "See the preview",
+      "See it in an hour",
       "Questions"
     ],
     "keywords": [
@@ -1029,8 +1033,8 @@ window.POCONO_SEARCH_INDEX = [
       "solutions",
       "editions",
       "which product",
-      "12 products",
-      "all 12 products",
+      "13 products",
+      "all 13 products",
       "product catalog",
       "sentinel node products"
     ]
