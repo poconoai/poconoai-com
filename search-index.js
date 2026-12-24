@@ -1,4 +1,4 @@
-/* POCONO AI — Search Index v444 | 186 entries. CURATED, not an exhaustive sitemap.
+/* POCONO AI — Search Index v445 | 186 entries. CURATED, not an exhaustive sitemap.
    This index lists the highest-value pages for on-site search. It intentionally
    does NOT include every public HTML page (see sitemap.xml / sitemap.html for the
    full set). To add a page to search, append an entry with url/title/desc/headings
@@ -2438,10 +2438,11 @@ window.POCONO_SEARCH_INDEX = [
   {
     "url": "videos.html",
     "title": "Films — What Got Left Out?, Who Has Your Data? | Pocono AI",
-    "desc": "Short films from Pocono AI: What Got Left Out?, four stories about the detail that changes a decision; Who Has Your Data? Episode 3; and We Are Hiring.",
+    "desc": "Short films from Pocono AI: Record Five, 45 seconds in a pipeline control room; What Got Left Out?, four stories about the detail that changes a decision; Who Has Your Data? Episode 3; and We Are Hiring.",
     "headings": [
       "Who has your data? You do.",
       "Films",
+      "Record Five (Oil & Gas, 45 seconds)",
       "What Got Left Out?",
       "Who Has Your Data? — Episode 3",
       "We Are Hiring — Sales & Business Development"

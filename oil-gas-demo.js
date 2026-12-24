@@ -1,4 +1,4 @@
-/* Oil & Gas Industrial Edition page (v444): "watch a comparison get pulled".
+/* Oil & Gas Industrial Edition page (v444, unchanged in v445): "watch a comparison get pulled".
    An illustration that follows the product's own rule, with fictional numbers. It sends nothing anywhere, stores
    nothing, and needs no other file. The sentences in the amber box are the product's own. */
 (function () {
