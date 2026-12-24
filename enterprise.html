@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en"><!-- v446 2026-12-24 oil-gas-221-pain-points-full-site-stamp --><!-- 2026-12-09 refresh: Sentinel Enterprise product page (S11). Source: app core 4.23.163 — sentinel/product_status.py 'team', enterprise_chat.py (@pm, @bug, @sales), enterprise_calls.py (MAX_PARTICIPANTS 8, peer-to-peer audio), enterprise_recording_store.py (consent gate, per-person tracks on the box), routers/enterprise/, integration/enterprise_consumer.py; catalog status 'available', registry stage 'working'. No price. -->
+<html lang="en"><!-- v447 2026-12-24 enterprise-222-inbox-full-site-stamp --><!-- 2026-12-09 refresh: Sentinel Enterprise product page (S11). Source: app core 4.23.163 — sentinel/product_status.py 'team', enterprise_chat.py (@pm, @bug, @sales), enterprise_calls.py (MAX_PARTICIPANTS 8, peer-to-peer audio), enterprise_recording_store.py (consent gate, per-person tracks on the box), routers/enterprise/, integration/enterprise_consumer.py; catalog status 'available', registry stage 'working'. No price. -->
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -25,11 +25,11 @@
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
   <link rel="apple-touch-icon" sizes="180x180" href="/favicon-180x180.png">
-  <link rel="stylesheet" href="/styles.css?v=446">
-  <link rel="stylesheet" href="/nav-v2026.css?v=446">
-  <link rel="stylesheet" href="/brand-v292.css?v=446">
-  <link rel="stylesheet" href="/product-lanes.css?v=446">
-  <script src="/nav.js?v=446" defer></script>
+  <link rel="stylesheet" href="/styles.css?v=447">
+  <link rel="stylesheet" href="/nav-v2026.css?v=447">
+  <link rel="stylesheet" href="/brand-v292.css?v=447">
+  <link rel="stylesheet" href="/product-lanes.css?v=447">
+  <script src="/nav.js?v=447" defer></script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -106,6 +106,14 @@
   ]
 }
 </script>
+<style>/* v447: the team's own inbox */
+.ent-shots { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; margin: 26px 0 30px; }
+.ent-shots figure { margin: 0; }
+.ent-shots img { display: block; width: 100%; height: auto; border-radius: 12px; border: 1px solid rgba(255,255,255,0.14); }
+.ent-shots figcaption { margin-top: 10px; line-height: 1.55; color: var(--light-text, #c9d4e0); font-size: 0.95em; }
+.ent-shots figcaption strong { color: var(--white, #fff); }
+@media (max-width: 760px) { .ent-shots { grid-template-columns: minmax(0, 1fr); } .ent-shots figure { max-width: 340px; margin: 0 auto; } }
+</style>
 </head>
 <body>
 <a href="#main-content" class="skip-link">Skip to content</a>
@@ -117,7 +125,7 @@
 <header role="banner">
   <div class="header-inner">
     <a href="/" class="logo" aria-label="Pocono AI Home">
-      <img src="/logo.svg?v=446" alt="" width="36" height="36" decoding="async" loading="eager" aria-hidden="true" style="display:inline-block;">
+      <img src="/logo.svg?v=447" alt="" width="36" height="36" decoding="async" loading="eager" aria-hidden="true" style="display:inline-block;">
       Pocono <span>AI</span>
     </a>
     <nav id="desktop-nav" aria-label="Main navigation">
@@ -278,7 +286,7 @@
     <p class="hero-plain">Sentinel Enterprise is the team workspace for a small office&rsquo;s staff and owner. It runs on the same Sentinel Node as your other products, so a matter&rsquo;s deadline or a project&rsquo;s review date can land on the team&rsquo;s task list without anything leaving the building.</p>
     <div class="hero-ctas">
       <a href="/contact.html?topic=enterprise#pilot" class="cta-button">Request a walkthrough</a>
-      <a href="#includes" class="cta-button cta-button-light">What it includes</a>
+      <a href="#inbox" class="cta-button cta-button-light">See the team&rsquo;s inbox</a>
     </div>
   </section>
 
@@ -293,13 +301,45 @@
     </ol>
   </section>
 
+  <section class="pl-section" id="inbox" aria-labelledby="ent-inbox-h">
+    <h2 class="pl-h2" id="ent-inbox-h">The team&rsquo;s own inbox</h2>
+    <p class="pl-lede">Leave a voice message instead of typing. Show a video in the conversation. Find the command that fixed this last time. It stays between the people in your office: it is not e-mail, and nothing in it is sent outside the box.</p>
+    <div class="ent-shots">
+      <figure><img src="ent-shot-find.webp" width="780" height="900" loading="lazy" alt="Screenshot on a phone: somebody typed, it keeps spinning, and the page found the fix, Sign-in page never finishes loading."><figcaption><strong>Find it in the customer&rsquo;s words.</strong> Type what they said. The fix comes up, with how often it worked.</figcaption></figure>
+      <figure><img src="ent-shot-fix.webp" width="780" height="900" loading="lazy" alt="Screenshot on a phone: a fix with what the customer says, the steps, one command with a copy button, and the buttons It worked and It did not work."><figcaption><strong>Copy the command.</strong> A dangerous one says so first: read it twice. Then say whether it worked. The fix is counted, never a person.</figcaption></figure>
+      <figure><img src="ent-shot-views.webp" width="780" height="900" loading="lazy" alt="Screenshot on a phone: the list of who has read a room to help, with the reason and the time."><figcaption><strong>See who has read your room.</strong> An administrator can read one to help you, only with a reason. The room is told at once.</figcaption></figure>
+    </div>
+    <div class="pl-split">
+      <div class="pl-panel">
+        <h3>Encrypted on your own box</h3>
+        <ul>
+          <li>What people write, their voice and video messages, and call recordings are encrypted on your box. A copy of the database alone, or of the recordings alone, gives no words.</li>
+          <li>Each room has its own AES-256 key. One RSA-4096 key, made by your box for itself, locks those.</li>
+          <li>Voice messages run up to 10 minutes and video messages up to 3. You can play one back before you send it.</li>
+        </ul>
+      </div>
+      <div class="pl-panel pl-panel--limits">
+        <h3>What that does not mean</h3>
+        <ul>
+          <li>The box holds the key, so whoever runs the box can open the messages. It is not end-to-end encryption, and we do not call it that.</li>
+          <li>The key is kept on the same disk as the messages. Somebody who takes the whole computer or its whole disk has both, unless the disk itself is encrypted. Turn on the computer&rsquo;s disk encryption.</li>
+          <li>Who wrote, in which room and when, the names of rooms and files, and the files people share are not encrypted by the program. Disk encryption covers those too.</li>
+          <li>A new box locks messages from the first one. On a box updated from an earlier build, the messages from before the update stay readable until an owner presses &ldquo;Lock the older messages&rdquo;.</li>
+          <li>The encryption was reviewed by its author, not by an outside firm. Browsers allow the microphone and camera only on a secure page or on the box itself. We have not tried it on a real iPhone yet.</li>
+        </ul>
+      </div>
+    </div>
+    <p class="pl-muted">The pictures are real pages of build 2026-12-24-1557 with made-up people. That build passed 42 of 42 groups of tests in its release gate: 7,045 test cases passed, none failed and 41 were skipped.</p>
+  </section>
+
   <section class="pl-section" id="includes" aria-labelledby="ent-inc-h">
     <h2 class="pl-h2" id="ent-inc-h">What it includes</h2>
     <div class="pl-split">
       <div class="pl-panel">
         <h3>Working today</h3>
         <ul>
-          <li><strong>Chat:</strong> channels, direct messages, threads, mentions, search and quiet hours.</li>
+          <li><strong>Chat:</strong> channels, direct messages, threads, mentions, search and quiet hours; voice and video messages; pictures and videos shown in the conversation.</li>
+          <li><strong>Fixes:</strong> what worked for a customer, written down once and found in the customer&rsquo;s own words.</li>
           <li><strong>Work:</strong> projects, tasks, an hours log, a bug tracker and tickets.</li>
           <li><strong>Team calendar</strong>, and a <strong>document library</strong> with versions and an audit trail.</li>
           <li><strong>Calls</strong> in the browser for up to 8 people. The box only passes the connection notes; the audio itself goes browser to browser and never through the box.</li>
@@ -341,6 +381,7 @@
     <details open><summary>What is Sentinel Enterprise?</summary><p>Sentinel Enterprise is a team workspace for a small office — chat, tasks, calendar, files and calls — running on the Sentinel Node in the office, so a deadline from another Sentinel Node product can land on the team’s task list without leaving the building.</p></details>
     <details><summary>Does call audio go through the appliance?</summary><p>No. The box passes the connection notes between browsers; the audio goes browser to browser. Calls between different networks need a relay server that the installer sets up.</p></details>
     <details><summary>Can calls be recorded?</summary><p>Only when everyone on the call agrees, and one refusal stops it. Each person&rsquo;s own track is stored on the box; recordings do not leave it.</p></details>
+    <details><summary>Are our messages encrypted?</summary><p>Yes, on your own box: what people write, voice and video messages, and call recordings. The box holds the key. So whoever runs the box can open them; that is on purpose, so an administrator can help somebody who is stuck. Each time, they must give a reason and the room is told at once. Somebody who takes the whole disk can open them too, unless the disk itself is encrypted. It is not end-to-end encryption.</p></details>
     <details><summary>Does it use AI?</summary><p>Ask answers from your organization&rsquo;s records with no AI model. The Assistant uses the box&rsquo;s local model and says so; it is not yet routed through the audit proxy.</p></details>
     <details><summary>Can we sign in with our company directory?</summary><p>Not fully yet. LDAP, OIDC and SAML sign-in are only partly built; staff use the box&rsquo;s own accounts today.</p></details>
     <details><summary>What does it cost?</summary><p>Terms are quoted in writing for your office after a walkthrough.</p></details>
@@ -494,12 +535,12 @@
 
     <div style="border-top:1px solid rgba(255,255,255,0.07);padding-top:20px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;">
       <p style="margin:0;font-size:0.9em;">&copy; 2026 Pocono AI, LLC &nbsp;&#183;&nbsp; Easton, PA &nbsp;&#183;&nbsp; <a href="mailto:marcus@poconoai.com" style="color:#8899aa;text-decoration:underline;">marcus@poconoai.com</a> &nbsp;&#183;&nbsp; <a href="tel:+15705340602" style="color:#8899aa;text-decoration:underline;">(570) 534-0602</a></p>
-      <p style="margin:0;font-size:0.88em;"><a href="/audit.html" style="color:#5dade2;text-decoration:none;">Transparency v446</a></p>
+      <p style="margin:0;font-size:0.88em;"><a href="/audit.html" style="color:#5dade2;text-decoration:none;">Transparency v447</a></p>
     </div>
   </div>
 </footer>
-<script src="/search.js?v=446" defer></script>
-<script src="/live-demo.js?v=446" defer></script>
+<script src="/search.js?v=447" defer></script>
+<script src="/live-demo.js?v=447" defer></script>
 <!-- /INCLUDE:FOOTER -->
 </body>
 </html>

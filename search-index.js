@@ -1,4 +1,4 @@
-/* POCONO AI — Search Index v446 | 186 entries. CURATED, not an exhaustive sitemap.
+/* POCONO AI — Search Index v447 | 186 entries. CURATED, not an exhaustive sitemap.
    This index lists the highest-value pages for on-site search. It intentionally
    does NOT include every public HTML page (see sitemap.xml / sitemap.html for the
    full set). To add a page to search, append an entry with url/title/desc/headings
@@ -110,6 +110,8 @@ window.POCONO_SEARCH_INDEX = [
     "title": "Sentinel Enterprise — A Team Workspace on Your Own Appliance | Pocono AI",
     "desc": "Team workspace for a small office on its own appliance: team chat, channels, @pm tasks, projects, hours log, bug tracker, tickets, team calendar, document library with versions, browser video and audio calls, consent-only recording, sales board. Enterprise edition. Collaboration, CRM-lite.",
     "headings": [
+      "The team's own inbox",
+      "Encrypted on your own box",
       "From a conversation to a task",
       "What it includes",
       "Working today",
