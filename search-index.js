@@ -41,8 +41,11 @@ window.POCONO_SEARCH_INDEX = [
   {
     "url": "oil-gas.html",
     "title": "Oil & Gas Industrial Edition — Engineering Study Review from the Well Pad to the Refinery | Pocono AI",
-    "desc": "Oil & Gas Industrial Edition on the Sentinel Node (preview): compare two runs of an engineering study, flag what conflicts with it, and record each qualified review, from the well pad to the refinery. Change control, handover, maintenance and possible-release reviews for pipeline, pump station, gas plant, compressor station, terminal and refinery sites. Built and tested on fictional records. It has no connection to equipment.",
+    "desc": "Oil & Gas Industrial Edition on Sentinel Node 4.23.223. A field guide (PDF) with 25 examples across eight fictional sites. Compare engineering studies and review shift handovers at the well pad, pipeline, pump station, gas plant, compressor station, terminal and refinery. Engineering preview without equipment connections.",
     "headings": [
+      "Record Five and the next shift",
+      "25 examples across eight sites",
+      "Petróleo y gas — resumen en español",
       "Somebody had already written it down",
       "Five plain rules, on the pages people already use",
       "Eight moments you have lived through",

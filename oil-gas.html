@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<html lang="en"><!-- v448 2026-12-24 enterprise-223-corrections-full-site-stamp --><!-- 2026-12-23: Oil & Gas Industrial Edition preview page. Source: app plugin oil_gas (plugin.yaml: preview, no network, no cloud model, binding_actions_allowed false), sentinel/product_status.py oil_gas (claims_to_avoid), plugins/oil_gas/docs/TRACEABILITY.md (what was tested), catalog status preview, opt_in. -->
+<html lang="en"><!-- v448 2026-12-24 enterprise-223-corrections-full-site-stamp --><!-- Oil & Gas field guide | 4.23.223 | 2026-12-24 --><!-- 2026-12-23: Oil & Gas Industrial Edition preview page. Source: app plugin oil_gas (plugin.yaml: preview, no network, no cloud model, binding_actions_allowed false), sentinel/product_status.py oil_gas (claims_to_avoid), plugins/oil_gas/docs/TRACEABILITY.md (what was tested), catalog status preview, opt_in. -->
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>Oil &amp; Gas Industrial Edition — Engineering Study Review from the Well Pad to the Refinery</title>
-  <meta name="description" content="Oil &amp; Gas Industrial Edition on the Sentinel Node: compare two runs of an engineering study, flag what conflicts with it, and record each qualified review. Preview. No connection to equipment.">
+  <meta name="description" content="Explore 25 fictional examples across eight oil and gas sites. See how Sentinel Node compares engineering studies, flags conflicts and preserves shift handovers.">
   <link rel="canonical" href="https://poconoai.com/oil-gas.html">
   <meta property="og:title" content="Oil &amp; Gas Industrial Edition — study review from the well pad to the refinery | Pocono AI">
   <meta property="og:description" content="Compare two runs of an engineering study, flag what conflicts with it, and record each qualified review. Preview on fictional records. It has no connection to equipment.">
@@ -29,7 +29,7 @@
   <link rel="stylesheet" href="/nav-v2026.css?v=448">
   <link rel="stylesheet" href="/brand-v292.css?v=448">
   <link rel="stylesheet" href="/product-lanes.css?v=448">
-  <link rel="stylesheet" href="/oil-gas.css?v=448">
+  <link rel="stylesheet" href="/oil-gas.css?v=448-og223">
   <script src="/nav.js?v=448" defer></script>
   <script src="/oil-gas-demo.js?v=448" defer></script>
   <script type="application/ld+json">
@@ -62,6 +62,14 @@
         "Sentinel Node Oil & Gas"
       ],
       "description": "Oil & Gas Industrial Edition (preview) compares two runs of an engineering study, flags what conflicts with it and records each qualified review, with change control, handover, maintenance and possible-release reviews. Built and tested on fictional records. It has no connection to equipment.",
+      "hasPart": {
+        "@type": "DigitalDocument",
+        "name": "Sentinel Node Oil & Gas Industrial Edition field guide",
+        "description": "25 examples of what records can tell the next shift across eight fictional sites.",
+        "url": "https://poconoai.com/assets/pdfs/Sentinel_Node_Oil_Gas_Field_Guide.pdf",
+        "encodingFormat": "application/pdf",
+        "inLanguage": "en-US"
+      },
       "datePublished": "2026-12-23",
       "dateModified": "2026-12-24",
       "isPartOf": {
@@ -80,7 +88,7 @@
           "name": "What is the Oil & Gas Industrial Edition?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It is a product on the Sentinel Node for well pad, gathering, pipeline, pump station, gas plant, compressor station, terminal and refinery sites. It compares two runs of an engineering study that your own simulator produced, flags what conflicts with the study, shows the supporting records your role permits you to see, and records who reviewed the document. It also keeps a change register, shift handovers, maintenance and possible-release reviews, and reconciles station records after a communications loss. It is a preview, built and tested on fictional records."
+            "text": "It is a product on the Sentinel Node for well pad, gathering, pipeline, pump station, gas plant, compressor station, terminal and refinery sites. It compares two runs of an engineering study that your own simulator produced, flags what conflicts with the study, shows the supporting records your role permits you to see, and records who reviewed the document. It also keeps a change register, shift handovers, maintenance and possible-release reviews, and flags gaps and conflicting copies after a communications loss. It is a preview, built and tested on fictional records."
           }
         },
         {
@@ -96,7 +104,7 @@
           "name": "Does it find leaks or predict failures?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. It lays out alarm copies, meter records and stock changes as they were sent and says what can and cannot be concluded from them. It calculates no hydraulics and forecasts no failures. Its maintenance findings are fixed rules over your own records: a calibration past its date, an inspection older than your interval, three readings outside a documented band."
+            "text": "No. It lays out alarm copies, meter records and stock changes as they were sent and says what can and cannot be concluded from them. It calculates no hydraulics and forecasts no failures. Its maintenance findings are fixed rules over your own records: a calibration past its date, an inspection older than your interval, at least two of the last three comparable readings outside a documented band. A single excursion can be mislabeled in this preview."
           }
         },
         {
@@ -322,7 +330,8 @@
     <div class="hero-ctas">
       <a href="/contact.html?topic=oil-gas#pilot" class="cta-button">Request a walkthrough</a>
       <a href="#film" class="cta-button cta-button-light">Watch the film</a>
-      <a href="#already-written" class="cta-button cta-button-light">17 things already on file</a>
+      <a href="#field-guide" class="cta-button cta-button-light">Explore 25 examples</a>
+      <a href="#already-written" class="cta-button cta-button-light">17 cases from public reports</a>
     </div>
   </section>
 
@@ -342,7 +351,7 @@
   <ul class="og-stats" aria-label="The product in five numbers">
     <li><strong>17</strong>pain points, each traced to a public accident report</li>
     <li><strong>8</strong>kinds of site, from the well to the refinery</li>
-    <li><strong>8</strong>kinds of work in one product</li>
+    <li><strong>25</strong>examples of what a crew can learn from the records</li>
     <li><strong>2</strong>qualified reviewers by default, each tied to the exact inputs they saw</li>
     <li><strong>0</strong>connections to equipment, SCADA or a cloud</li>
   </ul>
@@ -357,7 +366,7 @@
         <source src="/assets/media/sentinel-node-record-five-45s.mp4" type="video/mp4">
         Your browser cannot play this video. <a href="/assets/media/sentinel-node-record-five-45s.mp4">Download it</a>.
       </video>
-      <p class="pl-muted" style="font-size:.88em;">Dramatization with fictional training records. The numbers and the product&rsquo;s wording are the ones in Sentinel Node 4.23.220. Document review only: it controls no equipment. Captions are burned in.</p>
+      <p class="pl-muted" style="font-size:.88em;">The film uses AI-generated scenes and fictional records from Sentinel Node 4.23.220. The people in the film choose to pass along both values. The software flags a conflict and preserves the original note. Captions are burned in.</p>
       <details>
         <summary>Read the transcript</summary>
         <p>[Klaxon sounds twice]</p>
@@ -369,10 +378,32 @@
     </article>
   </section>
 
+  <section class="pl-section og-guide" id="field-guide" aria-labelledby="field-guide-h">
+    <a class="og-cover" href="/assets/pdfs/Sentinel_Node_Oil_Gas_Field_Guide.pdf" type="application/pdf" aria-label="Open the Oil and Gas field guide, eight-page PDF">
+      <img src="/oil-gas-field-guide.jpg" width="557" height="720" loading="lazy" decoding="async" alt="Sentinel Node Oil &amp; Gas Industrial Edition field guide">
+    </a>
+    <div class="og-guide-copy">
+      <p class="pl-eyebrow">Field guide &middot; Engineering preview</p>
+      <h2 id="field-guide-h" class="pl-h2">25 examples across eight sites</h2>
+      <p>At 14:25 UTC, one copy of record 5 reads <strong>415</strong>. Another reads <strong>398</strong>. When records 3 and 4 arrive, the history is complete. The source is still stale. The two copies still disagree.</p>
+      <p>On page 3, see what the next shift can learn from the station screen. Then follow a one-sample pressure peak, an expired refinery bypass and a replacement choke that kept its old tag. All eight sites use fictional records.</p>
+      <div class="pl-actions">
+        <a class="cta-button" href="/assets/pdfs/Sentinel_Node_Oil_Gas_Field_Guide.pdf" type="application/pdf">Read the guide (PDF, 8 pages)</a>
+        <a class="cta-button cta-button-light" href="#og-moments">Browse by site</a>
+      </div>
+      <p class="pl-muted">Sentinel Node 4.23.223 &middot; Oil &amp; Gas 0.3.0 &middot; <a href="#og-tested">Tests and limitations</a></p>
+      <details lang="es-MX" class="og-explain">
+        <summary>Resumen en español</summary>
+        <p>¿Qué necesita saber el siguiente turno? En una estación de compresión, dos copias del registro 5 muestran valores distintos a la misma hora. Aunque llegan los registros faltantes, la discrepancia sigue abierta.</p>
+        <p>Esta guía en inglés reúne 25 ejemplos de ocho instalaciones ficticias de petróleo y gas, desde un pozo hasta una refinería. Sentinel Node compara estudios y conserva las notas de entrega de turno. No se conecta a los equipos ni autoriza maniobras.</p>
+      </details>
+    </div>
+  </section>
+
   <!-- v446 (2026-12-24, Marc): the 17 pain points, Sentinel Node 4.23.221 -->
   <section class="pl-section" id="already-written" aria-labelledby="og-17-h" style="scroll-margin-top:110px;">
     <h2 class="pl-h2" id="og-17-h">Somebody had already written it down</h2>
-    <p class="og-lede">We read the public reports on 12 accidents, from the wellhead to the refinery, and kept finding the same thing. The fact that mattered was on file. The page people relied on did not show it. So this release puts it there.</p>
+    <p class="og-lede">Public investigations inspired 17 fictional cases. The reports describe what investigators found. Beside each report, you can read what the product shows for a similar training case. Some of these cases also appear in the <a href="#field-guide">25 examples in the field guide</a>.</p>
     <p class="og-key"><span><i class="og-dot og-dot--real"></i>What the report found</span><span><i class="og-dot og-dot--page"></i>What our page says about a fictional case of the same shape, word for word</span></p>
       <details class="og-group" id="og-g" open>
         <summary>Pipelines <span>3</span></summary>
@@ -419,7 +450,7 @@
           <li><strong>Not checked, or not switched on</strong> A part nobody measured. A device tested on a bench. A detector still in test mode.</li>
           <li><strong>Still unanswered</strong> Asked for, refused, put off with no new date, or never explained.</li>
           <li><strong>It means something else now</strong> A sensor, a limit or a permission that is not what it was.</li>
-          <li><strong>Two records disagree</strong> Both are shown. The page does not pick one. A qualified person who wrote neither does.</li>
+          <li><strong>Two records disagree</strong> For conflicting statements in site records, the page shows the two accounts and leaves the judgment to a qualified reviewer.</li>
           <li><strong>It has happened here before</strong> Earlier events on the same item, and the look-alike beside it.</li>
         </ul>
         <h3>What it leaves out on purpose</h3>
@@ -435,16 +466,32 @@
 
   <section class="pl-section" id="og-moments" aria-labelledby="og-sites-h">
     <h2 class="pl-h2" id="og-sites-h">Eight moments you have lived through</h2>
-    <p class="og-lede">One for each kind of site in the product. Each is a training exercise on fictional records, with a task of its own for every job on the site.</p>
+    <p class="og-lede">Choose a site to see its numbered examples from the <a href="#field-guide">field guide</a>. Each exercise uses fictional records and gives people different tasks based on their role.</p>
     <div class="og-moments">
-      <article class="og-moment" id="m-well"><p class="og-where">Well pad</p><h3>&ldquo;The choke was swapped last week. The study on file is for the old one.&rdquo;</h3><p class="og-then">the comparison is withheld until there is a study for the choke that is fitted. The old choke&rsquo;s inspection stops counting, and the two studies side by side show how far apart the answers are.</p></article>
-      <article class="og-moment" id="m-gathering"><p class="og-where">Gathering system</p><h3>&ldquo;The transmitter was out, so somebody typed the level in from memory.&rdquo;</h3><p class="og-then">a typed number is kept as what it is: a statement, not a measurement. The comparison waits for a measured level.</p></article>
-      <article class="og-moment" id="m-transmission"><p class="og-where">Gas transmission</p><h3>&ldquo;The control room says closed. The technician at the valve says forty percent.&rdquo;</h3><p class="og-then">a field note that disputes a reading withholds the comparison, and both reviews stop counting until it is resolved and there is a matching study.</p></article>
-      <article class="og-moment" id="m-pump"><p class="og-where">Pump station</p><h3>&ldquo;The surge peak lasted one sample. The chart in the report smoothed it away.&rdquo;</h3><p class="og-then">a peak one sample long stays in the chart and in the table. A pressure that does not say gauge or absolute is refused, not guessed.</p></article>
-      <article class="og-moment" id="m-plant"><p class="og-where">Gas plant</p><h3>&ldquo;The permit was in the system. The search put it on page two.&rdquo;</h3><p class="og-then">a permit or hold in force withholds the comparison because of what it is, not where a search ranked it. The page shows what the search left out.</p></article>
-      <article class="og-moment" id="m-compressor"><p class="og-where">Compressor station</p><h3>&ldquo;The station came back after the outage and sent the same hour twice, with different numbers.&rdquo;</h3><p class="og-then">gaps stay gaps and nothing is filled in. The second copy is set aside until a qualified person tells the two apart, and the next shift gets a correction beside the handover it was given.</p></article>
-      <article class="og-moment" id="m-terminal"><p class="og-where">Terminal</p><h3>&ldquo;Three alarm copies and two meters that disagree. One event, or three?&rdquo;</h3><p class="og-then">alarm copies are shown as they were sent, each one counted. The page says what cannot be concluded, and your own procedure comes first.</p></article>
-      <article class="og-moment" id="m-refinery"><p class="og-where">Refinery unit</p><h3>&ldquo;The bypass was due off at 02:00. Nobody wrote down that it came off.&rdquo;</h3><p class="og-then">an end date proves nothing about the equipment. The change keeps withholding until someone other than its author records what was found in the field.</p></article>
+      <article class="og-moment" id="m-well"><p class="og-where">Well pad</p><h3>&ldquo;The choke was swapped last week. The study on file is for the old one.&rdquo;</h3><p class="og-then">the comparison is withheld until there is a study for the choke that is fitted. The old choke&rsquo;s inspection stops counting, and the two studies side by side show how far apart the answers are.</p>
+        <details class="og-examples"><summary>Examples 19–22</summary><ol start="19"><li>Compare a daily report of no gain with a recorded increase of 6.2 m³.</li><li>Check the well’s flow history against the assumptions in a workover plan.</li><li>Compare a five-minute flow check with the fictional site’s 15-minute requirement.</li><li>Compare the two choke studies. Their peak differences from baseline are 280 and 510 kPag.</li></ol><p><a href="/assets/pdfs/Sentinel_Node_Oil_Gas_Field_Guide.pdf#page=7">Field guide, page 7 (PDF)</a></p></details>
+      </article>
+      <article class="og-moment" id="m-gathering"><p class="og-where">Gathering system</p><h3>&ldquo;The transmitter was out, so somebody typed the level in from memory.&rdquo;</h3><p class="og-then">a typed number is kept as what it is: a statement, not a measurement. The comparison waits for a measured level.</p>
+        <details class="og-examples"><summary>Example 23</summary><ol start="23"><li>See why the study waits for a measured slug catcher level even though someone entered an estimate.</li></ol><p><a href="/assets/pdfs/Sentinel_Node_Oil_Gas_Field_Guide.pdf#page=7">Field guide, page 7 (PDF)</a></p></details>
+      </article>
+      <article class="og-moment" id="m-transmission"><p class="og-where">Gas transmission</p><h3>&ldquo;The control room says closed. The technician at the valve says forty percent.&rdquo;</h3><p class="og-then">a field note that disputes a reading withholds the comparison, and both reviews stop counting until it is resolved and there is a matching study.</p>
+        <details class="og-examples"><summary>Examples 1–3</summary><ol start="1"><li>Compare a data sheet that says seamless pipe with a crew’s report of a welded seam.</li><li>Find the inspection at C-12 postponed for wet ground, with no new date recorded.</li><li>See why a disputed valve position invalidates both earlier reviews.</li></ol><p><a href="/assets/pdfs/Sentinel_Node_Oil_Gas_Field_Guide.pdf#page=4">Field guide, page 4 (PDF)</a></p></details>
+      </article>
+      <article class="og-moment" id="m-pump"><p class="og-where">Pump station</p><h3>&ldquo;The surge peak lasted one sample. The chart in the report smoothed it away.&rdquo;</h3><p class="og-then">a one-sample peak stays on the chart and in the table. The importer rejects a pressure unit that does not specify gauge or absolute.</p>
+        <details class="og-examples"><summary>Examples 4–8</summary><ol start="4"><li>Find three unexplained valve closures during pumping.</li><li>Read three line balance alarm reports that give the same explanation without recording follow-up findings.</li><li>Compare the relief valve’s bench test with its installed configuration.</li><li>Find a detector last recorded in test mode with no entry confirming its return to service.</li><li>Locate the difference of 870 kPag at minute 12.3 and the missing sample at minute 40.</li></ol><p><a href="/assets/pdfs/Sentinel_Node_Oil_Gas_Field_Guide.pdf#page=4">Field guide, page 4 (PDF)</a></p></details>
+      </article>
+      <article class="og-moment" id="m-plant"><p class="og-where">Gas plant</p><h3>&ldquo;The permit was in the system. The search put it on page two.&rdquo;</h3><p class="og-then">a permit or hold in force withholds the comparison because of what it is, not where a search ranked it. The page shows what the search left out.</p>
+        <details class="og-examples"><summary>Examples 9–10</summary><ol start="9"><li>See why an active permit blocks the comparison even when search ranks the permit low.</li><li>Trace a proposed change across linked exchangers while an independent valve study remains available.</li></ol><p><a href="/assets/pdfs/Sentinel_Node_Oil_Gas_Field_Guide.pdf#page=5">Field guide, page 5 (PDF)</a></p></details>
+      </article>
+      <article class="og-moment" id="m-compressor"><p class="og-where">Compressor station</p><h3>&ldquo;The station came back after the outage and sent the same hour twice, with different numbers.&rdquo;</h3><p class="og-then">an exact repeat is counted. A conflicting copy is set aside, and a correction appears beside the original handover. The reviewer can record a reason, but the current form does not explicitly select which copy to rely on.</p>
+        <details class="og-examples"><summary>Examples 11–13</summary><ol start="11"><li>Identify the missing record numbers after a communications outage.</li><li>Distinguish an exact repeat from conflicting copies of record 5 at 14:25 UTC.</li><li>Compare the original shift note with the corrections that arrived afterward.</li></ol><p><a href="/assets/pdfs/Sentinel_Node_Oil_Gas_Field_Guide.pdf#page=5">Field guide, page 5 (PDF)</a></p></details>
+      </article>
+      <article class="og-moment" id="m-terminal"><p class="og-where">Terminal</p><h3>&ldquo;Three alarms from one source and a copy from another. What do the meters show?&rdquo;</h3><p class="og-then">the timeline keeps the original alarm sources, priorities and times. The meter records alone cannot establish whether a release occurred.</p>
+        <details class="og-examples"><summary>Examples 24–25</summary><ol start="24"><li>Review the 20 m³ difference after accounting for deliveries and the change in inventory. The cause remains open.</li><li>Look for a work order that explains a meter enclosure opening at 2:05 a.m. local time.</li></ol><p><a href="/assets/pdfs/Sentinel_Node_Oil_Gas_Field_Guide.pdf#page=7">Field guide, page 7 (PDF)</a></p></details>
+      </article>
+      <article class="og-moment" id="m-refinery"><p class="og-where">Refinery unit</p><h3>&ldquo;The bypass was due off at 02:00 UTC. Nobody wrote down that it came off.&rdquo;</h3><p class="og-then">a reviewer other than the author needs field evidence to close the change. The old comparison stays withheld. A new one needs a study that matches the verified conditions.</p>
+        <details class="og-examples"><summary>Examples 14–18</summary><ol start="14"><li>Find a recalibration that changed what a full-scale reading means.</li><li>Identify the one fitting missing from a survey of eight.</li><li>Read two refusals to replace a pipe run and the reasons behind them.</li><li>Separate the expiry of a bypass permit from the field evidence needed to close the change.</li><li>Trace a lower thickness alert threshold to one reading at one fitting.</li></ol><p><a href="/assets/pdfs/Sentinel_Node_Oil_Gas_Field_Guide.pdf#page=6">Field guide, page 6 (PDF)</a></p></details>
+      </article>
     </div>
     <p class="pl-muted" style="margin-top:16px;">Field technician, controller, reviewer, site security, HR, auditor and executive each get a task of their own at every site. The page keeps two things apart: what the records show a person did, and the mark they made themselves. Neither is a qualification.</p>
   </section>
@@ -461,7 +508,7 @@
     <h2 class="pl-h2" id="og-flow-h">From a study file to a reviewed document</h2>
     <ol class="pl-flow" aria-label="Oil and Gas Industrial Edition workflow">
       <li><strong>Bring the study in</strong><span>A file your engineers export from their own simulator: two runs on one time base. Nothing on the box simulates. A person other than the one who brought it in confirms where it came from.</span></li>
-      <li><strong>See the two runs side by side</strong><span>The difference at each minute, the largest and the last, in a chart and a table. A missing sample stays missing, and a peak one sample long is not smoothed away.</span></li>
+      <li><strong>See the two runs side by side</strong><span>The difference at each available sample, the largest and the last, in a chart and a table. A missing sample stays missing, and a peak one sample long is not smoothed away.</span></li>
       <li><strong>See what contradicts it</strong><span>A field note that disputes a reading, a permit or hold in force, an open change, a gap in station records, a reading that is too old. The comparison is withheld and the page says why and what evidence is needed.</span></li>
       <li class="pl-human"><strong>Two qualified people review</strong><span>Never the person who prepared the case or brought in the study. Each review is tied to the exact inputs that person saw and stops counting when any of them changes.</span></li>
     </ol>
@@ -470,7 +517,7 @@
 
   <section class="pl-section" id="og-screens" aria-labelledby="og-screens-h">
     <h2 class="pl-h2" id="og-screens-h">The product itself</h2>
-    <p class="og-lede">Not mock-ups. These are screenshots of this build, running on a throwaway box. Every site, tag and number in them is fictional.</p>
+    <p class="og-lede">These screenshots come from engineering previews running on a test system. Every site, tag and number is fictional. The field guide includes screen details from Oil &amp; Gas 0.3.0 in build 4.23.223.</p>
     <div class="og-shots">
       <figure class="og-shot"><a href="/oil-gas-shot-withheld.webp?v=448" aria-label="Withheld, with the reason: open the full screenshot"><img src="/oil-gas-shot-withheld.webp?v=448" width="1096" height="1232" loading="lazy" decoding="async" alt="The product on a fictional well: Comparison withheld, because CHK-702 has been replaced or revised since the study. Evidence needed: a study of CHK-702 as it is now."></a><figcaption><strong>Withheld, with the reason</strong>The study is for a choke that is no longer on the well. The page says so, and says what evidence would change it.</figcaption></figure>
       <figure class="og-shot"><a href="/oil-gas-shot-current.webp?v=448" aria-label="Current, for the choke that is fitted: open the full screenshot"><img src="/oil-gas-shot-current.webp?v=448" width="1096" height="1075" loading="lazy" decoding="async" alt="The product&rsquo;s Current comparison view: test separator pressure over 30 minutes, largest difference plus 510 kPag at minute 10."></a><figcaption><strong>Current, for the choke that is fitted</strong>A new study, its source confirmed by a second person. Baseline against the proposed change, with the largest difference marked.</figcaption></figure>
@@ -496,7 +543,7 @@
       <div class="pl-panel">
         <h3>Across the site</h3>
         <ul>
-          <li><strong>Reliability and maintenance.</strong> Fixed rules over your own records: what is overdue, and what is outside a documented band.</li>
+          <li><strong>Reliability and maintenance.</strong> Review due dates and repeated readings outside a documented range. <a href="#og-tested">See the limitation for a single reading.</a></li>
           <li><strong>Possible-release review.</strong> Alarm copies, meters and stock laid out as sent, with what is missing.</li>
           <li><strong>Security and site integrity.</strong> Access and enclosure reports beside the work on record. A missing work order is a gap in the paperwork and nothing more.</li>
           <li><strong>After a communications loss.</strong> What arrived, what is missing and what disagrees, with nothing filled in.</li>
@@ -520,7 +567,7 @@
     <p class="og-lede">Public investigations describe the same gap again and again. The paper said one thing, the site was another, and the people deciding could not see the difference.</p>
     <ul class="og-cases">
       <li><p class="og-when">Piper Alpha<span>North Sea, 1988</span></p><div><p>A condensate pump&rsquo;s pressure safety valve had been removed for recertification, and a blank flange fitted where it had been. The night shift did not know. When the running pump tripped, they started that one. 167 people died. Lord Cullen&rsquo;s inquiry found shortcomings in the permit-to-work system and in the handover between shifts.</p><p class="og-in"><strong>In the product:</strong> a permit or hold in force withholds the comparison whatever a search ranked it, and a handover is kept as written with corrections beside it.</p><p class="og-src">Source: Lord Cullen, <cite>The Public Inquiry into the Piper Alpha Disaster</cite> (1990). <a href="https://www.icheme.org/media/14084/piper-alpha-incident-summary-06-jul-88.pdf" rel="noopener">Summary by the Institution of Chemical Engineers</a>.</p></div></li>
-      <li><p class="og-when">Texas City<span>Texas, 2005</span></p><div><p>A refinery tower was started up despite known problems with its level transmitter and its high-level alarms. It overfilled while the level reading drifted down. Fifteen people died and 180 were injured. The U.S. Chemical Safety Board also found that the condition of the equipment was not passed from one shift to the next.</p><p class="og-in"><strong>In the product:</strong> a reading that is stale, typed in or marked invalid withholds the comparison, and an overdue calibration is a finding beside the record it came from.</p><p class="og-src">Source: U.S. Chemical Safety and Hazard Investigation Board, report 2005-04-I-TX (2007). <a href="https://www.csb.gov/bp-america-texas-city-refinery-explosion/" rel="noopener">The board&rsquo;s investigation page</a>.</p></div></li>
+      <li><p class="og-when">Texas City<span>Texas, 2005</span></p><div><p>A refinery tower was started up despite known problems with its level transmitter and its high-level alarms. It overfilled while the level reading drifted down. Fifteen people died and 180 were injured. The U.S. Chemical Safety Board also found that the condition of the equipment was not passed from one shift to the next.</p><p class="og-in"><strong>In the product:</strong> a required input that fails a study&rsquo;s freshness or quality checks can withhold that comparison, and an overdue calibration is a finding beside the record it came from.</p><p class="og-src">Source: U.S. Chemical Safety and Hazard Investigation Board, report 2005-04-I-TX (2007). <a href="https://www.csb.gov/bp-america-texas-city-refinery-explosion/" rel="noopener">The board&rsquo;s investigation page</a>.</p></div></li>
       <li><p class="og-when">Buncefield<span>England, 2005</span></p><div><p>A tank was being filled with petrol overnight. Its level gauge stuck, as it had repeatedly since a service four months earlier, and the independent high-level switch that should have stopped the transfer was not working. Petrol overflowed and the vapour cloud exploded. The fire burned for five days.</p><p class="og-in"><strong>In the product:</strong> what an instrument indicates and what a person saw are kept as two different things, and a bypass or test state that ended on paper keeps withholding until someone records what was found.</p><p class="og-src">Source: COMAH Competent Authority, <cite>Buncefield: Why did it happen?</cite> (2011). <a href="https://www.icheme.org/media/10706/buncefield-report.pdf" rel="noopener">The report</a>.</p></div></li>
       <li><p class="og-when">San Bruno<span>California, 2010</span></p><div><p>The operator&rsquo;s records listed a gas transmission segment as seamless pipe. The section that ruptured had a welded seam. The National Transportation Safety Board&rsquo;s chairman said that decisions about inspections and operating pressures had been based on facts that were wrong.</p><p class="og-in"><strong>In the product:</strong> a study made for an item that has since been replaced or revised is withheld, and records of the old item are set aside instead of being counted for the new one.</p><p class="og-src">Source: National Transportation Safety Board, pipeline accident report NTSB/PAR-11/01 (2011). <a href="https://www.ntsb.gov/investigations/AccidentReports/Reports/PAR1101.pdf" rel="noopener">The report</a>.</p></div></li>
       <li><p class="og-when">Marshall<span>Michigan, 2010</span></p><div><p>A crude oil pipeline ruptured during a planned shutdown. For more than 17 hours the control center took the alarms for a known operating condition, and restarted the line twice. The board found that those two startups pumped 81 percent of the oil that was released.</p><p class="og-in"><strong>In the product:</strong> alarm copies are shown as they were sent, each one counted, with what cannot be concluded written beside them. Nothing on the box explains an alarm away.</p><p class="og-src">Source: National Transportation Safety Board, pipeline accident report NTSB/PAR-12/01 (2012). <a href="https://www.ntsb.gov/investigations/pages/dca10mp007.aspx" rel="noopener">The board&rsquo;s investigation page</a>.</p></div></li>
@@ -548,18 +595,27 @@
           <li>It is not a leak detector, an interlock or a safety system, and it calculates no hydraulics.</li>
           <li>The check of a study against the asset owner&rsquo;s own reference output is built and waits for a reference: none has been supplied.</li>
           <li>A real local model has not been run on the answer path.</li>
-          <li>No working engineer outside the company has reviewed it yet. The training situations were written by us; they are not taken from the public reports on this page, and no operator has checked them. Drilling, offshore, LNG and local distribution are not represented.</li>
+          <li>No working engineer outside the company has reviewed it yet. We wrote the training cases using fictional data. Public reports informed 17 of them. No operator has validated the cases. Drilling, offshore, LNG and local distribution are not represented.</li>
         </ul>
       </div>
     </div>
   </section>
 
-  <section class="pl-section" aria-labelledby="og-tested-h">
+  <section class="pl-section" id="og-tested" aria-labelledby="og-tested-h">
     <h2 class="pl-h2" id="og-tested-h">How this build was checked</h2>
-    <p>This is Sentinel Node 4.23.221, build 2026-12-24-1014. The product&rsquo;s own suite ran 385 test cases and all of them passed. It runs on both databases the appliance supports, walks through the product in a real browser, and rehearses updating from each of the three previous releases and going back.</p>
-    <p>The appliance&rsquo;s full release gate, which includes that suite, ran on the same code: 41 of 41 groups of tests passed. 6,703 test cases passed, none failed and 40 were skipped. One group ran a second time by itself, because the build machine had run out of memory the first time. A skipped test is not a passed one, and the release notes list each of them.</p>
-    <p>Each of the 17 pain points has a test that fails if the page stops saying it. We also tried the pages on a fictional site with 800 items and 20,000 records, and changed what we found: one shared failure was being repeated for every valve on the site.</p>
-    <p class="pl-muted">These are the appliance&rsquo;s own tests on fictional records. They show the software does what is written here. They are not a field trial and not anyone&rsquo;s approval.</p>
+    <p><strong>All 385 Oil &amp; Gas tests passed in Sentinel Node 4.23.223.</strong> None failed or were skipped. The December 24 build retained version 0.3.0 of the Oil &amp; Gas plug-in from 4.23.221. Checks included SQLite, PostgreSQL and a browser walkthrough.</p>
+    <p>The test suite covers the 17 scenarios inspired by investigations. The <a href="#field-guide">25 field guide examples</a> also cover other tasks, including shift handover and study comparison. These examples overlap. All use fictional records.</p>
+    <details class="og-group og-limits">
+      <summary>Five open issues in the preview</summary>
+      <ol>
+        <li><strong>Conflicting records.</strong> The reviewer can leave a note without explicitly selecting which station reading to use. A note can clear the conflict while the first copy remains marked accepted.</li>
+        <li><strong>Transfer totals.</strong> An invalid or conflicting meter input can still produce a numerical balance. A reviewer needs to check the underlying records.</li>
+        <li><strong>Individual readings.</strong> The maintenance rule requests review when at least two of three comparable readings are outside the band. It can incorrectly describe one excursion as entirely in range.</li>
+        <li><strong>Source age.</strong> A complete sequence can still be stale. The study and communications screens show separate statuses. The comparison label alone cannot establish source freshness.</li>
+        <li><strong>Verification.</strong> A completion report can remove an item from the handover before independent confirmation. An unverified procedure can also appear under approved procedures.</li>
+      </ol>
+    </details>
+    <p class="pl-muted">This is an engineering preview for document review and training. We still need an operator&rsquo;s reference results, observed exercises with working crews and independent review. No field trial or operating approval is implied.</p>
   </section>
 
   <section class="pl-section pl-offer" aria-labelledby="og-start-h">
@@ -580,9 +636,9 @@
   <section class="pl-section pl-faq" aria-labelledby="faq-h">
     <h2 class="pl-h2" id="faq-h">Questions</h2>
     <!-- quick-answers -->
-    <details open><summary>What is the Oil &amp; Gas Industrial Edition?</summary><p>It is a product on the Sentinel Node for well pad, gathering, pipeline, pump station, gas plant, compressor station, terminal and refinery sites. It compares two runs of an engineering study that your own simulator produced, flags what conflicts with the study, shows the supporting records your role permits you to see, and records who reviewed the document. It also keeps a change register, shift handovers, maintenance and possible-release reviews, and reconciles station records after a communications loss. It is a preview, built and tested on fictional records.</p></details>
+    <details open><summary>What is the Oil &amp; Gas Industrial Edition?</summary><p>It is a product on the Sentinel Node for well pad, gathering, pipeline, pump station, gas plant, compressor station, terminal and refinery sites. It compares two runs of an engineering study that your own simulator produced, flags what conflicts with the study, shows the supporting records your role permits you to see, and records who reviewed the document. It also keeps a change register, shift handovers, maintenance and possible-release reviews, and flags gaps and conflicting copies after a communications loss. It is a preview, built and tested on fictional records.</p></details>
     <details><summary>Does it operate anything at the site?</summary><p>No. It has no connection to equipment, to SCADA, to a historian or to any plant network, and it holds no credentials for any of them. Files come in when a person brings them. Every page and every report says: Document review only. No equipment action authorized.</p></details>
-    <details><summary>Does it find leaks or predict failures?</summary><p>No. It lays out alarm copies, meter records and stock changes as they were sent and says what can and cannot be concluded from them. It calculates no hydraulics and forecasts no failures. Its maintenance findings are fixed rules over your own records: a calibration past its date, an inspection older than your interval, three readings outside a documented band.</p></details>
+    <details><summary>Does it find leaks or predict failures?</summary><p>No. It lays out alarm copies, meter records and stock changes as they were sent and says what can and cannot be concluded from them. It calculates no hydraulics and forecasts no failures. Its maintenance findings are fixed rules over your own records: a calibration past its date, an inspection older than your interval, at least two of the last three comparable readings outside a documented band. A single excursion can be mislabeled in this preview.</p></details>
     <details><summary>Does it cover refineries and pumping stations?</summary><p>Yes. The eight training sites run from the well to the refinery: a well pad, a gathering system with its slug catcher, a gas transmission corridor, a liquid pipeline pump station, a gas processing plant, an unattended compressor station, a terminal and transfer area, and a refinery crude unit. Drilling, offshore, LNG and local distribution are not represented.</p></details>
     <details><summary>Is &ldquo;Before you rely on this&rdquo; a risk score?</summary><p>No. It is five fixed rules over your own records. It shows what somebody wrote down, in their words, with the date and a link to the record. It gives no score, no percentage and no prediction, and it names nobody. It reads the fields of a record, not the prose of a PDF, and it covers one site at a time.</p></details>
     <details><summary>Does it use AI?</summary><p>Only if you connect a local model to the box, and only to word an answer from records already found. Every sentence is checked against the record it cites, and a draft that adds a number, cites something it was not given or reads like permission is thrown away whole. Without a model, every answer quotes the records. No cloud model is ever used. The model path has been tested with stand-in replies only.</p></details>
