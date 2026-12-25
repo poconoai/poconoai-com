@@ -1,4 +1,4 @@
-/* POCONO AI — Search Index v448 | 186 entries. CURATED, not an exhaustive sitemap.
+/* POCONO AI — Search Index v449 | 186 entries. CURATED, not an exhaustive sitemap.
    This index lists the highest-value pages for on-site search. It intentionally
    does NOT include every public HTML page (see sitemap.xml / sitemap.html for the
    full set). To add a page to search, append an entry with url/title/desc/headings
@@ -41,7 +41,7 @@ window.POCONO_SEARCH_INDEX = [
   {
     "url": "oil-gas.html",
     "title": "Oil & Gas Industrial Edition — Engineering Study Review from the Well Pad to the Refinery | Pocono AI",
-    "desc": "Oil & Gas Industrial Edition on Sentinel Node 4.23.223. A field guide (PDF) with 25 examples across eight fictional sites. Compare engineering studies and review shift handovers at the well pad, pipeline, pump station, gas plant, compressor station, terminal and refinery. Engineering preview without equipment connections.",
+    "desc": "Oil & Gas Industrial Edition on Sentinel Node 4.23.225. A field guide (PDF) with 25 examples across eight fictional sites. Compare engineering studies and review shift handovers at the well pad, pipeline, pump station, gas plant, compressor station, terminal and refinery. Engineering preview without equipment connections.",
     "headings": [
       "Record Five and the next shift",
       "25 examples across eight sites",

@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en"><!-- v448 2026-12-24 enterprise-223-corrections-full-site-stamp --><!-- Oil & Gas field guide | 4.23.223 | 2026-12-24 --><!-- 2026-12-23: Oil & Gas Industrial Edition preview page. Source: app plugin oil_gas (plugin.yaml: preview, no network, no cloud model, binding_actions_allowed false), sentinel/product_status.py oil_gas (claims_to_avoid), plugins/oil_gas/docs/TRACEABILITY.md (what was tested), catalog status preview, opt_in. -->
+<html lang="en"><!-- v449 2026-12-25 oil-gas-enterprise-225-full-site-stamp --><!-- Oil & Gas field guide | 4.23.223 | 2026-12-24 --><!-- 2026-12-23: Oil & Gas Industrial Edition preview page. Source: app plugin oil_gas (plugin.yaml: preview, no network, no cloud model, binding_actions_allowed false), sentinel/product_status.py oil_gas (claims_to_avoid), plugins/oil_gas/docs/TRACEABILITY.md (what was tested), catalog status preview, opt_in. -->
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -25,13 +25,13 @@
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
   <link rel="apple-touch-icon" sizes="180x180" href="/favicon-180x180.png">
-  <link rel="stylesheet" href="/styles.css?v=448">
-  <link rel="stylesheet" href="/nav-v2026.css?v=448">
-  <link rel="stylesheet" href="/brand-v292.css?v=448">
-  <link rel="stylesheet" href="/product-lanes.css?v=448">
-  <link rel="stylesheet" href="/oil-gas.css?v=448-og223">
-  <script src="/nav.js?v=448" defer></script>
-  <script src="/oil-gas-demo.js?v=448" defer></script>
+  <link rel="stylesheet" href="/styles.css?v=449">
+  <link rel="stylesheet" href="/nav-v2026.css?v=449">
+  <link rel="stylesheet" href="/brand-v292.css?v=449">
+  <link rel="stylesheet" href="/product-lanes.css?v=449">
+  <link rel="stylesheet" href="/oil-gas.css?v=449">
+  <script src="/nav.js?v=449" defer></script>
+  <script src="/oil-gas-demo.js?v=449" defer></script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -163,7 +163,7 @@
 <header role="banner">
   <div class="header-inner">
     <a href="/" class="logo" aria-label="Pocono AI Home">
-      <img src="/logo.svg?v=448" alt="" width="36" height="36" decoding="async" loading="eager" aria-hidden="true" style="display:inline-block;">
+      <img src="/logo.svg?v=449" alt="" width="36" height="36" decoding="async" loading="eager" aria-hidden="true" style="display:inline-block;">
       Pocono <span>AI</span>
     </a>
     <nav id="desktop-nav" aria-label="Main navigation">
@@ -391,7 +391,7 @@
         <a class="cta-button" href="/assets/pdfs/Sentinel_Node_Oil_Gas_Field_Guide.pdf" type="application/pdf">Read the guide (PDF, 8 pages)</a>
         <a class="cta-button cta-button-light" href="#og-moments">Browse by site</a>
       </div>
-      <p class="pl-muted">Sentinel Node 4.23.223 &middot; Oil &amp; Gas 0.3.0 &middot; <a href="#og-tested">Tests and limitations</a></p>
+      <p class="pl-muted">Sentinel Node 4.23.223 &middot; Oil &amp; Gas 0.3.0 &middot; <a href="#og-tested">Tests and limitations</a>. The guide describes build 4.23.223. The five issues found in that build are <a href="#not-sure">corrected in 4.23.225</a>.</p>
       <details lang="es-MX" class="og-explain">
         <summary>Resumen en español</summary>
         <p>¿Qué necesita saber el siguiente turno? En una estación de compresión, dos copias del registro 5 muestran valores distintos a la misma hora. Aunque llegan los registros faltantes, la discrepancia sigue abierta.</p>
@@ -443,7 +443,7 @@
         </ol>
       </details>
     <div class="og-pair">
-      <figure class="og-shot"><a href="/oil-gas-shot-before.webp?v=448" aria-label="On a phone, at the pump station: open the full screenshot"><img src="/oil-gas-shot-before.webp?v=448" width="780" height="2840" loading="lazy" decoding="async" alt="The product on a phone at a fictional pump station. A gas detector in test mode since 19 February, a relief valve tested only on a bench, a valve that closed by itself three times with no cause on record, and an alarm explained the same way three times."></a><figcaption><strong>On a phone, at the pump station.</strong> It comes before the menu. What is off or unchecked is said first.</figcaption></figure>
+      <figure class="og-shot"><a href="/oil-gas-shot-before.webp?v=449" aria-label="On a phone, at the pump station: open the full screenshot"><img src="/oil-gas-shot-before.webp?v=449" width="780" height="2840" loading="lazy" decoding="async" alt="The product on a phone at a fictional pump station. A gas detector in test mode since 19 February, a relief valve tested only on a bench, a valve that closed by itself three times with no cause on record, and an alarm explained the same way three times."></a><figcaption><strong>On a phone, at the pump station.</strong> It comes before the menu. What is off or unchecked is said first.</figcaption></figure>
       <div class="og-pair-text">
         <h3>Five plain rules, on the pages people already use</h3>
         <ul class="og-five">
@@ -462,6 +462,23 @@
       </div>
     </div>
     <p class="og-plain"><strong>Said plainly:</strong> we do not say this software would have changed any of these events. The reports are public and the reading of them is ours; nobody named here has reviewed or endorsed it. The cases in the product are fictional. It knows only what somebody wrote down or brought in. No working engineer has reviewed it yet. <a href="/contact.html?topic=oil-gas#pilot">If you are one, we want to hear what we missed.</a></p>
+  </section>
+
+  <section class="pl-section" id="not-sure" aria-labelledby="og-sure-h" style="scroll-margin-top:110px;">
+    <h2 class="pl-h2" id="og-sure-h">When the records are not sure, the page says so</h2>
+    <p class="og-lede">A review of build 4.23.223 asked of each page: could somebody read more into this than the records hold? In several places the answer was yes. This is what the product says since 4.23.225.</p>
+    <div class="og-moments" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr));">
+      <article class="og-moment"><p class="og-where">Station records</p><h3>&ldquo;Four fifteen, or three ninety-eight? Both say 14:25.&rdquo;</h3><p class="og-then">both readings stand side by side, whole. A qualified reviewer says which one stands, or that it cannot be told yet, and names the evidence. The next shift is told which. Both records stay as they arrived.</p></article>
+      <article class="og-moment"><p class="og-where">Terminal</p><h3>&ldquo;The balance came out at fifteen. One of its meters was marked invalid.&rdquo;</h3><p class="og-then">no number at all, and the reason in its place. A missing stock change is never counted as zero, and two receipts that differ are both shown.</p></article>
+      <article class="og-moment"><p class="og-where">Rotating equipment</p><h3>&ldquo;Three readings, and the last one was high. The page said all was well.&rdquo;</h3><p class="og-then">&ldquo;1 of 3 outside the band&rdquo;, with the reading, the time and the unit. Whether that calls for a review is a separate line.</p></article>
+      <article class="og-moment"><p class="og-where">Compressor station</p><h3>&ldquo;The study is current. The station has been quiet for thirty-five minutes.&rdquo;</h3><p class="og-then">both are said together, in the same words in the case, the handover and the report. A late message about an earlier time makes nothing fresher.</p></article>
+      <article class="og-moment"><p class="og-where">Any site</p><h3>&ldquo;The work system says it is done. Who looked?&rdquo;</h3><p class="og-then">&ldquo;Reported complete, verification pending&rdquo;, on the site page and in every handover, until a qualified person who neither asked for it nor reported it has seen the evidence.</p></article>
+      <article class="og-moment"><p class="og-where">Procedures</p><h3>&ldquo;The file was called Approved. It was a draft.&rdquo;</h3><p class="og-then">a copy counts as approved only after a qualified person has compared it with your controlled one. Your emergency reference stays at the top of every page and waits for none of this.</p></article>
+    </div>
+    <div class="og-shots" style="margin-top:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));">
+      <figure class="og-shot"><a href="/oil-gas-shot-both-readings.webp?v=449" aria-label="Record five, both copies: open the full screenshot"><img src="/oil-gas-shot-both-readings.webp?v=449" width="836" height="1143" loading="lazy" decoding="async" alt="The product on a fictional compressor station: two different records carry epoch 1 number 5. First copy suction 415, later copy suction 398, both at 14:25 UTC. No copy stands yet, and a form asks which record stands, with evidence and a reason."></a><figcaption><strong>Record five, both copies</strong>The two readings from our film. The software shows both and picks neither.</figcaption></figure>
+      <figure class="og-shot"><a href="/oil-gas-shot-reported-complete.webp?v=449" aria-label="Done, says the file: open the full screenshot"><img src="/oil-gas-shot-reported-complete.webp?v=449" width="880" height="572" loading="lazy" decoding="async" alt="The product on a fictional pipeline site: Dig down and look at mark C-12. Reported complete, verification pending. Nobody qualified has confirmed that here."></a><figcaption><strong>Done, says the file</strong>It stays on the list, with the day it was asked for and every time it was put off, until somebody has looked.</figcaption></figure>
+    </div>
   </section>
 
   <section class="pl-section" id="og-moments" aria-labelledby="og-sites-h">
@@ -483,10 +500,10 @@
       <article class="og-moment" id="m-plant"><p class="og-where">Gas plant</p><h3>&ldquo;The permit was in the system. The search put it on page two.&rdquo;</h3><p class="og-then">a permit or hold in force withholds the comparison because of what it is, not where a search ranked it. The page shows what the search left out.</p>
         <details class="og-examples"><summary>Examples 9–10</summary><ol start="9"><li>See why an active permit blocks the comparison even when search ranks the permit low.</li><li>Trace a proposed change across linked exchangers while an independent valve study remains available.</li></ol><p><a href="/assets/pdfs/Sentinel_Node_Oil_Gas_Field_Guide.pdf#page=5">Field guide, page 5 (PDF)</a></p></details>
       </article>
-      <article class="og-moment" id="m-compressor"><p class="og-where">Compressor station</p><h3>&ldquo;The station came back after the outage and sent the same hour twice, with different numbers.&rdquo;</h3><p class="og-then">an exact repeat is counted. A conflicting copy is set aside, and a correction appears beside the original handover. The reviewer can record a reason, but the current form does not explicitly select which copy to rely on.</p>
+      <article class="og-moment" id="m-compressor"><p class="og-where">Compressor station</p><h3>&ldquo;The station came back after the outage and sent the same hour twice, with different numbers.&rdquo;</h3><p class="og-then">an exact repeat is counted. A conflicting copy is set aside, and a correction appears beside the original handover. A qualified reviewer reads both copies side by side and says which one stands, or that it cannot be told yet.</p>
         <details class="og-examples"><summary>Examples 11–13</summary><ol start="11"><li>Identify the missing record numbers after a communications outage.</li><li>Distinguish an exact repeat from conflicting copies of record 5 at 14:25 UTC.</li><li>Compare the original shift note with the corrections that arrived afterward.</li></ol><p><a href="/assets/pdfs/Sentinel_Node_Oil_Gas_Field_Guide.pdf#page=5">Field guide, page 5 (PDF)</a></p></details>
       </article>
-      <article class="og-moment" id="m-terminal"><p class="og-where">Terminal</p><h3>&ldquo;Three alarms from one source and a copy from another. What do the meters show?&rdquo;</h3><p class="og-then">the timeline keeps the original alarm sources, priorities and times. The meter records alone cannot establish whether a release occurred.</p>
+      <article class="og-moment" id="m-terminal"><p class="og-where">Terminal</p><h3>&ldquo;Three alarms from one source and a copy from another. What do the meters show?&rdquo;</h3><p class="og-then">the timeline keeps the original alarm sources, priorities and times. A balance is given only when every meter reading behind it can carry one. The meter records alone cannot establish whether a release occurred.</p>
         <details class="og-examples"><summary>Examples 24–25</summary><ol start="24"><li>Review the 20 m³ difference after accounting for deliveries and the change in inventory. The cause remains open.</li><li>Look for a work order that explains a meter enclosure opening at 2:05 a.m. local time.</li></ol><p><a href="/assets/pdfs/Sentinel_Node_Oil_Gas_Field_Guide.pdf#page=7">Field guide, page 7 (PDF)</a></p></details>
       </article>
       <article class="og-moment" id="m-refinery"><p class="og-where">Refinery unit</p><h3>&ldquo;The bypass was due off at 02:00 UTC. Nobody wrote down that it came off.&rdquo;</h3><p class="og-then">a reviewer other than the author needs field evidence to close the change. The old comparison stays withheld. A new one needs a study that matches the verified conditions.</p>
@@ -500,7 +517,7 @@
     <h2 class="pl-h2" id="og-try-h">Try it: watch a comparison get pulled</h2>
     <p class="og-lede">This panel follows the product&rsquo;s own rule, with fictional numbers. Press what happens at the well and see what the page does about it.</p>
     <div class="og-demo" id="og-demo"></div>
-    <noscript><div class="og-noscript"><p>The try-it panel needs JavaScript. Here is the same page as a picture: the comparison for the choke that is fitted, as this build shows it.</p><img src="/oil-gas-shot-current.webp?v=448" width="1096" height="1075" alt="The product&rsquo;s Current comparison view for a fictional well: test separator pressure, baseline against the proposed change, largest difference plus 510 kPag at minute 10."></div></noscript>
+    <noscript><div class="og-noscript"><p>The try-it panel needs JavaScript. Here is the same page as a picture: the comparison for the choke that is fitted, as this build shows it.</p><img src="/oil-gas-shot-current.webp?v=449" width="1096" height="1075" alt="The product&rsquo;s Current comparison view for a fictional well: test separator pressure, baseline against the proposed change, largest difference plus 510 kPag at minute 10."></div></noscript>
     <p class="pl-muted og-demo-note">An illustration. It runs in your browser, sends nothing anywhere and keeps nothing. The sentences in the amber box are the product&rsquo;s own.</p>
   </section>
 
@@ -517,14 +534,14 @@
 
   <section class="pl-section" id="og-screens" aria-labelledby="og-screens-h">
     <h2 class="pl-h2" id="og-screens-h">The product itself</h2>
-    <p class="og-lede">These screenshots come from engineering previews running on a test system. Every site, tag and number is fictional. The field guide includes screen details from Oil &amp; Gas 0.3.0 in build 4.23.223.</p>
+    <p class="og-lede">These screenshots come from engineering previews running on a test system. Every site, tag and number is fictional. The field guide includes screen details from Oil &amp; Gas 0.3.0 in build 4.23.223. The <a href="#not-sure">two pictures further up</a> are from 0.4.0 in build 4.23.225.</p>
     <div class="og-shots">
-      <figure class="og-shot"><a href="/oil-gas-shot-withheld.webp?v=448" aria-label="Withheld, with the reason: open the full screenshot"><img src="/oil-gas-shot-withheld.webp?v=448" width="1096" height="1232" loading="lazy" decoding="async" alt="The product on a fictional well: Comparison withheld, because CHK-702 has been replaced or revised since the study. Evidence needed: a study of CHK-702 as it is now."></a><figcaption><strong>Withheld, with the reason</strong>The study is for a choke that is no longer on the well. The page says so, and says what evidence would change it.</figcaption></figure>
-      <figure class="og-shot"><a href="/oil-gas-shot-current.webp?v=448" aria-label="Current, for the choke that is fitted: open the full screenshot"><img src="/oil-gas-shot-current.webp?v=448" width="1096" height="1075" loading="lazy" decoding="async" alt="The product&rsquo;s Current comparison view: test separator pressure over 30 minutes, largest difference plus 510 kPag at minute 10."></a><figcaption><strong>Current, for the choke that is fitted</strong>A new study, its source confirmed by a second person. Baseline against the proposed change, with the largest difference marked.</figcaption></figure>
-      <figure class="og-shot"><a href="/oil-gas-shot-side-by-side.webp?v=448" aria-label="Old and new, side by side: open the full screenshot"><img src="/oil-gas-shot-side-by-side.webp?v=448" width="1216" height="1818" loading="lazy" decoding="async" alt="Two versions of one case side by side: version 1 superseded and withheld at plus 280 kPag, version 2 at plus 510 kPag."></a><figcaption><strong>Old and new, side by side</strong>The superseded study said +280 kPag. The one for the fitted choke says +510.</figcaption></figure>
-      <figure class="og-shot"><a href="/oil-gas-shot-closing-list.webp?v=448" aria-label="A bypass that ended on paper: open the full screenshot"><img src="/oil-gas-shot-closing-list.webp?v=448" width="1096" height="1592" loading="lazy" decoding="async" alt="The change register: temporary bypass TB-0612 has expired, which proves nothing about the equipment. A list offers the one field record that can close it."></a><figcaption><strong>A bypass that ended on paper</strong>It keeps withholding until a reviewer picks the field record that shows what was found, written by somebody else.</figcaption></figure>
-      <figure class="og-shot"><a href="/oil-gas-shot-exercise.webp?v=448" aria-label="One exercise for each job: open the full screenshot"><img src="/oil-gas-shot-exercise.webp?v=448" width="1096" height="953" loading="lazy" decoding="async" alt="A training exercise page for field or maintenance staff, marked Seen in the records."></a><figcaption><strong>One exercise for each job</strong>The field technician&rsquo;s task at the refinery. &ldquo;Seen in the records&rdquo; appears only when the records show it was done.</figcaption></figure>
-      <figure class="og-shot"><a href="/oil-gas-shot-founder.webp?v=448" aria-label="A follow-up, handed on: open the full screenshot"><img src="/oil-gas-shot-founder.webp?v=448" width="1086" height="1091" loading="lazy" decoding="async" alt="An item in the Founder Node: TRAINING EXAMPLE, NOT REAL, handed over from Oil and Gas, marked as an outside claim not yet checked."></a><figcaption><strong>A follow-up, handed on</strong>What arrives in the Founder Node: a title marked as a training example, a link back, and the words &ldquo;not yet checked&rdquo;. No record crosses.</figcaption></figure>
+      <figure class="og-shot"><a href="/oil-gas-shot-withheld.webp?v=449" aria-label="Withheld, with the reason: open the full screenshot"><img src="/oil-gas-shot-withheld.webp?v=449" width="1096" height="1232" loading="lazy" decoding="async" alt="The product on a fictional well: Comparison withheld, because CHK-702 has been replaced or revised since the study. Evidence needed: a study of CHK-702 as it is now."></a><figcaption><strong>Withheld, with the reason</strong>The study is for a choke that is no longer on the well. The page says so, and says what evidence would change it.</figcaption></figure>
+      <figure class="og-shot"><a href="/oil-gas-shot-current.webp?v=449" aria-label="Current, for the choke that is fitted: open the full screenshot"><img src="/oil-gas-shot-current.webp?v=449" width="1096" height="1075" loading="lazy" decoding="async" alt="The product&rsquo;s Current comparison view: test separator pressure over 30 minutes, largest difference plus 510 kPag at minute 10."></a><figcaption><strong>Current, for the choke that is fitted</strong>A new study, its source confirmed by a second person. Baseline against the proposed change, with the largest difference marked.</figcaption></figure>
+      <figure class="og-shot"><a href="/oil-gas-shot-side-by-side.webp?v=449" aria-label="Old and new, side by side: open the full screenshot"><img src="/oil-gas-shot-side-by-side.webp?v=449" width="1216" height="1818" loading="lazy" decoding="async" alt="Two versions of one case side by side: version 1 superseded and withheld at plus 280 kPag, version 2 at plus 510 kPag."></a><figcaption><strong>Old and new, side by side</strong>The superseded study said +280 kPag. The one for the fitted choke says +510.</figcaption></figure>
+      <figure class="og-shot"><a href="/oil-gas-shot-closing-list.webp?v=449" aria-label="A bypass that ended on paper: open the full screenshot"><img src="/oil-gas-shot-closing-list.webp?v=449" width="1096" height="1592" loading="lazy" decoding="async" alt="The change register: temporary bypass TB-0612 has expired, which proves nothing about the equipment. A list offers the one field record that can close it."></a><figcaption><strong>A bypass that ended on paper</strong>It keeps withholding until a reviewer picks the field record that shows what was found, written by somebody else.</figcaption></figure>
+      <figure class="og-shot"><a href="/oil-gas-shot-exercise.webp?v=449" aria-label="One exercise for each job: open the full screenshot"><img src="/oil-gas-shot-exercise.webp?v=449" width="1096" height="953" loading="lazy" decoding="async" alt="A training exercise page for field or maintenance staff, marked Seen in the records."></a><figcaption><strong>One exercise for each job</strong>The field technician&rsquo;s task at the refinery. &ldquo;Seen in the records&rdquo; appears only when the records show it was done.</figcaption></figure>
+      <figure class="og-shot"><a href="/oil-gas-shot-founder.webp?v=449" aria-label="A follow-up, handed on: open the full screenshot"><img src="/oil-gas-shot-founder.webp?v=449" width="1086" height="1091" loading="lazy" decoding="async" alt="An item in the Founder Node: TRAINING EXAMPLE, NOT REAL, handed over from Oil and Gas, marked as an outside claim not yet checked."></a><figcaption><strong>A follow-up, handed on</strong>What arrives in the Founder Node: a title marked as a training example, a link back, and the words &ldquo;not yet checked&rdquo;. No record crosses.</figcaption></figure>
     </div>
   </section>
 
@@ -543,7 +560,7 @@
       <div class="pl-panel">
         <h3>Across the site</h3>
         <ul>
-          <li><strong>Reliability and maintenance.</strong> Review due dates and repeated readings outside a documented range. <a href="#og-tested">See the limitation for a single reading.</a></li>
+          <li><strong>Reliability and maintenance.</strong> Review due dates and readings outside a documented range. One reading outside is named; two of the last three ask for a review.</li>
           <li><strong>Possible-release review.</strong> Alarm copies, meters and stock laid out as sent, with what is missing.</li>
           <li><strong>Security and site integrity.</strong> Access and enclosure reports beside the work on record. A missing work order is a gap in the paperwork and nothing more.</li>
           <li><strong>After a communications loss.</strong> What arrived, what is missing and what disagrees, with nothing filled in.</li>
@@ -603,16 +620,17 @@
 
   <section class="pl-section" id="og-tested" aria-labelledby="og-tested-h">
     <h2 class="pl-h2" id="og-tested-h">How this build was checked</h2>
-    <p><strong>All 385 Oil &amp; Gas tests passed in Sentinel Node 4.23.223.</strong> None failed or were skipped. The December 24 build retained version 0.3.0 of the Oil &amp; Gas plug-in from 4.23.221. Checks included SQLite, PostgreSQL and a browser walkthrough.</p>
+    <p><strong>All 592 Oil &amp; Gas tests passed in Sentinel Node 4.23.225.</strong> None failed or were skipped. This is build 2026-12-24-2349, with version 0.4.0 of the Oil &amp; Gas plug-in. Checks included SQLite, PostgreSQL, a browser walkthrough, and updating from four earlier releases and going back.</p>
+    <p>The appliance&rsquo;s full release gate, which includes that suite, ran on the same code: 43 of 43 groups of tests passed. 7,689 test cases passed, none failed, 41 were skipped and one is a known miss. The release notes name them.</p>
     <p>The test suite covers the 17 scenarios inspired by investigations. The <a href="#field-guide">25 field guide examples</a> also cover other tasks, including shift handover and study comparison. These examples overlap. All use fictional records.</p>
     <details class="og-group og-limits">
-      <summary>Five open issues in the preview</summary>
+      <summary>Five issues found in 4.23.223, corrected in 4.23.225</summary>
       <ol>
-        <li><strong>Conflicting records.</strong> The reviewer can leave a note without explicitly selecting which station reading to use. A note can clear the conflict while the first copy remains marked accepted.</li>
-        <li><strong>Transfer totals.</strong> An invalid or conflicting meter input can still produce a numerical balance. A reviewer needs to check the underlying records.</li>
-        <li><strong>Individual readings.</strong> The maintenance rule requests review when at least two of three comparable readings are outside the band. It can incorrectly describe one excursion as entirely in range.</li>
-        <li><strong>Source age.</strong> A complete sequence can still be stale. The study and communications screens show separate statuses. The comparison label alone cannot establish source freshness.</li>
-        <li><strong>Verification.</strong> A completion report can remove an item from the handover before independent confirmation. An unverified procedure can also appear under approved procedures.</li>
+        <li><strong>Conflicting records.</strong> A note could clear a conflict without saying which reading stands. Now a qualified reviewer picks a copy or leaves it unresolved, with evidence, and both records are kept.</li>
+        <li><strong>Transfer totals.</strong> An invalid or conflicting meter input could still produce a balance. Now there is no number, and the page names the record and the reason.</li>
+        <li><strong>Individual readings.</strong> One reading outside the band could be described as entirely in range. Now it is counted and named, with its time and unit.</li>
+        <li><strong>Source age.</strong> A stale source was shown only on the communications screen. Now it stands beside the study in the case, the handover and the report.</li>
+        <li><strong>Verification.</strong> A completion report could remove an item from the handover, and an unverified procedure could appear under approved procedures. Now both wait for a qualified person who did not bring them in.</li>
       </ol>
     </details>
     <p class="pl-muted">This is an engineering preview for document review and training. We still need an operator&rsquo;s reference results, observed exercises with working crews and independent review. No field trial or operating approval is implied.</p>
@@ -795,12 +813,12 @@
 
     <div style="border-top:1px solid rgba(255,255,255,0.07);padding-top:20px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;">
       <p style="margin:0;font-size:0.9em;">&copy; 2026 Pocono AI, LLC &nbsp;&#183;&nbsp; Easton, PA &nbsp;&#183;&nbsp; <a href="mailto:marcus@poconoai.com" style="color:#8899aa;text-decoration:underline;">marcus@poconoai.com</a> &nbsp;&#183;&nbsp; <a href="tel:+15705340602" style="color:#8899aa;text-decoration:underline;">(570) 534-0602</a></p>
-      <p style="margin:0;font-size:0.88em;"><a href="/audit.html" style="color:#5dade2;text-decoration:none;">Transparency v448</a></p>
+      <p style="margin:0;font-size:0.88em;"><a href="/audit.html" style="color:#5dade2;text-decoration:none;">Transparency v449</a></p>
     </div>
   </div>
 </footer>
-<script src="/search.js?v=448" defer></script>
-<script src="/live-demo.js?v=448" defer></script>
+<script src="/search.js?v=449" defer></script>
+<script src="/live-demo.js?v=449" defer></script>
 <!-- /INCLUDE:FOOTER -->
 </body>
 </html>
