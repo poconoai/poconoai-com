@@ -1,14 +1,14 @@
 <!DOCTYPE html>
-<html lang="en"><!-- v450 2026-12-25 epic-mychart-226-full-site-stamp --><!-- v438 2026-12-15 medical interoperability evidence (4.23.211); correction: approval scope fixed in 4.23.213 -->
+<html lang="en"><!-- v451 2026-12-25 mychart-oil-gas-full-site-stamp --><!-- v438 2026-12-15 medical interoperability evidence (4.23.211); correction: approval scope fixed in 4.23.213 -->
 <head>
 <meta charset="UTF-8">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Sentinel Node Medical Edition 4.23.211 reads a patient's record from an Epic system and shares records over the standard FHIR API. Tested on synthetic patient records in our own development sandbox: 3,729 release-gate tests and 3,151 medical-record tests passed, none failed.">
+<meta name="description" content="Sentinel Node A-451 brings MyChart records to a clinician for review. See what Pocono AI tested with a fictional patient in Epic&rsquo;s public sandbox.">
 <meta name="keywords" content="Sentinel Node Medical Edition, Epic, FHIR R4, US Core, SMART Backend Services, Bulk Data, EHR interoperability, synthetic patient records, local AI for physicians">
 <title>Medical Edition: Records In, Records Out, Tested on Synthetic Patients | Pocono AI</title>
 <meta property="og:title" content="Sentinel Node Medical Edition: records in, records out">
-<meta property="og:description" content="Release 4.23.211 reads a patient's record from Epic and shares records over FHIR. Tested on synthetic patients; the evidence, and what is not done yet.">
+<meta property="og:description" content="Sentinel Node A-451 brings MyChart records to a clinician for review. See what Pocono AI tested with a fictional patient in Epic&rsquo;s public sandbox.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Pocono AI">
 <meta property="og:image" content="https://poconoai.com/og-image.jpg">
@@ -16,9 +16,9 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Medical Edition: records in, records out | Pocono AI">
 <meta name="twitter:description" content="Records in from Epic, records out over FHIR, tested on synthetic patients.">
-<link rel="stylesheet" href="styles.css?v=450">
-<link rel="stylesheet" href="nav-v2026.css?v=450">
-<link rel="stylesheet" href="brand-v292.css?v=450">
+<link rel="stylesheet" href="styles.css?v=451">
+<link rel="stylesheet" href="nav-v2026.css?v=451">
+<link rel="stylesheet" href="brand-v292.css?v=451">
 <link rel="canonical" href="https://poconoai.com/medical-interoperability.html">
 <script type="application/ld+json">
 {
@@ -29,7 +29,7 @@
       "@id": "https://poconoai.com/medical-interoperability.html",
       "url": "https://poconoai.com/medical-interoperability.html",
       "name": "Medical Edition: Records In, Records Out, Tested on Synthetic Patients | Pocono AI",
-      "description": "Sentinel Node Medical Edition 4.23.211 reads a patient's record from Epic and shares records over FHIR; tested on synthetic patient records.",
+      "description": "Sentinel Node A-451 supports clinician review of MyChart records. Pocono AI tested the patient sign-in with a fictional patient in the Epic public sandbox.",
       "isPartOf": { "@id": "https://poconoai.com/#website" }
     },
     {
@@ -166,7 +166,7 @@
 <header role="banner">
   <div class="header-inner">
     <a href="/" class="logo" aria-label="Pocono AI Home">
-      <img src="/logo.svg?v=450" alt="" width="36" height="36" decoding="async" loading="eager" aria-hidden="true" style="display:inline-block;">
+      <img src="/logo.svg?v=451" alt="" width="36" height="36" decoding="async" loading="eager" aria-hidden="true" style="display:inline-block;">
       Pocono <span>AI</span>
     </a>
     <nav id="desktop-nav" aria-label="Main navigation">
@@ -324,13 +324,14 @@
 <section class="er-hero">
   <div class="er-wrap">
     <div style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px;">
-      <span class="er-tag er-tag--teal">New &middot; Medical Edition 4.23.211</span>
+      <span class="er-tag er-tag--teal">Medical Edition &middot; A-451</span>
       <span class="er-tag er-tag--synth">&#9888; Tested on synthetic patients</span>
     </div>
     <h1>The records come to the AI. Records in, records out.</h1>
-    <p class="er-sub">Release 4.23.211 of the Sentinel Node&rsquo;s Medical Edition (built 15 December 2026) reads a patient&rsquo;s record from a practice&rsquo;s Epic system and shares records out over the standard FHIR API. We tested both directions on synthetic (made-up) patient records in our own development sandbox. Here is the evidence, and what is not done yet.</p>
+    <p class="er-sub">A patient can sign in to MyChart and share records with a practice. Staff preview the import. A clinician decides what goes into the chart. The practice can also connect directly to Epic and share records with approved apps over FHIR.</p>
     <div class="er-cta-row">
-      <a class="er-btn er-btn--primary" href="#evidence">See the evidence</a>
+      <a class="er-btn er-btn--primary" href="#mychart">See the MyChart test</a>
+      <a class="er-btn er-btn--ghost" href="#evidence">Earlier test results</a>
       <a class="er-btn er-btn--ghost" href="#not-yet">What is not done yet</a>
       <a class="er-btn er-btn--ghost" href="contact.html#pilot">Request a Pilot</a>
     </div>
@@ -341,8 +342,8 @@
   <div class="er-synthetic-banner" role="note">
     <div class="er-warn-icon" aria-hidden="true">&#9888;</div>
     <div>
-      <h3>Synthetic patients only. Not yet run against Epic&rsquo;s own servers.</h3>
-      <p>Every patient in these tests is made up. The Epic side of the tests is a stand-in Epic server we built in our own development sandbox, following Epic&rsquo;s published documentation for server apps. Our app is registered with Epic on FHIR and its public key is published; the first sign-in to Epic&rsquo;s own sandbox is the next step. Pocono AI is not affiliated with or endorsed by Epic Systems Corporation.</p>
+      <h3>We tested MyChart with a fictional patient.</h3>
+      <p>On December 25, 2026, we signed in as a fictional patient in Epic&rsquo;s public sandbox. We used a stand-in server to test the separate practice connection. No hospital or real patient participated in the MyChart test. Pocono AI has no affiliation with or endorsement from Epic Systems Corporation.</p>
     </div>
   </div>
   <div class="er-wrap">
@@ -358,14 +359,16 @@
     </ul>
 
     <span class="er-label" id="mychart" style="margin-top:28px;scroll-margin-top:110px;">From the patient</span>
-    <h2 class="er-h2">Or the patient brings it, from their own MyChart.</h2>
+    <h2 class="er-h2">What arrived from MyChart in A-451</h2>
     <hr class="er-divider">
+    <p class="er-sub">The sandbox test brought a problem, a medication, a vaccination and 338 vital signs into a test chart. The practice workflow below also covers lab reports. The test used only fictional records.</p>
     <ul class="ep-list">
-      <li><strong>The patient signs in, not the practice.</strong> They use their own MyChart login on Epic&rsquo;s page and approve. The practice never sees the password, and the box never stores the key it is lent.</li>
-      <li><strong>It waits for the practice.</strong> Allergies, problems, medicines, immunizations, vital signs and lab results arrive for review. A person previews them, and a clinician files only what the page showed.</li>
+      <li><strong>The patient signs in on Epic&rsquo;s page.</strong> They approve sharing there. The practice never sees the password.</li>
+      <li><strong>The practice reviews the preview.</strong> Staff can see what the import left out. A clinician reviews each part and applies only what that page showed. The review shows both blood pressure values and the date of each reading.</li>
       <li><strong>Once, whichever way it came.</strong> If the practice already read an entry from the same Epic system, and Epic gives it the same id, it is marked &ldquo;already here&rdquo; and not filed again.</li>
-      <li><strong>Prescriptions stay the other practice&rsquo;s.</strong> They arrive as medicines prescribed elsewhere, for a clinician to reconcile, never as orders. Immunizations and lab results from MyChart are shown and not filed yet.</li>
-      <li><strong>Off until the practice turns it on.</strong> New in release 4.23.226. The patient can also take a summary to another doctor, to print or as a FHIR file, and each download is listed as a disclosure.</li>
+      <li><strong>Outside records keep their source.</strong> A vaccination stays attributed to the practice that recorded it. A prescription from another practice appears as a medication for reconciliation.</li>
+      <li><strong>Lab reports wait for a separate review.</strong> Clinicians review reports with their results on the Import lab results page. After the clinician applies the import, the page explains which reports or allergies could not be filed.</li>
+      <li><strong>Off until the practice turns it on.</strong> Each practice must register its return address with Epic and enable the connection. The patient can also take a summary to another doctor, to print or as a FHIR file, and each download is listed as a disclosure.</li>
     </ul>
 
     <span class="er-label" style="margin-top:28px;">Records out</span>
@@ -413,9 +416,9 @@
     <hr class="er-divider">
     <ul class="er-risk-list">
       <li><strong>Correction, 15 December 2026.</strong> Our own synthetic-patient test found that in releases 4.23.211 and 4.23.212, when one import held lab reports and other entries, approving the lab reports also filed the other entries (for example an allergy, a problem and a heart rate) without showing them on that page. Release 4.23.213 fixes it: each page files only what it showed, the rest waits for its own review, and a failure part-way files nothing. No real patient was involved; the Medical Edition is in pilot.</li>
-      <li>Not yet run against Epic&rsquo;s own sandbox or any Epic customer&rsquo;s system. The app is registered with Epic on FHIR and its public key is published; the first real sign-in is next.</li>
-      <li>No patient has used the MyChart import. It is built and switched off by default (release 4.23.226), and it was tested with a stand-in for Epic. Epic&rsquo;s own sandbox was reached only as far as its sign-in page. A full sign-in needs the box&rsquo;s return address registered with Epic.</li>
-      <li>Release 4.23.226 had a targeted test: what the MyChart work touches, plus our second-tier set. The last release to run every test group is 4.23.225.</li>
+      <li>We tested the practice connection against a stand-in for Epic. The patient sign-in used Epic&rsquo;s public sandbox. Neither test establishes that the connection will work at a particular hospital.</li>
+      <li><strong>Correction, December 25, 2026.</strong> The earlier build reached a staff sign-in page. We previously described it as the MyChart patient sign-in. A-451 uses the patient app, which we tested in Epic&rsquo;s sandbox.</li>
+      <li>The test totals above belong to build 4.23.211. The A-451 MyChart result comes from the separate sandbox exercise described here.</li>
       <li>Not yet tested with real patient records. Every test used synthetic patients.</li>
       <li>Not ONC certified. We are working toward ONC certification, and some of its API requirements are still open.</li>
       <li>The Medical Edition is in pilot. A practice runs it with its own clinicians reviewing everything the box drafts.</li>
@@ -574,15 +577,15 @@
 
     <div style="border-top:1px solid rgba(255,255,255,0.07);padding-top:20px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;">
       <p style="margin:0;font-size:0.9em;">&copy; 2026 Pocono AI, LLC &nbsp;&#183;&nbsp; Easton, PA &nbsp;&#183;&nbsp; <a href="mailto:marcus@poconoai.com" style="color:#8899aa;text-decoration:underline;">marcus@poconoai.com</a> &nbsp;&#183;&nbsp; <a href="tel:+15705340602" style="color:#8899aa;text-decoration:underline;">(570) 534-0602</a></p>
-      <p style="margin:0;font-size:0.88em;"><a href="/audit.html" style="color:#5dade2;text-decoration:none;">Transparency v450</a></p>
+      <p style="margin:0;font-size:0.88em;"><a href="/audit.html" style="color:#5dade2;text-decoration:none;">Transparency v451</a></p>
     </div>
   </div>
 </footer>
-<script src="/search.js?v=450" defer></script>
-<script src="/live-demo.js?v=450" defer></script>
+<script src="/search.js?v=451" defer></script>
+<script src="/live-demo.js?v=451" defer></script>
 <!-- /INCLUDE:FOOTER -->
 
-<script src="nav.js?v=450" defer></script>
-<script src="pilot-cta.js?v=450" defer></script>
+<script src="nav.js?v=451" defer></script>
+<script src="pilot-cta.js?v=451" defer></script>
 </body>
 </html>

@@ -1,4 +1,4 @@
-/* POCONO AI — Search Index v450 | 186 entries. CURATED, not an exhaustive sitemap.
+/* POCONO AI — Search Index v451 | 187 entries. CURATED, not an exhaustive sitemap.
    This index lists the highest-value pages for on-site search. It intentionally
    does NOT include every public HTML page (see sitemap.xml / sitemap.html for the
    full set). To add a page to search, append an entry with url/title/desc/headings
@@ -39,9 +39,15 @@ window.POCONO_SEARCH_INDEX = [
     ]
   },
   {
+    "url": "medical-interoperability.html",
+    "title": "MyChart and Epic records in Sentinel Node Medical Edition",
+    "desc": "A-451 patient sign-in in the Epic public sandbox, with fictional records. Clinician review of vaccinations, vital signs and lab reports. Practice connections and FHIR R4.",
+    "headings": ["What arrived from MyChart in A-451", "Earlier test results", "Records out"]
+  },
+  {
     "url": "oil-gas.html",
     "title": "Oil & Gas Industrial Edition — Engineering Study Review from the Well Pad to the Refinery | Pocono AI",
-    "desc": "Oil & Gas Industrial Edition on Sentinel Node 4.23.225. A field guide (PDF) with 25 examples across eight fictional sites. Compare engineering studies and review shift handovers at the well pad, pipeline, pump station, gas plant, compressor station, terminal and refinery. Engineering preview without equipment connections.",
+    "desc": "Oil & Gas Industrial Edition on Sentinel Node A-451. Petroleum engineering, shift handover and evidence review. A field guide (PDF) with 25 examples across eight fictional sites. Compare engineering studies and review shift handovers at the well pad, pipeline, pump station, gas plant, compressor station, terminal and refinery. Engineering preview without equipment connections.",
     "headings": [
       "Record Five and the next shift",
       "25 examples across eight sites",
