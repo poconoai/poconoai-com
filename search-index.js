@@ -1,4 +1,4 @@
-/* POCONO AI — Search Index v449 | 186 entries. CURATED, not an exhaustive sitemap.
+/* POCONO AI — Search Index v450 | 186 entries. CURATED, not an exhaustive sitemap.
    This index lists the highest-value pages for on-site search. It intentionally
    does NOT include every public HTML page (see sitemap.xml / sitemap.html for the
    full set). To add a page to search, append an entry with url/title/desc/headings

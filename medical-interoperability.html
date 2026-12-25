@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en"><!-- v449 2026-12-25 oil-gas-enterprise-225-full-site-stamp --><!-- v438 2026-12-15 medical interoperability evidence (4.23.211); correction: approval scope fixed in 4.23.213 -->
+<html lang="en"><!-- v450 2026-12-25 epic-mychart-226-full-site-stamp --><!-- v438 2026-12-15 medical interoperability evidence (4.23.211); correction: approval scope fixed in 4.23.213 -->
 <head>
 <meta charset="UTF-8">
 <meta name="referrer" content="strict-origin-when-cross-origin">
@@ -16,9 +16,9 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Medical Edition: records in, records out | Pocono AI">
 <meta name="twitter:description" content="Records in from Epic, records out over FHIR, tested on synthetic patients.">
-<link rel="stylesheet" href="styles.css?v=449">
-<link rel="stylesheet" href="nav-v2026.css?v=449">
-<link rel="stylesheet" href="brand-v292.css?v=449">
+<link rel="stylesheet" href="styles.css?v=450">
+<link rel="stylesheet" href="nav-v2026.css?v=450">
+<link rel="stylesheet" href="brand-v292.css?v=450">
 <link rel="canonical" href="https://poconoai.com/medical-interoperability.html">
 <script type="application/ld+json">
 {
@@ -166,7 +166,7 @@
 <header role="banner">
   <div class="header-inner">
     <a href="/" class="logo" aria-label="Pocono AI Home">
-      <img src="/logo.svg?v=449" alt="" width="36" height="36" decoding="async" loading="eager" aria-hidden="true" style="display:inline-block;">
+      <img src="/logo.svg?v=450" alt="" width="36" height="36" decoding="async" loading="eager" aria-hidden="true" style="display:inline-block;">
       Pocono <span>AI</span>
     </a>
     <nav id="desktop-nav" aria-label="Main navigation">
@@ -354,7 +354,18 @@
       <li><strong>The box signs in as a server app</strong>, the way Epic&rsquo;s documentation describes for SMART Backend Services: a one-time token signed with the box&rsquo;s private key (RS384), which never leaves the box. Epic checks it against the public key the practice registered.</li>
       <li><strong>One patient at a time.</strong> A records clerk or clinician enters the patient&rsquo;s Epic number. The box reads demographics, allergies, problems, immunizations, vital signs, lab results and reports, and medication orders, following Epic&rsquo;s pages.</li>
       <li><strong>Nothing is filed on its own.</strong> The record arrives as an import preview, matched to a chart by identifier only. A person approves it on a page that shows exactly what will be filed: lab reports with their results on one page, every other entry on another (see the correction below). Medication orders are shown and not filed.</li>
-      <li><strong>The box reaches out only when allowed.</strong> One part of the core is the only thing that talks to Epic: https to the one Epic server the practice named, no proxy, no redirect followed, and only while an administrator has opened the box&rsquo;s way to the internet at the box itself.</li>
+      <li><strong>The box reaches out only when allowed.</strong> Two small parts of the core are the only things that talk to Epic, one for the practice&rsquo;s connection and one for a patient&rsquo;s MyChart sign-in: https to the one Epic server the practice named, no proxy, no redirect followed, and only while an administrator has opened the box&rsquo;s way to the internet at the box itself. One switch turns both off.</li>
+    </ul>
+
+    <span class="er-label" id="mychart" style="margin-top:28px;scroll-margin-top:110px;">From the patient</span>
+    <h2 class="er-h2">Or the patient brings it, from their own MyChart.</h2>
+    <hr class="er-divider">
+    <ul class="ep-list">
+      <li><strong>The patient signs in, not the practice.</strong> They use their own MyChart login on Epic&rsquo;s page and approve. The practice never sees the password, and the box never stores the key it is lent.</li>
+      <li><strong>It waits for the practice.</strong> Allergies, problems, medicines, immunizations, vital signs and lab results arrive for review. A person previews them, and a clinician files only what the page showed.</li>
+      <li><strong>Once, whichever way it came.</strong> If the practice already read an entry from the same Epic system, and Epic gives it the same id, it is marked &ldquo;already here&rdquo; and not filed again.</li>
+      <li><strong>Prescriptions stay the other practice&rsquo;s.</strong> They arrive as medicines prescribed elsewhere, for a clinician to reconcile, never as orders. Immunizations and lab results from MyChart are shown and not filed yet.</li>
+      <li><strong>Off until the practice turns it on.</strong> New in release 4.23.226. The patient can also take a summary to another doctor, to print or as a FHIR file, and each download is listed as a disclosure.</li>
     </ul>
 
     <span class="er-label" style="margin-top:28px;">Records out</span>
@@ -403,7 +414,8 @@
     <ul class="er-risk-list">
       <li><strong>Correction, 15 December 2026.</strong> Our own synthetic-patient test found that in releases 4.23.211 and 4.23.212, when one import held lab reports and other entries, approving the lab reports also filed the other entries (for example an allergy, a problem and a heart rate) without showing them on that page. Release 4.23.213 fixes it: each page files only what it showed, the rest waits for its own review, and a failure part-way files nothing. No real patient was involved; the Medical Edition is in pilot.</li>
       <li>Not yet run against Epic&rsquo;s own sandbox or any Epic customer&rsquo;s system. The app is registered with Epic on FHIR and its public key is published; the first real sign-in is next.</li>
-      <li>Not a MyChart app. Connecting a patient&rsquo;s own MyChart account needs a separate patient-facing app at Epic, which is not built.</li>
+      <li>No patient has used the MyChart import. It is built and switched off by default (release 4.23.226), and it was tested with a stand-in for Epic. Epic&rsquo;s own sandbox was reached only as far as its sign-in page. A full sign-in needs the box&rsquo;s return address registered with Epic.</li>
+      <li>Release 4.23.226 had a targeted test: what the MyChart work touches, plus our second-tier set. The last release to run every test group is 4.23.225.</li>
       <li>Not yet tested with real patient records. Every test used synthetic patients.</li>
       <li>Not ONC certified. We are working toward ONC certification, and some of its API requirements are still open.</li>
       <li>The Medical Edition is in pilot. A practice runs it with its own clinicians reviewing everything the box drafts.</li>
@@ -562,15 +574,15 @@
 
     <div style="border-top:1px solid rgba(255,255,255,0.07);padding-top:20px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;">
       <p style="margin:0;font-size:0.9em;">&copy; 2026 Pocono AI, LLC &nbsp;&#183;&nbsp; Easton, PA &nbsp;&#183;&nbsp; <a href="mailto:marcus@poconoai.com" style="color:#8899aa;text-decoration:underline;">marcus@poconoai.com</a> &nbsp;&#183;&nbsp; <a href="tel:+15705340602" style="color:#8899aa;text-decoration:underline;">(570) 534-0602</a></p>
-      <p style="margin:0;font-size:0.88em;"><a href="/audit.html" style="color:#5dade2;text-decoration:none;">Transparency v449</a></p>
+      <p style="margin:0;font-size:0.88em;"><a href="/audit.html" style="color:#5dade2;text-decoration:none;">Transparency v450</a></p>
     </div>
   </div>
 </footer>
-<script src="/search.js?v=449" defer></script>
-<script src="/live-demo.js?v=449" defer></script>
+<script src="/search.js?v=450" defer></script>
+<script src="/live-demo.js?v=450" defer></script>
 <!-- /INCLUDE:FOOTER -->
 
-<script src="nav.js?v=449" defer></script>
-<script src="pilot-cta.js?v=449" defer></script>
+<script src="nav.js?v=450" defer></script>
+<script src="pilot-cta.js?v=450" defer></script>
 </body>
 </html>

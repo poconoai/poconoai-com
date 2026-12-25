@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en"><!-- v449 2026-12-25 oil-gas-enterprise-225-full-site-stamp --><!-- Oil & Gas field guide | 4.23.223 | 2026-12-24 -->
+<html lang="en"><!-- v450 2026-12-25 epic-mychart-226-full-site-stamp --><!-- Oil & Gas field guide | 4.23.223 | 2026-12-24 -->
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -21,9 +21,9 @@
 <meta name="twitter:description" content="Release changelog and zero-telemetry transparency report for poconoai.com.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="alternate icon" href="favicon.ico">
-<link rel="stylesheet" href="styles.css?v=449">
-<link rel="stylesheet" href="nav-v2026.css?v=449">
-<link rel="stylesheet" href="brand-v292.css?v=449">
+<link rel="stylesheet" href="styles.css?v=450">
+<link rel="stylesheet" href="nav-v2026.css?v=450">
+<link rel="stylesheet" href="brand-v292.css?v=450">
 <link rel="canonical" href="https://poconoai.com/audit.html">
 <style>
 /* audit.html -- minimal, no external assets */
@@ -152,7 +152,7 @@ table.audit-tbl th { color: var(--teal,#00c2a8); font-weight: 600; }
 <header role="banner">
   <div class="header-inner">
     <a href="/" class="logo" aria-label="Pocono AI Home">
-      <img src="/logo.svg?v=449" alt="" width="36" height="36" decoding="async" loading="eager" aria-hidden="true" style="display:inline-block;">
+      <img src="/logo.svg?v=450" alt="" width="36" height="36" decoding="async" loading="eager" aria-hidden="true" style="display:inline-block;">
       Pocono <span>AI</span>
     </a>
     <nav id="desktop-nav" aria-label="Main navigation">
@@ -340,7 +340,17 @@ table.audit-tbl th { color: var(--teal,#00c2a8); font-weight: 600; }
   </div>
 
   <div class="disclaimer" style="border-left:4px solid var(--teal,#00c2a8);">
-    <strong>Current transparency posture (v449).</strong> Pocono AI is pre-pilot / pre-revenue unless otherwise updated by the founder. Sentinel Node is governed AI infrastructure, not autonomous decision-making. All outputs &mdash; medical, legal, engineering, or continuity-related &mdash; are drafts, packets, retrieval support, summaries, or decision-support artifacts that require human review before use. No medical, legal, engineering, estate, fiduciary, or financial decision is delegated to AI on this site or in the product as described. The site maintains a zero-telemetry, local-first, privacy-first posture for customer-facing product claims. The founder may use external cloud AI tools for his own planning, drafting, or development work; customer deployments are positioned around governed, local, private infrastructure where applicable, and the two postures are not conflated. Living Echo and its Enterprise Estate Continuity edition preserve knowledge, intent, memory, documentation, and continuity context &mdash; they do not replace lawyers, estate documents, fiduciaries, executors, or human stewards. Sentinel Node &mdash; Drafting &amp; Engineering Edition supports technical drafting and documentation workflows &mdash; it does not replace licensed engineers, architects, code officials, QA sign-off, or professional judgment.
+    <strong>Current transparency posture (v450).</strong> Pocono AI is pre-pilot / pre-revenue unless otherwise updated by the founder. Sentinel Node is governed AI infrastructure, not autonomous decision-making. All outputs &mdash; medical, legal, engineering, or continuity-related &mdash; are drafts, packets, retrieval support, summaries, or decision-support artifacts that require human review before use. No medical, legal, engineering, estate, fiduciary, or financial decision is delegated to AI on this site or in the product as described. The site maintains a zero-telemetry, local-first, privacy-first posture for customer-facing product claims. The founder may use external cloud AI tools for his own planning, drafting, or development work; customer deployments are positioned around governed, local, private infrastructure where applicable, and the two postures are not conflated. Living Echo and its Enterprise Estate Continuity edition preserve knowledge, intent, memory, documentation, and continuity context &mdash; they do not replace lawyers, estate documents, fiduciaries, executors, or human stewards. Sentinel Node &mdash; Drafting &amp; Engineering Edition supports technical drafting and documentation workflows &mdash; it does not replace licensed engineers, architects, code officials, QA sign-off, or professional judgment.
+  </div>
+
+  <div class="disclaimer" style="border-left:4px solid var(--gold,#d5a94f);">
+    <strong>W-450 (v450) &mdash; 2026-12-25 &mdash; The Epic page updated for Sentinel Node A-450 (4.23.226); every page restamped.</strong><br>
+    <strong>Numbering:</strong> from this release the website and the application share one number: W-450 is the website, A-450 the application.<br>
+    <strong>Added:</strong> <a href="medical-interoperability.html#mychart">Or the patient brings it, from their own MyChart</a>, and a sentence on the <a href="for-physicians.html#medical-epic">Medical Edition page</a>.<br>
+    <strong>Changed:</strong> the line that said a MyChart import was not built. The page now says that it is built, off by default, tested with a stand-in for Epic and used by no patient.<br>
+    <strong>Said plainly there:</strong> 4.23.226 had a targeted test; 4.23.225 is the last release that ran every test group.<br>
+    <strong>Corrected:</strong> the sitemap page gave 23 December as its last update.<br>
+    <strong>Dependencies:</strong> none.<br>
   </div>
 
   <div class="disclaimer" style="border-left:4px solid var(--gold,#d5a94f);">
@@ -399,7 +409,7 @@ table.audit-tbl th { color: var(--teal,#00c2a8); font-weight: 600; }
     <strong>Said plainly there:</strong> a preview, built and tested on fictional records only. No connection to SCADA, a historian, a simulator or any plant network; it never acts on an alarm. Not a leak detector, an interlock or a safety system; it calculates no hydraulics. The check against an asset owner&rsquo;s reference output waits for a reference. A real local model has not been run on the answer path. Upstream sites and a Founder Node hook are not built. Not in the public demonstration.<br>
     <strong>Also:</strong> three older phone-layout faults are fixed. On a narrow phone the wide tables on the Transparency and audit pages now scroll sideways inside their own frame, long commands and file names wrap, and the site directory is one column (its 529 findings in the phone check are gone). The site directory&rsquo;s count is corrected to 192 entries.<br>
     <strong>Checked:</strong> the site&rsquo;s claims, partials, product, demo-wording and phone-layout checks pass; the new page was opened in Chrome at desktop and phone sizes with no console errors.<br>
-    <strong>Release:</strong> every page restamped to <code>v443</code> and dated 2026-12-23 (the shared header and footer changed on every page); public asset cache keys <code>?v=449</code>; footer labels read Transparency v443; <code>sitemap.xml</code> dates every changed address 2026-12-23.
+    <strong>Release:</strong> every page restamped to <code>v443</code> and dated 2026-12-23 (the shared header and footer changed on every page); public asset cache keys <code>?v=450</code>; footer labels read Transparency v443; <code>sitemap.xml</code> dates every changed address 2026-12-23.
   </div>
 
   <div class="disclaimer" style="border-left:4px solid var(--gold,#d5a94f);">
@@ -1378,15 +1388,15 @@ table.audit-tbl th { color: var(--teal,#00c2a8); font-weight: 600; }
 
     <div style="border-top:1px solid rgba(255,255,255,0.07);padding-top:20px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;">
       <p style="margin:0;font-size:0.9em;">&copy; 2026 Pocono AI, LLC &nbsp;&#183;&nbsp; Easton, PA &nbsp;&#183;&nbsp; <a href="mailto:marcus@poconoai.com" style="color:#8899aa;text-decoration:underline;">marcus@poconoai.com</a> &nbsp;&#183;&nbsp; <a href="tel:+15705340602" style="color:#8899aa;text-decoration:underline;">(570) 534-0602</a></p>
-      <p style="margin:0;font-size:0.88em;"><a href="/audit.html" style="color:#5dade2;text-decoration:none;">Transparency v449</a></p>
+      <p style="margin:0;font-size:0.88em;"><a href="/audit.html" style="color:#5dade2;text-decoration:none;">Transparency v450</a></p>
     </div>
   </div>
 </footer>
-<script src="/search.js?v=449" defer></script>
-<script src="/live-demo.js?v=449" defer></script>
+<script src="/search.js?v=450" defer></script>
+<script src="/live-demo.js?v=450" defer></script>
 <!-- /INCLUDE:FOOTER -->
 
-<script src="nav.js?v=449" defer></script>
-<script src="pilot-cta.js?v=449" defer></script>
+<script src="nav.js?v=450" defer></script>
+<script src="pilot-cta.js?v=450" defer></script>
 </body>
 </html>
