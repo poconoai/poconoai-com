@@ -100,7 +100,8 @@
 /* risk items */
 .er-risk-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; }
 .er-risk-list li { display: flex; gap: 12px; align-items: flex-start; font-size: 0.9em; line-height: 1.6; color: #c8d8e4; padding: 12px 16px; background: rgba(255,200,80,0.05); border: 1px solid rgba(255,200,80,0.18); border-radius: 9px; }
-.er-risk-list li::before { content: "△"; color: #f0d47d; font-weight: 700; flex-shrink: 0; margin-top: 1px; }
+.er-risk-list li { display: block; position: relative; padding-left: 46px; } /* v451: a bold opening stays in the sentence on a phone */
+.er-risk-list li::before { position: absolute; left: 16px; content: "△"; color: #f0d47d; font-weight: 700; flex-shrink: 0; margin-top: 1px; }
 
 /* decision options */
 .er-decision-grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(240px,1fr)); gap: 16px; margin-top: 24px; }
@@ -361,7 +362,7 @@
     <span class="er-label" id="mychart" style="margin-top:28px;scroll-margin-top:110px;">From the patient</span>
     <h2 class="er-h2">What arrived from MyChart in A-451</h2>
     <hr class="er-divider">
-    <p class="er-sub">The sandbox test brought a problem, a medication, a vaccination and 338 vital signs into a test chart. The practice workflow below also covers lab reports. The test used only fictional records.</p>
+    <p class="er-sub">The sandbox test brought a problem, a medication, a vaccination and 338 vital signs into a test chart. The fictional patient&rsquo;s three lab reports could not be filed: one value had no unit, one was given in words and one report was empty. The test used only fictional records.</p>
     <ul class="ep-list">
       <li><strong>The patient signs in on Epic&rsquo;s page.</strong> They approve sharing there. The practice never sees the password.</li>
       <li><strong>The practice reviews the preview.</strong> Staff can see what the import left out. A clinician reviews each part and applies only what that page showed. The review shows both blood pressure values and the date of each reading.</li>
@@ -418,7 +419,9 @@
       <li><strong>Correction, 15 December 2026.</strong> Our own synthetic-patient test found that in releases 4.23.211 and 4.23.212, when one import held lab reports and other entries, approving the lab reports also filed the other entries (for example an allergy, a problem and a heart rate) without showing them on that page. Release 4.23.213 fixes it: each page files only what it showed, the rest waits for its own review, and a failure part-way files nothing. No real patient was involved; the Medical Edition is in pilot.</li>
       <li>We tested the practice connection against a stand-in for Epic. The patient sign-in used Epic&rsquo;s public sandbox. Neither test establishes that the connection will work at a particular hospital.</li>
       <li><strong>Correction, December 25, 2026.</strong> The earlier build reached a staff sign-in page. We previously described it as the MyChart patient sign-in. A-451 uses the patient app, which we tested in Epic&rsquo;s sandbox.</li>
+      <li><strong>What the first record from Epic showed us, December 25, 2026.</strong> Our stand-in had hidden some faults. None of the vital signs in the record would have been filed. The review page named a measurement without its value or its date. An entry that says &ldquo;No known allergies&rdquo; could have been filed as an allergy. A-451 repairs these, with tests for them. No real patient was involved.</li>
       <li>The test totals above belong to build 4.23.211. The A-451 MyChart result comes from the separate sandbox exercise described here.</li>
+      <li>A-451 ran all 43 groups of its release gate. The first run failed two checks of the Oil &amp; Gas edition; we corrected both and ran the groups they touch again. In each group&rsquo;s latest run, 7,689 test cases passed and none failed. A test shows what we thought to test, not that nothing is wrong.</li>
       <li>Not yet tested with real patient records. Every test used synthetic patients.</li>
       <li>Not ONC certified. We are working toward ONC certification, and some of its API requirements are still open.</li>
       <li>The Medical Edition is in pilot. A practice runs it with its own clinicians reviewing everything the box drafts.</li>

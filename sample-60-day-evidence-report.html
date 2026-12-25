@@ -100,7 +100,8 @@
 /* risk items */
 .er-risk-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; }
 .er-risk-list li { display: flex; gap: 12px; align-items: flex-start; font-size: 0.9em; line-height: 1.6; color: #c8d8e4; padding: 12px 16px; background: rgba(255,200,80,0.05); border: 1px solid rgba(255,200,80,0.18); border-radius: 9px; }
-.er-risk-list li::before { content: "△"; color: #f0d47d; font-weight: 700; flex-shrink: 0; margin-top: 1px; }
+.er-risk-list li { display: block; position: relative; padding-left: 46px; } /* v451: a bold opening stays in the sentence on a phone */
+.er-risk-list li::before { position: absolute; left: 16px; content: "△"; color: #f0d47d; font-weight: 700; flex-shrink: 0; margin-top: 1px; }
 
 /* decision options */
 .er-decision-grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(240px,1fr)); gap: 16px; margin-top: 24px; }

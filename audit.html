@@ -38,6 +38,7 @@
 .disclaimer   { background: rgba(0,0,0,0.22); border-radius: 6px; padding: 14px 18px; margin: 18px 0 24px; font-size: 0.93em; line-height: 1.6; }
 .verify-block { background: rgba(255,255,255,0.04); border-radius: 5px; padding: 16px 20px; margin: 14px 0; }
 .verify-block code { background: rgba(0,0,0,0.35); padding: 2px 5px; border-radius: 3px; font-family: ui-monospace, monospace; font-size: 0.88em; overflow-wrap: anywhere; }
+.disclaimer a { color: #5dade2; } /* v451: links stand out from the dark background */
 .disclaimer code, .verify-block { overflow-wrap: anywhere; } /* v443: long commands and file names wrap on a phone */
 table.audit-tbl { width: 100%; border-collapse: collapse; margin: 14px 0; font-size: 0.91em; }
 table.audit-tbl th, table.audit-tbl td { text-align: left; padding: 7px 10px; border-bottom: 1px solid rgba(255,255,255,0.09); }
@@ -347,6 +348,8 @@ table.audit-tbl th { color: var(--teal,#00c2a8); font-weight: 600; }
     <strong>W-451 (v451) &mdash; December 25, 2026 &mdash; MyChart sandbox results and the Oil &amp; Gas preview</strong><br>
     <a href="oil-gas.html?v=451.1#og-tested">Oil &amp; Gas</a> now appears in the A-451 licensing tool and compliance binder and has an evidence page on the appliance. Plug-in 0.4.1 supplies the descriptions for both. Its evidence package covers the appliance baseline. The 592 test results belong to 4.23.225 and plug-in 0.4.0.<br>
     <a href="medical-interoperability.html#mychart">MyChart</a> now supports clinician review of outside vaccinations and lab reports. We signed in with a fictional patient in Epic&rsquo;s public sandbox. The earlier build had reached a staff sign-in screen. The practice connection used a stand-in server.<br>
+    The first record from Epic showed faults that our stand-in server had hidden. The Epic page now <a href="medical-interoperability.html#not-yet">names them</a>; A-451 repairs them.<br>
+    A-451 ran all 43 groups of its release gate. The first run failed two checks of the Oil &amp; Gas edition; we corrected both and ran the groups they touch again. In each group&rsquo;s latest run, 7,689 test cases passed and none failed.<br>
     We updated the homepage, physician page, search index, site version and asset cache keys. This release adds no external services.
   </div>
 
