@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en"><!-- v451 2026-12-25 mychart-oil-gas-full-site-stamp --><!-- v438 2026-12-15 medical interoperability evidence (4.23.211); correction: approval scope fixed in 4.23.213 -->
+<html lang="en"><!-- v452 2026-12-25 lab-results-in-words-full-site-stamp --><!-- v438 2026-12-15 medical interoperability evidence (4.23.211); correction: approval scope fixed in 4.23.213 -->
 <head>
 <meta charset="UTF-8">
 <meta name="referrer" content="strict-origin-when-cross-origin">
@@ -16,9 +16,9 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Medical Edition: records in, records out | Pocono AI">
 <meta name="twitter:description" content="Records in from Epic, records out over FHIR, tested on synthetic patients.">
-<link rel="stylesheet" href="styles.css?v=451">
-<link rel="stylesheet" href="nav-v2026.css?v=451">
-<link rel="stylesheet" href="brand-v292.css?v=451">
+<link rel="stylesheet" href="styles.css?v=452">
+<link rel="stylesheet" href="nav-v2026.css?v=452">
+<link rel="stylesheet" href="brand-v292.css?v=452">
 <link rel="canonical" href="https://poconoai.com/medical-interoperability.html">
 <script type="application/ld+json">
 {
@@ -167,7 +167,7 @@
 <header role="banner">
   <div class="header-inner">
     <a href="/" class="logo" aria-label="Pocono AI Home">
-      <img src="/logo.svg?v=451" alt="" width="36" height="36" decoding="async" loading="eager" aria-hidden="true" style="display:inline-block;">
+      <img src="/logo.svg?v=452" alt="" width="36" height="36" decoding="async" loading="eager" aria-hidden="true" style="display:inline-block;">
       Pocono <span>AI</span>
     </a>
     <nav id="desktop-nav" aria-label="Main navigation">
@@ -325,7 +325,7 @@
 <section class="er-hero">
   <div class="er-wrap">
     <div style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px;">
-      <span class="er-tag er-tag--teal">Medical Edition &middot; A-451</span>
+      <span class="er-tag er-tag--teal">Medical Edition &middot; A-452</span>
       <span class="er-tag er-tag--synth">&#9888; Tested on synthetic patients</span>
     </div>
     <h1>The records come to the AI. Records in, records out.</h1>
@@ -362,13 +362,14 @@
     <span class="er-label" id="mychart" style="margin-top:28px;scroll-margin-top:110px;">From the patient</span>
     <h2 class="er-h2">What arrived from MyChart in A-451</h2>
     <hr class="er-divider">
-    <p class="er-sub">The sandbox test brought a problem, a medication, a vaccination and 338 vital signs into a test chart. The fictional patient&rsquo;s three lab reports could not be filed: one value had no unit, one was given in words and one report was empty. The test used only fictional records.</p>
+    <p class="er-sub">The sandbox test brought a problem, a medication, a vaccination and 338 vital signs into a test chart. A-451 could file none of the fictional patient&rsquo;s three lab reports. With A-452 we ran the same record again: the report given in words can now be filed. The other two still cannot, because one value has no unit and one report is empty. The test used only fictional records.</p>
     <ul class="ep-list">
       <li><strong>The patient signs in on Epic&rsquo;s page.</strong> They approve sharing there. The practice never sees the password.</li>
       <li><strong>The practice reviews the preview.</strong> Staff can see what the import left out. A clinician reviews each part and applies only what that page showed. The review shows both blood pressure values and the date of each reading.</li>
       <li><strong>Once, whichever way it came.</strong> If the practice already read an entry from the same Epic system, and Epic gives it the same id, it is marked &ldquo;already here&rdquo; and not filed again.</li>
       <li><strong>Outside records keep their source.</strong> A vaccination stays attributed to the practice that recorded it. A prescription from another practice appears as a medication for reconciliation.</li>
       <li><strong>Lab reports wait for a separate review.</strong> Clinicians review reports with their results on the Import lab results page. After the clinician applies the import, the page explains which reports or allergies could not be filed.</li>
+      <li><strong>A result in words is filed word for word.</strong> Labs often answer &ldquo;Negative&rdquo; or &ldquo;Not detected&rdquo;. Since A-452 a clinician can approve such a result, and the chart keeps the lab&rsquo;s exact words. The software does not interpret them or compare them with a range.</li>
       <li><strong>Off until the practice turns it on.</strong> Each practice must register its return address with Epic and enable the connection. The patient can also take a summary to another doctor, to print or as a FHIR file, and each download is listed as a disclosure.</li>
     </ul>
 
@@ -420,8 +421,9 @@
       <li>We tested the practice connection against a stand-in for Epic. The patient sign-in used Epic&rsquo;s public sandbox. Neither test establishes that the connection will work at a particular hospital.</li>
       <li><strong>Correction, December 25, 2026.</strong> The earlier build reached a staff sign-in page. We previously described it as the MyChart patient sign-in. A-451 uses the patient app, which we tested in Epic&rsquo;s sandbox.</li>
       <li><strong>What the first record from Epic showed us, December 25, 2026.</strong> Our stand-in had hidden some faults. None of the vital signs in the record would have been filed. The review page named a measurement without its value or its date. An entry that says &ldquo;No known allergies&rdquo; could have been filed as an allergy. A-451 repairs these, with tests for them. No real patient was involved.</li>
+      <li><strong>Correction, December 25, 2026: &ldquo;less than 5&rdquo;.</strong> When a lab&rsquo;s system sent a result such as &ldquo;less than 5 mg/L&rdquo; in FHIR, the format Epic uses, builds from November 25, 2026 to A-451 showed and filed it as 5 mg/L. A-452 files it as &ldquo;&lt;5 mg/L&rdquo;. We found this in our own review. We used only fictional records. A practice that imported lab results in this format with an earlier build should compare them with the lab&rsquo;s report.</li>
       <li>The test totals above belong to build 4.23.211. The A-451 MyChart result comes from the separate sandbox exercise described here.</li>
-      <li>A-451 ran all 43 groups of its release gate. The first run failed two checks of the Oil &amp; Gas edition; we corrected both and ran the groups they touch again. In each group&rsquo;s latest run, 7,689 test cases passed and none failed. A test shows what we thought to test, not that nothing is wrong.</li>
+      <li>A-451 ran all 43 groups of its release gate. The first run failed two checks of the Oil &amp; Gas edition; we corrected both and ran the groups they touch again. In each group&rsquo;s latest run, 7,689 test cases passed and none failed. A-452 changes the medical record. We ran the 178 test files that cover it (3,794 tests passed) and the 11 groups that use it (2,992 passed), and none failed. A test shows what we thought to test, not that nothing is wrong.</li>
       <li>Not yet tested with real patient records. Every test used synthetic patients.</li>
       <li>Not ONC certified. We are working toward ONC certification, and some of its API requirements are still open.</li>
       <li>The Medical Edition is in pilot. A practice runs it with its own clinicians reviewing everything the box drafts.</li>
@@ -580,15 +582,15 @@
 
     <div style="border-top:1px solid rgba(255,255,255,0.07);padding-top:20px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;">
       <p style="margin:0;font-size:0.9em;">&copy; 2026 Pocono AI, LLC &nbsp;&#183;&nbsp; Easton, PA &nbsp;&#183;&nbsp; <a href="mailto:marcus@poconoai.com" style="color:#8899aa;text-decoration:underline;">marcus@poconoai.com</a> &nbsp;&#183;&nbsp; <a href="tel:+15705340602" style="color:#8899aa;text-decoration:underline;">(570) 534-0602</a></p>
-      <p style="margin:0;font-size:0.88em;"><a href="/audit.html" style="color:#5dade2;text-decoration:none;">Transparency v451</a></p>
+      <p style="margin:0;font-size:0.88em;"><a href="/audit.html" style="color:#5dade2;text-decoration:none;">Transparency v452</a></p>
     </div>
   </div>
 </footer>
-<script src="/search.js?v=451" defer></script>
-<script src="/live-demo.js?v=451" defer></script>
+<script src="/search.js?v=452" defer></script>
+<script src="/live-demo.js?v=452" defer></script>
 <!-- /INCLUDE:FOOTER -->
 
-<script src="nav.js?v=451" defer></script>
-<script src="pilot-cta.js?v=451" defer></script>
+<script src="nav.js?v=452" defer></script>
+<script src="pilot-cta.js?v=452" defer></script>
 </body>
 </html>

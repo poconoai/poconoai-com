@@ -1,4 +1,4 @@
-/* POCONO AI — Search Index v451 | 187 entries. CURATED, not an exhaustive sitemap.
+/* POCONO AI — Search Index v452 | 187 entries. CURATED, not an exhaustive sitemap.
    This index lists the highest-value pages for on-site search. It intentionally
    does NOT include every public HTML page (see sitemap.xml / sitemap.html for the
    full set). To add a page to search, append an entry with url/title/desc/headings
@@ -41,7 +41,7 @@ window.POCONO_SEARCH_INDEX = [
   {
     "url": "medical-interoperability.html",
     "title": "MyChart and Epic records in Sentinel Node Medical Edition",
-    "desc": "A-451 patient sign-in in the Epic public sandbox, with fictional records. Clinician review of vaccinations, vital signs and lab reports. Practice connections and FHIR R4.",
+    "desc": "Patient sign-in in the Epic public sandbox, with fictional records. Clinician review of vaccinations, vital signs and lab reports, and of lab results given in words. Practice connections and FHIR R4.",
     "headings": ["What arrived from MyChart in A-451", "Earlier test results", "Records out"]
   },
   {
