@@ -1,4 +1,4 @@
-/* POCONO AI — Search Index v467 | 200 entries. CURATED, not an exhaustive sitemap.
+/* POCONO AI — Search Index v468 | 201 entries. CURATED, not an exhaustive sitemap.
    This index lists the highest-value pages for on-site search. It intentionally
    does NOT include every public HTML page (see sitemap.xml / sitemap.html for the
    full set). To add a page to search, append an entry with url/title/desc/headings
@@ -1673,6 +1673,17 @@ window.POCONO_SEARCH_INDEX = [
       "What should be there, and what is",
       "The check at the start of the day",
       "What it never does"
+    ]
+  },
+  {
+    "url": "tax-return.html",
+    "title": "Tax Return: Your Own 1040, Line by Line | Pocono AI",
+    "desc": "Preview. Form 1040, PA-40 and your town&rsquo;s return, each line with where its number comes from.",
+    "headings": [
+      "tax return 1040 1040-EZ PA-40 local earned income tax W-2 schedule refund Pennsylvania Easton Keystone",
+      "Every line, with where it comes from.",
+      "It reads. You compare.",
+      "A preview, and what that means"
     ]
   },
   {
