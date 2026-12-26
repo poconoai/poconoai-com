@@ -451,3 +451,7 @@ footer a { color: var(--teal); text-decoration: none; }
 
 /* v428 (simulation round 4): an embedded frame shows where the keyboard is; inset so a rounded, clipped box cannot hide it */
 iframe:focus,iframe:focus-visible,iframe:focus-within{outline:3px solid #f2c35a;outline-offset:-3px}  /* v429: tabbing into a frame focuses the page inside it, so the frame itself only matches :focus-within (simulation round 6) */
+
+
+/* W-453: a link nobody gave a color was the browser's own dark blue, on black. This only fills that gap: any rule of a page is stronger. */
+:where(a:any-link) { color: #7fd6ff; }
