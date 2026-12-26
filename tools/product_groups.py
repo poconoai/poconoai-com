@@ -111,6 +111,27 @@ CSS = '''
 .foot-groups p a { font-weight: 700 !important; text-decoration: none; }
 '''
 
+def ask(v):
+    """A person who presses "Request a walkthrough" at a preview lands on the form with that product chosen, and the mail names it (W-471)."""
+    p = pathlib.Path('solutions.html'); t = p.read_text(encoding='utf-8'); L = []
+    def one(m):
+        c, i = m[0], m[1]
+        if 'pl-stage--preview' not in c or i == 'oil-gas': return c
+        L.append((i, re.search(r'<h4>(.*?)</h4>', c)[1])); return re.sub(r'/contact\.html(?:\?topic=[a-z-]+)?#pilot', f'/contact.html?topic={i}#pilot', c)
+    s = re.sub(r'      <article class="pl-card" id="p-([a-z0-9-]+)">.*?      </article>\n', one, t, flags=re.S)
+    if s != t: p.write_text(s, encoding='utf-8')
+    p = pathlib.Path('contact.html'); t = p.read_text(encoding='utf-8'); t = re.sub(r'              <!-- PREVIEWS -->.*?<!-- /PREVIEWS -->\n', '', t, flags=re.S)
+    at = '              <option value="home">'; assert t.count(at) == 1
+    t = t.replace(at, '              <!-- PREVIEWS --><optgroup label="A product marked Preview">\n' + ''.join(f'              <option value="{i}">{n} (preview)</option>\n' for i, n in L) + '              </optgroup><!-- /PREVIEWS -->\n' + at); p.write_text(t, encoding='utf-8')
+    ids = {i for i, _n in L}; q = 0
+    for _k, _h, _s, _p, rows in GROUPS:
+        for i, u, *_ in rows:
+            i = 'dentistry' if u == '/for-dentists.html' else i; f = pathlib.Path(u.lstrip('/')) if u and u.endswith('.html') else None
+            if i in ids and f and f.exists():
+                a = f.read_text(encoding='utf-8'); b = re.sub(r'(er-btn--primary" href=")contact\.html(?:\?topic=[a-z-]+#pilot)?(">Contact us)', rf'\g<1>contact.html?topic={i}#pilot\2', a); q += '?topic=' + i in b
+                if a != b: f.write_text(b, encoding='utf-8')
+    print('previews on the form', len(L), 'pages that name theirs', q)
+
 def regroup(v):
     m = [0, 0, 0, 0]
     for p in sorted(pathlib.Path('.').rglob('*.html')):
@@ -126,5 +147,6 @@ def regroup(v):
         if t != s: p.write_text(t, encoding='utf-8')
     c = pathlib.Path('nav-v2026.css'); s = c.read_text(encoding='utf-8')
     if 'written by groups.py' not in s: c.write_text(s.rstrip('\n') + '\n' + CSS, encoding='utf-8')
+    if v >= 471: ask(v)
     pathlib.Path('tools/product_groups.py').write_text(pathlib.Path(__file__).read_text(encoding='utf-8'), encoding='utf-8')
     print('grouped: menus', m, 'cards', n); return n

@@ -1,4 +1,4 @@
-/* POCONO AI — Search Index v470 | 203 entries. CURATED, not an exhaustive sitemap.
+/* POCONO AI — Search Index v471 | 204 entries. CURATED, not an exhaustive sitemap.
    This index lists the highest-value pages for on-site search. It intentionally
    does NOT include every public HTML page (see sitemap.xml / sitemap.html for the
    full set). To add a page to search, append an entry with url/title/desc/headings
@@ -1673,6 +1673,17 @@ window.POCONO_SEARCH_INDEX = [
       "What should be there, and what is",
       "The check at the start of the day",
       "What it never does"
+    ]
+  },
+  {
+    "url": "staff-training.html",
+    "title": "Staff Training: Your Own Rules as Lessons | Pocono AI",
+    "desc": "Preview. Short lessons made of your own rules, questions, who is due, classes and certificates.",
+    "headings": [
+      "staff training HIPAA OSHA bloodborne lessons quiz policy certificates CPR license expiry",
+      "One page, one question, one minute.",
+      "Less than some people tell you.",
+      "A preview, and what that means"
     ]
   },
   {
