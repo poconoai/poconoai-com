@@ -1,7 +1,7 @@
 {
  "schema": "pocono-ai.public-product-manifest.v1",
- "source": "Pocono-AI sn/config/products/catalog.yaml, catalog_version 1; core 461",
- "product_count": 19,
+ "source": "Pocono-AI sn/config/products/catalog.yaml, catalog_version 1; core 462",
+ "product_count": 21,
  "products": [
   {
    "id": "bail_pi",
@@ -135,6 +135,22 @@
    "id": "veterinary",
    "name": "Sentinel Veterinary Edition",
    "website_name": "Veterinary Edition",
+   "stage": "preview",
+   "stage_word": "Preview",
+   "paid_pilot_offered": false
+  },
+  {
+   "id": "security_plan",
+   "name": "Sentinel Security Plan",
+   "website_name": "Security Plan",
+   "stage": "preview",
+   "stage_word": "Preview",
+   "paid_pilot_offered": false
+  },
+  {
+   "id": "tax_firm",
+   "name": "Sentinel Tax Firm Edition",
+   "website_name": "Tax Firm Edition",
    "stage": "preview",
    "stage_word": "Preview",
    "paid_pilot_offered": false

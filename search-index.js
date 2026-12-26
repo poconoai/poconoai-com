@@ -1,4 +1,4 @@
-/* POCONO AI — Search Index v461 | 193 entries. CURATED, not an exhaustive sitemap.
+/* POCONO AI — Search Index v462 | 195 entries. CURATED, not an exhaustive sitemap.
    This index lists the highest-value pages for on-site search. It intentionally
    does NOT include every public HTML page (see sitemap.xml / sitemap.html for the
    full set). To add a page to search, append an entry with url/title/desc/headings
@@ -1673,6 +1673,28 @@ window.POCONO_SEARCH_INDEX = [
       "What should be there, and what is",
       "The check at the start of the day",
       "What it never does"
+    ]
+  },
+  {
+    "url": "for-tax-firms.html",
+    "title": "Tax Firm Edition: Due Dates, Missing Papers, Signatures | Pocono AI",
+    "desc": "Preview. For small tax firms: returns by due date, papers still missing, signatures and letters. It computes no tax and files nothing. Field study February 1 to April 15, 2027.",
+    "headings": [
+      "tax firm tax preparer accountant CPA W-2 1099 K-1 Form 8879 engagement letter IRS notice due dates",
+      "What would slip through in March",
+      "Does it save you time? Help us find out",
+      "What it never does"
+    ]
+  },
+  {
+    "url": "security-plan.html",
+    "title": "Security Plan: Building, Network, Records and People | Pocono AI",
+    "desc": "Preview. A written security plan for any office: forty points, who answers for each and by when. It is no certificate and no legal advice.",
+    "headings": [
+      "written information security plan WISP FTC Safeguards Rule HIPAA IRS Publication 5708 keys locks alarm network backups",
+      "Forty points, in your own words",
+      "Where it can see for itself, it says so",
+      "What it is not"
     ]
   },
   {
