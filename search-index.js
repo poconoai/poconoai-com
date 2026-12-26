@@ -1,4 +1,4 @@
-/* POCONO AI — Search Index v465 | 198 entries. CURATED, not an exhaustive sitemap.
+/* POCONO AI — Search Index v466 | 199 entries. CURATED, not an exhaustive sitemap.
    This index lists the highest-value pages for on-site search. It intentionally
    does NOT include every public HTML page (see sitemap.xml / sitemap.html for the
    full set). To add a page to search, append an entry with url/title/desc/headings
@@ -1673,6 +1673,17 @@ window.POCONO_SEARCH_INDEX = [
       "What should be there, and what is",
       "The check at the start of the day",
       "What it never does"
+    ]
+  },
+  {
+    "url": "renewals.html",
+    "title": "Renewals: The Last Day to Say No | Pocono AI",
+    "desc": "Preview. Finds in contracts how they renew and counts back to the last day to say no, and to the day the letter must leave.",
+    "headings": [
+      "renewals contracts auto-renewal notice period last day to cancel licenses insurance lease subscription",
+      "Not the day it ends. The day you must act.",
+      "Done means sent, and confirmed.",
+      "A preview, and what that means"
     ]
   },
   {
