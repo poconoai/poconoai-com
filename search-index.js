@@ -1546,7 +1546,7 @@ window.POCONO_SEARCH_INDEX = [
   {
     "url": "about.html",
     "title": "About the Founder | Pocono AI, LLC",
-    "desc": "Marcus O'Dell — Founder and Chief Technology Wizard. 20+ years enterprise database architecture, M.A. Psychology Duquesne 2002. Founder-led with strategic advisory support from Travis Vought and a focused team.",
+    "desc": "Marcus O'Dell — Founder and Visionary Technologist. 20+ years enterprise database architecture, M.A. Psychology Duquesne 2002. Founder-led with strategic advisory support from Travis Vought and a focused team.",
     "headings": [
       "The Architecture Came First",
       "Credentials & Technical Stack",
@@ -1583,7 +1583,7 @@ window.POCONO_SEARCH_INDEX = [
   {
     "url": "team.html",
     "title": "Team & Leadership | Pocono AI, LLC",
-    "desc": "The Pocono AI team: Marcus O'Dell (Founder & Chief Technology Wizard), Micah Yoder (interim CEO, returns to CTO), Justin Hockin (CFO), Talia Teiuliyn (Executive / Operations), Jensen Wirth (Business Development), Brian Teague and Gwen Raub (AI Engineering), Travis Vought (Founding Strategic Advisor), Brian Wirth, Micky Dupree, Dr. Shreyash Kesarwani, and in memory of the late Kaylynn Weikel (VP Patient Relations).",
+    "desc": "The Pocono AI team: Marcus O'Dell (Founder and Visionary Technologist), Micah Yoder (interim CEO, returns to CTO), Justin Hockin (CFO), Talia Teiuliyn (Executive / Operations), Jensen Wirth (Business Development), Brian Teague and Gwen Raub (AI Engineering), Travis Vought (Founding Strategic Advisor), Brian Wirth, Micky Dupree, Dr. Shreyash Kesarwani, and in memory of the late Kaylynn Weikel (VP Patient Relations).",
     "headings": [
       "Founder / Leadership",
       "Patient Advocacy / Clinical Outreach",
