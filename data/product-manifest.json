@@ -1,7 +1,7 @@
 {
  "schema": "pocono-ai.public-product-manifest.v1",
- "source": "Pocono-AI sn/config/products/catalog.yaml, catalog_version 1; core 455",
- "product_count": 15,
+ "source": "Pocono-AI sn/config/products/catalog.yaml, catalog_version 1; core 456",
+ "product_count": 16,
  "products": [
   {
    "id": "bail_pi",
@@ -119,6 +119,14 @@
    "id": "pharmacy",
    "name": "Sentinel Pharmacy Edition",
    "website_name": "Pharmacy Edition",
+   "stage": "preview",
+   "stage_word": "Preview",
+   "paid_pilot_offered": false
+  },
+  {
+   "id": "dentistry",
+   "name": "Sentinel Dentistry Edition",
+   "website_name": "Dentistry Edition",
    "stage": "preview",
    "stage_word": "Preview",
    "paid_pilot_offered": false
