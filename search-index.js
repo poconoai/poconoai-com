@@ -1,4 +1,4 @@
-/* POCONO AI — Search Index v463 | 196 entries. CURATED, not an exhaustive sitemap.
+/* POCONO AI — Search Index v464 | 197 entries. CURATED, not an exhaustive sitemap.
    This index lists the highest-value pages for on-site search. It intentionally
    does NOT include every public HTML page (see sitemap.xml / sitemap.html for the
    full set). To add a page to search, append an entry with url/title/desc/headings
@@ -1673,6 +1673,17 @@ window.POCONO_SEARCH_INDEX = [
       "What should be there, and what is",
       "The check at the start of the day",
       "What it never does"
+    ]
+  },
+  {
+    "url": "meeting-room.html",
+    "title": "Meeting Room: Who Does What by When | Pocono AI",
+    "desc": "Preview. Decisions and tasks from a meeting, each tied to the words that were said. Records only when everybody in the room has said yes.",
+    "headings": [
+      "meeting room notes minutes action items decisions tasks recording consent transcription who does what",
+      "One no, and nothing is recorded.",
+      "Decisions and tasks, each with the words behind them.",
+      "A preview, and what that means"
     ]
   },
   {
