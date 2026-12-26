@@ -1230,10 +1230,9 @@ window.POCONO_SEARCH_INDEX = [
   {
     "url": "portal.html",
     "title": "Client Portal | Pocono AI, LLC",
-    "desc": "Client Support Portal — Sentinel Node deployment management and enterprise support access for existing Pocono AI customers.",
+    "desc": "The Pocono AI client portal is not open yet. It is planned for billing, support requests and documents, with no connection to a customer's Sentinel Node.",
     "headings": [
       "Support Portal",
-      "Deployment Management",
       "Ticket System",
       "Documentation"
     ]

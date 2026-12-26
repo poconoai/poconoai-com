@@ -459,5 +459,5 @@ iframe:focus,iframe:focus-visible,iframe:focus-within{outline:3px solid #f2c35a;
 /* 2026-12-26: a side margin for reading text. On 25 pages (Privacy, Terms, the SLA, Pricing, Trust, Security among them)
    the words started at the very edge of the screen. The padding keeps a section's own background full width and its words
    in a column; .page-read is the narrower column of the legal pages. */
-.page-gutter{box-sizing:border-box;padding-left:max(clamp(18px,4vw,40px),calc((100% - 1100px)/2));padding-right:max(clamp(18px,4vw,40px),calc((100% - 1100px)/2))}
-.page-gutter.page-read{padding-left:max(clamp(18px,4vw,40px),calc((100% - 860px)/2));padding-right:max(clamp(18px,4vw,40px),calc((100% - 860px)/2))}
+.page-gutter{box-sizing:border-box;padding-left:max(clamp(18px,4vw,40px),calc((100% - 1100px)/2))!important;padding-right:max(clamp(18px,4vw,40px),calc((100% - 1100px)/2))!important}
+.page-gutter.page-read{padding-left:max(clamp(18px,4vw,40px),calc((100% - 860px)/2))!important;padding-right:max(clamp(18px,4vw,40px),calc((100% - 860px)/2))!important}
