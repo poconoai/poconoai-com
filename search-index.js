@@ -1,4 +1,4 @@
-/* POCONO AI — Search Index v466 | 199 entries. CURATED, not an exhaustive sitemap.
+/* POCONO AI — Search Index v467 | 200 entries. CURATED, not an exhaustive sitemap.
    This index lists the highest-value pages for on-site search. It intentionally
    does NOT include every public HTML page (see sitemap.xml / sitemap.html for the
    full set). To add a page to search, append an entry with url/title/desc/headings
@@ -1673,6 +1673,17 @@ window.POCONO_SEARCH_INDEX = [
       "What should be there, and what is",
       "The check at the start of the day",
       "What it never does"
+    ]
+  },
+  {
+    "url": "for-therapists.html",
+    "title": "For Therapists: Private Notes Kept Apart | Pocono AI",
+    "desc": "Preview. Progress notes to sign, private notes only their author can open, plans, authorizations, releases and estimates.",
+    "headings": [
+      "therapists psychotherapy notes progress notes treatment plan authorization release of information good faith estimate counselor psychologist",
+      "Not two folders. Two different doors.",
+      "It words. It does not think for you.",
+      "A preview, and what that means"
     ]
   },
   {
