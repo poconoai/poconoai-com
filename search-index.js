@@ -1,4 +1,4 @@
-/* POCONO AI — Search Index v469 | 202 entries. CURATED, not an exhaustive sitemap.
+/* POCONO AI — Search Index v470 | 203 entries. CURATED, not an exhaustive sitemap.
    This index lists the highest-value pages for on-site search. It intentionally
    does NOT include every public HTML page (see sitemap.xml / sitemap.html for the
    full set). To add a page to search, append an entry with url/title/desc/headings
@@ -1673,6 +1673,17 @@ window.POCONO_SEARCH_INDEX = [
       "What should be there, and what is",
       "The check at the start of the day",
       "What it never does"
+    ]
+  },
+  {
+    "url": "work-safety.html",
+    "title": "Safety: The Injury Log, and What Is Dangerous | Pocono AI",
+    "desc": "Preview. OSHA&rsquo;s questions for each injury, the hours to call, the yearly summary, dangers and checks.",
+    "headings": [
+      "safety OSHA 300 300A 301 log injury recordable first aid near miss hazard inspection",
+      "The rule asks. You answer. You decide.",
+      "Anybody can tell. Somebody has to fix it.",
+      "A preview, and what that means"
     ]
   },
   {
