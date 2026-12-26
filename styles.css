@@ -481,6 +481,9 @@ main .pbd-demo-link,main .pbd-demo-link-btns,main .gr-status,main .field{flex-wr
 main .field .v,main .gr-status span{min-width:0;overflow-wrap:anywhere}
 main table.ts-table{overflow-x:auto}
 main .vs-grid,main .vs-row{min-width:0!important}
+main [style*="repeat(3,1fr)"],main [style*="repeat(3, 1fr)"],main [style*="repeat(4,1fr)"],main [style*="repeat(4, 1fr)"]{grid-template-columns:minmax(0,1fr)!important}
+main .section-divider h2{white-space:normal}
+main p{overflow-wrap:anywhere}
 body>#app{grid-template-columns:minmax(0,1fr)!important}
 }
 @media (max-width:900px){
