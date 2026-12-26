@@ -758,7 +758,7 @@
                 <div class="spec-item">
                     <div class="spec-label">Support</div>
                     <div class="spec-value">Dell ProSupport Plus &mdash; 4-Hour Onsite</div>
-                    <div class="spec-note">4-hour on-site response for parts and labor &middot; Mission-critical SLA &middot; Pocono AI remote monitoring layer</div>
+                    <div class="spec-note">4-hour on-site response for parts and labor &middot; Mission-critical SLA &middot; Pocono AI looks after the software</div>
                 </div>
             </div>
             <div class="haas-callout" style="border-left-color:#A78BFA;background:rgba(167,139,250,0.06);border-color:rgba(167,139,250,0.25);">
@@ -770,6 +770,108 @@
     </section>
 
     <hr class="tier-divider">
+
+    <!-- 2026-12-26: this page and specs.html ("Master Specifications") became one page. The part numbers are this page's; what follows came from the other. -->
+    <section class="page-gutter" style="margin-top:40px;" aria-labelledby="which-size">
+        <h2 id="which-size" style="color:var(--white);margin:0 0 10px;border-bottom:none;font-size:1.4em;">Which size fits</h2>
+        <p style="color:var(--light-text);line-height:1.75;margin:0 0 16px;max-width:760px;">Planning figures for a first conversation, not measurements. We measure on your own documents during the pilot.</p>
+        <div style="overflow-x:auto;"><table style="width:100%;border-collapse:collapse;font-size:0.9em;color:var(--light-text);">
+            <thead><tr style="text-align:left;border-bottom:1px solid rgba(255,255,255,0.15);"><th style="padding:10px 12px 10px 0;">Size</th><th style="padding:10px 12px;">People at the same time</th><th style="padding:10px 12px;">Searchable passages</th><th style="padding:10px 12px;">Local AI model</th><th style="padding:10px 12px;">Typical office</th></tr></thead>
+            <tbody>
+            <tr style="border-bottom:1px solid rgba(255,255,255,0.07);"><th scope="row" style="text-align:left;padding:10px 12px 10px 0;color:var(--white);">Sentinel Baseline</th><td style="padding:10px 12px;">1 to 3</td><td style="padding:10px 12px;">up to 500,000</td><td style="padding:10px 12px;">7B to 14B</td><td style="padding:10px 12px;">Solo practice, a paid pilot</td></tr>
+            <tr style="border-bottom:1px solid rgba(255,255,255,0.07);"><th scope="row" style="text-align:left;padding:10px 12px 10px 0;color:var(--white);">Sentinel Standard</th><td style="padding:10px 12px;">5 to 15</td><td style="padding:10px 12px;">up to 2 million</td><td style="padding:10px 12px;">up to about 32B</td><td style="padding:10px 12px;">Practice with several providers</td></tr>
+            <tr><th scope="row" style="text-align:left;padding:10px 12px 10px 0;color:var(--white);">Sentinel Enterprise</th><td style="padding:10px 12px;">25 and more</td><td style="padding:10px 12px;">10 million and more</td><td style="padding:10px 12px;">70B and larger</td><td style="padding:10px 12px;">Several clinics, a busy firm</td></tr>
+            </tbody></table></div>
+        <p style="color:var(--muted);font-size:0.85em;line-height:1.7;margin:14px 0 0;">A second box that stands ready can be planned with you. Switching over to it by itself is not part of today&rsquo;s software. When a disk is replaced, Dell offers terms under which you keep the old one; ask for them if your records are on it.</p>
+    </section>
+
+    <section class="page-gutter" aria-label="Network, in and out">
+    <div style="background:linear-gradient(135deg,rgba(0,163,255,0.07),rgba(5,22,34,0.97));border:1px solid rgba(0,163,255,0.22);border-radius:14px;padding:32px 36px;margin:40px 0 0;">
+        <span style="color:var(--ai-blue);font-weight:700;text-transform:uppercase;letter-spacing:0.15em;font-size:0.72em;display:block;margin-bottom:10px;">For IT Directors &amp; Technical Auditors</span>
+        <h2 style="color:var(--white);margin:0 0 18px;border-bottom:none;font-size:1.35em;">Network Topology: Inbound vs. Outbound — The Full Picture</h2>
+        <p style="color:var(--light-text);line-height:1.8;margin-bottom:22px;">Zero-egress does not mean zero network connectivity. It means <strong style="color:var(--white);">zero outbound data transmission during inference and operation.</strong> A skeptical IT director deserves a precise answer to the obvious question: if it's isolated, how do model weights and security patches get in?</p>
+
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin-bottom:22px;">
+            <div style="background:rgba(224,90,90,0.07);border:1px solid rgba(224,90,90,0.25);border-radius:10px;padding:20px 22px;">
+                <div style="color:var(--danger);font-weight:700;font-size:0.72em;text-transform:uppercase;letter-spacing:0.12em;margin-bottom:10px;">&#8856; Blocked — Outbound</div>
+                <ul style="color:var(--light-text);font-size:0.85em;line-height:1.9;padding-left:18px;margin:0;">
+                    <li>All outbound internet routes, at the network boundary. One exception, off unless a practice asks for it: the <a href="/medical-interoperability.html#mychart">connection to Epic</a>, to the one server the practice names</li>
+                    <li>No PHI transmission during inference — ever</li>
+                    <li>No telemetry, heartbeat, or phone-home to vendor</li>
+                    <li>No cloud API calls for model inference or retrieval</li>
+                    <li>No outbound logging to external SIEM</li>
+                </ul>
+            </div>
+            <div style="background:rgba(34,197,94,0.07);border:1px solid rgba(34,197,94,0.25);border-radius:10px;padding:20px 22px;">
+                <div style="color:var(--success);font-weight:700;font-size:0.72em;text-transform:uppercase;letter-spacing:0.12em;margin-bottom:10px;">&#10003; Permitted — Controlled Inbound</div>
+                <ul style="color:var(--light-text);font-size:0.85em;line-height:1.9;padding-left:18px;margin:0;">
+                    <li>Authorized clinical workstations on isolated VLAN (inbound only)</li>
+                    <li>EHR PDF export via secure local share — staff-initiated</li>
+                    <li>Offline update &amp; model-refresh media: checked against a trusted Ed25519 release key before staging</li>
+                    <li>Program upgrades: a new package from Pocono AI, checked against its published SHA-256</li>
+                    <li>Offline media that is unsigned, altered, from an unknown or revoked key, or older than what is installed is rejected</li>
+                </ul>
+            </div>
+        </div>
+
+        <div style="background:rgba(0,0,0,0.35);border-radius:10px;padding:18px 22px;">
+            <div style="color:var(--teal);font-weight:700;font-size:0.75em;text-transform:uppercase;letter-spacing:0.12em;margin-bottom:10px;">Offline Update &amp; Model-Refresh Custody — How It Works</div>
+            <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;">
+                <div style="text-align:center;padding:14px 10px;">
+                    <div style="color:var(--ai-blue);font-size:1.4em;font-weight:800;margin-bottom:6px;">&#9312;</div>
+                    <div style="color:var(--white);font-size:0.8em;font-weight:700;margin-bottom:4px;">Package Prepared</div>
+                    <div style="color:var(--muted);font-size:0.72em;line-height:1.5;">Pocono AI signs the update or model-refresh manifest with an Ed25519 release key and records the package&rsquo;s SHA-256.</div>
+                </div>
+                <div style="text-align:center;padding:14px 10px;border-left:1px solid rgba(255,255,255,0.06);">
+                    <div style="color:var(--ai-blue);font-size:1.4em;font-weight:800;margin-bottom:6px;">&#9313;</div>
+                    <div style="color:var(--white);font-size:0.8em;font-weight:700;margin-bottom:4px;">USB Delivery</div>
+                    <div style="color:var(--muted);font-size:0.72em;line-height:1.5;">The package arrives on USB media, or is copied in from an administrator&rsquo;s workstation. Nothing runs automatically from removable media.</div>
+                </div>
+                <div style="text-align:center;padding:14px 10px;border-left:1px solid rgba(255,255,255,0.06);">
+                    <div style="color:var(--ai-blue);font-size:1.4em;font-weight:800;margin-bottom:6px;">&#9314;</div>
+                    <div style="color:var(--white);font-size:0.8em;font-weight:700;margin-bottom:4px;">Signature Verified</div>
+                    <div style="color:var(--muted);font-size:0.72em;line-height:1.5;">Sentinel Node checks the SHA-256, the trusted release key, the Ed25519 signature and a rollback rule before staging. Any failure is rejected.</div>
+                </div>
+                <div style="text-align:center;padding:14px 10px;border-left:1px solid rgba(255,255,255,0.06);">
+                    <div style="color:var(--success);font-size:1.4em;font-weight:800;margin-bottom:6px;">&#9315;</div>
+                    <div style="color:var(--white);font-size:0.8em;font-weight:700;margin-bottom:4px;">Applied &amp; Logged</div>
+                    <div style="color:var(--muted);font-size:0.72em;line-height:1.5;">Staged for the installer. Every check is written to the audit record, with no prompts, drafts or patient content in it.</div>
+                </div>
+            </div>
+        </div>
+        <p style="color:var(--muted);font-size:0.78em;margin:14px 0 0;line-height:1.6;">This check covers offline update and model-refresh media. Upgrading the installed program itself is separate: a new package from Pocono AI, compared against its published SHA-256. Customers and their IT partner keep custody of any USB media and of the release keys they trust.</p>
+    </div>
+    </section>
+
+    <section class="page-gutter" aria-label="Software underneath every product">
+    <div style="margin:40px 0 0;border:1px solid rgba(0,194,168,0.22);border-radius:14px;overflow:hidden;background:linear-gradient(155deg,rgba(8,15,28,0.9),rgba(5,22,34,0.7));">
+      <div style="background:rgba(0,194,168,0.05);border-bottom:1px solid rgba(0,194,168,0.18);padding:12px 26px;display:flex;align-items:center;gap:12px;flex-wrap:wrap;">
+        <span style="display:inline-flex;align-items:center;gap:7px;color:#00c2a8;font-size:0.68em;font-weight:700;text-transform:uppercase;letter-spacing:0.16em;"><span style="width:6px;height:6px;border-radius:50%;background:#00c2a8;box-shadow:0 0 8px rgba(0,194,168,0.6);"></span>Control-Plane Software</span>
+        <span style="color:#8fa9bb;font-size:0.72em;">in the software today</span>
+      </div>
+      <div style="padding:26px 30px;">
+        <h2 style="color:var(--white);margin:0 0 10px;border-bottom:none;font-size:1.2em;">What the software does underneath every product</h2>
+        <p style="color:var(--light-text);line-height:1.7;margin:0 0 18px;font-size:0.9em;max-width:780px;">The capabilities below are present in the package. Not every production connector and model is live by default &mdash; production retrieval, enterprise identity bindings, and external connectors remain deployment-configurable.</p>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px;">
+          <div style="background:rgba(0,194,168,0.04);border:1px solid rgba(0,194,168,0.14);border-radius:8px;padding:12px 14px;color:var(--light-text);font-size:0.85em;line-height:1.5;">Regulated local authentication &amp; named-user posture</div>
+          <div style="background:rgba(0,194,168,0.04);border:1px solid rgba(0,194,168,0.14);border-radius:8px;padding:12px 14px;color:var(--light-text);font-size:0.85em;line-height:1.5;">Identity-provider connector framework <span style="color:var(--muted);">(governed; disabled by default)</span></div>
+          <div style="background:rgba(0,194,168,0.04);border:1px solid rgba(0,194,168,0.14);border-radius:8px;padding:12px 14px;color:var(--light-text);font-size:0.85em;line-height:1.5;">Controlled folder ingestion with scope &amp; label metadata</div>
+          <div style="background:rgba(0,194,168,0.04);border:1px solid rgba(0,194,168,0.14);border-radius:8px;padding:12px 14px;color:var(--light-text);font-size:0.85em;line-height:1.5;">External connector framework <span style="color:var(--muted);">(governed; dry-run by default)</span></div>
+          <div style="background:rgba(0,194,168,0.04);border:1px solid rgba(0,194,168,0.14);border-radius:8px;padding:12px 14px;color:var(--light-text);font-size:0.85em;line-height:1.5;">Local deterministic retrieval fallback</div>
+          <div style="background:rgba(0,194,168,0.04);border:1px solid rgba(0,194,168,0.14);border-radius:8px;padding:12px 14px;color:var(--light-text);font-size:0.85em;line-height:1.5;">Optional Qdrant retrieval path <span style="color:var(--muted);">(deployment-configurable)</span></div>
+          <div style="background:rgba(0,194,168,0.04);border:1px solid rgba(0,194,168,0.14);border-radius:8px;padding:12px 14px;color:var(--light-text);font-size:0.85em;line-height:1.5;">Audit Proxy local LLM gateway <span style="color:var(--muted);">(no direct app-to-LLM path)</span></div>
+          <div style="background:rgba(0,194,168,0.04);border:1px solid rgba(0,194,168,0.14);border-radius:8px;padding:12px 14px;color:var(--light-text);font-size:0.85em;line-height:1.5;">OCR confidence gate <span style="color:var(--muted);">(default 95%)</span></div>
+          <div style="background:rgba(0,194,168,0.04);border:1px solid rgba(0,194,168,0.14);border-radius:8px;padding:12px 14px;color:var(--light-text);font-size:0.85em;line-height:1.5;">Professional packet export with evidence appendix &amp; manifest</div>
+          <div style="background:rgba(0,194,168,0.04);border:1px solid rgba(0,194,168,0.14);border-radius:8px;padding:12px 14px;color:var(--light-text);font-size:0.85em;line-height:1.5;">Golden-case regression harness <span style="color:var(--muted);">(regression, not certification)</span></div>
+          <div style="background:rgba(0,194,168,0.04);border:1px solid rgba(0,194,168,0.14);border-radius:8px;padding:12px 14px;color:var(--light-text);font-size:0.85em;line-height:1.5;">Local-only metrics dashboard <span style="color:var(--muted);">(not telemetry by default)</span></div>
+          <div style="background:rgba(0,194,168,0.04);border:1px solid rgba(0,194,168,0.14);border-radius:8px;padding:12px 14px;color:var(--light-text);font-size:0.85em;line-height:1.5;">Backup / restore / redacted support bundle</div>
+          <div style="background:rgba(0,194,168,0.04);border:1px solid rgba(0,194,168,0.14);border-radius:8px;padding:12px 14px;color:var(--light-text);font-size:0.85em;line-height:1.5;">Signed offline update &amp; model-refresh custody <span style="color:var(--muted);">(Ed25519, trusted keys, rollback checks)</span></div>
+          <div style="background:rgba(0,194,168,0.04);border:1px solid rgba(0,194,168,0.14);border-radius:8px;padding:12px 14px;color:var(--light-text);font-size:0.85em;line-height:1.5;">Compliance evidence binder <span style="color:var(--muted);">(internal readiness map, not certification)</span></div>
+        </div>
+        <p style="color:var(--muted);font-size:0.8em;line-height:1.6;margin:16px 0 0;font-style:italic;max-width:780px;">This is a pilot-candidate scaffold, not a production certification. It is not a HIPAA, legal, NIST, or ISO certification, and does not replace physician or attorney judgment. <a href="sentinel-pilot-scaffold.html" style="color:var(--teal,#00c2a8);text-decoration:none;font-weight:600;">See the full Pilot-Scaffold Update &rarr;</a></p>
+      </div>
+    </div>
+    </section>
 
     <!-- v404 2026-12 refresh (S17): the Dell Financial Services / APEX financing table (36-month, 3.99% APR,
          "$1 buyout", capital purchase estimates) was removed. Sentinel Node is offered as a Pocono AI-owned managed
@@ -789,7 +891,7 @@
                 <li style="margin-bottom:8px;"><strong style="color:var(--white);">Software Installation</strong> &mdash; Ollama for the local models, PostgreSQL for records, the Sentinel Node&rsquo;s local search (with Qdrant vector search when configured), and the Pocono AI application, checked against sample documents before go-live.</li>
                 <li style="margin-bottom:8px;"><strong style="color:var(--white);">Dell ProSupport Hardware Coverage</strong> &mdash; Hardware fault response by Dell&rsquo;s field service organization. Pocono AI handles the software and AI layer; Dell handles the iron.</li>
                 <li style="margin-bottom:8px;"><strong style="color:var(--white);">Ongoing Monitoring &amp; Updates</strong> &mdash; Model refreshes arrive as offline packages checked against a trusted Ed25519 release key before staging; program upgrades arrive as a new package checked against its published SHA-256. No remote access to patient or client data.</li>
-                <li><strong style="color:var(--white);">Agreements &amp; Documentation</strong> &mdash; A Business Associate Agreement is provided to medical customers in writing during pilot scoping. Sentinel Node is designed for HIPAA-aligned workflows; it is not a HIPAA certification, and compliance remains the practice&rsquo;s responsibility. For law firms, privilege decisions stay with the attorney.</li>
+                <li><strong style="color:var(--white);">Agreements &amp; Documentation</strong> &mdash; A Business Associate Agreement is provided to medical customers in writing during pilot scoping. Sentinel Node is designed for HIPAA-aligned workflows; it is not a HIPAA certification, and compliance remains the practice&rsquo;s responsibility. For law firms, privilege decisions stay with the attorney. The licensed professional checks every AI draft against the passages it cites before relying on it.</li>
             </ul>
         </div>
     </section>

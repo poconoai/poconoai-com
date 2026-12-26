@@ -1016,19 +1016,6 @@ window.POCONO_SEARCH_INDEX = [
     ]
   },
   {
-    "url": "specs.html",
-    "title": "Technical Specifications | Pocono AI, LLC",
-    "desc": "Technical specifications for the Sentinel Node — Secure, auditable, on-premises AI infrastructure for HIPAA-regulated industries.",
-    "headings": [
-      "Hardware Specifications",
-      "Software Stack",
-      "Network Requirements",
-      "Security Specifications",
-      "Compliance Boundaries",
-      "Offline Update Custody"
-    ]
-  },
-  {
     "url": "solutions.html",
     "title": "Solutions Overview | Pocono AI, LLC",
     "desc": "Sovereign local AI for independent medical practices, law firms, and healthcare organizations. On-premises, zero-telemetry.",

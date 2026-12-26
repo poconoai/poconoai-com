@@ -650,12 +650,6 @@
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://poconoai.com/specs.html</loc>
-    <lastmod>2026-12-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://poconoai.com/start-here.html</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
