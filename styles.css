@@ -472,7 +472,7 @@ main [style*="minmax(24"],main [style*="minmax(25"],main [style*="minmax(26"],ma
 main a,main code,main pre,main td{overflow-wrap:anywhere}
 main a{max-width:100%;box-sizing:border-box;white-space:normal!important}
 main [style*="min-width:2"],main [style*="min-width: 2"],main [style*="flex-shrink:0"]{min-width:0!important;flex-shrink:1!important;max-width:100%}
-main .tr-grid,main .dual-use-grid,main .ba-cols,main .qb-facts,main .ev-row,main .grid.two,main ol.inv-eval-list{grid-template-columns:minmax(0,1fr)!important}
+main .tr-grid,main .dual-use-grid,main .ba-cols,main .qb-facts,main .ev-row,main .grid.two,main .grid.g2,main .grid.g3,main .rh-grid-2,.wf-steps-wrap,main ol.inv-eval-list{grid-template-columns:minmax(0,1fr)!important}
 main .evidence-row{grid-template-columns:28px minmax(0,1fr)!important}
 section [style*="min-width:2"]{min-width:0!important}
 .pbd-demo-link-btns{flex-shrink:1!important;max-width:100%}
@@ -485,6 +485,7 @@ main [style*="repeat(3,1fr)"],main [style*="repeat(3, 1fr)"],main [style*="repea
 main .section-divider h2{white-space:normal}
 main p{overflow-wrap:anywhere}
 body>#app{grid-template-columns:minmax(0,1fr)!important}
+.grid.g2,.grid.g3,.rh-grid-2{grid-template-columns:minmax(0,1fr)!important}
 }
 @media (max-width:900px){
 main .arch-row{flex-wrap:wrap;row-gap:10px}
