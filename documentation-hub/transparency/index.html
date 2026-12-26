@@ -73,10 +73,175 @@
   .hub-disc{ font-size:0.86em;line-height:1.7;max-width:880px; }
   @media (max-width:640px){ .hub-hero h1{ font-size:1.8em; } .hub-nav{ width:100%;margin-left:0; } }
 </style>
+<link rel="stylesheet" href="/nav-v2026.css?v=453">
+<link rel="stylesheet" href="/nav-standalone.css?v=453">
 </head>
 <body class="hub">
-<div id="hitl-notice" style="background:#0a1929;padding:4px 16px;text-align:center;font-size:12px;color:#a3b2c4;border-bottom:1px solid rgba(255,255,255,0.06);letter-spacing:0.01em;">Human-in-the-Loop required: licensed professionals verify all outputs before clinical or legal action</div>
+
 <a class="hub-skip" href="#hub-main">Skip to content</a>
+<!-- INCLUDE:HEADER -->
+<!-- v399 desktop-nav normalization: 7 primary items + More dropdown (2026-06-19) -->
+<!-- menu (2026-12-09): Physicians · Attorneys · Contractors · Products ▾ · Sentinel Node · Living Echo · Contact · More ▾ (Marc 21:16: keep "Contractors" in the bar; 21:55: Bill What You Built / contractors and Founder Mode must be findable from the menu and search): Contractors opens /for-contractors.html (Bill What You Built for the trades); Products is now a dropdown naming all 12 products of the build's catalog; the phone menu lists all 12 too -->
+<div id="hitl-notice" style="background:#0a1929;padding:4px 16px;text-align:center;font-size:12px;color:#a3b2c4;border-bottom:1px solid rgba(255,255,255,0.06);letter-spacing:0.01em;">Human-in-the-Loop required: licensed professionals verify all outputs before clinical or legal action</div>
+<header role="banner">
+  <div class="header-inner">
+    <a href="/" class="logo" aria-label="Pocono AI Home">
+      <img src="/logo.svg?v=453" alt="" width="36" height="36" decoding="async" loading="eager" aria-hidden="true" style="display:inline-block;">
+      Pocono <span>AI</span>
+    </a>
+    <nav id="desktop-nav" aria-label="Main navigation">
+      <div class="nav-item"><a href="/for-physicians.html" class="nav-direct">Physicians</a></div>
+      <div class="nav-item"><a href="/for-dentists.html" class="nav-direct" title="Sentinel Dental — the tooth chart, perio chart and insurance paperwork, on a box in your office">Dentists</a></div>
+      <div class="nav-item"><a href="/for-attorneys.html" class="nav-direct">Attorneys</a></div>
+      <div class="nav-item"><a href="/for-contractors.html" class="nav-direct" data-nav-contractors title="Bill What You Built — for contractors and the trades: find work you did but did not bill">Contractors</a></div>
+      <div class="nav-item" data-dropdown="menu-products">
+        <button type="button" class="nav-toggle" aria-haspopup="true" aria-expanded="false" aria-controls="menu-products">Products <span class="nav-chevron" aria-hidden="true">&#9662;</span></button>
+      </div>
+      <div class="nav-item"><a href="/sentinel-node.html" class="nav-direct nav-hub" style="color:#d5a94f;border:1px solid rgba(213,169,79,0.45);border-radius:999px;padding:6px 13px;">Sentinel Node</a></div>
+      <div class="nav-item"><a href="/living-memorials/" class="nav-direct">Living Echo</a></div>
+      <div class="nav-item"><a href="/contact.html" class="nav-direct">Contact</a></div>
+      <div class="nav-item" data-dropdown="menu-more">
+        <button type="button" class="nav-toggle" aria-haspopup="true" aria-expanded="false" aria-controls="menu-more">More <span class="nav-chevron" aria-hidden="true">&#9662;</span></button>
+      </div>
+    </nav>
+    <div class="header-actions">
+      <a href="/contact.html#pilot" class="nav-cta nav-cta-primary">Request a Pilot</a>
+      <button type="button" class="pa-search-trigger" data-search-open aria-label="Search (press / or Ctrl-K)" aria-haspopup="dialog" aria-expanded="false">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <span class="pa-st-label">Search</span><kbd data-pa-keyhint>Ctrl K</kbd>
+      </button>
+      <button type="button" class="header-icon-btn" id="mobile-menu" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-nav-panel">
+        <span class="hamburger" aria-hidden="true"><span></span><span></span><span></span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- v443 (2026-12-23): 13 products: Oil & Gas Industrial Edition (preview) added to the Products menu, the More menu and the phone menu. -->
+<!-- "Products" dropdown (2026-12-09): the products of the Sentinel Node catalog, by name (sibling of <header>, wired by nav.js via data-dropdown="menu-products"). -->
+<div class="nav-dropdown nav-mega" id="menu-products" data-cols="2" aria-label="Products">
+  <a href="/solutions.html#products" class="nav-mega-feature">All 13 products, compared <span aria-hidden="true">&rarr;</span></a>
+  <div class="nav-mega-inner">
+    <div class="nav-mega-col">
+      <p class="nav-dd-section">For businesses that bill for their work</p>
+      <a href="/for-physicians.html">Medical Edition &middot; physicians</a>
+      <a href="/for-dentists.html">Sentinel Dental &middot; dentists</a>
+      <a href="/for-attorneys.html">Legal Edition &middot; attorneys</a>
+      <a href="/for-contractors.html">Bill What You Built &middot; contractors</a>
+      <a href="/engineering-drafting/">Drafting &amp; Engineering</a>
+      <a href="/oil-gas.html">Oil &amp; Gas Industrial Edition</a>
+      <a href="/bail-pi.html">Bail &amp; PI Desk</a>
+      <a href="/enterprise.html">Enterprise team workspace</a>
+      <a href="/living-memorials/enterprise-estate-continuity.html">Estate Continuity</a>
+      <a href="/founder-node.html">Founder Mode &middot; Founder Node</a>
+    </div>
+    <div class="nav-mega-col">
+      <p class="nav-dd-section">For people and households</p>
+      <a href="/sentinel-home/">Home Node &middot; Home Mode</a>
+      <a href="/rehability/">Memory Helper &amp; Rehability</a>
+      <a href="/daylight.html">Daylight</a>
+      <a href="/living-memorials/">Your Living Echo</a>
+      <a href="/veteran-node/">Veteran Node</a>
+      <p class="nav-dd-section">Start here</p>
+      <a href="/pricing.html">Pricing</a>
+      <a href="/pilot-program.html">Pilot Program</a>
+      <span class="sn-demo-soon" style="cursor:default;opacity:0.85;text-decoration:none;" title="The live demonstrator is being set up">Live demo coming soon</span><!--sn-live-demo:PGEgaHJlZj0iaHR0cHM6Ly9kZW1vLnlvdXJsaXZpbmdlY2hvLmNvbS9nb2xkZW4tcGF0aHMiIHRhcmdldD0iX2JsYW5rIiByZWw9Im5vb3BlbmVyIiBkYXRhLWxpdmUtZGVtbz0iYWxsIj5UcnkgaXQgbGl2ZSAoeW91cmxpdmluZ2VjaG8uY29tKTxzcGFuIGFyaWEtaGlkZGVuPSJ0cnVlIj4mbmJzcDsmIzg1OTk7PC9zcGFuPjxzcGFuIHN0eWxlPSJwb3NpdGlvbjphYnNvbHV0ZTt3aWR0aDoxcHg7aGVpZ2h0OjFweDttYXJnaW46LTFweDtvdmVyZmxvdzpoaWRkZW47Y2xpcDpyZWN0KDAgMCAwIDApO3doaXRlLXNwYWNlOm5vd3JhcDtib3JkZXI6MDsiPiAob3BlbnMgeW91cmxpdmluZ2VjaG8uY29tIGluIGEgbmV3IHRhYik8L3NwYW4+PC9hPg==-->
+    </div>
+  </div>
+</div>
+
+<!-- "More" overflow dropdown — sibling of <header> so position:fixed escapes header's stacking context. Wired by nav.js via data-dropdown="menu-more". -->
+<div class="nav-dropdown" id="menu-more" aria-label="More navigation">
+  <p class="nav-dd-section">Products</p>
+  <a href="/solutions.html#products" style="font-weight:700;">All 13 products &rarr;</a>
+  <a href="/for-contractors.html">Contractors &middot; Bill What You Built</a>
+  <a href="/founder-node.html">Founder Mode</a>
+  <a href="/oil-gas.html">Oil &amp; Gas Industrial Edition</a>
+  <p class="nav-dd-section">Capabilities</p>
+  <a href="/evidence-room.html">Evidence Room</a>
+  <a href="/evidence-packages.html">Evidence Packages</a>
+  <a href="/push-button-deliverables.html">Push-Button Deliverables</a>
+  <a href="/pilot-readiness-kit.html">Pilot Kit</a>
+  <a href="/pilot-program.html">Pilot Program</a>
+  <a href="/how-it-works.html">How It Works</a>
+  <p class="nav-dd-section">Hubs &amp; Company</p>
+  <a href="/training.html">Training Hub</a>
+  <a href="/documentation-hub/">Document Hub</a>
+  <a href="/global/">Global Hub</a>
+  <a href="/investors-hub.html">Investor Hub</a>
+  <a href="/valuation-dashboard.html">Valuation Dashboard</a>
+  <a href="/about.html">About</a>
+  <a href="/videos.html">Films</a>
+  <a href="/careers.html">Careers &middot; We&rsquo;re hiring</a>
+  <p class="nav-dd-section">Trust &amp; Legal</p>
+  <a href="/where-we-are.html">Where the Software Stands</a>
+  <a href="/transparency.html">Transparency</a>
+  <a href="/audit.html">Audit Log</a>
+  <a href="/privacy.html">Privacy</a>
+  <a href="/terms.html">Terms</a>
+  <a href="/sitemap.html">Sitemap</a>
+</div>
+<!-- Site search is provided by the self-contained search.js asset (command palette: / or Ctrl/Cmd-K). -->
+
+<!-- Mobile panel: full-screen slide-in. v396 nav — hub tiles + grouped links + Sentinel Node + Engineering. -->
+<nav id="mobile-nav-panel" aria-label="Mobile navigation" aria-hidden="true" inert role="dialog" aria-modal="true">
+
+  <!-- Hub tiles: Sentinel Node, Documentation Hub, Training Hub, Global Hub -->
+  <div style="padding:14px 16px 10px;border-bottom:1px solid rgba(255,255,255,0.07);">
+    <p style="font-size:0.65em;font-weight:700;text-transform:uppercase;letter-spacing:0.15em;color:rgba(255,255,255,0.28);margin:0 0 10px;padding:0 2px;">Hubs</p>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">
+      <a href="/sentinel-node.html" style="display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:56px;background:rgba(213,169,79,0.1);border:1px solid rgba(213,169,79,0.35);border-radius:10px;color:#d5a94f;text-decoration:none;font-size:0.76em;font-weight:700;text-align:center;padding:8px 4px;line-height:1.3;">Sentinel Node</a>
+      <a href="/documentation-hub/" style="display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:56px;background:rgba(0,194,168,0.1);border:1px solid rgba(0,194,168,0.35);border-radius:10px;color:#00c2a8;text-decoration:none;font-size:0.76em;font-weight:700;text-align:center;padding:8px 4px;line-height:1.3;">Docs Hub</a>
+      <a href="/training.html" style="display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:56px;background:rgba(167,139,250,0.1);border:1px solid rgba(167,139,250,0.35);border-radius:10px;color:#a78bfa;text-decoration:none;font-size:0.76em;font-weight:700;text-align:center;padding:8px 4px;line-height:1.3;">Training Hub</a>
+      <a href="/global/" style="display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:56px;background:rgba(122,240,220,0.07);border:1px solid rgba(122,240,220,0.3);border-radius:10px;color:#7af0dc;text-decoration:none;font-size:0.76em;font-weight:700;text-align:center;padding:8px 4px;line-height:1.3;">Global Hub</a>
+    </div>
+  </div>
+
+  <!-- every product, by name (2026-12-09) -->
+  <div class="mob-static-links" aria-label="Products">
+    <p style="font-size:0.65em;font-weight:700;text-transform:uppercase;letter-spacing:0.15em;color:rgba(255,255,255,0.28);margin:0;padding:14px 22px 4px;">Products</p>
+    <a href="/solutions.html#products" style="font-weight:700;">All 13 products</a>
+    <a href="/for-physicians.html">Medical Edition (physicians)</a>
+    <a href="/for-dentists.html">Sentinel Dental (dentists)</a>
+    <a href="/for-attorneys.html">Legal Edition (attorneys)</a>
+    <a href="/for-contractors.html">Contractors (Bill What You Built)</a>
+    <a href="/engineering-drafting/">Drafting &amp; Engineering</a>
+    <a href="/oil-gas.html">Oil &amp; Gas Industrial Edition</a>
+    <a href="/bail-pi.html">Bail &amp; PI Desk</a>
+    <a href="/enterprise.html">Enterprise team workspace</a>
+    <a href="/living-memorials/enterprise-estate-continuity.html">Estate Continuity</a>
+    <a href="/founder-node.html">Founder Mode (Founder Node)</a>
+    <a href="/sentinel-home/">Home Node (Home Mode)</a>
+    <a href="/rehability/" style="color:#a78bfa;font-weight:700;">Memory Helper &amp; Rehability</a>
+    <a href="/daylight.html">Daylight</a>
+    <a href="/living-memorials/">Your Living Echo</a>
+    <a href="/veteran-node/">Veteran Node</a>
+  </div>
+
+  <!-- Core paths -->
+  <div class="mob-static-links">
+    <a href="/">Home</a>
+    <a href="/pilot-program.html">Pilot Program</a>
+    <a href="/how-it-works.html">How It Works</a>
+    <a href="/trust.html">Trust &amp; Audit</a>
+    <a href="/pricing.html">Pricing</a>
+    <a href="/contact.html">Contact</a>
+    <a href="/about.html">About</a>
+    <a href="/videos.html">Films</a>
+    <a href="/careers.html">Careers &middot; We&rsquo;re hiring</a>
+    <a href="/team.html" style="color:rgba(255,255,255,0.6);">Team &amp; Leadership</a>
+    <a href="/valuation-dashboard.html" style="color:rgba(255,255,255,0.6);">Valuation Dashboard</a>
+    <span class="sn-demo-soon" style="color:rgba(255,255,255,0.6);cursor:default;opacity:0.85;text-decoration:none;" title="The live demonstrator is being set up">Live demonstrator: coming soon</span><!--sn-live-demo:PGEgaHJlZj0iaHR0cHM6Ly9kZW1vLnlvdXJsaXZpbmdlY2hvLmNvbS9nb2xkZW4tcGF0aHMiIHRhcmdldD0iX2JsYW5rIiByZWw9Im5vb3BlbmVyIiBkYXRhLWxpdmUtZGVtbz0iYWxsIiBzdHlsZT0iY29sb3I6cmdiYSgyNTUsMjU1LDI1NSwwLjYpOyI+TGl2ZSBkZW1vbnN0cmF0b3I8c3BhbiBhcmlhLWhpZGRlbj0idHJ1ZSI+Jm5ic3A7JiM4NTk5Ozwvc3Bhbj48c3BhbiBzdHlsZT0icG9zaXRpb246YWJzb2x1dGU7d2lkdGg6MXB4O2hlaWdodDoxcHg7bWFyZ2luOi0xcHg7b3ZlcmZsb3c6aGlkZGVuO2NsaXA6cmVjdCgwIDAgMCAwKTt3aGl0ZS1zcGFjZTpub3dyYXA7Ym9yZGVyOjA7Ij4gKG9wZW5zIHlvdXJsaXZpbmdlY2hvLmNvbSBpbiBhIG5ldyB0YWIpPC9zcGFuPjwvYT4=-->
+    <a href="/sitemap.html" style="color:rgba(255,255,255,0.45);">Sitemap</a>
+    <a href="/where-we-are.html" style="color:rgba(255,255,255,0.6);">Where the Software Stands</a>
+    <a href="/transparency.html" style="color:rgba(255,255,255,0.45);">Transparency</a>
+    <a href="/privacy.html" style="color:rgba(255,255,255,0.45);">Privacy</a>
+  </div>
+
+  <a href="/contact.html#pilot" class="mob-cta">Request a Pilot</a>
+</nav>
+<!-- /INCLUDE:HEADER -->
+
 <header class="hub-header">
   <div class="hub-header-inner">
     <a href="/index.html" class="hub-logo">Pocono <span>AI</span></a>
@@ -133,9 +298,10 @@
       <a href="/sitemap.html">All pages</a>
     </div>
     <p class="hub-disc">Pocono AI builds local-first AI infrastructure for regulated professional work. Outputs are drafts and support materials that require review by a qualified professional. Pocono AI does not provide medical or legal advice, does not practice medicine or law, and does not make clinical or legal decisions. Final professional judgment remains with the licensed physician or attorney. Tools and simulations on this site are educational and use synthetic data; they are not production systems and do not guarantee any outcome.</p>
-    <p style="margin:16px 0 0;">&copy; 2026 Pocono AI, LLC &middot; Easton, PA &middot; <a href="mailto:marcus@poconoai.com">marcus@poconoai.com</a> &middot; <a href="/audit.html">Transparency v410</a></p>
+    <p style="margin:16px 0 0;">&copy; 2026 Pocono AI, LLC &middot; Easton, PA &middot; <a href="mailto:marcus@poconoai.com">marcus@poconoai.com</a> &middot; <a href="/audit.html">Transparency v453</a></p>
   </div>
 </footer>
 <script src="/search.js?v=453" defer></script>
+<script src="/nav.js?v=453" defer></script>
 </body>
 </html>

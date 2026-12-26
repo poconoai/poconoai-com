@@ -1,0 +1,38 @@
+/* nav-standalone.css (W-453, December 26, 2026): the shared menu on pages that do not use the site's own stylesheet. It gives the menu its
+   colors and type and keeps the page's own rules for links and lists out of it. A page's own bar stays, below the menu, and scrolls away. */
+#hitl-notice, header[role="banner"], #mobile-nav-panel, #nav-drop-root, .nav-dropdown {
+  --ai-blue: #0aa5ff; --teal: #00c2a8; --white: #e6e9ed; --bg-black: #0b0f13;
+  font-family: Inter, "Inter var", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif !important;
+  font-style: normal; letter-spacing: normal; text-align: left; text-transform: none; line-height: 1.5;
+}
+header[role="banner"] { background: #0b0f13 !important; border-bottom: 1px solid rgba(255, 255, 255, 0.08); width: 100%; }
+header[role="banner"] *, #mobile-nav-panel *, #nav-drop-root *, .nav-dropdown * { box-sizing: border-box; font-family: inherit; }
+header[role="banner"] a, #mobile-nav-panel a, #nav-drop-root a, .nav-dropdown a { text-decoration: none; border-bottom: 0; }
+#hitl-notice { text-align: center !important; }
+.hub-header, .glb-header, .ed-topbar, .vn-topbar, .lm-topbar { position: static !important; }
+/* full-screen pages (the installer simulator) begin below the menu; the page measures where that is */
+.sim-screen, #intro-screen, #transcript-overlay, #print-overlay { top: var(--menu-end, 95px) !important; }
+.pr-close, .pr-print { top: calc(var(--menu-end, 95px) + 14px) !important; }
+@media print { #hitl-notice, header[role="banner"], #mobile-nav-panel, #nav-drop-root, .nav-dropdown { display: none !important; } }
+
+/* Living Echo keeps its own look (Marcus, December 26, 2026, 3:01 AM): the same menu, on its warm paper, in its own inks. */
+.menu-echo #hitl-notice { background: #fffdf7 !important; color: #6e6659 !important; border-bottom-color: rgba(138, 102, 32, 0.18) !important; }
+.menu-echo header[role="banner"] { background: #fffdf7 !important; border-bottom-color: rgba(138, 102, 32, 0.22) !important; box-shadow: none !important; }
+.menu-echo header[role="banner"] .logo, .menu-echo .nav-direct, .menu-echo .nav-toggle, .menu-echo .header-icon-btn, .menu-echo .pa-search-trigger { color: #433f38 !important; }
+.menu-echo header[role="banner"] .logo span, .menu-echo .nav-direct:hover, .menu-echo .nav-toggle:hover, .menu-echo .nav-item.is-open .nav-toggle { color: #8a6620 !important; }
+.menu-echo header[role="banner"] .logo img { filter: brightness(0.25); }
+.menu-echo .nav-direct.nav-hub, .menu-echo .nav-direct.nav-cta-link, .menu-echo .header-icon-btn, .menu-echo .pa-search-trigger { border-color: rgba(138, 102, 32, 0.4) !important; background: transparent !important; }
+.menu-echo .nav-cta-primary, .menu-echo .mob-cta { background: #44613f !important; color: #fff !important; border-color: #44613f !important; }
+.menu-echo .nav-dropdown, .menu-echo #mobile-nav-panel { background: #fdf8ef !important; border-color: rgba(138, 102, 32, 0.28) !important; }
+.menu-echo .nav-dropdown { border-top-color: #c9973f !important; box-shadow: 0 12px 36px rgba(99, 76, 43, 0.18) !important; }
+.menu-echo .nav-dropdown a, .menu-echo #mobile-nav-panel a:not(.mob-cta), .menu-echo .mob-section-toggle { color: #433f38 !important; border-color: rgba(138, 102, 32, 0.16) !important; }
+.menu-echo .nav-dropdown a:hover, .menu-echo .nav-dropdown a:focus-visible, .menu-echo #mobile-nav-panel a:not(.mob-cta):hover { color: #8a6620 !important; background: rgba(201, 151, 63, 0.13) !important; }
+.menu-echo .nav-dd-section, .menu-echo .nav-section-label, .menu-echo .mob-group-label { color: #6e6659 !important; }
+.menu-echo .hamburger span { background: #433f38 !important; }
+.menu-echo #desktop-nav a.nav-direct, .menu-echo #desktop-nav .nav-toggle { color: #433f38 !important; }
+.menu-echo #desktop-nav a.nav-direct:hover, .menu-echo #desktop-nav .nav-toggle:hover, .menu-echo .nav-item.is-open .nav-toggle { color: #8a6620 !important; background: rgba(201, 151, 63, 0.13) !important; }
+.menu-echo #desktop-nav a.nav-direct.nav-cta-link { border-color: rgba(138, 102, 32, 0.55) !important; }
+.menu-echo #mobile-nav-panel p[style], .menu-echo .nav-dropdown p { color: #6e6659 !important; }
+.menu-echo #mobile-nav-panel a[style*="border:1px"] { border: 1px solid rgba(138, 102, 32, 0.3) !important; }
+.menu-echo .nav-mega-feature { background: rgba(201, 151, 63, 0.16) !important; border-color: rgba(138, 102, 32, 0.35) !important; }
+.menu-echo .nav-mega-feature span, .menu-echo .nav-featured { color: #8a6620 !important; }

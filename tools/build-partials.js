@@ -44,25 +44,19 @@ const SKIP_DIRS = new Set([
   'partials', 'tools', 'node_modules', '.git',
   'output', 'outputs', 'build', 'dist', 'archive', 'backup', '_site', 'packages',
   'achive',             // 2026-12: misspelled archive folder, frozen like archive/
-  'documentation-hub',  // v352: self-contained hub pages with their own Documentation-Hub nav
-  'global',             // v353: self-contained Global Federated Rollout hub with its own header/footer
-  'living-memorials',   // v359: self-contained Living Memorials (founder project), own header/footer
-  'sentinel-home',      // v361: self-contained Sentinel Home Edition page, own root-relative nav
   'advertising',        // v359: self-contained subdir page, own root-relative nav
-  'games',              // v359: self-contained game pages, own/no standard nav
-  'engineering-drafting' // v396: self-contained Sentinel Node — Drafting & Engineering Edition, own root-relative nav
 ]);
+
+// W-453 (2026-12-26, Marcus): one menu on every page. These pages keep their own look, their own bar below the menu and their own footer;
+// only the block between their INCLUDE:HEADER markers is kept equal to partials/header.html. A page here without markers has no menu on
+// purpose: a full-screen game, or a sheet made to be printed.
+const HEADER_ONLY = [/^documentation-hub\//, /^global\//, /^living-memorials\//, /^sentinel-home\//, /^games\//, /^engineering-drafting\//, /^veteran-node\//, /^rehability\//,
+  /^sentinel-node\//, /^installation-simulator[^/]*\.html$/, /^(plain|portal|playground|resonance-mandala|empire-v2|404|nurses-one-pager|homestead|local-ai-empire-v2)\.html$/, /^assets\//];
 
 // Pages intentionally excluded from standard header/footer injection.
 // Each documented in BUILD_NOTES.md.
 const SKIP_FILES = new Set([
   'header.html',            // legacy/source artifact, not a public page
-  'plain.html',             // intentionally minimal/stripped layout
-  'portal.html',            // standalone portal, custom nav
-  'playground.html',        // dev sandbox, no nav
-  'resonance-mandala.html', // standalone art page, no nav
-  'empire-v2.html',         // standalone game, custom layout
-  '404.html',               // GitHub Pages error page, minimal custom layout
 ]);
 
 const CHECK   = process.argv.includes('--check');
@@ -140,6 +134,14 @@ function processFile(fpath) {
   }
 
   let content = fs.readFileSync(fpath, 'utf8');
+  if (HEADER_ONLY.some((rx) => rx.test(rel.split(path.sep).join('/')))) {
+    INCLUDE_HEADER_RE.lastIndex = 0;
+    if (!INCLUDE_HEADER_RE.test(content)) return { skipped: true };
+    INCLUDE_HEADER_RE.lastIndex = 0;
+    const next = content.replace(INCLUDE_HEADER_RE, () => HEADER_PARTIAL);
+    if (next !== content && !DRY_RUN) fs.writeFileSync(fpath, next, 'utf8');
+    return { skipped: false, changed: next !== content, warnings: [] };
+  }
   const original = content;
   const warnings = [];
   let migratedHeader = false;

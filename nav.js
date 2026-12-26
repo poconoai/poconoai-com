@@ -456,6 +456,9 @@
        ════════════════════════════════════════════════ */
     function openMobilePanel() {
       mobileOpen = true;
+      // W-453: the panel begins below the bar, wherever the bar stands now (the notice above it takes two lines on a phone)
+      var barNow = document.querySelector('header[role="banner"]');
+      if (mobilePanel && barNow) mobilePanel.style.top = Math.max(0, Math.round(barNow.getBoundingClientRect().bottom)) + 'px';
       if (mobilePanel) { mobilePanel.classList.add('is-open'); mobilePanel.setAttribute('aria-hidden','false'); mobilePanel.removeAttribute('inert'); }
       if (menuBtn) { menuBtn.classList.add('is-open'); menuBtn.setAttribute('aria-expanded','true'); }
       document.body.style.overflow = 'hidden';
