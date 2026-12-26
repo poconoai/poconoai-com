@@ -1,4 +1,4 @@
-/* POCONO AI — Search Index v460 | 192 entries. CURATED, not an exhaustive sitemap.
+/* POCONO AI — Search Index v461 | 193 entries. CURATED, not an exhaustive sitemap.
    This index lists the highest-value pages for on-site search. It intentionally
    does NOT include every public HTML page (see sitemap.xml / sitemap.html for the
    full set). To add a page to search, append an entry with url/title/desc/headings
@@ -1672,6 +1672,17 @@ window.POCONO_SEARCH_INDEX = [
       "controlled substance log count two people witness waste DEA Form 106 vaccine refrigerator temperature log",
       "What should be there, and what is",
       "The check at the start of the day",
+      "What it never does"
+    ]
+  },
+  {
+    "url": "for-veterinarians.html",
+    "title": "Veterinary Edition: Missed Charges, Lab Results and Reminders | Pocono AI",
+    "desc": "Preview. For veterinary offices: what was done and never billed, lab results the owner does not know yet, and what is due. It bills nothing and calls nobody.",
+    "headings": [
+      "veterinary missed charges animal hospital vet lab results reminders estimates pet insurance sterilizer referral",
+      "Done, and on no invoice",
+      "Nobody calls about the vaccine",
       "What it never does"
     ]
   },
