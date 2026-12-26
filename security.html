@@ -357,7 +357,7 @@
 <div class="page-back-link"><a href="trust.html" class="back-link-anchor">&#8592; Trust & Security</a></div>
 
 
-    <section class="page-hero">
+    <section class="page-gutter page-hero">
         <div class="sentinel-lockup" aria-label="Sentinel Node — Physical & Internal Security">
               <svg class="sentinel-lockup-mark" viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
           <!-- v311b: rotated diamond + C-curve loop + summit dot. Inherits currentColor from CSS context. -->
@@ -378,14 +378,14 @@
     </section>
 
     <!-- THREAT MODEL OVERVIEW -->
-    <section class="fade-in-section" style="margin-bottom:40px;">
+    <section class="page-gutter fade-in-section" style="margin-bottom:40px;">
         <h2 class="section-header">The Complete Threat Model</h2>
-        <p style="color:var(--light-text);max-width:700px;line-height:1.8;margin-bottom:28px;">Zero cloud exfiltration eliminates the external threat vector. But a rigorous security posture must also address the internal one: <strong style="color:var(--white);">an employee with physical access to the hardware.</strong> The Sentinel Node's security architecture layers three defenses against insider threats — port lockdown, at-rest encryption, and role-based access controls.</p>
+        <p style="color:var(--light-text);max-width:700px;line-height:1.8;margin-bottom:28px;">Keeping the records on the box takes a cloud provider out of the picture. A rigorous security posture must also address the inside: <strong style="color:var(--white);">an employee with physical access to the hardware.</strong> The Sentinel Node's security architecture layers three defenses against insider threats — port lockdown, at-rest encryption, and role-based access controls.</p>
         <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;">
             <div style="background:var(--card-dark);border-radius:12px;padding:22px;border-top:3px solid var(--danger);text-align:center;">
                 <span class="gov-icon is-lg" data-icon="zero-egress" aria-hidden="true" style="margin:0 auto 12px;display:block;color:var(--danger);"></span>
                 <h3 style="color:var(--white);font-size:0.95em;margin:0 0 8px;">Physical Port Lockdown</h3>
-                <p style="color:var(--muted);font-size:0.8em;line-height:1.65;margin:0;">Unauthorized USB devices are hardware-blocked. Signed media only. No walk-out-with-a-USB attacks.</p>
+                <p style="color:var(--muted);font-size:0.8em;line-height:1.65;margin:0;">The operating system refuses USB devices the installer did not approve. Update files must be signed.</p>
             </div>
             <div style="background:var(--card-dark);border-radius:12px;padding:22px;border-top:3px solid var(--amber);text-align:center;">
                 <span class="gov-icon is-lg" data-icon="sovereignty" aria-hidden="true" style="margin:0 auto 12px;display:block;color:var(--amber);"></span>
@@ -395,7 +395,7 @@
             <div style="background:var(--card-dark);border-radius:12px;padding:22px;border-top:3px solid var(--teal);text-align:center;">
                 <span class="gov-icon is-lg" data-icon="human-review" aria-hidden="true" style="margin:0 auto 12px;display:block;color:var(--teal);"></span>
                 <h3 style="color:var(--white);font-size:0.95em;margin:0 0 8px;">Role-Based Access Control</h3>
-                <p style="color:var(--muted);font-size:0.8em;line-height:1.65;margin:0;">Query access is scoped by role. A paralegal cannot reach clinical records. A billing clerk cannot reach privileged case files.</p>
+                <p style="color:var(--muted);font-size:0.8em;line-height:1.65;margin:0;">Access is set by role and by assignment. A paralegal cannot reach clinical records. A billing clerk cannot reach a law firm&rsquo;s case files.</p>
             </div>
         </div>
     </section>
@@ -405,7 +405,7 @@
         <div style="background:linear-gradient(135deg,rgba(224,90,90,0.07),rgba(5,22,34,0.97));border:1px solid rgba(224,90,90,0.25);border-radius:14px;padding:32px 36px;">
             <span style="color:var(--danger);font-weight:700;text-transform:uppercase;letter-spacing:0.15em;font-size:0.72em;display:block;margin-bottom:10px;">&#9632; Layer 1 · Physical Port Security</span>
             <h2 style="color:var(--white);margin:0 0 16px;border-bottom:none;font-size:1.3em;">An Angry Paralegal With a USB Drive Is Not a Threat Vector</h2>
-            <p style="color:var(--light-text);line-height:1.8;margin-bottom:22px;">The Sentinel Node's USB policy enforces the same cryptographic trust model used for model weight updates — applied to every port on the machine. This is not a software policy that can be bypassed by an administrator. It is enforced at the kernel level.</p>
+            <p style="color:var(--light-text);line-height:1.8;margin-bottom:22px;">The Sentinel Node's USB policy enforces the same cryptographic trust model used for model weight updates — applied to the machine&rsquo;s USB ports. It is set by the installer in the operating system (USBGuard or udev rules), not in the Sentinel Node&rsquo;s pages.</p>
             <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin-bottom:20px;">
                 <div style="background:rgba(0,0,0,0.3);border-radius:10px;padding:18px 20px;">
                     <div style="color:var(--danger);font-weight:700;font-size:0.75em;text-transform:uppercase;letter-spacing:0.1em;margin-bottom:10px;">&#8856; Blocked — Unauthorized USB</div>
@@ -414,7 +414,7 @@
                         <li>Unknown device IDs — blocked at kernel level via udev rules</li>
                         <li>Mass storage devices not on the approved hardware whitelist</li>
                         <li>Attempted bypass via USB-C or Thunderbolt adapters</li>
-                        <li>Every rejected insertion attempt is logged to the audit trail</li>
+                        <li>Every rejected insertion attempt is written to the operating system&rsquo;s own log</li>
                     </ul>
                 </div>
                 <div style="background:rgba(0,0,0,0.3);border-radius:10px;padding:18px 20px;">
@@ -455,7 +455,7 @@
                 </div>
             </div>
             <div style="background:rgba(0,0,0,0.3);border-radius:8px;padding:14px 18px;">
-                <p style="color:var(--light-text);font-size:0.83em;margin:0;line-height:1.7;"><strong style="color:var(--white);">What gets encrypted:</strong> The Qdrant vector database (your indexed patient records / case files), the raw document store, the 90-day append-only audit log, all OS configuration and credentials, and all temporary inference artifacts. The encryption key is held by the client organization and is required for every system boot — if the hardware is powered off and moved, it will not boot without the key.</p>
+                <p style="color:var(--light-text);font-size:0.83em;margin:0;line-height:1.7;"><strong style="color:var(--white);">What gets encrypted:</strong> The Qdrant vector database (your indexed patient records / case files), the raw document store, the append-only audit record, all OS configuration and credentials, and all temporary inference artifacts. The encryption key is held by the client organization and is required for every system boot — if the hardware is powered off and moved, it will not boot without the key.</p>
             </div>
         </div>
     </section>
@@ -465,79 +465,121 @@
         <div style="background:linear-gradient(135deg,rgba(24,139,150,0.07),rgba(5,22,34,0.97));border:1px solid rgba(24,139,150,0.3);border-radius:14px;padding:32px 36px;">
             <span style="color:var(--teal);font-weight:700;text-transform:uppercase;letter-spacing:0.15em;font-size:0.72em;display:block;margin-bottom:10px;">&#9632; Layer 3 · Role-Based Access Control (RBAC)</span>
             <h2 style="color:var(--white);margin:0 0 16px;border-bottom:none;font-size:1.3em;">The Right Data to the Right Role — Nothing More</h2>
-            <p style="color:var(--light-text);line-height:1.8;margin-bottom:22px;">Even with full access to the local network, a staff member can only query data appropriate to their role. RBAC is configured during the 60-Day Proof of Value deployment and scoped to the practice's specific staff structure. Query permissions are enforced at the API layer — not just in the UI.</p>
+            <p style="color:var(--light-text);line-height:1.8;margin-bottom:22px;">Being on the office network opens nothing by itself. Each person signs in, and what they can open follows their role and the patients or matters they are assigned to. The box checks this on every request, not only on the page. This is the Medical Edition&rsquo;s table; an administrator can open the full one for every product on the box itself.</p>
             <div style="overflow-x:auto;margin-bottom:20px;">
                 <table style="width:100%;border-collapse:collapse;font-size:0.83em;">
                     <thead>
                         <tr style="border-bottom:1px solid rgba(255,255,255,0.1);">
                             <th style="text-align:left;padding:10px 14px;color:var(--muted);font-weight:700;text-transform:uppercase;letter-spacing:0.08em;font-size:0.8em;">Role</th>
-                            <th style="text-align:left;padding:10px 14px;color:var(--muted);font-weight:700;text-transform:uppercase;letter-spacing:0.08em;font-size:0.8em;">Can Query</th>
-                            <th style="text-align:left;padding:10px 14px;color:var(--muted);font-weight:700;text-transform:uppercase;letter-spacing:0.08em;font-size:0.8em;">Cannot Query</th>
-                            <th style="text-align:left;padding:10px 14px;color:var(--muted);font-weight:700;text-transform:uppercase;letter-spacing:0.08em;font-size:0.8em;">Audit Logged</th>
+                            <th style="text-align:left;padding:10px 14px;color:var(--muted);font-weight:700;text-transform:uppercase;letter-spacing:0.08em;font-size:0.8em;">Can open</th>
+                            <th style="text-align:left;padding:10px 14px;color:var(--muted);font-weight:700;text-transform:uppercase;letter-spacing:0.08em;font-size:0.8em;">Cannot</th>
+                            <th style="text-align:left;padding:10px 14px;color:var(--muted);font-weight:700;text-transform:uppercase;letter-spacing:0.08em;font-size:0.8em;">Written down</th>
                         </tr>
                     </thead>
                     <tbody>
                         <tr style="border-bottom:1px solid rgba(255,255,255,0.05);">
-                            <td style="padding:11px 14px;color:var(--danger);font-weight:700;">Physician / NP (Tier A)</td>
-                            <td style="padding:11px 14px;color:var(--light-text);">Full patient record index, clinical summaries, referral history</td>
-                            <td style="padding:11px 14px;color:var(--muted);">Billing admin records, system config</td>
-                            <td style="padding:11px 14px;color:var(--success);">Every query logged</td>
+                            <td style="padding:11px 14px;color:var(--danger);font-weight:700;">Physician</td>
+                            <td style="padding:11px 14px;color:var(--light-text);">The patients assigned to them: the clinical record, documents, drafts. Approves and signs clinical work.</td>
+                            <td style="padding:11px 14px;color:var(--muted);">Patients they are not assigned to. Adding people to the box.</td>
+                            <td style="padding:11px 14px;color:var(--success);">Charts opened, questions asked, every change</td>
                         </tr>
                         <tr style="border-bottom:1px solid rgba(255,255,255,0.05);">
-                            <td style="padding:11px 14px;color:var(--amber);font-weight:700;">Clinical Support (Tier B)</td>
-                            <td style="padding:11px 14px;color:var(--light-text);">Medication history, prior auth support documents, triage notes</td>
-                            <td style="padding:11px 14px;color:var(--muted);">Diagnosis summaries requiring licensed review, full clinical notes</td>
-                            <td style="padding:11px 14px;color:var(--success);">Every query logged</td>
+                            <td style="padding:11px 14px;color:var(--danger);font-weight:700;">Nurse practitioner, physician assistant</td>
+                            <td style="padding:11px 14px;color:var(--light-text);">The patients assigned to them; writes in the chart.</td>
+                            <td style="padding:11px 14px;color:var(--muted);">Approving as a physician.</td>
+                            <td style="padding:11px 14px;color:var(--success);">Charts opened, questions asked, every change</td>
                         </tr>
                         <tr style="border-bottom:1px solid rgba(255,255,255,0.05);">
-                            <td style="padding:11px 14px;color:var(--teal);font-weight:700;">Administrative (Tier C)</td>
-                            <td style="padding:11px 14px;color:var(--light-text);">Billing context, insurance policy docs, scheduling information</td>
-                            <td style="padding:11px 14px;color:var(--muted);">All clinical records, medication histories, diagnosis documents</td>
-                            <td style="padding:11px 14px;color:var(--success);">Every query logged</td>
+                            <td style="padding:11px 14px;color:var(--amber);font-weight:700;">Nurse, medical assistant</td>
+                            <td style="padding:11px 14px;color:var(--light-text);">The patients assigned to them; vitals, visits and notes.</td>
+                            <td style="padding:11px 14px;color:var(--muted);">Approving clinical work.</td>
+                            <td style="padding:11px 14px;color:var(--success);">Charts opened, questions asked, every change</td>
+                        </tr>
+                        <tr style="border-bottom:1px solid rgba(255,255,255,0.05);">
+                            <td style="padding:11px 14px;color:var(--teal);font-weight:700;">Front desk</td>
+                            <td style="padding:11px 14px;color:var(--light-text);">Registration, scheduling and insurance. Notes only after a clinician has signed them.</td>
+                            <td style="padding:11px 14px;color:var(--muted);">Unsigned notes. Approving.</td>
+                            <td style="padding:11px 14px;color:var(--success);">Charts opened, questions asked, every change</td>
+                        </tr>
+                        <tr style="border-bottom:1px solid rgba(255,255,255,0.05);">
+                            <td style="padding:11px 14px;color:var(--teal);font-weight:700;">Billing</td>
+                            <td style="padding:11px 14px;color:var(--light-text);">Claims, coding and insurance. Notes only after a clinician has signed them.</td>
+                            <td style="padding:11px 14px;color:var(--muted);">Unsigned notes. Changing a chart. Approving.</td>
+                            <td style="padding:11px 14px;color:var(--success);">Charts opened, questions asked, every change</td>
+                        </tr>
+                        <tr style="border-bottom:1px solid rgba(255,255,255,0.05);">
+                            <td style="padding:11px 14px;color:var(--ai-blue);font-weight:700;">Practice administrator</td>
+                            <td style="padding:11px 14px;color:var(--light-text);">Every patient record in the practice, staff accounts and the fee schedule.</td>
+                            <td style="padding:11px 14px;color:var(--muted);">Approving or signing clinical work.</td>
+                            <td style="padding:11px 14px;color:var(--success);">Charts opened, questions asked, every change</td>
                         </tr>
                         <tr>
-                            <td style="padding:11px 14px;color:var(--ai-blue);font-weight:700;">IT Administrator</td>
-                            <td style="padding:11px 14px;color:var(--light-text);">System configuration, audit log review, update application</td>
-                            <td style="padding:11px 14px;color:var(--muted);">Patient records, clinical data (IT access is scoped to infra only)</td>
-                            <td style="padding:11px 14px;color:var(--success);">All admin actions logged</td>
+                            <td style="padding:11px 14px;color:var(--ai-blue);font-weight:700;">Box administrator</td>
+                            <td style="padding:11px 14px;color:var(--light-text);">Settings, accounts, the audit record, and every document in the drafting workspaces, so that the box can be supported.</td>
+                            <td style="padding:11px 14px;color:var(--muted);">The clinical record, unless the practice gives them a medical role.</td>
+                            <td style="padding:11px 14px;color:var(--success);">Changes to accounts and settings; every look into a chat</td>
                         </tr>
                     </tbody>
                 </table>
             </div>
             <div style="background:rgba(0,0,0,0.3);border-radius:8px;padding:14px 18px;">
-                <p style="color:var(--light-text);font-size:0.83em;margin:0;line-height:1.7;"><strong style="color:var(--white);">How RBAC is enforced:</strong> Each authenticated workstation session carries a role token issued during deployment configuration. The Sentinel Node's API layer validates this token on every query — not just at login. A billing clerk cannot construct a query that returns clinical records, regardless of how they phrase it. The restriction is at the data layer, not the interface layer. Role tokens are rotated during the quarterly SLA review and can be revoked immediately by the IT administrator without rebooting the system.</p>
+                <p style="color:var(--light-text);font-size:0.83em;margin:0;line-height:1.7;"><strong style="color:var(--white);">How RBAC is enforced:</strong> The box looks up the signed-in person&rsquo;s role and assignments on every request and refuses what they may not open, however a question is worded. <strong>Before you choose who runs the box:</strong> a box administrator can read documents in the drafting workspaces, and can read an office&rsquo;s chat to help with a problem. Every look into a chat is written down and shown to the people in the room. Give that role to somebody you would trust with the files. An administrator can change a role or close an account at any time, with no restart.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SIGNING IN (added 2026-12-26: the program has had both since November; this page never said so) -->
+    <section class="page-gutter fade-in-section" style="margin-bottom:40px;" aria-labelledby="sec-signin-title">
+        <h2 id="sec-signin-title" class="section-header">Signing In: a Password Is Not Enough</h2>
+        <p style="color:var(--light-text);max-width:700px;line-height:1.8;margin-bottom:22px;">Everything that proves who somebody is stays on the box. No sign-in service on the internet is asked, so signing in works with the internet unplugged.</p>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;">
+            <div style="background:var(--card-dark);border-radius:8px;padding:18px;">
+                <h3 style="color:var(--white);font-size:0.95em;margin:0 0 8px;">Two-step sign-in</h3>
+                <p style="color:var(--muted);font-size:0.82em;line-height:1.65;margin:0;">After the password, the six digits any authenticator app shows. The administrator chooses who must use it: nobody, administrators, or everyone. Ten recovery codes cover a lost phone.</p>
+            </div>
+            <div style="background:var(--card-dark);border-radius:8px;padding:18px;">
+                <h3 style="color:var(--white);font-size:0.95em;margin:0 0 8px;">Passkeys</h3>
+                <p style="color:var(--muted);font-size:0.82em;line-height:1.65;margin:0;">A fingerprint, face or PIN on a person&rsquo;s own device instead of a password. The box keeps only the public half. They work over the office&rsquo;s https address, not over plain http or a number address.</p>
+            </div>
+            <div style="background:var(--card-dark);border-radius:8px;padding:18px;">
+                <h3 style="color:var(--white);font-size:0.95em;margin:0 0 8px;">Guessing is stopped</h3>
+                <p style="color:var(--muted);font-size:0.82em;line-height:1.65;margin:0;">Repeated wrong passwords or wrong codes pause the account. Every sign-in, and every refused one, is in the audit record, never the password or the code.</p>
+            </div>
+            <div style="background:var(--card-dark);border-radius:8px;padding:18px;">
+                <h3 style="color:var(--white);font-size:0.95em;margin:0 0 8px;">The products with their own accounts</h3>
+                <p style="color:var(--muted);font-size:0.82em;line-height:1.65;margin:0;">Bill What You Built, Bail &amp; PI Desk and Daylight keep separate accounts, and each has two-step sign-in and passkeys too.</p>
             </div>
         </div>
     </section>
 
     <!-- SECTION 4: AUDIT TRAIL -->
-    <section class="fade-in-section" style="margin-bottom:40px;">
-        <h2 class="section-header">The 90-Day Append-Only Audit Trail</h2>
-        <p style="color:var(--light-text);max-width:700px;line-height:1.8;margin-bottom:22px;">Every event — query, USB insertion attempt, role authentication, update application, and system boot — is written to a reviewable local audit log. The log is <strong style="color:var(--white);">append-only</strong> during its 90-day retention window: in normal operation entries are not modified or deleted, and the system provides no in-product edit or delete path. Since November 2026 the record is hash-chained (signed records come next), so any alteration of a past entry becomes cryptographically detectable on verification. After 90 days, entries are archived per the client's data retention policy.</p>
+    <section class="page-gutter fade-in-section" style="margin-bottom:40px;">
+        <h2 class="section-header">The Append-Only Audit Record</h2>
+        <p style="color:var(--light-text);max-width:700px;line-height:1.8;margin-bottom:22px;">Sign-ins, charts opened, questions, approvals, exports and updates are written to a record on the box that you can read, search and export. It is <strong style="color:var(--white);">append-only</strong>: the program has no page or command that edits or removes an entry, and it is kept until you retire the box. Since November 2026 each entry carries the fingerprint of the one before it, so a changed or missing entry shows when the record is checked. (Signed entries come next.)</p>
         <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;">
             <div style="background:var(--card-dark);border-radius:8px;padding:16px;text-align:center;">
-                <div style="color:var(--ai-blue);font-size:1.3em;font-weight:800;margin-bottom:6px;">90 Days</div>
-                <div style="color:var(--muted);font-size:0.72em;line-height:1.5;">Append-only retention window for all system events</div>
+                <div style="color:var(--ai-blue);font-size:1.3em;font-weight:800;margin-bottom:6px;">Kept</div>
+                <div style="color:var(--muted);font-size:0.72em;line-height:1.5;">No entry is deleted after 90 days, or after any number of days</div>
             </div>
             <div style="background:var(--card-dark);border-radius:8px;padding:16px;text-align:center;">
-                <div style="color:var(--teal);font-size:1.3em;font-weight:800;margin-bottom:6px;">Write-Once</div>
-                <div style="color:var(--muted);font-size:0.72em;line-height:1.5;">No admin can modify or delete audit entries during the retention window</div>
+                <div style="color:var(--teal);font-size:1.3em;font-weight:800;margin-bottom:6px;">No edits</div>
+                <div style="color:var(--muted);font-size:0.72em;line-height:1.5;">No administrator&rsquo;s page changes or removes an entry</div>
             </div>
             <div style="background:var(--card-dark);border-radius:8px;padding:16px;text-align:center;">
                 <div style="color:var(--success);font-size:1.3em;font-weight:800;margin-bottom:6px;">Local Only</div>
-                <div style="color:var(--muted);font-size:0.72em;line-height:1.5;">Audit log stored on the Sentinel Node — never transmitted to Pocono AI or any external system</div>
+                <div style="color:var(--muted);font-size:0.72em;line-height:1.5;">Stored on the Sentinel Node, never sent to Pocono AI</div>
             </div>
             <div style="background:var(--card-dark);border-radius:8px;padding:16px;text-align:center;">
-                <div style="color:var(--amber);font-size:1.3em;font-weight:800;margin-bottom:6px;">OCR Ready</div>
-                <div style="color:var(--muted);font-size:0.72em;line-height:1.5;">Log format meets HIPAA technical safeguard audit requirements for OCR review</div>
+                <div style="color:var(--amber);font-size:1.3em;font-weight:800;margin-bottom:6px;">Printable</div>
+                <div style="color:var(--muted);font-size:0.72em;line-height:1.5;">Export or print a period for a compliance officer or an auditor</div>
             </div>
         </div>
     </section>
 
     <!-- ═══ v320 Chunk 3: APPLIANCE HARDENING & SUPPORT POSTURE — Sentinel Node v1.46 ═══ -->
-    <section class="fade-in-section" style="margin:0 0 8px;" aria-labelledby="sec-hardening-title">
+    <section class="page-gutter fade-in-section" style="margin:0 0 8px;" aria-labelledby="sec-hardening-title">
       <h2 id="sec-hardening-title" style="color:var(--white);">Appliance Hardening, Backup, and Support-Bundle Posture</h2>
-      <p style="color:var(--light-text);max-width:760px;line-height:1.7;">The Sentinel Node v1.46 release-candidate package ships installer and operations artifacts so an MSP can review the deployment against a concrete list rather than a brochure: an appliance hardening check script, systemd service hardening, an egress firewall example, a disk-encryption guide, a USB/update-media policy, and a backup, restore, and audit-archive plan. <strong style="color:var(--white);">The application reports posture; the installer and MSP enforce the operating-system controls.</strong></p>
+      <p style="color:var(--light-text);max-width:760px;line-height:1.7;">The Sentinel Node package ships installer and operations artifacts so an MSP can review the deployment against a concrete list rather than a brochure: an appliance hardening check script, systemd service hardening, an egress firewall example, a disk-encryption guide, a USB/update-media policy, and a backup, restore, and audit-archive plan. <strong style="color:var(--white);">The application reports posture; the installer and MSP enforce the operating-system controls.</strong></p>
       <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin:18px 0 0;">
         <div style="background:rgba(0,194,168,0.04);border:1px solid rgba(0,194,168,0.16);border-radius:10px;padding:16px 18px;">
           <p style="margin:0 0 6px;font-size:0.66em;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:var(--teal,#00c2a8);">Support bundles, redacted by default</p>
