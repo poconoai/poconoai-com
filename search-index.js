@@ -1,4 +1,4 @@
-/* POCONO AI — Search Index v468 | 201 entries. CURATED, not an exhaustive sitemap.
+/* POCONO AI — Search Index v469 | 202 entries. CURATED, not an exhaustive sitemap.
    This index lists the highest-value pages for on-site search. It intentionally
    does NOT include every public HTML page (see sitemap.xml / sitemap.html for the
    full set). To add a page to search, append an entry with url/title/desc/headings
@@ -1673,6 +1673,17 @@ window.POCONO_SEARCH_INDEX = [
       "What should be there, and what is",
       "The check at the start of the day",
       "What it never does"
+    ]
+  },
+  {
+    "url": "bids.html",
+    "title": "Bids: Everything a Request Asks, Page by Page | Pocono AI",
+    "desc": "Preview. What a request for proposals asks, page by page, who answers it, and what still stands in the way.",
+    "headings": [
+      "bids RFP request for proposals compliance matrix tender addendum proposal requirements",
+      "Their words, marked where they stand.",
+      "One list, until it is empty.",
+      "A preview, and what that means"
     ]
   },
   {

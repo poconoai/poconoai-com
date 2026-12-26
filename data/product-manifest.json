@@ -1,7 +1,7 @@
 {
  "schema": "pocono-ai.public-product-manifest.v1",
- "source": "Pocono-AI sn/config/products/catalog.yaml, catalog_version 1; core 468",
- "product_count": 27,
+ "source": "Pocono-AI sn/config/products/catalog.yaml, catalog_version 1; core 469",
+ "product_count": 28,
  "products": [
   {
    "id": "bail_pi",
@@ -135,6 +135,14 @@
    "id": "veterinary",
    "name": "Sentinel Veterinary Edition",
    "website_name": "Veterinary Edition",
+   "stage": "preview",
+   "stage_word": "Preview",
+   "paid_pilot_offered": false
+  },
+  {
+   "id": "bids",
+   "name": "Sentinel Bids",
+   "website_name": "Bids",
    "stage": "preview",
    "stage_word": "Preview",
    "paid_pilot_offered": false
