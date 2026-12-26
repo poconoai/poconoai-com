@@ -1,7 +1,7 @@
 {
  "schema": "pocono-ai.public-product-manifest.v1",
- "source": "Pocono-AI sn/config/products/catalog.yaml, catalog_version 1; core 454",
- "product_count": 14,
+ "source": "Pocono-AI sn/config/products/catalog.yaml, catalog_version 1; core 455",
+ "product_count": 15,
  "products": [
   {
    "id": "bail_pi",
@@ -111,6 +111,14 @@
    "id": "drug_research",
    "name": "Sentinel Drug Research",
    "website_name": "Drug Research",
+   "stage": "preview",
+   "stage_word": "Preview",
+   "paid_pilot_offered": false
+  },
+  {
+   "id": "pharmacy",
+   "name": "Sentinel Pharmacy Edition",
+   "website_name": "Pharmacy Edition",
    "stage": "preview",
    "stage_word": "Preview",
    "paid_pilot_offered": false

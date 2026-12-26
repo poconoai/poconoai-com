@@ -1,4 +1,4 @@
-/* POCONO AI — Search Index v454 | 189 entries. CURATED, not an exhaustive sitemap.
+/* POCONO AI — Search Index v455 | 190 entries. CURATED, not an exhaustive sitemap.
    This index lists the highest-value pages for on-site search. It intentionally
    does NOT include every public HTML page (see sitemap.xml / sitemap.html for the
    full set). To add a page to search, append an entry with url/title/desc/headings
@@ -1649,6 +1649,19 @@ window.POCONO_SEARCH_INDEX = [
       "release status versions roadmap changelog what is new",
       "Built, and being tested one after the other",
       "What the words mean"
+    ]
+  },
+  {
+    "url": "for-pharmacies.html",
+    "title": "Pharmacy Edition: Paid Below Cost, Billed vs. Bought, Controlled Counts | Pocono AI",
+    "desc": "Preview for independent pharmacies: claims paid below cost and the days left to appeal, units billed against units bought, two-person controlled counts, refrigerator and freezer logs, audit letters. Not yet used in a pharmacy.",
+    "headings": [
+      "pharmacy pharmacist PBM MAC appeal NADAC audit invoice reconciliation controlled substance count DEA Form 106 vaccine refrigerator",
+      "Paid below cost",
+      "Billed against bought",
+      "Controlled counts",
+      "Refrigerators",
+      "Audit letters"
     ]
   },
   {
