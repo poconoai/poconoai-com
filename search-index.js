@@ -1,4 +1,4 @@
-/* POCONO AI — Search Index v464 | 197 entries. CURATED, not an exhaustive sitemap.
+/* POCONO AI — Search Index v465 | 198 entries. CURATED, not an exhaustive sitemap.
    This index lists the highest-value pages for on-site search. It intentionally
    does NOT include every public HTML page (see sitemap.xml / sitemap.html for the
    full set). To add a page to search, append an entry with url/title/desc/headings
@@ -1673,6 +1673,17 @@ window.POCONO_SEARCH_INDEX = [
       "What should be there, and what is",
       "The check at the start of the day",
       "What it never does"
+    ]
+  },
+  {
+    "url": "front-desk.html",
+    "title": "Front Desk: Who Was Never Called Back | Pocono AI",
+    "desc": "Preview. Reads the list a phone system exports and shows who was not answered and never called back, and the hours that lose calls.",
+    "headings": [
+      "front desk missed calls call back list phone system export voicemail to text hours lost calls",
+      "Three calls in one day stand above one.",
+      "Where are you losing them?",
+      "A preview, and what that means"
     ]
   },
   {
