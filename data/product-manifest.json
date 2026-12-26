@@ -1,7 +1,7 @@
 {
  "schema": "pocono-ai.public-product-manifest.v1",
- "source": "Pocono-AI sn/config/products/catalog.yaml, catalog_version 1; core 456",
- "product_count": 16,
+ "source": "Pocono-AI sn/config/products/catalog.yaml, catalog_version 1; core 457",
+ "product_count": 17,
  "products": [
   {
    "id": "bail_pi",
@@ -127,6 +127,14 @@
    "id": "dentistry",
    "name": "Sentinel Dentistry Edition",
    "website_name": "Dentistry Edition",
+   "stage": "preview",
+   "stage_word": "Preview",
+   "paid_pilot_offered": false
+  },
+  {
+   "id": "rule_research",
+   "name": "Sentinel Rule Research",
+   "website_name": "Rule Research",
    "stage": "preview",
    "stage_word": "Preview",
    "paid_pilot_offered": false

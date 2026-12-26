@@ -1,4 +1,4 @@
-/* POCONO AI — Search Index v456 | 190 entries. CURATED, not an exhaustive sitemap.
+/* POCONO AI — Search Index v457 | 191 entries. CURATED, not an exhaustive sitemap.
    This index lists the highest-value pages for on-site search. It intentionally
    does NOT include every public HTML page (see sitemap.xml / sitemap.html for the
    full set). To add a page to search, append an entry with url/title/desc/headings
@@ -1662,6 +1662,17 @@ window.POCONO_SEARCH_INDEX = [
       "Controlled counts",
       "Refrigerators",
       "Audit letters"
+    ]
+  },
+  {
+    "url": "rule-research.html",
+    "title": "Rule Research: What a Rule Says, and What Changed Since the Last Edition | Pocono AI",
+    "desc": "Preview. Keep the regulations and standards you work by on your own box, ask what a rule says, and see word for word what a new edition changed. No legal or engineering advice.",
+    "headings": [
+      "regulation regulations eCFR CFR rule standard compliance what changed compare editions attorney engineer",
+      "The rule changed. See which words.",
+      "Ask in plain words. Get the section.",
+      "What it never does"
     ]
   },
   {
