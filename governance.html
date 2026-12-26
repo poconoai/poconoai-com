@@ -688,7 +688,7 @@
     <h2>A Durable, Reviewable Record of Every AI Interaction</h2>
     <p>Traceability means that months or years after an AI-assisted interaction, you can reconstruct exactly what happened: what was asked, what was retrieved, what the model produced, and who reviewed it.</p>
     <p>This is what regulators, malpractice investigators, and bar disciplinary boards may eventually ask for. "We use AI" is not a sufficient answer. "Here is the complete, reviewable log of every AI interaction, with source provenance and human review records" is.</p>
-    <p>The Sentinel Node™ audit log provides this. Today, in the pilot, every event is written to a local SQLite database as an append-only, reviewable record — nothing is modified or deleted in place during the retention window. Since November 2026 the record uses SHA-256 hash chaining and signed records so that altering a past entry breaks the chain and is detectable on verification. The log is retained for a minimum of 90 days, with configurable extension for organizational compliance requirements.</p>
+    <p>The Sentinel Node™ audit log provides this. Today, in the pilot, every event is written to a local SQLite database as an append-only, reviewable record — nothing is modified or deleted in place. Since November 2026 the record uses SHA-256 hash chaining and signed records so that altering a past entry breaks the chain and is detectable on verification. The log is kept for as long as the organization keeps the box. Nothing is removed on its own, after 90 days or later.</p>
     <p>For investors and diligence reviewers, this also matters: an organization that can demonstrate structured AI governance — with audit trails — is meaningfully differentiated from one that cannot.</p>
   </section>
 
@@ -756,7 +756,7 @@
         <tr>
           <td>Audit log retention control</td>
           <td class="bad">Vendor-defined; may not be configurable</td>
-          <td class="good">Organization-controlled; 90-day default</td>
+          <td class="good">On the organization's own box; nothing is removed on its own</td>
         </tr>
       </tbody>
     </table>

@@ -751,7 +751,7 @@
         <!-- ── 03 ── -->
         <article class="tr-receipt" id="receipt-03">
             <p class="tr-claim">"Every query and response is recorded in a reviewable audit trail; cryptographic signing of each event is the designed Stage 2 control."</p>
-            <p style="margin:-6px 0 14px;font:600 0.72rem/1.4 system-ui,sans-serif;letter-spacing:0.04em;color:#5dade2;">Status &mdash; Stage 2 audit-layer (designed; per-event HMAC signing is not yet a shipping pilot control). The pilot records each query and response in an append-only, reviewable log; the mechanism below shows the designed Stage 2 signing approach.</p>
+            <p style="margin:-6px 0 14px;font:600 0.72rem/1.4 system-ui,sans-serif;letter-spacing:0.04em;color:#5dade2;">Status &mdash; Stage 2 audit-layer (designed; per-event HMAC signing is not yet a shipping pilot control). The pilot records each query and response in an append-only, reviewable log that is hash-chained since November 2026; the mechanism below shows the designed Stage 2 signing approach.</p>
 
             <div class="tr-grid">
                 <div class="tr-grid-label">Mechanism (Stage 2, designed)</div>
@@ -850,7 +850,7 @@
                 <div class="tr-grid-value" style="line-height:1.85;">
                     <strong>(a)(1) Access Control</strong> &rarr; Linux user/group + SSH key auth, no shared accounts<br>
                     <strong>(a)(2)(i) Unique User ID</strong> &rarr; <code>user_id</code> field on every audit record<br>
-                    <strong>(b) Audit Controls</strong> &rarr; Reviewable audit wrapper today; HMAC-signed events Stage 2, see Receipt 03<br>
+                    <strong>(b) Audit Controls</strong> &rarr; Reviewable, hash-chained audit record today; HMAC-signed events Stage 2, see Receipt 03<br>
                     <strong>(c)(1) Integrity</strong> &rarr; Hash-chained, append-only audit record today (build Z2.77.165+), see Receipt 02<br>
                     <strong>(d) Person/Entity Auth</strong> &rarr; SSH keys, no password fallback<br>
                     <strong>(e)(1) Transmission Security</strong> &rarr; No transmission, see Receipt 04

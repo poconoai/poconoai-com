@@ -392,7 +392,7 @@
         </article>
       </div>
 
-      <p style="font-size:0.88rem;color:#8a9baa;margin-top:1.4rem;">Role-based access control (RBAC) is enforced at the API layer of the Sentinel Node, not just in the user interface. A billing clerk cannot construct a query that returns clinical notes, regardless of how the query is phrased.</p>
+      <p style="font-size:0.88rem;color:#8a9baa;margin-top:1.4rem;">Role-based access control (RBAC) is enforced at the API layer of the Sentinel Node, not just in the user interface. Billing and the front desk can read a clinical note only after a clinician has signed it, regardless of how the query is phrased.</p>
     </div>
   </section>
 
@@ -409,7 +409,7 @@
         <p><strong>1. Every output cites a retrieved chunk.</strong> The clinician or staff member can see the source document inline alongside the generation. There is no "trust the model" path &mdash; the source is always visible.</p>
         <p><strong>2. Every output is flagged by tier.</strong> Tier A outputs are flagged "requires physician sign-off." Tier B outputs are flagged "requires licensed review before submission." Tier C outputs are flagged "for administrative use only &mdash; not clinical."</p>
         <p><strong>3. No autonomous action is taken.</strong> The node does not write to the EHR. It does not submit prior authorizations on its own. It does not send messages to patients. The output is staged for a human to review, edit, and act on.</p>
-        <p><strong>4. The audit trail records the human step.</strong> Every query, retrieval, and human review action is recorded in the local audit log, retained 90 days locally, before archive per your data retention policy.</p>
+        <p><strong>4. The audit trail records the human step.</strong> Every query, retrieval, and human review action is recorded in the local audit log and kept there. Nothing is removed on its own.</p>
       </div>
 
       <p>This is the architectural answer to the <em>Mata v. Avianca</em> hallucination problem in legal and the documented hallucination risk in clinical settings: don't trust generation alone &mdash; ground it in retrieval, cite the source, and require human verification.</p>
@@ -509,7 +509,7 @@
         <li><strong>Human review event:</strong> who reviewed, what edits were made, whether the output was approved, rejected, or modified.</li>
         <li><strong>Action event:</strong> if and when the reviewed output was used downstream (e.g., submitted to the EHR, sent to an insurer, attached to a referral).</li>
       </ul>
-      <p>Today, in the pilot, the audit log is append-only and reviewable: entries are written locally and are not modified or deleted in normal operation, and the system provides no in-product edit or delete path. Since November 2026, entries are hash-chained &mdash; each entry including a cryptographic hash of the previous entry &mdash; so that tampering with historical entries breaks the chain and becomes cryptographically detectable. The log is retained locally for 90 days at high resolution, then archived per the practice's data retention policy. <strong>The log never leaves the practice.</strong> Pocono AI does not receive audit data.</p>
+      <p>Today, in the pilot, the audit log is append-only and reviewable: entries are written locally and are not modified or deleted in normal operation, and the system provides no in-product edit or delete path. Since November 2026, entries are hash-chained &mdash; each entry including a cryptographic hash of the previous entry &mdash; so that tampering with historical entries breaks the chain and becomes cryptographically detectable. The log is kept on the box for as long as the practice keeps the box; nothing removes it on its own. <strong>The log never leaves the practice.</strong> Pocono AI does not receive audit data.</p>
     </div>
   </section>
 

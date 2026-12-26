@@ -38,7 +38,7 @@
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "How Sentinel Node™ Audits AI Workflows | Pocono AI",
-  "description": "Technical and plain-language explanation of the Sentinel Node™ Audit Proxy: append-only, reviewable logs, human-in-the-loop review, local-only data, Qdrant retrieval logging, 90-day retention.",
+  "description": "Technical and plain-language explanation of the Sentinel Node™ Audit Proxy: append-only, reviewable logs, human-in-the-loop review, local-only data, Qdrant retrieval logging, records kept with no end date.",
   "url": "https://poconoai.com/sentinel-audit-system.html",
   "isPartOf": { "@type": "WebSite", "url": "https://poconoai.com", "name": "Pocono AI, LLC" },
   "publisher": { "@type": "Organization", "name": "Pocono AI, LLC", "url": "https://poconoai.com" },
@@ -683,18 +683,18 @@
     </div>
   </section>
 
-  <!-- SECTION 7: 90-DAY RETENTION -->
+  <!-- SECTION 7: RETENTION -->
   <section class="sas-section">
     <p class="sas-section-label">Retention Policy</p>
-    <h2>90-Day Reviewable Retention</h2>
-    <p>The Sentinel Node™ enforces a 90-day reviewable retention window. During this period:</p>
+    <h2>Kept for as Long as You Keep the Box</h2>
+    <p>The Sentinel Node™ sets no end date on the record:</p>
     <ul style="padding-left:20px;line-height:1.8;color:var(--light-text,#8899aa);">
       <li>Records are <strong style="color:#d0dde8;">append-only</strong> — nothing is modified or deleted</li>
       <li>The full audit chain is preserved and verifiable</li>
-      <li>After 90 days, records are subject to automatic purge per the retention policy</li>
-      <li><strong style="color:#d0dde8;">No records are altered during the retention window</strong> — only appended or expired</li>
+      <li>Nothing is removed on its own, after 90 days or after any number of days</li>
+      <li><strong style="color:#d0dde8;">No entry is altered</strong> — entries are only added</li>
     </ul>
-    <p>Your organization may configure extended retention periods or archival export procedures depending on your compliance obligations. The system provides the infrastructure; your policies determine how long records are kept beyond the default window.</p>
+    <p>You can export or print any period for your own archive. When you retire a box, your policy decides how long the exported record is kept.</p>
     <p style="font-size:0.88em;color:var(--light-text,#8899aa);">Note: Retention periods and archival obligations vary by regulatory framework and jurisdiction. Consult qualified legal counsel to determine appropriate retention policy for your organization.</p>
   </section>
 
@@ -746,7 +746,7 @@
       <div class="sas-principle-card">
         <span class="pc-icon">📅</span>
         <h3>Retention</h3>
-        <p>90-day audit history. Append-only. Reviewable today. Configurable for your compliance needs.</p>
+        <p>No end date. Append-only. Reviewable today. Export or print any period.</p>
       </div>
       <div class="sas-principle-card">
         <span class="pc-icon">🏥</span>

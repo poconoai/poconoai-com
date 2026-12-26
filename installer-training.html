@@ -499,7 +499,7 @@
       <div class="tr-grid tr-g3">
         <div class="tr-card"><h3>Local model runtime</h3><p>On-premises model is loaded and functional. No cloud inference API is called during normal operation. Model version and configuration are documented.</p></div>
         <div class="tr-card"><h3>Retrieval engine</h3><p>Vector database is populated from approved local sources. Hybrid search (dense + sparse) is verified on a test query. Access control is confirmed at the retrieval layer.</p></div>
-        <div class="tr-card"><h3>Audit proxy</h3><p>Audit Proxy is functioning. Every test query generates a logged entry in the reviewable audit trail. Hash-chain integrity verification arrives with the Stage 2 audit-layer.</p></div>
+        <div class="tr-card"><h3>Audit proxy</h3><p>Audit Proxy is functioning. Every test query generates a logged entry in the reviewable audit trail. The audit page checks the hash chain from the first entry to the last.</p></div>
         <div class="tr-card"><h3>No external dependency audit</h3><p>Active scan for external API calls, remote logging, cloud model endpoints, or undisclosed telemetry. Result documented and signed in installer record.</p></div>
         <div class="tr-card"><h3>Backup and rollback</h3><p>Backup procedure confirmed. Rollback path documented. Rollback capability tested if practical before go-live.</p></div>
         <div class="tr-card"><h3>Update path</h3><p>Software update mechanism understood. Update process documented. Update policy aligned with practice IT requirements.</p></div>

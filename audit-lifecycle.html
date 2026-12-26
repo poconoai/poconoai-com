@@ -7,9 +7,9 @@
 <meta http-equiv="Expires" content="0">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>The Audit Lifecycle — From Prompt to 90-Day Retention | Pocono AI</title>
+<title>The Audit Lifecycle — From Prompt to Kept Record | Pocono AI</title>
 <meta name="description" content="A complete visualization of the Sentinel Node audit lifecycle — every prompt, retrieval, draft, and review event logged locally.">
-<meta name="keywords" content="AI audit lifecycle, SHA-256 hash chain audit, append-only audit log, AI human review, citation verification audit, 90-day retention AI, tamper-evident AI audit, regulated AI audit, Pocono AI audit">
+<meta name="keywords" content="AI audit lifecycle, SHA-256 hash chain audit, append-only audit log, AI human review, citation verification audit, audit retention AI, tamper-evident AI audit, regulated AI audit, Pocono AI audit">
 
 <meta property="og:title" content="The Audit Lifecycle — Pocono AI">
 <meta property="og:type" content="article">
@@ -22,7 +22,7 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="The Audit Lifecycle — Pocono AI">
-<meta name="twitter:description" content="The seven stages of every AI output, from prompt to 90-day retention.">
+<meta name="twitter:description" content="The seven stages of every AI output, from prompt to the kept record.">
 <meta name="theme-color" content="#0B0F13">
 
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -43,7 +43,7 @@
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "The Audit Lifecycle: From Prompt to 90-Day Retention",
+  "headline": "The Audit Lifecycle: From Prompt to Kept Record",
   "url": "https://poconoai.com/audit-lifecycle.html",
   "publisher": { "@type": "Organization", "name": "Pocono AI, LLC", "url": "https://poconoai.com" },
   "datePublished": "2026-05-18",
@@ -421,8 +421,8 @@
     <div class="container">
 
       <div class="al-diagram-frame">
-        <svg viewBox="0 0 880 360" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Seven-stage audit lifecycle diagram showing prompt, retrieval, response generation, citation verification, human review, audit log entry, and 90-day retention. Each stage flows into the next and emits a reviewable audit record to the append-only audit log shown below.">
-          <title>Seven-stage audit lifecycle diagram showing prompt, retrieval, response generation, citation verification, human review, audit log entry, and 90-day retention. Each stage flows into the next and emits a reviewable audit record to the append-only audit log shown below.</title>
+        <svg viewBox="0 0 880 360" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Seven-stage audit lifecycle diagram showing prompt, retrieval, response generation, citation verification, human review, audit log entry, and retention. Each stage flows into the next and emits a reviewable audit record to the append-only audit log shown below.">
+          <title>Seven-stage audit lifecycle diagram showing prompt, retrieval, response generation, citation verification, human review, audit log entry, and retention. Each stage flows into the next and emits a reviewable audit record to the append-only audit log shown below.</title>
           <defs>
             <marker id="al-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
               <path d="M0,0 L10,5 L0,10 z" fill="#2dd4bf"/>
@@ -469,8 +469,8 @@
           <!-- Stage 7: Retention -->
           <rect x="740" y="40" width="100" height="56" rx="6" fill="#0a2535" stroke="#a78bfa" stroke-width="1.5"/>
           <text x="790" y="60" text-anchor="middle" fill="#a78bfa" font-family="Syne, sans-serif" font-size="11" font-weight="700">7</text>
-          <text x="790" y="76" text-anchor="middle" fill="#fff" font-family="Inter, sans-serif" font-size="10" font-weight="600">90-day</text>
-          <text x="790" y="89" text-anchor="middle" fill="#fff" font-family="Inter, sans-serif" font-size="10" font-weight="600">retention</text>
+          <text x="790" y="76" text-anchor="middle" fill="#fff" font-family="Inter, sans-serif" font-size="10" font-weight="600">Kept, no</text>
+          <text x="790" y="89" text-anchor="middle" fill="#fff" font-family="Inter, sans-serif" font-size="10" font-weight="600">end date</text>
 
           <!-- Connecting arrows between stages -->
           <line x1="120" y1="68" x2="138" y2="68" stroke="#2dd4bf" stroke-width="1.6" marker-end="url(#al-arrow)"/>
@@ -482,7 +482,7 @@
 
           <!-- Audit log rail (bottom) -->
           <rect x="20" y="240" width="820" height="58" rx="8" fill="#02101a" stroke="#a78bfa" stroke-width="1.5"/>
-          <text x="430" y="261" text-anchor="middle" fill="#a78bfa" font-family="Syne, sans-serif" font-size="12" font-weight="700" letter-spacing="0.05em">APPEND-ONLY REVIEWABLE LOG — HASH-CHAIN: STAGE 2</text>
+          <text x="430" y="261" text-anchor="middle" fill="#a78bfa" font-family="Syne, sans-serif" font-size="12" font-weight="700" letter-spacing="0.05em">APPEND-ONLY REVIEWABLE LOG — HASH-CHAINED SINCE NOVEMBER 2026</text>
           <text x="430" y="278" text-anchor="middle" fill="#9bdcff" font-family="JetBrains Mono, monospace" font-size="9.5">seq:N  ts  user  event  prev_hash  chain_hash</text>
           <text x="430" y="291" text-anchor="middle" fill="#8a9baa" font-family="Inter, sans-serif" font-size="10" font-style="italic">Every stage above writes an entry. Tampering breaks the chain and is detectable.</text>
 
@@ -622,25 +622,25 @@
           <span class="al-stage-time">finalize</span>
         </div>
         <div>
-          <h2>Audit log append — entries are written to a reviewable log today; chaining and signing are Stage 2.</h2>
+          <h2>Audit log append — entries are written to a reviewable, hash-chained log; signing comes next.</h2>
           <p>
             All entries from the preceding stages are committed to the
             reviewable, append-only audit log. The next audit-layer release
             (Stage 2) gives each entry the previous entry's
             chain_hash as its prev_hash field, so tampering with any entry breaks
             the chain from that point forward and is detectable in O(n) time
-            by recomputing hashes. In Stage 2 the day's entries are also signed with the
+            by recomputing hashes. In the next stage the day's entries are also signed with the
             Sentinel Node's attestation key, providing cryptographic evidence
             of provenance.
           </p>
-          <span class="al-fields">today: reviewable append-only log · Stage 2: prev_hash · chain_hash · daily attestation</span>
+          <span class="al-fields">append-only log · prev_hash · chain_hash (since November 2026) · next: signed entries</span>
         </div>
       </article>
 
       <article class="al-stage">
         <div class="al-stage-anchor">
           <div class="al-stage-num" style="background: linear-gradient(135deg, rgba(167, 139, 250, 0.18), rgba(10, 115, 210, 0.18)); border-color: rgba(167, 139, 250, 0.4); color: #a78bfa;">7</div>
-          <span class="al-stage-time">90 days min.</span>
+          <span class="al-stage-time">no end date</span>
         </div>
         <div>
           <h2>Retention — logs are retained on-device, exportable on demand.</h2>

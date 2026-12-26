@@ -2964,7 +2964,7 @@ body.lsim-walk .lsim-walk-exit {
       { color: 'flow-audit', tag: 'HIL', tagClass: 'tag-hil', title: 'Human review checkpoint',
         detail: 'For regulated outputs, a clinician or attorney must approve before the response is committed. The reviewer\'s identity is bound into the audit record.' },
       { color: 'flow-safe', tag: 'AUDIT', tagClass: 'tag-cite', title: 'Audit record closed',
-        detail: 'Envelope closes as a reviewable record; the full chain &mdash; prompt, retrieval, output, reviewer &mdash; is reconstructable from one record. Tamper-evident hash sealing arrives with the next audit-layer release (Stage 2).' }
+        detail: 'Envelope closes as a reviewable record; the full chain &mdash; prompt, retrieval, output, reviewer &mdash; is reconstructable from one record. Entries are hash-chained, so a later change is detectable.' }
     ];
   }
 

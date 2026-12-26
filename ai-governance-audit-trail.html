@@ -66,7 +66,7 @@
       "name": "What does “hash-chained” mean here?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Hash-chaining is the next audit-layer release (Stage 2). In that design, each log entry includes a SHA-256 hash that incorporates the previous entry, so altering any past entry breaks the chain for every entry after it and tampering becomes detectable on verification. Today the pilot log is append-only and reviewable."
+        "text": "Since November 2026 each log entry includes a SHA-256 hash that incorporates the previous entry, so altering any past entry breaks the chain for every entry after it and tampering is detectable on verification. The log is append-only and reviewable on the box. Signed entries are the next step."
       }
     },
     {
@@ -74,7 +74,7 @@
       "name": "Where is the audit trail stored?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Locally, on the appliance, under your control — not in a vendor cloud. Retention is configurable; the default on-device retention window is 90 days."
+        "text": "Locally, on the appliance, under your control — not in a vendor cloud. Nothing is removed on its own, after 90 days or after any number of days: the record is kept for as long as you keep the box."
       }
     },
     {
@@ -363,11 +363,11 @@
   </div>
   <div class="faq-block">
     <p class="faq-q">What does “hash-chained” mean here?</p>
-    <p class="faq-a">Hash-chaining is the next audit-layer release (Stage 2). In that design, each log entry includes a SHA-256 hash that incorporates the previous entry, so altering any past entry breaks the chain for every entry after it and tampering becomes detectable on verification. Today the pilot log is append-only and reviewable.</p>
+    <p class="faq-a">Since November 2026 each log entry includes a SHA-256 hash that incorporates the previous entry, so altering any past entry breaks the chain for every entry after it and tampering is detectable on verification. The log is append-only and reviewable on the box. Signed entries are the next step.</p>
   </div>
   <div class="faq-block">
     <p class="faq-q">Where is the audit trail stored?</p>
-    <p class="faq-a">Locally, on the appliance, under your control — not in a vendor cloud. Retention is configurable; the default on-device retention window is 90 days.</p>
+    <p class="faq-a">Locally, on the appliance, under your control — not in a vendor cloud. Nothing is removed on its own, after 90 days or after any number of days: the record is kept for as long as you keep the box.</p>
   </div>
   <div class="faq-block">
     <p class="faq-q">Can the AI be used without being logged?</p>

@@ -37,6 +37,9 @@ PROHIBITED = [
     r"hipaa[- ]compliant", r"hipaa[- ]certified", r"hipaa certification", r"guarantee[sd]? privilege",
     r"eliminates? liability", r"audit[- ]proofs?\b", r"tamper[- ]proof", r"unhackable", r"100% secure",
     r"soc ?2 (?:certified|compliant)", r"certified (?:secure|compliant)", r"breach[- ]proof",
+    # W-453: the program never removes an audit entry, and its record has been hash-chained since November 2026
+    r"90[- ]day (?:on-device |append-only |reviewable |immutable |local )*(?:retention|audit)", r"tamper-evident: stage 2",
+    r"hash[- ]chain(?:ed|ing)?: stage 2",
 ]
 ASSURANCE = [
     "tamper-evident", "hash-chained", "hash chain", "signed", "signature", "encrypted", "encryption", "verified",

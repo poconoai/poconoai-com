@@ -399,7 +399,7 @@
     <h3>Append-Only Audit Chain</h3>
     <p class="subhead">Failure mode: Months later, no one can reconstruct what the AI did or why.</p>
     <p>When something goes wrong — a malpractice carrier asking questions, a bar complaint, opposing counsel demanding discovery on AI-assisted work product — the question is not <em>"did you have AI involved?"</em> It's <em>"can you produce the exact retrieval, the exact draft, the exact reviewer, the exact decision, on the exact version, at the exact time?"</em></p>
-    <p>Sentinel Node produces a sealed audit envelope for every substantive AI interaction. Each envelope contains the prompt, the retrieved sources, the generated draft, the reviewing attorney, the review decision, and the final version. Each envelope is recorded in a reviewable local audit trail. The next audit-layer release (Stage 2) cryptographically links each envelope to the previous one. <b>The record is local, reviewable and tamper-evident (hash-chained) today, and the firm's property — not the vendor's.</b></p>
+    <p>Sentinel Node produces a sealed audit envelope for every substantive AI interaction. Each envelope contains the prompt, the retrieved sources, the generated draft, the reviewing attorney, the review decision, and the final version. Each envelope is recorded in a reviewable local audit trail. Each entry is linked to the previous one by its hash. <b>The record is local, reviewable and tamper-evident (hash-chained) today, and the firm's property — not the vendor's.</b></p>
     <div class="diagram">
 <span class="lbl">envelope_id:</span> env_2026-03-04_14:17:08Z_a7f3e1b8c9d4...
 <span class="lbl">prompt:</span> "Find every document referencing the modified delivery..."

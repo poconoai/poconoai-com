@@ -538,7 +538,7 @@ window.POCONO_SEARCH_INDEX = [
   {
     "url": "documentation-hub/governance/",
     "title": "Governance & Audit | Pocono AI Docs",
-    "desc": "The accountability layer: audit lifecycle, reviewable audit logging (tamper-evident hash chaining is the Stage 2 audit-layer), trust receipts, the human review gate, fail-safe behavior, the AI near-miss doctrine, and claims and citations.",
+    "desc": "The accountability layer: audit lifecycle, reviewable, tamper-evident (hash-chained) audit logging, trust receipts, the human review gate, fail-safe behavior, the AI near-miss doctrine, and claims and citations.",
     "headings": [
       "Governance Overview",
       "Audit Lifecycle",
@@ -720,7 +720,7 @@ window.POCONO_SEARCH_INDEX = [
   {
     "url": "ai-governance-audit-trail.html",
     "title": "AI Governance Audit Trail | Pocono AI",
-    "desc": "A reviewable local audit trail for AI-assisted medical and legal work. Every query, source, and human review recorded today; SHA-256 hash chaining is the Stage 2 audit-layer — accountability built in.",
+    "desc": "A reviewable local audit trail for AI-assisted medical and legal work. Every query, source, and human review recorded, hash-chained (SHA-256) since November 2026 — accountability built in.",
     "headings": [
       "Who This Is For",
       "The Problem",
@@ -887,7 +887,7 @@ window.POCONO_SEARCH_INDEX = [
   {
     "url": "sentinel-audit-system.html",
     "title": "How Sentinel Node™ Audits AI Workflows | Pocono AI",
-    "desc": "How the Sentinel Node™ audit system works: reviewable append-only audit log today, with SHA-256 hash chaining as the Stage 2 audit-layer; human-in-the-loop verification, Qdrant retrieval logging, prompt and response logging, source document provenance, 90-day reviewable retention. Every AI workflow audited locally. Zero cloud.",
+    "desc": "How the Sentinel Node™ audit system works: reviewable append-only audit log, SHA-256 hash-chained since November 2026; human-in-the-loop verification, Qdrant retrieval logging, prompt and response logging, source document provenance, records kept with no end date. Every AI workflow audited locally. Zero cloud.",
     "headings": [
       "Verification Is the Architecture",
       "End-to-End Workflow",
@@ -896,7 +896,7 @@ window.POCONO_SEARCH_INDEX = [
       "Tamper-Evidence",
       "Human-in-the-Loop",
       "Local-Only Data Flow",
-      "90-Day Immutable Retention",
+      "Kept for as Long as You Keep the Box",
       "Production Stack",
       "Core Principles",
       "Honest Limitations"
@@ -2137,10 +2137,10 @@ window.POCONO_SEARCH_INDEX = [
     "keywords": "small law firm workflow comparison, AI before after, legal automation comparison, attorney workflow improvement, paralegal AI, Sentinel Node ROI, conflict check AI, discovery review AI"
   },
   {
-    "title": "The Audit Lifecycle — From Prompt to 90-Day Retention",
+    "title": "The Audit Lifecycle — From Prompt to Kept Record",
     "url": "audit-lifecycle.html",
     "description": "A complete visualization of the Sentinel Node audit lifecycle — every prompt, retrieval, draft, and review event logged locally.",
-    "keywords": "AI audit lifecycle, SHA-256 hash chain audit, append-only audit log, AI human review, citation verification audit, 90-day retention AI, tamper-evident AI audit, regulated AI audit, Pocono AI audit"
+    "keywords": "AI audit lifecycle, SHA-256 hash chain audit, append-only audit log, AI human review, citation verification audit, audit retention AI, tamper-evident AI audit, regulated AI audit, Pocono AI audit"
   },
   {
     "title": "Privilege Protection & Local AI",
