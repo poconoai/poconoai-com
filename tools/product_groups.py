@@ -132,6 +132,19 @@ def ask(v):
                 if a != b: f.write_text(b, encoding='utf-8')
     print('previews on the form', len(L), 'pages that name theirs', q)
 
+def home(v):
+    """The home page names every product by its kind, not only the first ones (W-472)."""
+    s = pathlib.Path('solutions.html').read_text(encoding='utf-8'); stage = {m[1]: re.search(r'<span class="pl-stage pl-stage--[a-z]+">[^<]+</span>', m[0])[0] for m in re.finditer(r'<article class="pl-card" id="p-([a-z0-9-]+)">.*?</article>', s, re.S)}
+    p = pathlib.Path('index.html'); t = p.read_text(encoding='utf-8'); skip = {'medical', 'legal', 'bill-what-you-built'}; out = ''
+    for h, rows in (('Regulated practices', R), ('Any office', A), ('Trades, firms and industry', B + O), ('At home', H)):
+        out += f'      <div class="pl-panel"><h3>{h}</h3><ul style="list-style:none;padding:0;">' + ''.join(f'<li><a href="{u}" style="color:var(--teal);text-decoration:none;">{m}</a> {stage[i]}</li>' for i, u, _n, _w, m, _s in _open(rows, v) if i and u and i not in skip) + '</ul></div>\n'
+    a = '    <div class="pl-grid" style="margin-top:16px;">\n      <div class="pl-panel"><h3>'; assert t.count(a) == 1; i = t.index(a); j = t.index('    </div>\n    <p style="text-align:center;margin:22px 0 0;"><a class="cta-button" href="/solutions.html#products">', i)
+    t = t[:i] + '    <div class="pl-grid" style="margin-top:16px;">\n' + out + t[j:]
+    L = lambda u, n, c='#d0dde6;font-weight:600': f'        <a href="{u}" style="color:{c};margin:0 8px;white-space:nowrap;">{n}</a>'
+    i = t.index('Go straight to:</span>\n') + len('Go straight to:</span>\n'); j = t.index('</p>', i); n = re.search(r'All \d+ products', t[i:j])[0]
+    quick = [L('/for-physicians.html', 'Medical'), L('/for-dentists.html', 'Dental'), L('/for-attorneys.html', 'Legal'), L('/for-contractors.html', 'Contractors &middot; Bill What You Built', '#00c2a8;font-weight:700'), L('/oil-gas.html', 'Oil&nbsp;and&nbsp;gas'), L('/solutions.html#products-billing', 'Trades&nbsp;and&nbsp;firms'), L('/solutions.html#products-office', 'Any&nbsp;office'), L('/solutions.html#products-people', 'At&nbsp;home'), L('/solutions.html#products', n + ' &rarr;')]
+    p.write_text(t[:i] + '&middot;\n'.join(quick) + t[j:], encoding='utf-8'); print('home page names', out.count('<li>') + 4)
+
 def regroup(v):
     m = [0, 0, 0, 0]
     for p in sorted(pathlib.Path('.').rglob('*.html')):
@@ -148,5 +161,6 @@ def regroup(v):
     c = pathlib.Path('nav-v2026.css'); s = c.read_text(encoding='utf-8')
     if 'written by groups.py' not in s: c.write_text(s.rstrip('\n') + '\n' + CSS, encoding='utf-8')
     if v >= 471: ask(v)
+    if v >= 472: home(v)
     pathlib.Path('tools/product_groups.py').write_text(pathlib.Path(__file__).read_text(encoding='utf-8'), encoding='utf-8')
     print('grouped: menus', m, 'cards', n); return n

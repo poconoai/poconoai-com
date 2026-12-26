@@ -1,4 +1,4 @@
-/* POCONO AI — Search Index v471 | 204 entries. CURATED, not an exhaustive sitemap.
+/* POCONO AI — Search Index v472 | 205 entries. CURATED, not an exhaustive sitemap.
    This index lists the highest-value pages for on-site search. It intentionally
    does NOT include every public HTML page (see sitemap.xml / sitemap.html for the
    full set). To add a page to search, append an entry with url/title/desc/headings
@@ -1673,6 +1673,17 @@ window.POCONO_SEARCH_INDEX = [
       "What should be there, and what is",
       "The check at the start of the day",
       "What it never does"
+    ]
+  },
+  {
+    "url": "contractors-edition.html",
+    "title": "Contractors Edition: Extra Work, Signed | Pocono AI",
+    "desc": "Preview. Extra work signed on the site, the days of your contract, and what is still owed.",
+    "headings": [
+      "contractors change orders extra work signature lien retainage subcontractor insurance daily log",
+      "Before you begin, not after.",
+      "Work nobody signed for comes first.",
+      "A preview, and what that means"
     ]
   },
   {
