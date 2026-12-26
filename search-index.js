@@ -1,4 +1,4 @@
-/* POCONO AI — Search Index v457 | 191 entries. CURATED, not an exhaustive sitemap.
+/* POCONO AI — Search Index v458 | 192 entries. CURATED, not an exhaustive sitemap.
    This index lists the highest-value pages for on-site search. It intentionally
    does NOT include every public HTML page (see sitemap.xml / sitemap.html for the
    full set). To add a page to search, append an entry with url/title/desc/headings
@@ -1662,6 +1662,17 @@ window.POCONO_SEARCH_INDEX = [
       "Controlled counts",
       "Refrigerators",
       "Audit letters"
+    ]
+  },
+  {
+    "url": "drug-cabinet.html",
+    "title": "Drug Cabinet: Controlled-Drug Counts and Refrigerator Checks | Pocono AI",
+    "desc": "Preview. For medical and dental offices: a log of controlled drugs, counts by two people and the daily refrigerator check. It files nothing.",
+    "headings": [
+      "controlled substance log count two people witness waste DEA Form 106 vaccine refrigerator temperature log",
+      "What should be there, and what is",
+      "The check at the start of the day",
+      "What it never does"
     ]
   },
   {

@@ -1,7 +1,7 @@
 {
  "schema": "pocono-ai.public-product-manifest.v1",
- "source": "Pocono-AI sn/config/products/catalog.yaml, catalog_version 1; core 457",
- "product_count": 17,
+ "source": "Pocono-AI sn/config/products/catalog.yaml, catalog_version 1; core 458",
+ "product_count": 18,
  "products": [
   {
    "id": "bail_pi",
@@ -135,6 +135,14 @@
    "id": "rule_research",
    "name": "Sentinel Rule Research",
    "website_name": "Rule Research",
+   "stage": "preview",
+   "stage_word": "Preview",
+   "paid_pilot_offered": false
+  },
+  {
+   "id": "drug_cabinet",
+   "name": "Sentinel Drug Cabinet",
+   "website_name": "Drug Cabinet",
    "stage": "preview",
    "stage_word": "Preview",
    "paid_pilot_offered": false
