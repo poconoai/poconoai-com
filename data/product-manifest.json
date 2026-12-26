@@ -1,7 +1,7 @@
 {
  "schema": "pocono-ai.public-product-manifest.v1",
- "source": "Pocono-AI sn/config/products/catalog.yaml, catalog_version 1; core 472",
- "product_count": 31,
+ "source": "Pocono-AI sn/config/products/catalog.yaml, catalog_version 1; core 473",
+ "product_count": 32,
  "products": [
   {
    "id": "bail_pi",
@@ -135,6 +135,14 @@
    "id": "veterinary",
    "name": "Sentinel Veterinary Edition",
    "website_name": "Veterinary Edition",
+   "stage": "preview",
+   "stage_word": "Preview",
+   "paid_pilot_offered": false
+  },
+  {
+   "id": "funeral_homes",
+   "name": "Sentinel Funeral Homes",
+   "website_name": "Funeral Homes",
    "stage": "preview",
    "stage_word": "Preview",
    "paid_pilot_offered": false

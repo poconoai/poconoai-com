@@ -1,4 +1,4 @@
-/* POCONO AI — Search Index v472 | 205 entries. CURATED, not an exhaustive sitemap.
+/* POCONO AI — Search Index v473 | 206 entries. CURATED, not an exhaustive sitemap.
    This index lists the highest-value pages for on-site search. It intentionally
    does NOT include every public HTML page (see sitemap.xml / sitemap.html for the
    full set). To add a page to search, append an entry with url/title/desc/headings
@@ -1673,6 +1673,17 @@ window.POCONO_SEARCH_INDEX = [
       "What should be there, and what is",
       "The check at the start of the day",
       "What it never does"
+    ]
+  },
+  {
+    "url": "funeral-homes.html",
+    "title": "Funeral Homes: Price Lists and Statements | Pocono AI",
+    "desc": "Preview. Price lists and statements by the Funeral Rule, and what still has to be done.",
+    "headings": [
+      "funeral home price list FTC Funeral Rule casket vault statement embalming cremation",
+      "In the rule&rsquo;s own words.",
+      "What they want, and nothing else.",
+      "A preview, and what that means"
     ]
   },
   {
