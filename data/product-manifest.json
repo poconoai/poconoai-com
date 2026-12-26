@@ -1,7 +1,7 @@
 {
  "schema": "pocono-ai.public-product-manifest.v1",
- "source": "Pocono-AI sn/config/products/catalog.yaml, catalog_version 1; core 4.23.220",
- "product_count": 13,
+ "source": "Pocono-AI sn/config/products/catalog.yaml, catalog_version 1; core 454",
+ "product_count": 14,
  "products": [
   {
    "id": "bail_pi",
@@ -103,6 +103,14 @@
    "id": "oil_gas",
    "name": "Sentinel Oil & Gas (Industrial Edition)",
    "website_name": "Oil & Gas Industrial Edition",
+   "stage": "preview",
+   "stage_word": "Preview",
+   "paid_pilot_offered": false
+  },
+  {
+   "id": "drug_research",
+   "name": "Sentinel Drug Research",
+   "website_name": "Drug Research",
    "stage": "preview",
    "stage_word": "Preview",
    "paid_pilot_offered": false

@@ -1,4 +1,4 @@
-/* POCONO AI — Search Index v453 | 188 entries. CURATED, not an exhaustive sitemap.
+/* POCONO AI — Search Index v454 | 189 entries. CURATED, not an exhaustive sitemap.
    This index lists the highest-value pages for on-site search. It intentionally
    does NOT include every public HTML page (see sitemap.xml / sitemap.html for the
    full set). To add a page to search, append an entry with url/title/desc/headings
@@ -1662,6 +1662,17 @@ window.POCONO_SEARCH_INDEX = [
       "release status versions roadmap changelog what is new",
       "Built, and being tested one after the other",
       "What the words mean"
+    ]
+  },
+  {
+    "url": "drug-research.html",
+    "title": "Drug Research: What the Official Drug Label Says, Word for Word | Pocono AI",
+    "desc": "Preview. Ask what an official drug label says and see its own words, with the section and a link to the text. For physicians, dentists, pharmacists and others who work with regulated drugs. No interaction checker, no advice for a patient.",
+    "headings": [
+      "drug label prescribing information DailyMed openFDA boxed warning pharmacist prescriber dentist research",
+      "The label's words, with nothing in between",
+      "What it never does",
+      "Who can use it"
     ]
   },
   {
