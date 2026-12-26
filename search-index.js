@@ -1,4 +1,4 @@
-/* POCONO AI — Search Index v462 | 195 entries. CURATED, not an exhaustive sitemap.
+/* POCONO AI — Search Index v463 | 196 entries. CURATED, not an exhaustive sitemap.
    This index lists the highest-value pages for on-site search. It intentionally
    does NOT include every public HTML page (see sitemap.xml / sitemap.html for the
    full set). To add a page to search, append an entry with url/title/desc/headings
@@ -1673,6 +1673,17 @@ window.POCONO_SEARCH_INDEX = [
       "What should be there, and what is",
       "The check at the start of the day",
       "What it never does"
+    ]
+  },
+  {
+    "url": "first-hour.html",
+    "title": "First Hour: What Your Own Files Say, on One Page | Pocono AI",
+    "desc": "Preview. Load the files your system exports; one page answers with money, days and risks, each with the line of your file. The files are removed afterwards.",
+    "headings": [
+      "first hour own files export CSV Excel underpaid claims missed charges due dates risks one page",
+      "Money, days and risks, on one sheet.",
+      "Read, answered, and removed",
+      "A preview, and what that means"
     ]
   },
   {
