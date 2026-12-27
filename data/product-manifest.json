@@ -1,7 +1,7 @@
 {
  "schema": "pocono-ai.public-product-manifest.v1",
- "source": "Pocono-AI sn/config/products/catalog.yaml, catalog_version 1; core 473",
- "product_count": 32,
+ "source": "Pocono-AI sn/config/products/catalog.yaml, catalog_version 1; core 474",
+ "product_count": 33,
  "products": [
   {
    "id": "bail_pi",
@@ -135,6 +135,14 @@
    "id": "veterinary",
    "name": "Sentinel Veterinary Edition",
    "website_name": "Veterinary Edition",
+   "stage": "preview",
+   "stage_word": "Preview",
+   "paid_pilot_offered": false
+  },
+  {
+   "id": "home_control",
+   "name": "Sentinel Home Control",
+   "website_name": "Home Control",
    "stage": "preview",
    "stage_word": "Preview",
    "paid_pilot_offered": false

@@ -1,4 +1,4 @@
-/* POCONO AI — Search Index v473 | 206 entries. CURATED, not an exhaustive sitemap.
+/* POCONO AI — Search Index v474 | 207 entries. CURATED, not an exhaustive sitemap.
    This index lists the highest-value pages for on-site search. It intentionally
    does NOT include every public HTML page (see sitemap.xml / sitemap.html for the
    full set). To add a page to search, append an entry with url/title/desc/headings
@@ -1673,6 +1673,17 @@ window.POCONO_SEARCH_INDEX = [
       "What should be there, and what is",
       "The check at the start of the day",
       "What it never does"
+    ]
+  },
+  {
+    "url": "home-control.html",
+    "title": "Home Control: Your House, and Who Comes In | Pocono AI",
+    "desc": "Preview. Doors, lights, warmth and alarms of your house, and a page for when somebody is at the door.",
+    "headings": [
+      "home control smart lock lights thermostat Z-Wave door visitor code stranger 911 before bed",
+      "One page, for a bad moment.",
+      "What is still open, on, or silent.",
+      "A preview, and what that means"
     ]
   },
   {
