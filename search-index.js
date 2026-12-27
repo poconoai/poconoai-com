@@ -1,4 +1,4 @@
-/* POCONO AI — Search Index v474 | 207 entries. CURATED, not an exhaustive sitemap.
+/* POCONO AI — Search Index v475 | 208 entries. CURATED, not an exhaustive sitemap.
    This index lists the highest-value pages for on-site search. It intentionally
    does NOT include every public HTML page (see sitemap.xml / sitemap.html for the
    full set). To add a page to search, append an entry with url/title/desc/headings
@@ -1673,6 +1673,17 @@ window.POCONO_SEARCH_INDEX = [
       "What should be there, and what is",
       "The check at the start of the day",
       "What it never does"
+    ]
+  },
+  {
+    "url": "live-translation.html",
+    "title": "Live Translation: Read What Is Said | Pocono AI",
+    "desc": "Preview. What is said, on your own phone in your own language, with the original beside it.",
+    "headings": [
+      "live translation captions Chinese Spanish English television family interpreter local speech",
+      "Everybody reads their own language.",
+      "No sound. And the words go, too.",
+      "A preview, and what that means"
     ]
   },
   {
