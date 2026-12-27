@@ -1,4 +1,4 @@
-/* POCONO AI — Search Index v478 | 209 entries. CURATED, not an exhaustive sitemap.
+/* POCONO AI — Search Index v479 | 209 entries. CURATED, not an exhaustive sitemap.
    This index lists the highest-value pages for on-site search. It intentionally
    does NOT include every public HTML page (see sitemap.xml / sitemap.html for the
    full set). To add a page to search, append an entry with url/title/desc/headings
@@ -1770,7 +1770,7 @@ window.POCONO_SEARCH_INDEX = [
     "headings": [
       "tax return 1040 1040-EZ PA-40 local earned income tax W-2 schedule refund Pennsylvania Easton Keystone",
       "Every line, with where it comes from.",
-      "The IRS&rsquo;s own forms, with the numbers in them.",
+      "The IRS&rsquo;s own forms, ready to print, sign and mail.",
       "It reads. You compare.",
       "A preview, and what that means"
     ]
