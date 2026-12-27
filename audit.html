@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<html lang="en"><!-- v476 2026-12-26 large_rooms-full-site-stamp --><!-- Oil & Gas field guide | 4.23.223 | 2026-12-24 -->
+<html lang="en"><!-- v477 2026-12-27 irs_forms-full-site-stamp --><!-- Oil & Gas field guide | 4.23.223 | 2026-12-24 -->
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="description" content="Release audit log for poconoai.com. Zero third-party runtime dependencies. Structured data changelog. Link integrity and version history.">
-<title>Release Audit Log &amp; Transparency Report — v426 — Pocono AI</title>
+<title>Release Audit Log &amp; Transparency Report — v477 — Pocono AI</title>
 <meta property="og:title" content="Release Audit Log & Transparency Report — Pocono AI">
 <meta property="og:description" content="Complete release audit log for poconoai.com. Zero third-party runtime dependencies. Citation hardening changelog. Structured data release notes.">
 <meta property="og:type" content="website">
@@ -21,9 +21,9 @@
 <meta name="twitter:description" content="Release changelog and zero-telemetry transparency report for poconoai.com.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="alternate icon" href="favicon.ico">
-<link rel="stylesheet" href="styles.css?v=476">
-<link rel="stylesheet" href="nav-v2026.css?v=476">
-<link rel="stylesheet" href="brand-v292.css?v=476">
+<link rel="stylesheet" href="styles.css?v=477">
+<link rel="stylesheet" href="nav-v2026.css?v=477">
+<link rel="stylesheet" href="brand-v292.css?v=477">
 <link rel="canonical" href="https://poconoai.com/audit.html">
 <style>
 /* audit.html -- minimal, no external assets */
@@ -153,7 +153,7 @@ table.audit-tbl th { color: var(--teal,#00c2a8); font-weight: 600; }
 <header role="banner">
   <div class="header-inner">
     <a href="/" class="logo" aria-label="Pocono AI Home">
-      <img src="/logo.svg?v=476" alt="" width="36" height="36" decoding="async" loading="eager" aria-hidden="true" style="display:inline-block;">
+      <img src="/logo.svg?v=477" alt="" width="36" height="36" decoding="async" loading="eager" aria-hidden="true" style="display:inline-block;">
       Pocono <span>AI</span>
     </a>
     <nav id="desktop-nav" aria-label="Main navigation">
@@ -385,7 +385,7 @@ table.audit-tbl th { color: var(--teal,#00c2a8); font-weight: 600; }
     </div>
   </div>
 
-  <h1>Release Audit Log &amp; Transparency Report — v426</h1>
+  <h1>Release Audit Log &amp; Transparency Report — v477</h1>
 
   <div class="audit-meta">
     <strong>Audit date:</strong> December 9, 2026<br>
@@ -400,7 +400,16 @@ table.audit-tbl th { color: var(--teal,#00c2a8); font-weight: 600; }
   </div>
 
   <div class="disclaimer" style="border-left:4px solid var(--teal,#00c2a8);">
-    <strong>Current transparency posture (v476).</strong> Pocono AI is pre-pilot / pre-revenue unless otherwise updated by the founder. Sentinel Node is governed AI infrastructure, not autonomous decision-making. All outputs &mdash; medical, legal, engineering, or continuity-related &mdash; are drafts, packets, retrieval support, summaries, or decision-support artifacts that require human review before use. No medical, legal, engineering, estate, fiduciary, or financial decision is delegated to AI on this site or in the product as described. The site maintains a zero-telemetry, local-first, privacy-first posture for customer-facing product claims. The founder may use external cloud AI tools for his own planning, drafting, or development work; customer deployments are positioned around governed, local, private infrastructure where applicable, and the two postures are not conflated. Living Echo and its Enterprise Estate Continuity edition preserve knowledge, intent, memory, documentation, and continuity context &mdash; they do not replace lawyers, estate documents, fiduciaries, executors, or human stewards. Sentinel Node &mdash; Drafting &amp; Engineering Edition supports technical drafting and documentation workflows &mdash; it does not replace licensed engineers, architects, code officials, QA sign-off, or professional judgment.
+    <strong>Current transparency posture (v477).</strong> Pocono AI is pre-pilot / pre-revenue unless otherwise updated by the founder. Sentinel Node is governed AI infrastructure, not autonomous decision-making. All outputs &mdash; medical, legal, engineering, or continuity-related &mdash; are drafts, packets, retrieval support, summaries, or decision-support artifacts that require human review before use. No medical, legal, engineering, estate, fiduciary, or financial decision is delegated to AI on this site or in the product as described. The site maintains a zero-telemetry, local-first, privacy-first posture for customer-facing product claims. The founder may use external cloud AI tools for his own planning, drafting, or development work; customer deployments are positioned around governed, local, private infrastructure where applicable, and the two postures are not conflated. Living Echo and its Enterprise Estate Continuity edition preserve knowledge, intent, memory, documentation, and continuity context &mdash; they do not replace lawyers, estate documents, fiduciaries, executors, or human stewards. Sentinel Node &mdash; Drafting &amp; Engineering Edition supports technical drafting and documentation workflows &mdash; it does not replace licensed engineers, architects, code officials, QA sign-off, or professional judgment.
+  </div>
+
+  <div class="disclaimer" id="w477" style="border-left:4px solid var(--gold,#d5a94f);scroll-margin-top:110px;">
+    <strong>W-477 (v477) &mdash; December 27, 2026 &mdash; The IRS&rsquo;s own forms</strong><br>
+    <strong>Shown on the site, not released:</strong> A-477 fills in nine of the IRS&rsquo;s PDF forms for 2026 (<a href="tax-return.html#forms">Tax Return</a>). It waits for its full test run and our own review. The newest released version is A-476. The picture shows a made-up couple.<br>
+    <strong>A fault in the released preview, found while A-477 was built:</strong> Tax Return did not count the Additional Medicare Tax that an employer had already withheld, which happens above 200,000 dollars of wages. The tax to pay came out too high, by 900 dollars for wages of 300,000. It did not notice either when several employers together had withheld too much Social Security tax. Both are mended in A-477 and still in the released versions A-468 to A-476. Every page of Tax Return says that nothing may be filed from it.<br>
+    <strong>Tests of A-477:</strong> Tax Return&rsquo;s own test group passed (252 passed, 0 failed); the full run comes next.<br>
+    <strong>Corrected on the site:</strong> <code>llms.txt</code>, the file that AI search tools read, named 12 of our 35 products and offered live demonstrators that are not open yet. It names all 35 now and says that the demonstrator is coming soon. Two links in this log to the Oil &amp; Gas product card work again.<br>
+    The site still counts 35 products. This release adds no external services.
   </div>
 
   <div class="disclaimer" id="w476" style="border-left:4px solid var(--gold,#d5a94f);scroll-margin-top:110px;">
@@ -651,14 +660,14 @@ table.audit-tbl th { color: var(--teal,#00c2a8); font-weight: 600; }
 
   <div class="disclaimer" style="border-left:4px solid var(--gold,#d5a94f);">
     <strong>v444 &mdash; 2026-12-24 &mdash; Oil &amp; Gas page updated for Sentinel Node 4.23.220; privacy page corrected; every page restamped.</strong><br>
-    <strong>Changed:</strong> the <a href="oil-gas.html">Oil &amp; Gas Industrial Edition</a> page describes what 4.23.220 adds: two upstream training sites (a well pad and a gathering system with its slug catcher) for eight in all, one training exercise for each job at each site, a list of the field records that can close a change, and handing a case, a change or a draft to the Founder Node as a follow-up (a title, a date and a link; never a record). The page itself was rebuilt: it opens with eight situations, one for each kind of site; it has a try-it panel that follows the product&rsquo;s rule with fictional numbers, runs in the browser, sends nothing anywhere and keeps nothing; it shows six screenshots of the build running on a throwaway box with fictional records; and it cites five public investigation reports (Piper Alpha, Texas City, Buncefield, San Bruno and Marshall), saying plainly that this software has prevented nothing and that nobody has used it at a site. The five source links go to other sites; nothing loads from them unless a visitor follows one. Later the same morning, two 23-second films with AI-generated actors and a &ldquo;coming soon&rdquo; city banner, which had been on this page and the <a href="videos.html">Films page</a> since earlier that day, were taken off at the owner&rsquo;s request. New local files: <code>oil-gas.css</code>, <code>oil-gas-demo.js</code> and six <code>oil-gas-shot-*.webp</code> images. Its description of who sees what and who reviews was made exact, here, in <a href="solutions.html#products-industrial">the product directory</a> and in the site search. The contact form has an Oil &amp; Gas choice of its own. The homepage&rsquo;s quick answer says thirteen products. <code>data/product-manifest.json</code> was regenerated from the catalog at core 4.23.220.<br>
+    <strong>Changed:</strong> the <a href="oil-gas.html">Oil &amp; Gas Industrial Edition</a> page describes what 4.23.220 adds: two upstream training sites (a well pad and a gathering system with its slug catcher) for eight in all, one training exercise for each job at each site, a list of the field records that can close a change, and handing a case, a change or a draft to the Founder Node as a follow-up (a title, a date and a link; never a record). The page itself was rebuilt: it opens with eight situations, one for each kind of site; it has a try-it panel that follows the product&rsquo;s rule with fictional numbers, runs in the browser, sends nothing anywhere and keeps nothing; it shows six screenshots of the build running on a throwaway box with fictional records; and it cites five public investigation reports (Piper Alpha, Texas City, Buncefield, San Bruno and Marshall), saying plainly that this software has prevented nothing and that nobody has used it at a site. The five source links go to other sites; nothing loads from them unless a visitor follows one. Later the same morning, two 23-second films with AI-generated actors and a &ldquo;coming soon&rdquo; city banner, which had been on this page and the <a href="videos.html">Films page</a> since earlier that day, were taken off at the owner&rsquo;s request. New local files: <code>oil-gas.css</code>, <code>oil-gas-demo.js</code> and six <code>oil-gas-shot-*.webp</code> images. Its description of who sees what and who reviews was made exact, here, in <a href="solutions.html#p-oil-gas">the product directory</a> and in the site search. The contact form has an Oil &amp; Gas choice of its own. The homepage&rsquo;s quick answer says thirteen products. <code>data/product-manifest.json</code> was regenerated from the catalog at core 4.23.220.<br>
     <strong>Corrected:</strong> the <a href="privacy.html">privacy page</a> said in section 6 that anonymized analytics data was retained indefinitely. We hold no analytics data of our own. Cloudflare, which delivers this site, shows us general aggregate statistics such as visitors by country; sections 3 and 6 now say that.<br>
     <strong>Said plainly there:</strong> still a preview on fictional records, with no connection to equipment. The previous release, 4.23.219, had a fault: turning the product on from the Products page saved the choice and did not start it; 4.23.220 fixes it. No working engineer outside the company has reviewed the product, and its training situations were written by us: they are not taken from the reports the page cites, and no operator has checked them. The appliance&rsquo;s full release gate ran on this build (2026-12-24-0529): 41 of 41 groups of tests passed, 6,592 test cases, 0 failed, 40 skipped. The release also corrects the appliance&rsquo;s own page &ldquo;What this box never does&rdquo;: on an installed box that page said some kept promises were not true, because it looked for two files in the wrong folder.<br>
   </div>
 
   <div class="disclaimer" style="border-left:4px solid var(--gold,#d5a94f);">
     <strong>v443 &mdash; 2026-12-23 &mdash; Oil &amp; Gas Industrial Edition (preview); 13 products; every page restamped.</strong><br>
-    <strong>Changed:</strong> a new page, <a href="oil-gas.html">Oil &amp; Gas Industrial Edition</a>, sets out what Sentinel Node 4.23.219 adds: a preview product for pipeline, pump station, gas plant, compressor station, terminal and refinery sites. It compares two runs of an engineering study the operator&rsquo;s own simulator produced, shows every record that contradicts it, and keeps a two-person review of the document, with a change register, handovers, maintenance and possible-release reviews and reconciliation after a communications loss. The Products menu, the More menu, the phone menu and the footer list it; <a href="solutions.html#products-industrial">the product directory</a> has a card for it marked Preview; the contact form takes <code>?topic=oil-gas</code>; both sitemaps and the site search list it. Every visible product count says 13, as <code>data/product-manifest.json</code> (regenerated from the catalog at core 4.23.219) does. The <a href="transparency.html">Transparency</a> change log, which had stopped at v432, now carries v433 to v443. The <a href="privacy.html">privacy page</a> names the product in sections 2 and 4 and is dated December 2026.<br>
+    <strong>Changed:</strong> a new page, <a href="oil-gas.html">Oil &amp; Gas Industrial Edition</a>, sets out what Sentinel Node 4.23.219 adds: a preview product for pipeline, pump station, gas plant, compressor station, terminal and refinery sites. It compares two runs of an engineering study the operator&rsquo;s own simulator produced, shows every record that contradicts it, and keeps a two-person review of the document, with a change register, handovers, maintenance and possible-release reviews and reconciliation after a communications loss. The Products menu, the More menu, the phone menu and the footer list it; <a href="solutions.html#p-oil-gas">the product directory</a> has a card for it marked Preview; the contact form takes <code>?topic=oil-gas</code>; both sitemaps and the site search list it. Every visible product count says 13, as <code>data/product-manifest.json</code> (regenerated from the catalog at core 4.23.219) does. The <a href="transparency.html">Transparency</a> change log, which had stopped at v432, now carries v433 to v443. The <a href="privacy.html">privacy page</a> names the product in sections 2 and 4 and is dated December 2026.<br>
     <strong>Said plainly there:</strong> a preview, built and tested on fictional records only. No connection to SCADA, a historian, a simulator or any plant network; it never acts on an alarm. Not a leak detector, an interlock or a safety system; it calculates no hydraulics. The check against an asset owner&rsquo;s reference output waits for a reference. A real local model has not been run on the answer path. Upstream sites and a Founder Node hook are not built. Not in the public demonstration.<br>
     <strong>Also:</strong> three older phone-layout faults are fixed. On a narrow phone the wide tables on the Transparency and audit pages now scroll sideways inside their own frame, long commands and file names wrap, and the site directory is one column (its 529 findings in the phone check are gone). The site directory&rsquo;s count is corrected to 192 entries.<br>
     <strong>Checked:</strong> the site&rsquo;s claims, partials, product, demo-wording and phone-layout checks pass; the new page was opened in Chrome at desktop and phone sizes with no console errors.<br>
@@ -1675,15 +1684,15 @@ table.audit-tbl th { color: var(--teal,#00c2a8); font-weight: 600; }
 
     <div style="border-top:1px solid rgba(255,255,255,0.07);padding-top:20px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;">
       <p style="margin:0;font-size:0.9em;">&copy; 2026 Pocono AI, LLC &nbsp;&#183;&nbsp; Easton, PA &nbsp;&#183;&nbsp; <a href="mailto:marcus@poconoai.com" style="color:#8899aa;text-decoration:underline;">marcus@poconoai.com</a> &nbsp;&#183;&nbsp; <a href="tel:+15705340602" style="color:#8899aa;text-decoration:underline;">(570) 534-0602</a></p>
-      <p style="margin:0;font-size:0.88em;"><a href="/audit.html" style="color:#5dade2;text-decoration:none;">Transparency v476</a></p>
+      <p style="margin:0;font-size:0.88em;"><a href="/audit.html" style="color:#5dade2;text-decoration:none;">Transparency v477</a></p>
     </div>
   </div>
 </footer>
-<script src="/search.js?v=476" defer></script>
-<script src="/live-demo.js?v=476" defer></script>
+<script src="/search.js?v=477" defer></script>
+<script src="/live-demo.js?v=477" defer></script>
 <!-- /INCLUDE:FOOTER -->
 
-<script src="nav.js?v=476" defer></script>
-<script src="pilot-cta.js?v=476" defer></script>
+<script src="nav.js?v=477" defer></script>
+<script src="pilot-cta.js?v=477" defer></script>
 </body>
 </html>
