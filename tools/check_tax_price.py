@@ -14,7 +14,7 @@ ANSWERS = ['Free', '$9.95', '$14.95', '$19.95', '$24.95']
 def problems():
     out, s = [], json.load(open(os.path.join(ROOT, 'data', 'tax-price.json'), encoding='utf-8'))
     d = lambda c: f'${c // 100}.{c % 100:02d}' if c % 100 else f'${c // 100}'
-    base, more, hand = d(s['base_cents']), d(s['with_handling_cents']), d(s['handling_cents'])
+    base = d(s['base_cents'])
     for name, mark in PAGES.items():
         page = open(os.path.join(ROOT, name), encoding='utf-8').read()
         m = re.search(r'<!-- tax-price -->(.*?)<!-- /tax-price -->', page, re.S)
@@ -22,10 +22,10 @@ def problems():
             out.append(f'{name}: the price passage is missing')
             continue
         text = ' '.join(html.unescape(re.sub(r'<[^>]+>', ' ', m[1])).split())
-        for need in (base, more, f'one {hand} Pocono AI handling charge', '$0'):
+        for need in (base, '$0', 'we pay it'):
             if need not in text:
                 out.append(f'{name}: “{need}” is missing')
-        for got in set(re.findall(r'\$\d+(?:\.\d\d)?', text)) - {base, more, hand, '$0'}:
+        for got in set(re.findall(r'\$\d+(?:\.\d\d)?', text)) - {base, '$0'}:
             out.append(f'{name}: {got} is not a price of Tax Return')
         votes = re.findall(r'<a data-vote[^>]*>([^<]*)</a>', page)
         if votes and [html.unescape(v) for v in votes] != ANSWERS:
