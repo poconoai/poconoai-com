@@ -1,4 +1,4 @@
-/* POCONO AI — Search Index v475 | 208 entries. CURATED, not an exhaustive sitemap.
+/* POCONO AI — Search Index v476 | 209 entries. CURATED, not an exhaustive sitemap.
    This index lists the highest-value pages for on-site search. It intentionally
    does NOT include every public HTML page (see sitemap.xml / sitemap.html for the
    full set). To add a page to search, append an entry with url/title/desc/headings
@@ -1673,6 +1673,17 @@ window.POCONO_SEARCH_INDEX = [
       "What should be there, and what is",
       "The check at the start of the day",
       "What it never does"
+    ]
+  },
+  {
+    "url": "large-rooms.html",
+    "title": "Large Rooms: Meetings for Up to 50 | Pocono AI",
+    "desc": "Preview. A room for up to fifty people in your office's own network, with sound, picture and shared screens. Nothing is recorded.",
+    "headings": [
+      "large rooms video meeting conference all-hands town hall webinar screen sharing raise hand team call",
+      "Everybody speaks, or one by one.",
+      "Not a word, not a picture.",
+      "A preview, and what that means"
     ]
   },
   {
