@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Pocono AI sitemap.xml: v477 2026-12-26 -->
+<!-- Pocono AI sitemap.xml: v478 2026-12-26 -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://poconoai.com/about.html</loc>
@@ -267,7 +267,7 @@
   </url>
   <url>
     <loc>https://poconoai.com/for-dentists.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1005,7 +1005,7 @@
   </url>
   <url>
     <loc>https://poconoai.com/drug-cabinet.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1047,7 +1047,7 @@
   </url>
   <url>
     <loc>https://poconoai.com/renewals.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
