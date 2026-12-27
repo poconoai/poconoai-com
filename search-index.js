@@ -1,4 +1,4 @@
-/* POCONO AI — Search Index v479 | 209 entries. CURATED, not an exhaustive sitemap.
+/* POCONO AI — Search Index v480 | 209 entries. CURATED, not an exhaustive sitemap.
    This index lists the highest-value pages for on-site search. It intentionally
    does NOT include every public HTML page (see sitemap.xml / sitemap.html for the
    full set). To add a page to search, append an entry with url/title/desc/headings
@@ -1644,7 +1644,7 @@ window.POCONO_SEARCH_INDEX = [
   {
     "url": "where-we-are.html",
     "title": "Where the Software Stands: Released, Being Tested, Planned | Pocono AI",
-    "desc": "The newest released version of Sentinel Node, the versions that are built and still being tested, and what is planned next.",
+    "desc": "The current version of Sentinel Node, the versions that are built and still being tested, and what is planned next.",
     "headings": [
       "release status versions roadmap changelog what is new",
       "Built, and being tested one after the other",
