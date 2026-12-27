@@ -1,0 +1,13 @@
+# Reads the site and says when pages disagree. It publishes nothing and changes nothing.
+name: Site checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/check_tax_price.py
+      - run: python3 tools/check_product_parity.py
+      - run: python3 tools/check_site_claims.py

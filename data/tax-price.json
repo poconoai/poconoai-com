@@ -1,0 +1,12 @@
+{
+  "made_by": "sn/tools/write_price_snapshot.py; never edit by hand",
+  "version": "2026-12-27.1",
+  "status": "proposed",
+  "tax_year": 2026,
+  "currency": "USD",
+  "federal_cents": 0,
+  "base_cents": 995,
+  "handling_cents": 200,
+  "handling_name": "Pocono AI handling charge",
+  "with_handling_cents": 1195
+}
