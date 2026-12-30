@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Pocono AI sitemap.xml: v527 2026-12-30 -->
+<!-- Pocono AI sitemap.xml: v528 2026-12-30 -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://poconoai.com/about.html</loc>
@@ -789,7 +789,7 @@
   </url>
   <url>
     <loc>https://poconoai.com/documentation-hub/projects/tax-return.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1203,7 +1203,7 @@
   </url>
   <url>
     <loc>https://poconoai.com/where-we-are.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1287,7 +1287,7 @@
   </url>
   <url>
     <loc>https://poconoai.com/tax-return.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>

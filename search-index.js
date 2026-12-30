@@ -1,9 +1,6 @@
-/* POCONO AI — Search Index v527 | 209 entries. CURATED, not an exhaustive sitemap.
-   This index lists the highest-value pages for on-site search. It intentionally
-   does NOT include every public HTML page (see sitemap.xml / sitemap.html for the
-   full set). To add a page to search, append an entry with url/title/desc/headings
-   and bump the count above. Includes the v346 SEO/tool pages: ai-scribe-alternative,
-   private-ai-for-law-firms, strategic-ai-what-if. v358 added evidence-room. v378 added installation-simulator. v383 upgraded the installation-simulator (splash, adjustable speed, manual mode, Configuration Practice, WatchGuard/Sophos/Palo Alto). v384 reconciled audit/citation language to "Reviewable Today, Tamper-Evident Next" (Stage 1 pilot vs Stage 2 audit-layer). v389 added push-button-deliverables (14 governed synthetic deliverables, Stage 2 expansion). v390 sitewide integration: homepage, physician path, attorney path, investor path, sentinel demo. v393 rebranded Living Memorials → Living Echo and added funding.html. v394 repositioned as Continuity Platform (Titan infographics) and added estate-professionals.html. v396 full-site optimization pass: removed funding.html entry (page noindexed, out of public funnel) and the stale duplicate living-memorials/index.html legacy-schema entry; corrected pricing.html tier names (Personal/Family/Concierge Echo, $199 Family price fix); added living-memorials/celebration-of-life.html, living-memorials/enterprise-estate-continuity.html, and engineering-drafting/ (Sentinel Node — Drafting & Engineering Edition) with full keyword coverage in desc/headings (NOTE: search.js reads title/desc/url/headings only — legacy "keywords" fields elsewhere in this file are not read by the live search and are historical/decorative). 159→160 net entries. v399: added search aliases/synonyms to 8 key entries (physician/doctor/medical, attorney/lawyer/legal, living echo/memory/continuity, sentinel/local AI/zero telemetry, engineering/drafting/CAD, estate/succession/key-person, evidence/audit/governance, interest list/warm the net); converted contact.html entry from unread description/keywords schema to read desc/headings schema. v400: added 3 Rehability entries (rehability/, rehability/marcus-memory-helper/, rehability/whos-who/); updated sentinel-home/ entry to reflect first layer available; 160→163. v401: added Travis Vought Founding Strategic Advisor context to About/Team search metadata and restamped public asset cache-busters. */
+/* POCONO AI — Search Index v528 | 247 entries. Every public page is in it; tools/whole_site.py checks that before every push.
+   search.js reads url, title, desc, headings and keywords of each entry; keywords are the words people type that the page itself does not use.
+   A new page gets its entry with: python3 tools/whole_site.py --write */
 window.POCONO_SEARCH_INDEX = [
 /*sn-live-demo:ICB7CiAgICAidXJsIjogImh0dHBzOi8vZGVtby55b3VybGl2aW5nZWNoby5jb20vZ29sZGVuLXBhdGhzIiwKICAgICJ0aXRsZSI6ICJEZW1vLCBsaXZlOiB0cnkgdGhlIHJlYWwgc29mdHdhcmUgYXQgeW91cmxpdmluZ2VjaG8uY29tIiwKICAgICJkZXNjIjogIlRoZSBsaXZlIGRlbW8gb2YgdGhlIHJlYWwgU2VudGluZWwgTm9kZSBzb2Z0d2FyZSwgb24gZmljdGlvbmFsIHJlY29yZHM6IE1lZGljYWwgRWRpdGlvbiBhcyBhIHBoeXNpY2lhbiwgTGVnYWwgRWRpdGlvbiBhcyBhbiBhdHRvcm5leSwgQmlsbCBXaGF0IFlvdSBCdWlsdCBmb3IgY29udHJhY3RvcnMgYW5kIGNvbnN0cnVjdGlvbiBzdXBlcnZpc29ycywgWW91ciBMaXZpbmcgRWNobyBmb3IgZmFtaWxpZXMsIGFuZCB0aGUgcmVzdCBvZiB0aGUgMTIgcHJvZHVjdHMuIiwKICAgICJoZWFkaW5ncyI6IFsiTWVkaWNhbCBkZW1vIiwgIkxlZ2FsIGRlbW8iLCAiQmlsbCBXaGF0IFlvdSBCdWlsdCBkZW1vIiwgIllvdXIgTGl2aW5nIEVjaG8iXSwKICAgICJrZXl3b3JkcyI6IFsiZGVtbyIsICJsaXZlIGRlbW8iLCAiZGVtb25zdHJhdG9yIiwgInRyeSBpdCIsICJ0ZXN0IGl0IiwgInNhbmRib3giLCAidHJpYWwiLCAieW91cmxpdmluZ2VjaG8iLCAieW91ciBsaXZpbmcgZWNobyIsICJtZWRpY2FsIGRlbW8iLCAibGVnYWwgZGVtbyIsICJsYXcgZGVtbyIsICJiaWxsIHdoYXQgeW91IGJ1aWx0IGRlbW8iLCAiY29udHJhY3RvciBkZW1vIiwgImNvbnN0cnVjdGlvbiBzdXBlcnZpc29yIl0KICB9LA==*/
   {
@@ -1714,7 +1711,7 @@ window.POCONO_SEARCH_INDEX = [
     "desc": "Preview. Price lists and statements by the Funeral Rule, and what still has to be done.",
     "headings": [
       "funeral home price list FTC Funeral Rule casket vault statement embalming cremation",
-      "In the rule&rsquo;s own words.",
+      "In the rule’s own words.",
       "What they want, and nothing else.",
       "A preview, and what that means"
     ]
@@ -1744,7 +1741,7 @@ window.POCONO_SEARCH_INDEX = [
   {
     "url": "work-safety.html",
     "title": "Safety: The Injury Log, and What Is Dangerous | Pocono AI",
-    "desc": "Preview. OSHA&rsquo;s questions for each injury, the hours to call, the yearly summary, dangers and checks.",
+    "desc": "Preview. OSHA’s questions for each injury, the hours to call, the yearly summary, dangers and checks.",
     "headings": [
       "safety OSHA 300 300A 301 log injury recordable first aid near miss hazard inspection",
       "The rule asks. You answer. You decide.",
@@ -1766,11 +1763,11 @@ window.POCONO_SEARCH_INDEX = [
   {
     "url": "tax-return.html",
     "title": "Tax Return: Your Own 1040, Line by Line | Pocono AI",
-    "desc": "Preview. Form 1040, PA-40 and your town&rsquo;s return, each line with where its number comes from.",
+    "desc": "Preview. Form 1040, PA-40 and your town’s return, each line with where its number comes from.",
     "headings": [
       "tax return 1040 1040-EZ PA-40 local earned income tax W-2 schedule refund Pennsylvania Easton Keystone",
       "Every line, with where it comes from.",
-      "The IRS&rsquo;s own forms, ready to print, sign and mail.",
+      "The IRS’s own forms, ready to print, sign and mail.",
       "It reads. You compare.",
       "A preview, and what that means"
     ]
@@ -1923,105 +1920,252 @@ window.POCONO_SEARCH_INDEX = [
     ]
   },
   {
-    "title": "Applied AI for Prior Authorization",
     "url": "applied-ai-prior-authorization.html",
-    "description": "White paper: how Sentinel Node applies local AI, evidence retrieval, audit logging, and physician review to prior authorization workflows. Applied AI, preauthorization, pre-authorization, medical necessity, denial appeal, payer policy, physician workflow, Audit Proxy, retrieval, RAG, reranking, citation verification, human review, hash chain, audit trail, local AI, on-prem AI, 60-day pilot, proof of value, Bret Taylor.",
+    "title": "Applied AI for Prior Authorization",
+    "desc": "A Pocono AI white paper showing how Sentinel Node applies local AI, evidence retrieval, audit logging, and physician review to prior authorization workflows.",
+    "headings": [
+      "Applied AI for Prior Authorization",
+      "Executive summary",
+      "Why this matters: prior authorization is an operational problem",
+      "The old workflow vs. the Sentinel Node workflow",
+      "The Sentinel Node workflow, step by step",
+      "Architecture in plain English",
+      "What gets logged",
+      "What the AI does not do"
+    ],
     "keywords": "applied AI prior authorization preauthorization pre-authorization medical necessity denial appeal payer policy physician workflow Sentinel Node Audit Proxy retrieval RAG reranking citation verification human review hash chain audit trail local AI on-prem AI pilot 60-day pilot proof of value workflow AI Bret Taylor"
   },
   {
-    "title": "Pocono AI Europe — Local AI for Data Sovereignty and Regulated Trust",
     "url": "global/europe/",
-    "description": "Market thesis: local-first governed AI for GDPR-aligned regulated workflows in Europe. EU AI Act, Schrems II, EDPB, data sovereignty, cross-border transfer, professional responsibility, human review, audit trail.",
+    "title": "Pocono AI Europe — Local AI for Data Sovereignty and Regulated Trust",
+    "desc": "Pocono AI Europe explores local-first, governed AI for data sovereignty, regulated professional workflows, human review, and audit-ready trust aligned with GDPR and…",
+    "headings": [
+      "Europe does not need uncontrolled AI workflows that export sensitive data.",
+      "The European context: regulation is not a barrier. It is the design requirement.",
+      "Why architecture matters more than policy in Europe",
+      "First pilot concept: local-first regulated document workflow support",
+      "Governance and regulatory alignment",
+      "What a pilot would measure",
+      "Partner invitation",
+      "Sources and further reading"
+    ],
     "keywords": "Europe data sovereignty GDPR EU AI Act Schrems II EDPB local AI governed AI regulated workflows cross-border data transfer professional responsibility human review audit trail medical legal practice"
   },
   {
-    "title": "Pocono AI Taiwan — Governed Local AI for Care Coordination",
     "url": "global/taiwan/",
-    "description": "Market thesis: governed local AI for post-discharge and chronic-care coordination in Taiwan's super-aged society. PDPA, TFDA SaMD, MOHW Long-Term Care 3.0, medication reconciliation, caregiver support, audit trail.",
+    "title": "Pocono AI Taiwan — Governed Local AI for Care Coordination",
+    "desc": "Pocono AI Taiwan explores governed local AI for post-discharge coordination, chronic care, caregiver support, and audit-ready patient-story continuity.",
+    "headings": [
+      "Taiwan does not need imported black-box medical AI.",
+      "The care coordination challenge in Taiwan’s super-aged society",
+      "Why imported black-box AI is not the answer",
+      "First pilot concept: post-discharge and chronic-care coordination packets",
+      "Governance and regulatory alignment",
+      "What a pilot would measure",
+      "Partner invitation",
+      "Sources and further reading"
+    ],
     "keywords": "Taiwan care coordination post-discharge chronic care super-aged PDPA TFDA SaMD MOHW long-term care medication reconciliation caregiver governed AI local AI audit trail human review patient story"
   },
   {
-    "title": "Pocono AI Singapore — Helping Healthier SG Work at the Front Line",
     "url": "global/singapore/",
-    "description": "Market thesis: governed local AI for Healthier SG care-plan preparation, chronic-care visit support, and front-line documentation burden at Singapore GP clinics. PDPA, HSA AIHGle, NEHR, chronic care, care plans.",
+    "title": "Pocono AI Singapore — Helping Healthier SG Work at the Front Line",
+    "desc": "Pocono AI Singapore explores how governed local AI can help Healthier SG work at the front line through care-plan preparation, chronic-care support, and audit-ready workflows.",
+    "headings": [
+      "Singapore does not need AI to replace doctors.",
+      "The Healthier SG execution burden at the clinic level",
+      "Why generic AI is not enough for Singapore’s clinical context",
+      "First pilot concept: Healthier SG care-plan and chronic-care visit preparation",
+      "Governance and regulatory alignment",
+      "What a pilot would measure",
+      "Partner invitation",
+      "Sources and further reading"
+    ],
     "keywords": "Singapore Healthier SG care plan chronic care visit preparation PDPA HSA AIHGle NEHR family doctor GP clinic governed AI local AI audit trail human review chronic disease prevention"
   },
   {
-    "title": "Pocono AI Australia — Repairing the Referral Bottleneck",
     "url": "global/australia/",
-    "description": "Market thesis: governed local AI for GP-to-specialist referral packets, specialist intake, human-reviewed clinical handoffs, and audit-ready healthcare workflows in Australia. Privacy Act, TGA SaMD, ACSQHC, referral bottleneck, audit trail.",
+    "title": "Pocono AI Australia — Repairing the Referral Bottleneck",
+    "desc": "Pocono AI Australia explores governed local AI for referral packets, specialist intake, human-reviewed clinical handoffs, and audit-ready healthcare workflows.",
+    "headings": [
+      "Australia does not need AI to replace doctors.",
+      "The referral bottleneck: where time is actually lost",
+      "Why generic or black-box AI is not the answer",
+      "First pilot concept: referral and specialist-intake packet preparation",
+      "Governance and regulatory alignment",
+      "What a pilot would measure",
+      "Partner invitation",
+      "Sources and further reading"
+    ],
     "keywords": "Australia referral bottleneck GP specialist referral packet clinical handoff Privacy Act TGA SaMD ACSQHC governed AI local AI audit trail human review referral friction primary care healthcare AI"
   },
   {
-    "title": "Zero-Telemetry AI for Healthcare and Law",
     "url": "zero-telemetry-ai.html",
-    "description": "Zero-telemetry AI keeps sensitive workflow data local — no usage telemetry routed to cloud vendors. Designed for medical practices and law firms.",
+    "title": "Zero-Telemetry AI for Healthcare and Law",
+    "desc": "Zero-telemetry AI keeps sensitive workflow data local — no usage telemetry routed to cloud vendors. Designed for medical practices and law firms.",
+    "headings": [
+      "AI That Sends Nothing Back",
+      "What \"Telemetry\" Actually Means in AI Products",
+      "How Zero-Telemetry Works in Sentinel Node",
+      "Frequently Asked Questions",
+      "Related Resources",
+      "Ready to evaluate a zero-telemetry AI deployment?"
+    ],
     "keywords": "zero telemetry AI, no telemetry AI, local AI healthcare, local AI law firm, AI without telemetry, private AI inference, regulated industry AI, HIPAA AI, data sovereignty AI"
   },
   {
-    "title": "Zero-Exfiltration AI Infrastructure",
     "url": "zero-exfiltration-ai.html",
-    "description": "AI infrastructure that prevents sensitive data from leaving your network — no cloud routing, no external model calls. For regulated environments.",
+    "title": "Zero-Exfiltration AI Infrastructure",
+    "desc": "AI infrastructure that prevents sensitive data from leaving your network — no cloud routing, no external model calls. For regulated environments.",
+    "headings": [
+      "AI Built So Your Data Stays Yours",
+      "How AI Exfiltrates Data Without Anyone Noticing",
+      "How Sentinel Node Addresses Each Pathway",
+      "Frequently Asked Questions",
+      "Related Resources",
+      "Evaluate zero-exfiltration AI for your practice or firm"
+    ],
     "keywords": "zero exfiltration AI, data exfiltration prevention AI, local AI inference, no cloud AI, private AI healthcare, private AI law firm, regulated AI infrastructure, sovereign AI, data sovereignty"
   },
   {
-    "title": "Works With Your Current Systems",
     "url": "works-with-your-stack.html",
-    "description": "How Sentinel Node coexists with Outlook, Clio, NetDocuments, and other law firm systems — local AI that fits the stack you already run.",
+    "title": "Works With Your Current Systems",
+    "desc": "How Sentinel Node coexists with Outlook, Clio, NetDocuments, and other law firm systems — local AI that fits the stack you already run.",
+    "headings": [
+      "Works with your current systems.",
+      "The systems Sentinel Node coexists with.",
+      "Gradual adoption. No rip-and-replace.",
+      "What we promise about your existing systems."
+    ],
     "keywords": "Sentinel Node Clio integration, Pocono AI Outlook, Pocono AI MyCase, iManage AI, SharePoint legal AI, network file share AI, PDF retrieval law firm, AI without rip-and-replace"
   },
   {
-    "title": "Works With Your Clinic Systems — Epic, Athenahealth, eClinicalWorks",
     "url": "works-with-your-clinic.html",
-    "description": "How Sentinel Node coexists with Epic, Athenahealth, Cerner, and eClinicalWorks — local AI that fits the clinic systems you already run.",
+    "title": "Works With Your Clinic Systems — Epic, Athenahealth, eClinicalWorks",
+    "desc": "How Sentinel Node coexists with Epic, Athenahealth, Cerner, and eClinicalWorks — local AI that fits the clinic systems you already run.",
+    "headings": [
+      "Works with your clinic's systems.",
+      "The systems Sentinel Node coexists with.",
+      "Adoption that starts where you are.",
+      "What stays exactly as it is."
+    ],
     "keywords": "Sentinel Node Epic integration, Pocono AI Athenahealth, Pocono AI eClinicalWorks, Cerner AI, EHR AI, clinic AI integration, no rip-and-replace, fax records AI, scanned referrals AI, medical practice A"
   },
   {
-    "title": "Regulated Workflows. Local AI Assistance. Human Oversight.",
     "url": "workflows.html",
-    "description": "Local AI workflow infrastructure for regulated medical and legal environments — prior auth, documentation, research, and governance.",
+    "title": "Regulated Workflows. Local AI Assistance. Human Oversight.",
+    "desc": "Local AI workflow infrastructure for regulated medical and legal environments — prior auth, documentation, research, and governance.",
+    "headings": [
+      "Regulated Workflows. Local AI Assistance. Human Oversight.",
+      "The workflow promise: governed assistance before professional action.",
+      "Prior Authorization & Clinical Documentation Support",
+      "Litigation Support & Evidence Retrieval",
+      "Clinical Intelligence Briefing Workflow",
+      "One Local Infrastructure Pattern. Multiple Regulated Workflows.",
+      "Administrative Delays Have Real Human Costs",
+      "Deposition Preparation, Reconstructed"
+    ],
     "keywords": "workflow, workflows, prior authorization, clinical documentation, payer review, medical workflow, legal workflow, litigation, evidence retrieval, semantic retrieval, human-in-the-loop, audit trail, ze"
   },
   {
-    "title": "Workflow Demonstrations — Six Operational Sequences",
     "url": "workflow-demonstrations.html",
-    "description": "Concrete operational workflows for Sentinel Node: prior auth appeals, referral coordination, and legal research — with local AI.",
+    "title": "Workflow Demonstrations — Six Operational Sequences",
+    "desc": "Concrete operational workflows for Sentinel Node: prior auth appeals, referral coordination, and legal research — with local AI.",
+    "headings": [
+      "Six workflows. Same architecture. Same audit chain.",
+      "Prior authorization appeal, drafted with policy citations",
+      "Clinical policy retrieval — the policy answer, not a guess",
+      "Citation-bound drafting for legal memos and motions",
+      "Governance review — when the system declines to act",
+      "Audit trail export — for a regulator, an auditor, or your own counsel",
+      "Physician sign-off — the act the system refuses to skip"
+    ],
     "keywords": ""
   },
   {
-    "title": "What Happens After You Reach Out",
     "url": "what-happens-after-contact.html",
-    "description": "The Pocono AI engagement sequence — workflow assessment, infrastructure review, and what happens between contact and pilot start.",
+    "title": "What Happens After You Reach Out",
+    "desc": "The Pocono AI engagement sequence — workflow assessment, infrastructure review, and what happens between contact and pilot start.",
+    "headings": [
+      "The engagement sequence, not a sales sequence."
+    ],
     "keywords": ""
   },
   {
-    "title": "Transparency Declaration",
     "url": "transparency.html",
-    "description": "Pocono AI transparency declaration: zero telemetry, no analytics scripts, no tracking pixels, no analytics, no tracking, no cookies. Audited each release.",
+    "title": "Transparency Declaration",
+    "desc": "Pocono AI transparency declaration: zero telemetry, no analytics scripts, no tracking pixels, no advertising cookies. YouTube video embeds disclosed. Audited each release.",
+    "headings": [
+      "Transparency Declaration — v528",
+      "Zero-Telemetry Declaration",
+      "YouTube Embeds — Disclosed",
+      "Google Forms — Disclosed Inquiry Channel",
+      "Research Citation Transparency",
+      "What Pocono AI Does Not Claim",
+      "Sentinel Trial Room Demonstration",
+      "Verification"
+    ],
     "keywords": "zero telemetry no analytics no tracking no advertising cookies transparency declaration YouTube embeds disclosed"
   },
   {
-    "title": "For Paralegals & Support Staff",
     "url": "support-staff-workflows.html",
-    "description": "How Sentinel Node helps paralegals, legal assistants, and intake coordinators handle documentation and research without cloud AI data exposure.",
+    "title": "For Paralegals & Support Staff",
+    "desc": "How Sentinel Node helps paralegals, legal assistants, and intake coordinators handle documentation and research without cloud AI data exposure.",
+    "headings": [
+      "Less hunting. More working.",
+      "Paralegal",
+      "Legal Assistant",
+      "Intake Coordinator",
+      "Litigation Support Staff",
+      "Office Administrator"
+    ],
     "keywords": "paralegal AI, legal assistant workflow, intake coordinator AI, litigation support AI, law firm support staff, document retrieval AI, chronology AI, exhibit organization AI, deposition prep AI"
   },
   {
-    "title": "For Clinic Support Staff — Nurses, MAs, Front Desk, Prior Auth",
     "url": "support-staff-clinic-workflows.html",
-    "description": "How Sentinel Node helps clinic nurses, MAs, and front-desk staff handle prior auth, referrals, and documentation without cloud AI data exposure.",
+    "title": "For Clinic Support Staff — Nurses, MAs, Front Desk, Prior Auth",
+    "desc": "How Sentinel Node helps clinic nurses, MAs, and front-desk staff handle prior auth, referrals, and documentation without cloud AI data exposure.",
+    "headings": [
+      "Less paperwork. More patient care.",
+      "Nurses",
+      "Medical Assistants",
+      "Front Desk Staff",
+      "Prior Authorization Coordinators",
+      "Referral Coordinators",
+      "Billing & Coding Staff",
+      "Practice Managers"
+    ],
     "keywords": "clinic staff AI, medical assistant AI, prior authorization AI, referral coordinator AI, front desk AI, billing staff AI, practice manager AI, nurse workflow AI, clinic workflow automation, EHR burden "
   },
   {
-    "title": "Sentinel Node Pilot-Scaffold Update",
     "url": "sentinel-pilot-scaffold.html",
-    "description": "Sentinel Node pilot control plane: internal build sequence, deployment phases, and readiness checklist for regulated medical and legal environments.",
+    "title": "Sentinel Node Pilot-Scaffold Update",
+    "desc": "Sentinel Node pilot control plane: internal build sequence, deployment phases, and readiness checklist for regulated medical and legal environments.",
+    "headings": [
+      "Sentinel Node has moved from architecture to pilot-candidate control plane .",
+      "What the pilot scaffold now contains",
+      "Governance is runtime, not paperwork",
+      "Deployment custody and OS boundary",
+      "First-pilot configuration packs",
+      "Build sequence — Z1 through Z21",
+      "What is intentionally not claimed"
+    ],
     "keywords": "Sentinel Node pilot scaffold, release candidate, governed local evidence workflow, regulated mode authentication, OCR confidence gate, audit envelope, signed update custody, Audit Proxy, evidence trai"
   },
   {
-    "title": "Sentinel Node — Local AI Appliance for Healthcare and Law",
     "url": "sentinel-node.html",
-    "description": "Sentinel Node is a locally deployed AI appliance for medical practices and law firms. Zero cloud routing, full audit trail, human review gating.",
+    "title": "Sentinel Node — Local AI Appliance for Healthcare and Law",
+    "desc": "Sentinel Node is a locally deployed AI appliance for medical practices and law firms. Zero cloud routing, full audit trail, human review gating.",
+    "headings": [
+      "Sentinel Node — AI on Your Hardware",
+      "Products on the Sentinel Node",
+      "What Sentinel Node Is",
+      "Core Specifications",
+      "How to start",
+      "Supported Workflows",
+      "Frequently Asked Questions",
+      "Related Resources"
+    ],
     "keywords": [
       "sentinel node",
       "appliance",
@@ -2072,9 +2216,12 @@ window.POCONO_SEARCH_INDEX = [
     ]
   },
   {
-    "title": "ROI Calculator",
     "url": "roi.html",
-    "description": "Model your return on a 60-day Sentinel Node pilot using EHR burden, prior auth overhead, and legal admin time data. Practice-specific ROI calculator.",
+    "title": "ROI Calculator",
+    "desc": "Model your return on a 60-day Sentinel Node pilot using EHR burden, prior auth overhead, and legal admin time data. Practice-specific ROI calculator.",
+    "headings": [
+      "Sentinel Node ROI Calculator"
+    ],
     "keywords": [
       "roi",
       "return on investment",
@@ -2086,207 +2233,475 @@ window.POCONO_SEARCH_INDEX = [
     ]
   },
   {
-    "title": "Regulated AI Infrastructure for Healthcare and Law",
     "url": "regulated-ai-infrastructure.html",
-    "description": "Regulated AI infrastructure is built for environments where data handling, accountability, and human oversight are non-negotiable. How Pocono AI fits.",
+    "title": "Regulated AI Infrastructure for Healthcare and Law",
+    "desc": "Regulated AI infrastructure is built for environments where data handling, accountability, and human oversight are non-negotiable. How Pocono AI fits.",
+    "headings": [
+      "AI Infrastructure Designed for Constraints",
+      "The Four Properties That Define Regulated-Grade AI",
+      "General-Purpose Cloud AI vs. Regulated Infrastructure",
+      "Data Boundaries and Local Control",
+      "Who Regulated AI Infrastructure Serves",
+      "Frequently Asked Questions",
+      "Related Resources",
+      "Evaluate regulated AI infrastructure for your organization"
+    ],
     "keywords": "regulated AI infrastructure, healthcare AI infrastructure, law firm AI infrastructure, compliant AI infrastructure, private AI infrastructure, on-premises AI regulated, governed AI deployment, regulat"
   },
   {
-    "title": "Pilot Deployment Workflow — Operational Walkthrough",
     "url": "pilot-workflow.html",
-    "description": "Six phases from site readiness to independent operation. What a practice or law firm experiences during a 60-day Sentinel Node proof-of-value pilot.",
+    "title": "Pilot Deployment Workflow — Operational Walkthrough",
+    "desc": "Six phases from site readiness to independent operation. What a practice or law firm experiences during a 60-day Sentinel Node proof-of-value pilot.",
+    "headings": [
+      "What a pilot actually looks like, day by day.",
+      "Concrete deliverables, not slides"
+    ],
     "keywords": "AI pilot deployment, healthcare AI pilot, legal AI pilot, on-premises AI workflow, document ingestion workflow, human review workflow, governance dashboard, audit log, citation verification, Pocono AI"
   },
   {
-    "title": "Pilot Readiness Kit — Sentinel Node",
     "url": "pilot-readiness-kit.html",
-    "description": "A practical checklist for evaluating whether a clinic, law firm, or regulated organization is ready for a Sentinel Node proof-of-value deployment.",
+    "title": "Pilot Readiness Kit — Sentinel Node",
+    "desc": "A practical checklist for evaluating whether a clinic, law firm, or regulated organization is ready for a Sentinel Node proof-of-value deployment.",
+    "headings": [
+      "Know whether a Sentinel Node pilot is ready to succeed.",
+      "Pre-pilot readiness checklist.",
+      "60-day proof-of-value structure.",
+      "Success criteria framework.",
+      "The 60-day stop/go decision.",
+      "What to have ready before our first conversation.",
+      "Ready to assess your pilot readiness?",
+      "Workflow Experience Readiness"
+    ],
     "keywords": ""
   },
   {
-    "title": "Pilot Evidence Framework | Measured POV Outcomes",
     "url": "pilot-evidence-framework.html",
-    "description": "What Pocono AI measures in a paid proof-of-value: workflow baseline, retrieval accuracy, time savings, and governance receipts.",
+    "title": "Pilot Evidence Framework | Measured POV Outcomes",
+    "desc": "What Pocono AI measures in a paid proof-of-value: workflow baseline, retrieval accuracy, time savings, and governance receipts.",
+    "headings": [
+      "The proof layer before testimonials exist.",
+      "What the pilot is supposed to prove.",
+      "The five-stage evidence sequence.",
+      "Example scorecard used during a paid POV.",
+      "What Pocono AI will not claim prematurely.",
+      "What the closeout artifact should contain.",
+      "Next step: choose the first measurable workflow.",
+      "Packet Workflow Metrics"
+    ],
     "keywords": "AI pilot evidence, proof of value, healthcare AI ROI, legal AI pilot, AI governance metrics, Pocono AI, Sentinel Node, audit evidence, clinical workflow measurement"
   },
   {
-    "title": "60-Day Paid Proof-of-Value Brief",
     "url": "pilot-brief.html",
-    "description": "The Pocono AI 60-day paid proof-of-value deployment framework for independent medical practices and small law firms.",
+    "title": "60-Day Paid Proof-of-Value Brief",
+    "desc": "The Pocono AI 60-day paid proof-of-value deployment framework for independent medical practices and small law firms.",
+    "headings": [
+      "60-Day Paid Proof-of-Value Brief",
+      "What the POV Covers",
+      "POV Engagement Terms",
+      "Pilot Status"
+    ],
     "keywords": ""
   },
   {
-    "title": "Clinical Staff Training for AI Workflows",
     "url": "physicians-training.html",
-    "description": "Sentinel Node onboarding for clinicians — two-session curriculum covering safe AI use, review responsibilities, and audit trail.",
+    "title": "Clinical Staff Training for AI Workflows",
+    "desc": "Sentinel Node onboarding for clinicians — two-session curriculum covering safe AI use, review responsibilities, and audit trail.",
+    "headings": [
+      "Clinical training built for how clinicians actually learn.",
+      "Two sessions, two audiences",
+      "Verification habits we teach",
+      "Why the training is short",
+      "What the training does not do",
+      "Related operational authority",
+      "For Clinicians: The AI Does Not Own the Note"
+    ],
     "keywords": "clinical AI training, physician AI training, nurse AI training, medical staff AI onboarding, AI verification habits, citation review training, healthcare AI deployment training"
   },
   {
-    "title": "Physician Hub",
     "url": "physicians-hub.html",
-    "description": "Physician hub for Pocono AI: clinical workflows, EHR burden research, prior auth tools, and the governance case for local AI in independent practice.",
+    "title": "Physician Hub",
+    "desc": "Physician hub for Pocono AI: clinical workflows, EHR burden research, prior auth tools, and the governance case for local AI in independent practice.",
+    "headings": [
+      "The physician-centered navigator.",
+      "Medical Edition demo: coming soon.",
+      "Four starting points",
+      "\"Can this help with prior authorization?\"",
+      "\"What does Medical Edition actually do?\"",
+      "\"What does a pilot actually look like?\"",
+      "\"What about liability and review?\"",
+      "Browse by topic"
+    ],
     "keywords": "physician AI workflows, clinical AI deployment, prior authorization AI, EHR burden, clinical documentation, patient safety AI, physician training AI, on-premises clinical AI, Pocono AI physicians hub"
   },
   {
-    "title": "Denials & Appeals — AI-Assisted Letter Drafting",
     "url": "physicians-denials-appeals.html",
-    "description": "How Pocono AI assists with prior authorization denials and clinical appeals — cited evidence, local drafts, physician sign-off.",
+    "title": "Denials & Appeals — AI-Assisted Letter Drafting",
+    "desc": "How Pocono AI assists with prior authorization denials and clinical appeals — cited evidence, local drafts, physician sign-off.",
+    "headings": [
+      "Denials and appeals, with citation-grounded language.",
+      "What an appeal actually requires",
+      "Four checkpoints in an AI-assisted appeal",
+      "What this does and does not do",
+      "Operational realism",
+      "Related clinical authority"
+    ],
     "keywords": "prior authorization denial appeal, clinical appeal letter AI, denial letter drafting, citation grounded appeal, medical necessity AI, peer review letter, prior auth case study"
   },
   {
-    "title": "Operational Impact Model | Sentinel Node ROI",
     "url": "operational-impact-model.html",
-    "description": "A practical model for measuring Sentinel Node operational impact — CFO and practice-manager metrics for AI infrastructure ROI.",
+    "title": "Operational Impact Model | Sentinel Node ROI",
+    "desc": "A practical model for measuring Sentinel Node operational impact — CFO and practice-manager metrics for AI infrastructure ROI.",
+    "headings": [
+      "A local AI appliance has to earn its place operationally — not just philosophically.",
+      "The five-part impact model",
+      "What buyers need to justify"
+    ],
     "keywords": "Sentinel Node deployment topology, on-prem AI appliance, local AI infrastructure, signed updates, fail-safe AI, healthcare AI deployment, law firm AI infrastructure, Pocono AI"
   },
   {
-    "title": "Operational Artifacts — What Auditors Actually See",
     "url": "operational-artifacts.html",
-    "description": "Concrete examples of documents, logs, manifests, and reports that a Pocono AI deployment produces — audit trail in practice.",
+    "title": "Operational Artifacts — What Auditors Actually See",
+    "desc": "Concrete examples of documents, logs, manifests, and reports that a Pocono AI deployment produces — audit trail in practice.",
+    "headings": [],
     "keywords": "AI audit log example, ingestion manifest, human review queue, citation verification, egress attestation, governance policy template, HIPAA audit, legal AI audit, on-premises AI compliance, Pocono AI o"
   },
   {
-    "title": "Operating Philosophy — How We Work",
     "url": "operating-philosophy.html",
-    "description": "Pocono AI hires for sustained cognitive performance, high accountability, protected innovation time, and shared upside for meaningful IP contributions.",
+    "title": "Operating Philosophy — How We Work",
+    "desc": "Pocono AI hires for sustained cognitive performance, high accountability, protected innovation time, and shared upside for meaningful IP contributions.",
+    "headings": [
+      "How We Operate",
+      "The 32-Hour Core Execution Week",
+      "Protected Innovation Time",
+      "Community, Play, and Cognitive Sustainability",
+      "High Trust Requires High Accountability",
+      "Shared Upside for Meaningful IP Contributions",
+      "Who Thrives Here — and Who May Not",
+      "Why This Matters to Customers and Investors"
+    ],
     "keywords": "Pocono AI hiring, operating philosophy, local AI company culture, sustainable innovation, IP sharing, 32-hour work week, high accountability, healthcare AI startup, on-premises AI, sovereign AI"
   },
   {
-    "title": "Local AI vs. Cloud AI — Why Sovereignty Matters",
     "url": "local-vs-cloud.html",
-    "description": "Why local AI infrastructure outperforms cloud AI for healthcare and legal practices — data sovereignty, audit trail, and resilience.",
+    "title": "Local AI vs. Cloud AI — Why Sovereignty Matters",
+    "desc": "Why local AI infrastructure outperforms cloud AI for healthcare and legal practices — data sovereignty, audit trail, and resilience.",
+    "headings": [
+      "Why local AI infrastructure matters for regulated practices.",
+      "Direct comparison: 12 dimensions that matter for regulated practices.",
+      "Scenario: the internet goes out at 9:00 AM.",
+      "Latency: what \"fast enough\" means in a clinical workflow.",
+      "What leaves the building when you use cloud AI.",
+      "Four scenarios where local matters.",
+      "When cloud AI is the right answer — and when it isn't.",
+      "See local deployment in practice."
+    ],
     "keywords": ""
   },
   {
-    "title": "Engineering Field Note: Running Local LLMs on Practical Hardware",
     "url": "local-llm-practical-hardware.html",
-    "description": "Founder field notes on running local LLMs with practical hardware, Linux, Docker, and retrieval pipelines — lessons from the Pocono AI build.",
+    "title": "Engineering Field Note: Running Local LLMs on Practical Hardware",
+    "desc": "Founder field notes on running local LLMs with practical hardware, Linux, Docker, and retrieval pipelines — lessons from the Pocono AI build.",
+    "headings": [
+      "Running Local LLMs on Practical Hardware",
+      "The lab bench",
+      "Linux is load-bearing",
+      "Docker, but for the right reasons",
+      "Retrieval is the actual product",
+      "Testing is not optional",
+      "Where governance and audit layers belong",
+      "What this lab is not"
+    ],
     "keywords": "local LLM, on-premises AI, local AI infrastructure, Dell Latitude 5420, Thunderbolt 4 eGPU, RTX 2080 Ti, Linux Docker, retrieval pipeline, reranker, governance audit layer, founder field note, Pocono "
   },
   {
-    "title": "Local AI Inference for Healthcare and Law",
     "url": "local-ai-inference.html",
-    "description": "Local AI inference keeps language model processing on hardware you control — no cloud API calls, no external routing. For regulated environments.",
+    "title": "Local AI Inference for Healthcare and Law",
+    "desc": "Local AI inference keeps language model processing on hardware you control — no cloud API calls, no external routing. For regulated environments.",
+    "headings": [
+      "The Model Comes to Your Data",
+      "How Local Inference Works",
+      "Local Inference vs. Cloud AI API",
+      "What Local Inference Supports in Practice",
+      "Frequently Asked Questions",
+      "Related Resources",
+      "Evaluate local AI inference for your practice or firm"
+    ],
     "keywords": "local AI inference, on-premises AI, local language model, private AI healthcare, private AI law firm, edge AI inference, local LLM, regulated AI, HIPAA AI infrastructure, sovereign AI inference"
   },
   {
-    "title": "Legal Workflows by Practice Area",
     "url": "legal-workflows-by-practice.html",
-    "description": "How Sentinel Node supports estate planning, personal injury, family law, and civil litigation at small law firms — local AI, governed workflows.",
+    "title": "Legal Workflows by Practice Area",
+    "desc": "How Sentinel Node supports estate planning, personal injury, family law, and civil litigation at small law firms — local AI, governed workflows.",
+    "headings": [
+      "Where Sentinel Node fits — practice by practice.",
+      "Estate Planning",
+      "Personal Injury",
+      "Family Law",
+      "Civil Litigation"
+    ],
     "keywords": "legal workflow AI, estate planning AI, personal injury intake AI, family law retrieval, civil litigation evidence retrieval, attorney workflow, small firm AI, Sentinel Node practice areas"
   },
   {
-    "title": "IT Leaders Hub — Architecture, Deployment, Audit",
     "url": "it-leaders-hub.html",
-    "description": "IT-leader navigator for Pocono AI — infrastructure fit, network topology, deployment requirements, and integration architecture.",
+    "title": "IT Leaders Hub — Architecture, Deployment, Audit",
+    "desc": "IT-leader navigator for Pocono AI — infrastructure fit, network topology, deployment requirements, and integration architecture.",
+    "headings": [
+      "The IT-leader navigator.",
+      "Three starting points",
+      "\"How does the system actually run inside my network?\"",
+      "\"Is this local-only, or hybrid? How is the boundary enforced?\"",
+      "\"What does Day One actually look like for my team?\"",
+      "Browse by topic"
+    ],
     "keywords": "IT leader AI deployment, MSP healthcare AI, IT director legal AI, on-premises AI architecture, network isolation AI, hybrid AI orchestration, audit lifecycle, AI deployment timeline, Pocono AI infrast"
   },
   {
-    "title": "Investor Hub",
     "url": "investors-hub.html",
-    "description": "Investor navigator for Pocono AI — governance infrastructure, retrieval architecture, and the market case for local AI in regulated sectors.",
+    "title": "Investor Hub",
+    "desc": "Investor navigator for Pocono AI — governance infrastructure, retrieval architecture, and the market case for local AI in regulated sectors.",
+    "headings": [
+      "The investor navigator.",
+      "Three starting points",
+      "\"What is actually being built?\"",
+      "\"Why local-first, not cloud-first?\"",
+      "\"What's pulling buyers off cloud AI?\"",
+      "How to evaluate Pocono AI",
+      "Browse by topic",
+      "Related authority"
+    ],
     "keywords": "investor information AI infrastructure, regulated industries AI, governance AI investment, on-premises AI investor, AI auditability investor, Pocono AI investors hub"
   },
   {
-    "title": "Pocono AI Valuation Dashboard",
     "url": "valuation-dashboard.html",
-    "description": "Pocono AI's five-year valuation goal and operating model — ARR, MRR, setup fees, retention, margins, customer scenarios, and operating milestones. Not a claim of current valuation.",
+    "title": "Pocono AI Valuation Dashboard",
+    "desc": "Pocono AI's five-year valuation goal and operating model — driven by ARR, MRR, setup fees, retention, margins, and repeatable deployment. Not a claim of current valuation.",
+    "headings": [
+      "5-Year Goal: $1+ Billion Valuation",
+      "Baseline Pricing Assumptions",
+      "Valuation Scenario Paths",
+      "Why Average Revenue Per Account Matters",
+      "Operating Milestones",
+      "Metrics We Will Track",
+      "Product Lines Feeding the Valuation Path",
+      "Where This Goes Next"
+    ],
     "keywords": "Pocono AI valuation dashboard, ARR MRR model, five year goal billion valuation, recurring revenue AI infrastructure, operating milestones, Sentinel Node Living Echo valuation"
   },
   {
-    "title": "International Design Partners",
     "url": "international.html",
-    "description": "Pocono AI is designed for regionally sovereign AI infrastructure from day one — international deployment and data residency considerations.",
+    "title": "International Design Partners",
+    "desc": "Pocono AI is designed for regionally sovereign AI infrastructure from day one — international deployment and data residency considerations.",
+    "headings": [
+      "International Design Partners — Built for Data Sovereignty From Day One",
+      "The Paperwork Pain Is the Same Everywhere",
+      "What I Am Offering Right Now",
+      "One Thing I Want to Say Plainly",
+      "Start the Conversation"
+    ],
     "keywords": "Pocono AI international, GDPR AI, PIPEDA AI, NHS local AI, PDPA AI, DPDP Act AI, data sovereignty AI, on-premises AI international, local AI HIPAA equivalent, offline AI clinic"
   },
   {
-    "title": "Hybrid AI Orchestration",
     "url": "hybrid-ai-orchestration.html",
-    "description": "Why regulated practices need hybrid AI orchestration — local-first inference for sensitive data, cloud routing for appropriate tasks.",
+    "title": "Hybrid AI Orchestration",
+    "desc": "Why regulated practices need hybrid AI orchestration — local-first inference for sensitive data, cloud routing for appropriate tasks.",
+    "headings": [
+      "Local-first inference, with explicit governed handoff.",
+      "What goes where, and why",
+      "The four principles",
+      "Why this isn't just \"private cloud\"",
+      "Want to discuss your practice's specific routing policy?"
+    ],
     "keywords": "hybrid AI orchestration, local-first AI, on-premises AI, sovereign AI inference, hybrid LLM architecture, governed AI handoff, regulated AI infrastructure, Pocono AI architecture"
   },
   {
-    "title": "How Pocono AI Fails Safely",
     "url": "how-pocono-ai-fails-safely.html",
-    "description": "How Sentinel Node handles uncertainty, refuses out-of-scope requests, and enforces human review — safe failure design for regulated environments.",
+    "title": "How Pocono AI Fails Safely",
+    "desc": "How Sentinel Node handles uncertainty, refuses out-of-scope requests, and enforces human review — safe failure design for regulated environments.",
+    "headings": [
+      "How Pocono AI fails safely.",
+      "The six ways Sentinel Node refuses to fail silently.",
+      "Pocono AI's Doctrine of Refusal",
+      "The line we will not cross."
+    ],
     "keywords": "AI hallucination prevention, AI refusal, attorney review AI, citation verification, AI governance, fail-safe AI, regulated AI, on-premise AI safety"
   },
   {
-    "title": "Governance Review — What It Looks Like On Screen",
     "url": "governance-review.html",
-    "description": "How AI governance works as a sequence of visible review states inside Sentinel Node — from draft to sign-off to audit record.",
+    "title": "Governance Review — What It Looks Like On Screen",
+    "desc": "How AI governance works as a sequence of visible review states inside Sentinel Node — from draft to sign-off to audit record.",
+    "headings": [
+      "What governance looks like on a working screen.",
+      "01 · Evidence Retrieved",
+      "02 · Draft — Not Final",
+      "03 · Human Review Required",
+      "04 · Citation Gate Blocked",
+      "05 · Audit Record Generated",
+      "06 · Chain of Custody, End to End",
+      "Why this is not what cloud AI does"
+    ],
     "keywords": ""
   },
   {
-    "title": "The Governance Receipt: Chain-of-Custody AI for Healthcare and Law",
     "url": "governance-receipt-whitepaper.html",
-    "description": "The Governance Receipt: a chain-of-custody framework for accountable AI in healthcare and law. White paper on audit-native AI workflows.",
+    "title": "The Governance Receipt: Chain-of-Custody AI for Healthcare and Law",
+    "desc": "The Governance Receipt: a chain-of-custody framework for accountable AI in healthcare and law. White paper on audit-native AI workflows.",
+    "headings": [
+      "The Governance Receipt",
+      "What the white paper covers",
+      "Black box vs. governance receipt",
+      "Grounded in established standards"
+    ],
     "keywords": "governance receipt, chain of custody AI, accountable AI, AI audit trail, HIPAA AI governance, legal AI privilege, prior authorization AI, NIST AI RMF, ABA AI ethics, local AI, Sentinel Node, Pocono AI"
   },
   {
-    "title": "Governance Dashboard Mockups — Sentinel Node",
     "url": "governance-dashboard.html",
-    "description": "Operational screen concepts for Sentinel Node: evidence review, draft status, human approval, audit envelope, and chain-of-custody views.",
+    "title": "Governance Dashboard Mockups — Sentinel Node",
+    "desc": "Operational screen concepts for Sentinel Node: evidence review, draft status, human approval, audit envelope, and chain-of-custody views.",
+    "headings": [
+      "What governed AI looks like on screen.",
+      "Dashboard: session at a glance.",
+      "Retrieval trace: what the system found, and what it used.",
+      "Draft workspace: cited, marked, and explicitly not final.",
+      "Exception queue: problems the system surfaces, not hides.",
+      "Human gate and audit trail: every action is logged locally.",
+      "Chain of custody: the full lifecycle in one view.",
+      "Policy boundary: what the appliance will and will not do."
+    ],
     "keywords": ""
   },
   {
-    "title": "Global Federated AI Rollout — Local Leadership, Local Law, Local Trust",
     "url": "global/index.html",
-    "description": "Pocono AI's global model is federated, not exported: local leadership, local law, local trust, and a shared governance-native AI infrastructure for medicine, law, and regulated professional work. Seeking qualified regional partners.",
+    "title": "Global Federated AI Rollout — Local Leadership, Local Law, Local Trust",
+    "desc": "Pocono AI's global model is federated, not exported: local leadership, local law, local trust, and a shared governance-native AI infrastructure for medicine, law, and…",
+    "headings": [
+      "Global Federated AI Rollout",
+      "Why local leadership matters",
+      "Active country market theses",
+      "Regional model",
+      "What is shared globally",
+      "What is local regionally",
+      "Governance structure",
+      "Technical architecture"
+    ],
     "keywords": "federated AI, governance-native AI, local-first AI, regional AI partnership, regulated AI infrastructure, sovereign AI medicine law, global AI rollout, Pocono AI"
   },
   {
-    "title": "Fragmented Legal Information",
     "url": "fragmented-legal-information.html",
-    "description": "Why governed retrieval, not autonomous lawyering, is the future of legal AI — research on fragmented legal information problems.",
+    "title": "Fragmented Legal Information",
+    "desc": "Why governed retrieval, not autonomous lawyering, is the future of legal AI — research on fragmented legal information problems.",
+    "headings": [
+      "Executive Summary",
+      "I. The Core Problem: Fragmentation Before Automation",
+      "II. The Governance Problem",
+      "III. Ethical Duties Already Point Toward Governed AI",
+      "IV. Retrieval Before Generation",
+      "V. The Three Legal Workflows That Matter",
+      "VI. Why Local Infrastructure Matters",
+      "VII. Strategic Conclusion"
+    ],
     "keywords": "legal AI governance, legal AI infrastructure, AI hallucinations law firms, legal AI retrieval, privilege preserving AI, legal workflow AI, litigation timeline intelligence, AI governance law firms, so"
   },
   {
-    "title": "Documentation Hub — Deep Proof Library",
     "url": "documentation-hub/index.html",
-    "description": "The Pocono AI Documentation Hub: the deep proof library for buyers, technical reviewers, investors, and compliance reviewers. Clinical, legal, technical, governance, tools, investors, research, and transparency.",
+    "title": "Documentation Hub — Deep Proof Library",
+    "desc": "The Pocono AI Documentation Hub: the deep proof library for buyers, technical reviewers, investors, and compliance reviewers.",
+    "headings": [
+      "The deep proof library"
+    ],
     "keywords": ""
   },
   {
-    "title": "Enterprise Deployment Topology — Sentinel Node",
     "url": "deployment-topology.html",
-    "description": "Enterprise deployment topology for Sentinel Node: where the appliance sits, network isolation, and integration architecture.",
+    "title": "Enterprise Deployment Topology — Sentinel Node",
+    "desc": "Enterprise deployment topology for Sentinel Node: where the appliance sits, network isolation, and integration architecture.",
+    "headings": [
+      "Where Sentinel Node sits. What it touches. What it never touches.",
+      "The practical deployment answer in plain language.",
+      "Reference topology: the appliance is a governed local service, not a cloud detour.",
+      "Five operational flows IT and leadership need to understand.",
+      "Deployment lifecycle: from site assessment to steady-state operations.",
+      "Support escalation model: troubleshoot the system without normalizing content exposure.",
+      "Update custody: signed bundles, scheduled windows, no surprise model drift.",
+      "Fail-safe philosophy: when confidence breaks, the system should narrow — not improvise."
+    ],
     "keywords": "Sentinel Node deployment topology, on-prem AI appliance, local AI infrastructure, signed updates, fail-safe AI, healthcare AI deployment, law firm AI infrastructure, Pocono AI"
   },
   {
-    "title": "Day One Deployment Guide — Sentinel Node",
     "url": "deployment-guide.html",
-    "description": "What deployment looks like after Sentinel Node arrives — setup, staff onboarding, and day-one workflow for a clinic or law firm.",
+    "title": "Day One Deployment Guide — Sentinel Node",
+    "desc": "What deployment looks like after Sentinel Node arrives — setup, staff onboarding, and day-one workflow for a clinic or law firm.",
+    "headings": [
+      "What Tuesday Morning Looks Like",
+      "Want to walk through a specific deployment scenario?",
+      "Day One: The First Real Workflow"
+    ],
     "keywords": "Sentinel Node deployment, on-premises AI deployment, healthcare AI deployment, legal AI deployment, document ingestion, AI staff training, human-in-the-loop, day one deployment, Pocono AI"
   },
   {
-    "title": "Day One Deployment Guide — Sentinel Node",
     "url": "day-one-deployment.html",
-    "description": "What happens when the Sentinel Node arrives on-site. Plain-language guide to hardware setup, document ingestion, staff training, governance, and human review for medical practices and law firms.",
+    "title": "Day One Deployment Guide — Sentinel Node",
+    "desc": "What happens when the Sentinel Node arrives on-site. Plain-language guide to hardware setup, document ingestion, staff training, governance, and human review for medical…",
+    "headings": [
+      "What Happens on Day One",
+      "Clean Data In. Cited Answers Out.",
+      "Training Built for Real People",
+      "Local-First Infrastructure",
+      "Governance Is Not an Add-On",
+      "Training Library",
+      "Ready to see what deployment looks like in your environment?"
+    ],
     "keywords": "Sentinel Node deployment, on-premises AI deployment, local AI deployment guide, healthcare AI deployment, legal AI deployment, document ingestion AI, AI staff training, AI governance audit, human-in-t"
   },
   {
-    "title": "A Day Inside a Small Medical Practice",
     "url": "day-in-the-clinic.html",
-    "description": "How a small medical practice uses Sentinel Node across one workday — prior auth, referrals, a system refusal, and physician sign-off.",
+    "title": "A Day Inside a Small Medical Practice",
+    "desc": "How a small medical practice uses Sentinel Node across one workday — prior auth, referrals, a system refusal, and physician sign-off.",
+    "headings": [
+      "Ridgeline Family Medicine. A Tuesday in October.",
+      "Carmen has fourteen open authorizations. Two are due today.",
+      "Rosa has thirty-two inbound documents. She knows what none of them are yet.",
+      "Dr. Reyes asks the system something it will not answer.",
+      "The appeal letter needs a clinical judgment only she can make.",
+      "Carmen has two hours before the orthopedic specialist closes their portal.",
+      "Dr. Osei looks at the audit log before she leaves."
+    ],
     "keywords": "clinic AI workflow, medical practice AI, prior authorization AI, referral coordination AI, physician review AI, governed clinical AI, Sentinel Node clinical, day in the life medical practice, independ"
   },
   {
-    "title": "A Day Inside a Small Law Firm Using Local AI",
     "url": "day-in-a-law-firm.html",
-    "description": "How a small general-practice law firm uses Sentinel Node across one workday — research, document review, drafts, and attorney sign-off.",
+    "title": "A Day Inside a Small Law Firm Using Local AI",
+    "desc": "How a small general-practice law firm uses Sentinel Node across one workday — research, document review, drafts, and attorney sign-off.",
+    "headings": [
+      "A day inside a small law firm using local AI.",
+      "One day. Five attorneys. One Sentinel Node.",
+      "What the AI never did."
+    ],
     "keywords": "legal AI workflow, small law firm AI, attorney review AI, legal retrieval, privilege preservation, on-premise AI for lawyers, governed AI, Sentinel Node legal, day in the life law firm"
   },
   {
-    "title": "Data Sovereignty AI for Healthcare and Law",
     "url": "data-sovereignty-ai.html",
-    "description": "Data sovereignty in AI: sensitive workflow data stays under your physical control. How Sentinel Node delivers this for medical and legal practices.",
+    "title": "Data Sovereignty AI for Healthcare and Law",
+    "desc": "Data sovereignty in AI: sensitive workflow data stays under your physical control. How Sentinel Node delivers this for medical and legal practices.",
+    "headings": [
+      "Your Data. Your Infrastructure.",
+      "What Data Sovereignty Actually Requires",
+      "Why It Matters — By Practice Type",
+      "The BAA Misconception",
+      "Frequently Asked Questions",
+      "Related Resources",
+      "Evaluate data-sovereign AI for your practice or firm"
+    ],
     "keywords": "data sovereignty AI, AI data sovereignty, sovereign AI, data control AI, local AI data, private AI data, regulated AI data sovereignty, HIPAA data sovereignty, attorney data sovereignty, medical data "
   },
   {
-    "title": "Continuity & Resilience | Sentinel Node Support",
     "url": "continuity-and-resilience.html",
-    "description": "How Sentinel Node handles offline operation, signed updates, hardware replacement, and service continuity for small practices.",
+    "title": "Continuity & Resilience | Sentinel Node Support",
+    "desc": "How Sentinel Node handles offline operation, signed updates, hardware replacement, and service continuity for small practices.",
+    "headings": [
+      "What happens when something goes wrong matters as much as what happens when the demo works.",
+      "The resilience sequence",
+      "Failure-mode answers"
+    ],
     "keywords": "Sentinel Node deployment topology, on-prem AI appliance, local AI infrastructure, signed updates, fail-safe AI, healthcare AI deployment, law firm AI infrastructure, Pocono AI"
   },
   {
@@ -2310,117 +2725,278 @@ window.POCONO_SEARCH_INDEX = [
     ]
   },
   {
-    "title": "The Constitutional Question of Artificial Intelligence Policy Analysis",
     "url": "constitutional-question-of-ai.html",
-    "description": "A governance analysis of AI embedded in military, intelligence, financial, and legal systems — where accountability breaks down and what restores it.",
+    "title": "The Constitutional Question of Artificial Intelligence Policy Analysis",
+    "desc": "A governance analysis of AI embedded in military, intelligence, financial, and legal systems — where accountability breaks down and what restores it.",
+    "headings": [
+      "Executive Summary",
+      "The Constitutional Stakes",
+      "Topics Covered",
+      "Governance-as-Architecture",
+      "The Closing Argument"
+    ],
     "keywords": "AI governance whitepaper, constitutional AI, AI accountability, Fourth Amendment AI, due process AI, AI policing, AI military, AI healthcare accountability, governance-as-architecture, Pocono AI polic"
   },
   {
-    "title": "Compliance Officer Hub — Governance, Audit, Attestation",
     "url": "compliance-hub.html",
-    "description": "Compliance navigator for Pocono AI — find the right page for your role: officer, administrator, physician, or attorney.",
+    "title": "Compliance Officer Hub — Governance, Audit, Attestation",
+    "desc": "Compliance navigator for Pocono AI — find the right page for your role: officer, administrator, physician, or attorney.",
+    "headings": [
+      "The compliance-officer navigator.",
+      "Three starting points",
+      "\"What is the governance model?\"",
+      "\"What does the audit trail actually look like?\"",
+      "\"How does this map to my regulatory framework?\"",
+      "Browse by topic"
+    ],
     "keywords": "compliance officer AI, AI governance compliance, HIPAA AI deployment, GLBA AI deployment, AI audit lifecycle, AI regulatory attestation, AI privacy officer, AI risk officer, Pocono AI compliance, AI h"
   },
   {
-    "title": "Clinical Deployment Framework",
     "url": "clinical-deployment.html",
-    "description": "Clinical deployment framework for Sentinel Node: role-aware AI access, physician oversight, and staff onboarding for small practices.",
+    "title": "Clinical Deployment Framework",
+    "desc": "Clinical deployment framework for Sentinel Node: role-aware AI access, physician oversight, and staff onboarding for small practices.",
+    "headings": [
+      "How the Sentinel Node lives inside your practice",
+      "Who this deployment model is for",
+      "Role-aware access — the three-tier model",
+      "Human-in-the-loop verification — the non-negotiable",
+      "Sample clinical workflows",
+      "Governance checkpoints",
+      "The audit trail",
+      "Deployment timeline — from contract to operational"
+    ],
     "keywords": "clinical deployment, clinical RAG, role-aware AI, human-in-the-loop, physician AI workflow, prior authorization AI, medical documentation AI, sovereign clinical AI, Sentinel Node, Pocono AI, HIPAA ali"
   },
   {
-    "title": "Clinical Collaboration Framework — Sentinel Node",
     "url": "clinical-collaboration-framework.html",
-    "description": "A restrained clinical collaboration framework for Pocono AI pilots — physician workflow, staff roles, and human review gating.",
+    "title": "Clinical Collaboration Framework — Sentinel Node",
+    "desc": "A restrained clinical collaboration framework for Pocono AI pilots — physician workflow, staff roles, and human review gating.",
+    "headings": [
+      "Physician-guided workflows without overstated clinical claims.",
+      "Clinical AI fails when the workflow is designed away from the people who carry the liability.",
+      "Five collaboration lanes during a pilot.",
+      "What collaborators review.",
+      "Explicit anti-claims.",
+      "The pilot question."
+    ],
     "keywords": "clinical collaboration framework, physician advisory, healthcare AI pilot, governed AI workflow, human in the loop, Pocono AI, Sentinel Node"
   },
   {
-    "title": "Cleverness, Auditability, and Ghost Pepper Sauce",
     "url": "cleverness-auditability-ghost-pepper-sauce.html",
-    "description": "A humorous founder note from Pocono AI on ghost pepper sauce, personal governance, auditability, and why powerful tools need human review.",
+    "title": "Cleverness, Auditability, and Ghost Pepper Sauce",
+    "desc": "A humorous founder note from Pocono AI on ghost pepper sauce, personal governance, auditability, and why powerful tools need human review.",
+    "headings": [
+      "Cleverness, Auditability, and Ghost Pepper Sauce"
+    ],
     "keywords": "AI governance, auditability, human-in-the-loop, founder note, Marcus O'Dell, Pocono AI founder, Sentinel Node, local AI, sovereign AI, zero cloud AI, HIPAA-governed AI environments, healthcare AI, leg"
   },
   {
-    "title": "MSP & Channel Partner Pathway — Sentinel Node",
     "url": "channel-partners.html",
-    "description": "How MSPs, healthcare IT firms, and regional deployment partners can participate in Sentinel Node deployment, support, and local AI governance.",
+    "title": "MSP & Channel Partner Pathway — Sentinel Node",
+    "desc": "How MSPs, healthcare IT firms, and regional deployment partners can participate in Sentinel Node deployment, support, and local AI governance.",
+    "headings": [
+      "A channel path for local AI infrastructure partners.",
+      "Why Sentinel Node deploys through a channel model.",
+      "Who the strongest partners look like.",
+      "Partner operating responsibilities.",
+      "Engagement pathway for new partners.",
+      "What partners must not sell — and why.",
+      "Start a partner qualification conversation."
+    ],
     "keywords": ""
   },
   {
-    "title": "A Day Inside the Cardiology Inbox",
     "url": "cardiology-inbox-workflow.html",
-    "description": "How a small cardiology practice uses Sentinel Node to manage abnormal labs, echo reports, and Holter data — local AI with human review gating.",
+    "title": "A Day Inside the Cardiology Inbox",
+    "desc": "How a small cardiology practice uses Sentinel Node to manage abnormal labs, echo reports, and Holter data — local AI with human review gating.",
+    "headings": [
+      "Cardiology risk does not only live in the diagnosis. It lives in the inbox.",
+      "Simulate a Day Inside the Cardiology Inbox",
+      "The same day, without and with Sentinel Node",
+      "Where minutes hide in the day",
+      "The difference between reviewed and closed is where risk lives.",
+      "Sentinel Node is local workflow infrastructure, not autonomous medicine",
+      "Apply for the Cardiology Results Closure Pilot"
+    ],
     "keywords": "cardiology inbox, cardiology workflow, Holter Zio review, echocardiogram follow-up, incidental finding ownership, abnormal lab follow-up, portal AFib message, surgical clearance anticoagulation, resul"
   },
   {
-    "title": "Before vs. After: A Small Law Firm With Governed Local AI",
     "url": "before-after-small-firm.html",
-    "description": "Nine operational dimensions of a small law firm before and after Sentinel Node — time savings, privilege protection, and governance receipts.",
+    "title": "Before vs. After: A Small Law Firm With Governed Local AI",
+    "desc": "Nine operational dimensions of a small law firm before and after Sentinel Node — time savings, privilege protection, and governance receipts.",
+    "headings": [
+      "Before vs. after — nine dimensions of a small firm's day.",
+      "What's actually different."
+    ],
     "keywords": "small law firm workflow comparison, AI before after, legal automation comparison, attorney workflow improvement, paralegal AI, Sentinel Node ROI, conflict check AI, discovery review AI"
   },
   {
-    "title": "The Audit Lifecycle — From Prompt to Kept Record",
     "url": "audit-lifecycle.html",
-    "description": "A complete visualization of the Sentinel Node audit lifecycle — every prompt, retrieval, draft, and review event logged locally.",
+    "title": "The Audit Lifecycle — From Prompt to Kept Record",
+    "desc": "A complete visualization of the Sentinel Node audit lifecycle — every prompt, retrieval, draft, and review event logged locally.",
+    "headings": [
+      "The audit lifecycle, from prompt to retention.",
+      "The seven stages, in detail",
+      "Prompt — the user's query is hashed and recorded.",
+      "Retrieval — the relevant document chunks are pulled.",
+      "Response — the LLM drafts a grounded response.",
+      "Citation verification — claims are checked against sources.",
+      "Human review — a licensed professional makes the call.",
+      "Audit log append — entries are written to a reviewable, hash-chained log; signing comes next."
+    ],
     "keywords": "AI audit lifecycle, SHA-256 hash chain audit, append-only audit log, AI human review, citation verification audit, audit retention AI, tamper-evident AI audit, regulated AI audit, Pocono AI audit"
   },
   {
-    "title": "Privilege Protection & Local AI",
     "url": "attorneys-privilege.html",
-    "description": "How Pocono AI protects attorney-client privilege in legal AI deployments. On-premises inference, no cloud routing, local audit trail.",
+    "title": "Privilege Protection & Local AI",
+    "desc": "How Pocono AI protects attorney-client privilege in legal AI deployments. On-premises inference, no cloud routing, local audit trail.",
+    "headings": [
+      "How privilege is preserved when AI is in the workflow.",
+      "Four mechanisms",
+      "Privileged material never leaves the premises.",
+      "Privilege follows the document, not the user's whim.",
+      "Every retrieval is recorded and reviewable today.",
+      "An AI draft is never a filing.",
+      "What this means in practice",
+      "Where this fits with the rules of professional conduct"
+    ],
     "keywords": "attorney-client privilege AI, legal AI privilege, privileged document AI, on-premises legal AI, ABA Model Rule 1.6 AI, work product doctrine AI, privilege waiver AI, Pocono AI legal"
   },
   {
-    "title": "Attorney Hub",
     "url": "attorneys-hub.html",
-    "description": "Attorney hub for Pocono AI: legal AI workflows, privilege preservation, e-discovery tools, and the governance case for on-premises AI in law firms.",
+    "title": "Attorney Hub",
+    "desc": "Attorney hub for Pocono AI: legal AI workflows, privilege preservation, e-discovery tools, and the governance case for on-premises AI in law firms.",
+    "headings": [
+      "The attorney-centered navigator.",
+      "Three starting points",
+      "\"How does this handle privilege?\"",
+      "\"What's the malpractice exposure?\"",
+      "\"What about hallucinations and review?\"",
+      "Browse by topic",
+      "Want to walk through a law-firm deployment scenario?"
+    ],
     "keywords": "attorney AI workflows, legal AI deployment, privilege AI, document review AI, AI hallucination risk, legal ethics AI, ABA Model Rule 1.1, on-premises legal AI, Pocono AI attorneys hub"
   },
   {
-    "title": "AI Ethics & Bar Compliance",
     "url": "attorneys-ethics.html",
-    "description": "How Pocono AI maps to ABA Model Rules of Professional Conduct — confidentiality, competence, and data handling for legal AI.",
+    "title": "AI Ethics & Bar Compliance",
+    "desc": "How Pocono AI maps to ABA Model Rules of Professional Conduct — confidentiality, competence, and data handling for legal AI.",
+    "headings": [
+      "Professional ethics and AI, mapped to the rules.",
+      "The premise: architecture supports the duty",
+      "Three rules, three mechanisms",
+      "What this is not",
+      "Related legal authority"
+    ],
     "keywords": "ABA Model Rule 1.1 AI, ABA Model Rule 1.6 AI, ABA Model Rule 5.3 AI, legal ethics AI, attorney competence AI, AI supervision lawyer, ABA Formal Opinion 512, Mata v. Avianca"
   },
   {
-    "title": "E-Discovery AI Support",
     "url": "attorneys-e-discovery.html",
-    "description": "How Pocono AI handles e-discovery and large document review locally — retrieval, privilege protection, and no cloud data exposure.",
+    "title": "E-Discovery AI Support",
+    "desc": "How Pocono AI handles e-discovery and large document review locally — retrieval, privilege protection, and no cloud data exposure.",
+    "headings": [
+      "E-discovery review without sending production to a cloud.",
+      "The e-discovery posture in one sentence",
+      "Four operational properties",
+      "What this changes for a typical review",
+      "What the system will not do",
+      "Where this fits with the rules",
+      "Related legal authority"
+    ],
     "keywords": "e-discovery AI, document review AI, legal AI retrieval, privileged document review, work product AI, FRCP 26 AI, on-premises e-discovery, local AI document review"
   },
   {
-    "title": "AI Governance Layer for Healthcare and Law",
     "url": "ai-governance-layer.html",
-    "description": "An AI governance layer creates accountability between AI output and human decisions — audit trails, human review gates, and scope controls.",
+    "title": "AI Governance Layer for Healthcare and Law",
+    "desc": "An AI governance layer creates accountability between AI output and human decisions — audit trails, human review gates, and scope controls.",
+    "headings": [
+      "AI That Can Explain Itself",
+      "The Problem: AI Without Accountability",
+      "The Governance Stack in Sentinel Node",
+      "Governance Controls at a Glance",
+      "Retrieval, Citations, and Evidence Boundaries",
+      "Human Review and Reviewer Accountability",
+      "Frequently Asked Questions",
+      "Related Resources"
+    ],
     "keywords": "AI governance layer, AI governance healthcare, AI governance law firm, AI accountability, AI audit trail, human-in-the-loop AI, regulated AI governance, AI oversight, AI compliance layer, Sentinel Nod"
   },
   {
-    "title": "Administrator Hub",
     "url": "administrators-hub.html",
-    "description": "Deployment planning, staff onboarding, workflow configuration, and operational support resources for practice administrators.",
+    "title": "Administrator Hub",
+    "desc": "Deployment planning, staff onboarding, workflow configuration, and operational support resources for practice administrators.",
+    "headings": [
+      "The operations-leader navigator.",
+      "Three starting points",
+      "\"What does the rollout look like, week by week?\"",
+      "\"How long will training actually take?\"",
+      "\"What does this produce that I can show people?\"",
+      "Browse by topic",
+      "Related authority"
+    ],
     "keywords": "practice administrator AI, clinic manager AI deployment, operations lead AI, deployment coordinator, AI onboarding, AI staff training, AI workflow adoption, AI audit review, Pocono AI administrators"
   },
   {
-    "title": "Installer Training: Deployment, Local Controls, and Handoff Readiness",
     "url": "installer-training.html",
-    "description": "Installer training for Sentinel Node deployment: pre-install readiness, hardware custody, local network configuration, approved sources, egress verification, audit log verification, Day Zero/Day One validation, and installer go/no-go checklist. For Pocono AI staff, technical partners, and MSPs acting as installers.",
+    "title": "Installer Training: Deployment, Local Controls, and Handoff Readiness",
+    "desc": "Installer training for Sentinel Node deployment: pre-install readiness, hardware custody, local network, approved sources, egress verification, audit log, Day Zero/Day…",
+    "headings": [
+      "Installer Training: Deployment, Local Controls, and Handoff Readiness",
+      "Who This Training Is For",
+      "Pre-Install Review",
+      "Hardware Custody and Physical Placement",
+      "Local Network Configuration",
+      "Approved Source Folders and Ingestion",
+      "Model, Retrieval, and No-External-Dependency Audit",
+      "Audit Log Verification"
+    ],
     "keywords": "installer training deployment training installer checklist deployment handoff egress verification no external dependencies local only operation hardware custody network configuration approved sources audit log go/no-go checklist Day Zero Day One MSP deployment partner technical partner"
   },
   {
-    "title": "Customer Training: Safe Use, Human Review, and Packet Workflows",
     "url": "customer-training.html",
-    "description": "Customer training for Sentinel Node pilot users, clinicians, reviewers, practice administrators, and support staff. Safe use, approved-source retrieval, citation checking, human review, patient packets, prior authorization support, denial response, H&P document chaos, bad-output drill, reviewer sign-off, pilot metrics.",
+    "title": "Customer Training: Safe Use, Human Review, and Packet Workflows",
+    "desc": "Customer training for Sentinel Node pilot users, clinicians, reviewers, practice administrators, and support staff.",
+    "headings": [
+      "Customer Training: Safe Use, Human Review, and Packet Workflows",
+      "What Sentinel Node Is and Is Not",
+      "Patient Packet / Pre-Visit Packet",
+      "Prior Authorization Support Packet",
+      "Denial Response / Appeal Support Packet",
+      "H&P / Document Chaos Support",
+      "Bad Output and Missing Evidence Drill",
+      "Role-Based Sign-Off"
+    ],
     "keywords": "customer training customer experience training pilot training safe use human review citation checking approved source retrieval patient packet pre-visit packet prior authorization training denial response training H&P document chaos bad output drill missing evidence drill reviewer correction staff friction log responsible reviewer practice administrator"
   },
   {
-    "title": "Training Hub — Customer Training and Installer Training",
     "url": "training.html",
-    "description": "Training Hub: Customer Training for clinicians, attorneys, reviewers, and staff; Installer Training for Pocono AI staff, technical partners, and MSPs acting as installers. Two distinct tracks. Safe use, human review, packet workflows, egress verification, and installer checklist.",
+    "title": "Training Hub — Customer Training and Installer Training",
+    "desc": "Sentinel Node Training & Deployment Readiness: pilot training structure, installer readiness, end-user safety guidance, human-review reinforcement, bad-output workflow…",
+    "headings": [
+      "Training is Part of the Safety Architecture",
+      "Training is split into two distinct tracks",
+      "Why Training Matters",
+      "Who Gets Trained",
+      "What Staff Actually Do During the Pilot",
+      "Installer Readiness",
+      "End User Readiness",
+      "Human Review Is Required"
+    ],
     "keywords": "training hub customer training installer training deployment training pilot training responsible reviewer patient packet prior authorization denial response H&P document chaos bad output drill missing evidence installer checklist egress verification no external dependencies deployment handoff"
   },
   {
-    "title": "Sentinel Node Installation Simulator",
     "url": "sentinel-node/installation-simulator.html",
-    "description": "Walk through how Sentinel Node deploys local-first AI into regulated practices: network discovery, isolated subnet/VLAN planning, firewall rules, approved-source loading, human review, audit verification, and go-live reporting. 26 interactive phases, plus a Configuration Practice mode that rehearses an install and runs a go-live readiness check (pass/warning/critical). Guided or manual walkthrough with adjustable pacing. Beta training artifact.",
+    "title": "Sentinel Node Installation Simulator",
+    "desc": "Walk through how Sentinel Node deploys local-first AI into regulated practices: network discovery, isolated subnet/VLAN planning, firewall rules, approved-source loading…",
+    "headings": [
+      "Pocono AI Sentinel Node Training Installer Simulation",
+      "Configuration Practice — Install Rehearsal",
+      "⚙ Deployment Configuration",
+      "✓ Verification Findings",
+      "▣ Simulated Install Log",
+      "Preflight Checklist & Install Emulator",
+      "Full Simulator Transcript"
+    ],
     "keywords": "Sentinel Node Installation Simulator installation simulator network discovery DHCP discovery DHCP preflight isolated subnet VLAN router firewall UniFi Meraki FortiGate SonicWall pfSense Netgate firewall rules trust boundary appliance bootstrap approved-source loading approved source ingestion human review draft-only AI audit trail go-live report MSP training pilot deployment local AI deployment zero telemetry approved-source retrieval ingestion pipeline OCR chunking embedding vector database hybrid retrieval citation draft workspace reviewer roles approval states SHA-256 hash chain immutable audit log verification tests launch modes investor overview MSP training pilot site internal installer deployment rehearsal Configuration Practice Mode practice mode subnet planning VLAN planning DHCP reservation static IP audit verification go-live readiness readiness check pass warning critical do not deploy needs review guided walkthrough manual mode adjustable pacing slow speed controls pause WatchGuard Firebox Sophos Firewall Palo Alto Networks PAN-OS verification engine flat network safe baseline common failure"
   },
   {
@@ -2724,6 +3300,629 @@ window.POCONO_SEARCH_INDEX = [
       "legal edition",
       "bill what you built",
       "living echo"
+    ]
+  },
+  {
+    "url": "documentation-hub/projects/bail-pi.html",
+    "title": "Bail & PI Desk: Project Page | Pocono AI Docs",
+    "desc": "The project page of Bail & PI Desk: what it does, what is still a preview, what is missing, and where it stands.",
+    "headings": [
+      "Bail & PI Desk",
+      "What it does",
+      "What is still a preview",
+      "What is missing",
+      "Where it stands",
+      "More"
+    ],
+    "keywords": [
+      "bail"
+    ]
+  },
+  {
+    "url": "documentation-hub/projects/bids.html",
+    "title": "Bids: Project Page | Pocono AI Docs",
+    "desc": "The project page of Bids: what it does, what is still a preview, what is missing, and where it stands.",
+    "headings": [
+      "Bids",
+      "What it does",
+      "What is still a preview",
+      "What is missing",
+      "Where it stands",
+      "More"
+    ],
+    "keywords": [
+      "bids"
+    ]
+  },
+  {
+    "url": "documentation-hub/projects/bill-what-you-built.html",
+    "title": "Bill What You Built: Project Page | Pocono AI Docs",
+    "desc": "The project page of Bill What You Built: what it does, what is still a preview, what is missing, and where it stands.",
+    "headings": [
+      "Bill What You Built",
+      "What it does",
+      "What is still a preview",
+      "What is missing",
+      "Where it stands",
+      "More"
+    ],
+    "keywords": [
+      "bill what you built"
+    ]
+  },
+  {
+    "url": "documentation-hub/projects/contractors-edition.html",
+    "title": "Contractors Edition: Project Page | Pocono AI Docs",
+    "desc": "The project page of Contractors Edition: what it does, what is still a preview, what is missing, and where it stands.",
+    "headings": [
+      "Contractors Edition",
+      "What it does",
+      "What is still a preview",
+      "What is missing",
+      "Where it stands",
+      "More"
+    ],
+    "keywords": [
+      "contractors edition"
+    ]
+  },
+  {
+    "url": "documentation-hub/projects/daylight.html",
+    "title": "Daylight: Project Page | Pocono AI Docs",
+    "desc": "The project page of Daylight: what it does, what is still a preview, what is missing, and where it stands.",
+    "headings": [
+      "Daylight",
+      "What it does",
+      "What is still a preview",
+      "What is missing",
+      "Where it stands",
+      "More"
+    ],
+    "keywords": [
+      "daylight"
+    ]
+  },
+  {
+    "url": "documentation-hub/projects/dentistry.html",
+    "title": "Dentistry Edition: Project Page | Pocono AI Docs",
+    "desc": "The project page of Dentistry Edition: what it does, what is still a preview, what is missing, and where it stands.",
+    "headings": [
+      "Dentistry Edition",
+      "What it does",
+      "What is still a preview",
+      "What is missing",
+      "Where it stands",
+      "More"
+    ],
+    "keywords": [
+      "dentistry"
+    ]
+  },
+  {
+    "url": "documentation-hub/projects/drug-cabinet.html",
+    "title": "Drug Cabinet: Project Page | Pocono AI Docs",
+    "desc": "The project page of Drug Cabinet: what it does, what is still a preview, what is missing, and where it stands.",
+    "headings": [
+      "Drug Cabinet",
+      "What it does",
+      "What is still a preview",
+      "What is missing",
+      "Where it stands",
+      "More"
+    ],
+    "keywords": [
+      "drug cabinet"
+    ]
+  },
+  {
+    "url": "documentation-hub/projects/drug-research.html",
+    "title": "Drug Research: Project Page | Pocono AI Docs",
+    "desc": "The project page of Drug Research: what it does, what is still a preview, what is missing, and where it stands.",
+    "headings": [
+      "Drug Research",
+      "What it does",
+      "What is still a preview",
+      "What is missing",
+      "Where it stands",
+      "More"
+    ],
+    "keywords": [
+      "drug research"
+    ]
+  },
+  {
+    "url": "documentation-hub/projects/engineering.html",
+    "title": "Drafting & Engineering: Project Page | Pocono AI Docs",
+    "desc": "The project page of Drafting & Engineering: what it does, what is still a preview, what is missing, and where it stands.",
+    "headings": [
+      "Drafting & Engineering",
+      "What it does",
+      "What is still a preview",
+      "What is missing",
+      "Where it stands",
+      "More"
+    ],
+    "keywords": [
+      "engineering"
+    ]
+  },
+  {
+    "url": "documentation-hub/projects/enterprise.html",
+    "title": "Enterprise team workspace: Project Page | Pocono AI Docs",
+    "desc": "The project page of Enterprise team workspace: what it does, what is still a preview, what is missing, and where it stands.",
+    "headings": [
+      "Enterprise team workspace",
+      "What it does",
+      "What is still a preview",
+      "What is missing",
+      "Where it stands",
+      "More"
+    ],
+    "keywords": [
+      "enterprise"
+    ]
+  },
+  {
+    "url": "documentation-hub/projects/estate-continuity.html",
+    "title": "Estate Continuity: Project Page | Pocono AI Docs",
+    "desc": "The project page of Estate Continuity: what it does, what is still a preview, what is missing, and where it stands.",
+    "headings": [
+      "Estate Continuity",
+      "What it does",
+      "What is still a preview",
+      "What is missing",
+      "Where it stands",
+      "More"
+    ],
+    "keywords": [
+      "estate continuity"
+    ]
+  },
+  {
+    "url": "documentation-hub/projects/first-hour.html",
+    "title": "First Hour: Project Page | Pocono AI Docs",
+    "desc": "The project page of First Hour: what it does, what is still a preview, what is missing, and where it stands.",
+    "headings": [
+      "First Hour",
+      "What it does",
+      "What is still a preview",
+      "What is missing",
+      "Where it stands",
+      "More"
+    ],
+    "keywords": [
+      "first hour"
+    ]
+  },
+  {
+    "url": "documentation-hub/projects/founder-node.html",
+    "title": "Founder Mode (Founder Node): Project Page | Pocono AI Docs",
+    "desc": "The project page of Founder Mode (Founder Node): what it does, what is still a preview, what is missing, and where it stands.",
+    "headings": [
+      "Founder Mode (Founder Node)",
+      "What it does",
+      "What is still a preview",
+      "What is missing",
+      "Where it stands",
+      "More"
+    ],
+    "keywords": [
+      "founder node"
+    ]
+  },
+  {
+    "url": "documentation-hub/projects/front-desk.html",
+    "title": "Front Desk: Project Page | Pocono AI Docs",
+    "desc": "The project page of Front Desk: what it does, what is still a preview, what is missing, and where it stands.",
+    "headings": [
+      "Front Desk",
+      "What it does",
+      "What is still a preview",
+      "What is missing",
+      "Where it stands",
+      "More"
+    ],
+    "keywords": [
+      "front desk"
+    ]
+  },
+  {
+    "url": "documentation-hub/projects/funeral-homes.html",
+    "title": "Funeral Homes: Project Page | Pocono AI Docs",
+    "desc": "The project page of Funeral Homes: what it does, what is still a preview, what is missing, and where it stands.",
+    "headings": [
+      "Funeral Homes",
+      "What it does",
+      "What is still a preview",
+      "What is missing",
+      "Where it stands",
+      "More"
+    ],
+    "keywords": [
+      "funeral homes"
+    ]
+  },
+  {
+    "url": "documentation-hub/projects/home-control.html",
+    "title": "Home Control: Project Page | Pocono AI Docs",
+    "desc": "The project page of Home Control: what it does, what is still a preview, what is missing, and where it stands.",
+    "headings": [
+      "Home Control",
+      "What it does",
+      "What is still a preview",
+      "What is missing",
+      "Where it stands",
+      "More"
+    ],
+    "keywords": [
+      "home control"
+    ]
+  },
+  {
+    "url": "documentation-hub/projects/",
+    "title": "Projects | Pocono AI Docs",
+    "desc": "One page for each project: what it does, what is still a preview, what is missing, and where it stands.",
+    "headings": [
+      "One page for each project",
+      "Working",
+      "Pilot",
+      "Beta",
+      "Preview"
+    ],
+    "keywords": []
+  },
+  {
+    "url": "documentation-hub/projects/large-rooms.html",
+    "title": "Large Rooms: Project Page | Pocono AI Docs",
+    "desc": "The project page of Large Rooms: what it does, what is still a preview, what is missing, and where it stands.",
+    "headings": [
+      "Large Rooms",
+      "What it does",
+      "What is still a preview",
+      "What is missing",
+      "Where it stands",
+      "More"
+    ],
+    "keywords": [
+      "large rooms"
+    ]
+  },
+  {
+    "url": "documentation-hub/projects/legal.html",
+    "title": "Legal Edition: Project Page | Pocono AI Docs",
+    "desc": "The project page of Legal Edition: what it does, what is still a preview, what is missing, and where it stands.",
+    "headings": [
+      "Legal Edition",
+      "What it does",
+      "What is still a preview",
+      "What is missing",
+      "Where it stands",
+      "More"
+    ],
+    "keywords": [
+      "legal"
+    ]
+  },
+  {
+    "url": "documentation-hub/projects/live-translation.html",
+    "title": "Live Translation: Project Page | Pocono AI Docs",
+    "desc": "The project page of Live Translation: what it does, what is still a preview, what is missing, and where it stands.",
+    "headings": [
+      "Live Translation",
+      "What it does",
+      "What is still a preview",
+      "What is missing",
+      "Where it stands",
+      "More"
+    ],
+    "keywords": [
+      "live translation"
+    ]
+  },
+  {
+    "url": "documentation-hub/projects/living-echo.html",
+    "title": "Your Living Echo: Project Page | Pocono AI Docs",
+    "desc": "The project page of Your Living Echo: what it does, what is still a preview, what is missing, and where it stands.",
+    "headings": [
+      "Your Living Echo",
+      "What it does",
+      "What is still a preview",
+      "What is missing",
+      "Where it stands",
+      "More"
+    ],
+    "keywords": [
+      "living echo"
+    ]
+  },
+  {
+    "url": "documentation-hub/projects/medical.html",
+    "title": "Medical Edition: Project Page | Pocono AI Docs",
+    "desc": "The project page of Medical Edition: what it does, what is still a preview, what is missing, and where it stands.",
+    "headings": [
+      "Medical Edition",
+      "What it does",
+      "What is still a preview",
+      "What is missing",
+      "Where it stands",
+      "More"
+    ],
+    "keywords": [
+      "medical"
+    ]
+  },
+  {
+    "url": "documentation-hub/projects/meeting-room.html",
+    "title": "Meeting Room: Project Page | Pocono AI Docs",
+    "desc": "The project page of Meeting Room: what it does, what is still a preview, what is missing, and where it stands.",
+    "headings": [
+      "Meeting Room",
+      "What it does",
+      "What is still a preview",
+      "What is missing",
+      "Where it stands",
+      "More"
+    ],
+    "keywords": [
+      "meeting room"
+    ]
+  },
+  {
+    "url": "documentation-hub/projects/memory-helper.html",
+    "title": "Memory Helper & Rehability: Project Page | Pocono AI Docs",
+    "desc": "The project page of Memory Helper & Rehability: what it does, what is still a preview, what is missing, and where it stands.",
+    "headings": [
+      "Memory Helper & Rehability",
+      "What it does",
+      "What is still a preview",
+      "What is missing",
+      "Where it stands",
+      "More"
+    ],
+    "keywords": [
+      "memory helper"
+    ]
+  },
+  {
+    "url": "documentation-hub/projects/oil-gas.html",
+    "title": "Oil & Gas Industrial Edition: Project Page | Pocono AI Docs",
+    "desc": "The project page of Oil & Gas Industrial Edition: what it does, what is still a preview, what is missing, and where it stands.",
+    "headings": [
+      "Oil & Gas Industrial Edition",
+      "What it does",
+      "What is still a preview",
+      "What is missing",
+      "Where it stands",
+      "More"
+    ],
+    "keywords": [
+      "oil gas"
+    ]
+  },
+  {
+    "url": "documentation-hub/projects/pharmacy.html",
+    "title": "Pharmacy Edition: Project Page | Pocono AI Docs",
+    "desc": "The project page of Pharmacy Edition: what it does, what is still a preview, what is missing, and where it stands.",
+    "headings": [
+      "Pharmacy Edition",
+      "What it does",
+      "What is still a preview",
+      "What is missing",
+      "Where it stands",
+      "More"
+    ],
+    "keywords": [
+      "pharmacy"
+    ]
+  },
+  {
+    "url": "documentation-hub/projects/renewals.html",
+    "title": "Renewals: Project Page | Pocono AI Docs",
+    "desc": "The project page of Renewals: what it does, what is still a preview, what is missing, and where it stands.",
+    "headings": [
+      "Renewals",
+      "What it does",
+      "What is still a preview",
+      "What is missing",
+      "Where it stands",
+      "More"
+    ],
+    "keywords": [
+      "renewals"
+    ]
+  },
+  {
+    "url": "documentation-hub/projects/rule-research.html",
+    "title": "Rule Research: Project Page | Pocono AI Docs",
+    "desc": "The project page of Rule Research: what it does, what is still a preview, what is missing, and where it stands.",
+    "headings": [
+      "Rule Research",
+      "What it does",
+      "What is still a preview",
+      "What is missing",
+      "Where it stands",
+      "More"
+    ],
+    "keywords": [
+      "rule research"
+    ]
+  },
+  {
+    "url": "documentation-hub/projects/safety.html",
+    "title": "Safety: Project Page | Pocono AI Docs",
+    "desc": "The project page of Safety: what it does, what is still a preview, what is missing, and where it stands.",
+    "headings": [
+      "Safety",
+      "What it does",
+      "What is still a preview",
+      "What is missing",
+      "Where it stands",
+      "More"
+    ],
+    "keywords": [
+      "safety"
+    ]
+  },
+  {
+    "url": "documentation-hub/projects/security-plan.html",
+    "title": "Security Plan: Project Page | Pocono AI Docs",
+    "desc": "The project page of Security Plan: what it does, what is still a preview, what is missing, and where it stands.",
+    "headings": [
+      "Security Plan",
+      "What it does",
+      "What is still a preview",
+      "What is missing",
+      "Where it stands",
+      "More"
+    ],
+    "keywords": [
+      "security plan"
+    ]
+  },
+  {
+    "url": "documentation-hub/projects/sentinel-node.html",
+    "title": "Sentinel Node: Project Page | Pocono AI Docs",
+    "desc": "The project page of Sentinel Node: what it does, what is still a preview, what is missing, and where it stands.",
+    "headings": [
+      "Sentinel Node",
+      "What it does",
+      "What is still a preview",
+      "What is missing",
+      "Where it stands",
+      "More"
+    ],
+    "keywords": [
+      "sentinel node"
+    ]
+  },
+  {
+    "url": "documentation-hub/projects/staff-training.html",
+    "title": "Staff Training: Project Page | Pocono AI Docs",
+    "desc": "The project page of Staff Training: what it does, what is still a preview, what is missing, and where it stands.",
+    "headings": [
+      "Staff Training",
+      "What it does",
+      "What is still a preview",
+      "What is missing",
+      "Where it stands",
+      "More"
+    ],
+    "keywords": [
+      "staff training"
+    ]
+  },
+  {
+    "url": "documentation-hub/projects/tax-firm.html",
+    "title": "Tax Firm Edition: Project Page | Pocono AI Docs",
+    "desc": "The project page of Tax Firm Edition: what it does, what is still a preview, what is missing, and where it stands.",
+    "headings": [
+      "Tax Firm Edition",
+      "What it does",
+      "What is still a preview",
+      "What is missing",
+      "Where it stands",
+      "More"
+    ],
+    "keywords": [
+      "tax firm"
+    ]
+  },
+  {
+    "url": "documentation-hub/projects/tax-return.html",
+    "title": "Tax Return: Project Page | Pocono AI Docs",
+    "desc": "The project page of Tax Return: what it does, what it does not do yet, how the numbers are made, what was tested, versions, states and price.",
+    "headings": [
+      "Tax Return",
+      "What it is",
+      "What it does",
+      "What it does not do yet",
+      "How the numbers are made",
+      "Reading the W-2",
+      "Your papers and your number",
+      "What was tested"
+    ],
+    "keywords": [
+      "tax return"
+    ]
+  },
+  {
+    "url": "documentation-hub/projects/therapists.html",
+    "title": "Therapists Edition: Project Page | Pocono AI Docs",
+    "desc": "The project page of Therapists Edition: what it does, what is still a preview, what is missing, and where it stands.",
+    "headings": [
+      "Therapists Edition",
+      "What it does",
+      "What is still a preview",
+      "What is missing",
+      "Where it stands",
+      "More"
+    ],
+    "keywords": [
+      "therapists"
+    ]
+  },
+  {
+    "url": "documentation-hub/projects/veteran-node.html",
+    "title": "Veteran Node: Project Page | Pocono AI Docs",
+    "desc": "The project page of Veteran Node: what it does, what is still a preview, what is missing, and where it stands.",
+    "headings": [
+      "Veteran Node",
+      "What it does",
+      "What is still a preview",
+      "What is missing",
+      "Where it stands",
+      "More"
+    ],
+    "keywords": [
+      "veteran node"
+    ]
+  },
+  {
+    "url": "documentation-hub/projects/veterinary.html",
+    "title": "Veterinary Edition: Project Page | Pocono AI Docs",
+    "desc": "The project page of Veterinary Edition: what it does, what is still a preview, what is missing, and where it stands.",
+    "headings": [
+      "Veterinary Edition",
+      "What it does",
+      "What is still a preview",
+      "What is missing",
+      "Where it stands",
+      "More"
+    ],
+    "keywords": [
+      "veterinary"
+    ]
+  },
+  {
+    "url": "evidence-ledger.html",
+    "title": "The Evidence Ledger: What the AI Was Given, and What It Left Out | Pocono AI",
+    "desc": "Sentinel Node 4.23.215 to 4.23.217: every AI-assisted answer keeps a record of every passage its search found, what became of each and why. Tested on synthetic records: 38 of 38 release-gate suites passed, 6,086 tests passed across 285 files.",
+    "headings": [
+      "Every AI answer keeps a record of what it was given, and what it left out.",
+      "Every passage the search found, and what became of it.",
+      "Open it from the answer. Find what was left out. Put it back.",
+      "The ledger, completed.",
+      "The nurse prepares. The doctor signs.",
+      "Release 4.23.217, build 2026-12-17-2346.",
+      "What is not done yet."
+    ],
+    "keywords": [
+      "evidence ledger"
+    ]
+  },
+  {
+    "url": "new-boxes-2026.html",
+    "title": "New Boxes on Your Tax Papers for 2026: W-2, 1099-NEC, 1099-K, 1099-MISC, 1099-R | Pocono AI",
+    "desc": "What the new boxes on the Form W-2 and the Forms 1099 for 2026 mean: tips, overtime, the job code, and Trump accounts. In plain words, from the IRS's own forms.",
+    "headings": [
+      "New boxes on your tax papers for 2026.",
+      "These amounts are already in your pay.",
+      "What is new, and what it is for.",
+      "Tips you did not tell your employer can count too.",
+      "Tax Return asks by the new names."
+    ],
+    "keywords": [
+      "new boxes 2026"
     ]
   }
 ];

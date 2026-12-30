@@ -6,7 +6,7 @@
    - Reads window.POCONO_SEARCH_INDEX (from search-index.js)
    - Fuzzy/substring ranking across title > headings > description > url
    - Grouped results, match highlighting, full keyboard nav, ARIA combobox/listbox
-   - Recent searches via localStorage (guarded)
+   - Nothing that is typed is kept, not even in the visitor's own browser
    No external dependencies. Root-absolute result links resolve from any page depth.
    ============================================================================ */
 (function () {
@@ -16,8 +16,7 @@
 
   var IS_MAC = /Mac|iPhone|iPad|iPod/.test(navigator.platform || navigator.userAgent || "");
   var KEYHINT = IS_MAC ? "\u2318K" : "Ctrl K";
-  var LS_KEY = "pocono.search.recent";
-  var MAX_RECENT = 5, MAX_RESULTS = 40;
+  var MAX_RESULTS = 40;
 
   /* ---------- styles ---------- */
   var CSS = "" +
@@ -58,9 +57,6 @@
   ".pa-search-opt.pa-active,.pa-search-opt:hover{background:rgba(0,194,168,0.10);border-color:rgba(0,194,168,0.35);}" +
   ".pa-search-empty{padding:34px 20px;text-align:center;color:#7f93a4;font-size:14px;}" +
   ".pa-search-empty strong{color:#cfe0ea;}" +
-  ".pa-recent-head{display:flex;align-items:center;justify-content:space-between;padding:10px 12px 4px;}" +
-  ".pa-recent-clear{background:none;border:0;color:#5d7080;font-size:11px;font-weight:600;cursor:pointer;}" +
-  ".pa-recent-clear:hover{color:#00c2a8;}" +
   ".pa-search-foot{display:flex;gap:16px;flex-wrap:wrap;padding:10px 16px;border-top:1px solid rgba(255,255,255,0.09);" +
   "font-size:11px;color:#5d7080;}" +
   ".pa-search-foot kbd{font:700 10px/1 inherit;color:#90a8ba;background:rgba(255,255,255,0.06);" +
@@ -174,7 +170,7 @@
   /* ---------- suggested when empty ---------- */
   // 2026-12-09: the contractors page and Founder Mode join the suggestions shown before anything is typed.
   var SUGGEST = ["solutions.html","for-physicians.html","for-attorneys.html","for-contractors.html",
-                 "founder-node.html","bail-pi.html","living-memorials/","pricing.html","start-here.html","trust.html"];
+                 "tax-return.html","founder-node.html","bail-pi.html","living-memorials/","pricing.html","start-here.html","trust.html"];
   function suggestedItems(){
     var idx=window.POCONO_SEARCH_INDEX||[], byUrl={}; idx.forEach(function(it){byUrl[it.url]=it;});
     var out=[];
@@ -232,11 +228,10 @@
       groups[cat].forEach(function(it){
         var a=document.createElement("a"); a.className="pa-search-opt"; a.href=hrefFor(it.url);
         a.setAttribute("role","option"); a.id="pa-opt-"+(id++); a.setAttribute("aria-selected","false");
-        a.innerHTML='<div class="pa-opt-title">'+highlight(it.title||it.url,qTokens)+
-                    '<span class="pa-opt-tag">'+esc(cat)+'</span></div>'+
+        a.innerHTML='<div class="pa-opt-title"><span>'+highlight(it.title||it.url,qTokens)+
+                    '</span><span class="pa-opt-tag">'+esc(cat)+'</span></div>'+
                     (it.desc?'<div class="pa-opt-desc">'+highlight(it.desc,qTokens)+'</div>':'');
         a.addEventListener("mouseenter", function(){ setActive(opts.indexOf(a)); });
-        a.addEventListener("click", function(){ pushRecent(inputEl.value); });
         resultsEl.appendChild(a); opts.push(a);
       });
     });
@@ -262,29 +257,14 @@
 
   function renderEmpty(){
     resultsEl.innerHTML=""; opts=[]; active=-1; inputEl.setAttribute("aria-expanded","true");
-    var recent=getRecent();
-    if(recent.length){
-      var rh=document.createElement("div"); rh.className="pa-recent-head";
-      rh.innerHTML='<span class="pa-search-group" style="padding:0;">Recent</span>';
-      var cb=document.createElement("button"); cb.className="pa-recent-clear"; cb.type="button"; cb.textContent="Clear";
-      cb.addEventListener("click", function(){ clearRecent(); renderEmpty(); inputEl.focus(); });
-      rh.appendChild(cb); resultsEl.appendChild(rh);
-      recent.forEach(function(q){
-        var a=document.createElement("a"); a.className="pa-search-opt"; a.href="#"; a.setAttribute("role","option");
-        a.innerHTML='<div class="pa-opt-title">'+SVG_SEARCH.replace('18','13').replace('18','13')+' '+esc(q)+'</div>';
-        a.addEventListener("click", function(e){ e.preventDefault(); inputEl.value=q; render(); inputEl.focus(); });
-        a.addEventListener("mouseenter", function(){ setActive(opts.indexOf(a)); });
-        resultsEl.appendChild(a); opts.push(a);
-      });
-    }
     var sug=suggestedItems();
     if(sug.length){
-      var sh=document.createElement("div"); sh.className="pa-search-group"; sh.textContent=recent.length?"Suggested":"Jump to";
+      var sh=document.createElement("div"); sh.className="pa-search-group"; sh.textContent="Jump to";
       resultsEl.appendChild(sh);
       sug.forEach(function(it){
         var cat=categorize(it.url);
         var a=document.createElement("a"); a.className="pa-search-opt"; a.href=hrefFor(it.url); a.setAttribute("role","option");
-        a.innerHTML='<div class="pa-opt-title">'+esc(it.title||it.url)+'<span class="pa-opt-tag">'+esc(cat)+'</span></div>';
+        a.innerHTML='<div class="pa-opt-title"><span>'+esc(it.title||it.url)+'</span><span class="pa-opt-tag">'+esc(cat)+'</span></div>';
         a.addEventListener("mouseenter", function(){ setActive(opts.indexOf(a)); });
         resultsEl.appendChild(a); opts.push(a);
       });
@@ -307,7 +287,7 @@
     else if(e.key==="ArrowUp"){ e.preventDefault(); if(opts.length) setActive((active-1+opts.length)%opts.length); }
     else if(e.key==="Home"){ if(opts.length){ e.preventDefault(); setActive(0); } }
     else if(e.key==="End"){ if(opts.length){ e.preventDefault(); setActive(opts.length-1); } }
-    else if(e.key==="Enter"){ if(active>=0 && opts[active]){ e.preventDefault(); opts[active].click(); var h=opts[active].getAttribute("href"); if(h && h!=="#"){ pushRecent(inputEl.value); window.location.href=h; } } }
+    else if(e.key==="Enter"){ if(active>=0 && opts[active]){ e.preventDefault(); opts[active].click(); } }
     else if(e.key==="Escape"){ e.preventDefault(); close(); }
     else if(e.key==="Tab"){ e.preventDefault(); /* trap: keep focus in input */ inputEl.focus(); }
   }
