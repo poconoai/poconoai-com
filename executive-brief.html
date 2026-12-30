@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en"><!-- v529 2026-12-30 the_front_door-full-site-stamp -->
+<html lang="en"><!-- v530 2026-12-30 the_tax_return_a_797-full-site-stamp -->
 <head>
 
 <meta charset="UTF-8">
@@ -10,7 +10,7 @@
 <meta http-equiv="Pragma" content="no-cache">
 <meta http-equiv="Expires" content="0">
 
-<meta name="description" content="Pocono AI executive brief — sovereign on-premises AI infrastructure for medical and legal practices. ROI, risk, and deployment model.">
+<meta name="description" content="Pocono AI in five minutes: what the Sentinel Node is, how it is installed and governed, how a paid pilot works, and what it sets out to show.">
 <meta name="keywords" content="executive brief, on-premises AI, sovereign AI, HIPAA AI, legal AI, Sentinel Node, Pocono AI">
 
 <title>Executive Brief &mdash; Pocono AI</title>
@@ -37,15 +37,15 @@
 <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
 <link rel="alternate icon" href="favicon.ico">
 
-<link rel="stylesheet" href="styles.css?v=529">
-<link rel="stylesheet" href="nav-v2026.css?v=529">
-<link rel="stylesheet" href="brand-v292.css?v=529">
+<link rel="stylesheet" href="styles.css?v=530">
+<link rel="stylesheet" href="nav-v2026.css?v=530">
+<link rel="stylesheet" href="brand-v292.css?v=530">
 
 <link rel="canonical" href="https://poconoai.com/executive-brief.html">
 
 <style>
 /* =====================================================
-   Executive Brief — v262 polish pass
+   Executive Brief — polish pass of v262 (May 2026)
    Aesthetic: numbered prospectus / enterprise dossier
    ===================================================== */
 
@@ -785,7 +785,7 @@
   /* Page footer with brand line and pagination */
   body::after {
     display: block;
-    content: 'Pocono AI, LLC · poconoai.com · Executive Brief · v262 · Confidential';
+    content: 'Pocono AI, LLC · poconoai.com · Executive Brief · December 2026 · Confidential';
     position: fixed;
     bottom: 0;
     left: 0;
@@ -840,7 +840,7 @@
 
 <div class="ex-classification-bar">
   <span class="ex-cb-left"><span class="ex-cb-dot"></span><strong>Pocono AI</strong> &middot; Executive Brief</span>
-  <span>Document &middot; PAI-EB-2026-001 &middot; v262</span>
+  <span>Document &middot; PAI-EB-2026-001 &middot; December 2026</span>
 </div>
 
 <a href="#main" class="skip-link">Skip to content</a>
@@ -856,7 +856,7 @@
 <header role="banner">
   <div class="header-inner">
     <a href="/" class="logo" aria-label="Pocono AI Home">
-      <img src="/logo.svg?v=529" alt="" width="36" height="36" decoding="async" loading="eager" aria-hidden="true" style="display:inline-block;">
+      <img src="/logo.svg?v=530" alt="" width="36" height="36" decoding="async" loading="eager" aria-hidden="true" style="display:inline-block;">
       Pocono <span>AI</span>
     </a>
     <nav id="desktop-nav" aria-label="Main navigation">
@@ -1077,7 +1077,7 @@
   <div class="ex-doc-meta">
     <span><strong>Document</strong> · Executive Brief</span>
     <span class="ex-doc-sep">·</span>
-    <span><strong>Version</strong> · v262 · May 2026</span>
+    <span><strong>Version</strong> · December 2026</span>
     <span class="ex-doc-sep">·</span>
     <span><strong>Distribution</strong> · Prospect &amp; Board</span>
   </div>
@@ -1103,7 +1103,7 @@
     <span class="sep"></span>
     <span><strong>Audience:</strong> CEO &middot; CMO &middot; Managing Partner &middot; CIO &middot; CCO &middot; Board</span>
     <span class="sep"></span>
-    <span><strong>Last updated:</strong> May 2026 &middot; v262</span>
+    <span><strong>Last updated:</strong> December 2026</span>
   </div>
   <div class="ex-hero-actions">
     <button type="button" class="ex-action-btn" id="ex-print-btn" aria-label="Print this executive brief or save as PDF">
@@ -1164,14 +1164,14 @@
   </div>
   <div class="ex-prose">
     <p>The Sentinel Node is a physical appliance. It is racked in your facility, sits behind your firewall, and runs the entirety of the AI inference workload locally. It has no outbound network requirement during operation.</p>
-    <p>Functionally, it is four things bound into a single sealed unit:</p>
+    <p>Functionally, it is four things in one appliance:</p>
     <dl class="ex-defs">
       <dt>Local inference</dt>
       <dd>Open-weight models running on the appliance's GPU. No external API calls. No vendor sub-processors.</dd>
       <dt>Constrained retrieval</dt>
       <dd>A citation-gate layer indexed only against documents your organization controls. Output may only assert what the retrieval layer can cite.</dd>
       <dt>Append-only audit envelope</dt>
-      <dd>Every inference produces a reviewable audit record of prompt, retrieval, output, and reviewer identity. The full chain is reconstructable from one hash.</dd>
+      <dd>Every inference produces a reviewable audit record of prompt, retrieval, output, and reviewer identity. Each entry carries the fingerprint of the one before it, so a changed or missing entry shows when the record is checked.</dd>
       <dt>Human-in-the-loop</dt>
       <dd>Regulated outputs require a licensed professional's signature before action. The reviewer's identity is bound into the envelope.</dd>
     </dl>
@@ -1225,11 +1225,11 @@
     <p>Governance is enforced by the architecture, not by policy documents. Three mechanisms are structurally present in every inference:</p>
     <dl class="ex-defs">
       <dt>Local inference</dt>
-      <dd>PHI and privileged material do not transit a public network. The appliance is sealed and air-gapped from external AI infrastructure.</dd>
+      <dd>PHI and privileged material do not transit a public network. By default the appliance calls no outside AI service.</dd>
       <dt>Citation gate</dt>
       <dd>The retrieval layer is the source of permitted assertions. Unsupported claims are flagged at the gate before a clinician or attorney sees them.</dd>
       <dt>Audit envelope</dt>
-      <dd>Every output carries a reviewable audit record. Reviewer identity is bound in. The chain is reconstructable from one hash for evidentiary or regulatory review.</dd>
+      <dd>Every output carries a reviewable audit record. Reviewer identity is bound in. The entries are linked by fingerprint, for your own review or a regulator&rsquo;s.</dd>
     </dl>
     <p>It is built to help you meet your duties under HIPAA, attorney-client privilege and state confidentiality rules: the AI works in your building, and every step is written down. Whether you meet them depends on your own policies, training and agreements as well. A full technical treatment is on the <a href="architecture.html" style="color:#5dade2;">architecture page</a>; the auditable detail is in the <a href="sentinel-audit-system.html" style="color:#5dade2;">audit system documentation</a>.</p>
   </div>
@@ -1323,10 +1323,10 @@
     <h2>Expected outcomes</h2>
   </div>
   <div class="ex-prose">
-    <p>Outcomes depend on workflow scope and reviewer engagement. The following are typical for a well-scoped engagement at the end of the proof-of-value period:</p>
+    <p>Outcomes depend on workflow scope and reviewer engagement. No office has completed a pilot yet. This is what a pilot sets out to show:</p>
     <ul class="ex-outcomes">
-      <li><strong>Demonstrable air gap.</strong> Network logs confirm zero outbound AI-related egress.</li>
-      <li><strong>Signed audit chain.</strong> Every regulated output reconstructable from its hash.</li>
+      <li><strong>No outside AI calls.</strong> Your own network logs show whether anything went to an outside AI service.</li>
+      <li><strong>A linked audit record.</strong> For every regulated output: what was asked, what was read, what was drafted and who approved it.</li>
       <li><strong>Workflow throughput improvement.</strong> Measured against the held-out task set defined at mapping.</li>
       <li><strong>Reduced legal exposure surface.</strong> No vendor sub-processor chain to audit.</li>
       <li><strong>Reviewer-bound accountability.</strong> Every regulated output carries a named signer.</li>
@@ -1357,11 +1357,11 @@
     </div>
     <div>
       <dt>Version</dt>
-      <dd>v262</dd>
+      <dd>December 2026</dd>
     </div>
     <div>
       <dt>Last Revised</dt>
-      <dd>May 2026</dd>
+      <dd>December 2026</dd>
     </div>
     <div>
       <dt>Prepared By</dt>
@@ -1577,16 +1577,16 @@
 
     <div style="border-top:1px solid rgba(255,255,255,0.07);padding-top:20px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;">
       <p style="margin:0;font-size:0.9em;">&copy; 2026 Pocono AI, LLC &nbsp;&#183;&nbsp; Easton, PA &nbsp;&#183;&nbsp; <a href="mailto:marcus@poconoai.com" style="color:#8899aa;text-decoration:underline;">marcus@poconoai.com</a> &nbsp;&#183;&nbsp; <a href="tel:+15705340602" style="color:#8899aa;text-decoration:underline;">(570) 534-0602</a></p>
-      <p style="margin:0;font-size:0.88em;"><a href="/audit.html" style="color:#5dade2;text-decoration:none;">Transparency v529</a></p>
+      <p style="margin:0;font-size:0.88em;"><a href="/audit.html" style="color:#5dade2;text-decoration:none;">Transparency v530</a></p>
     </div>
   </div>
 </footer>
-<script src="/search.js?v=529" defer></script>
-<script src="/live-demo.js?v=529" defer></script>
+<script src="/search.js?v=530" defer></script>
+<script src="/live-demo.js?v=530" defer></script>
 <!-- /INCLUDE:FOOTER -->
 
-<script src="nav.js?v=529" defer></script>
-<script src="pilot-cta.js?v=529" defer></script>
+<script src="nav.js?v=530" defer></script>
+<script src="pilot-cta.js?v=530" defer></script>
 
 <script>
 (function(){

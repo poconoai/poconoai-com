@@ -1,4 +1,4 @@
-/* POCONO AI — Search Index v529 | 247 entries. Every public page is in it; tools/whole_site.py checks that before every push.
+/* POCONO AI — Search Index v530 | 247 entries. Every public page is in it; tools/whole_site.py checks that before every push.
    search.js reads url, title, desc, headings and keywords of each entry; keywords are the words people type that the page itself does not use.
    A new page gets its entry with: python3 tools/whole_site.py --write */
 window.POCONO_SEARCH_INDEX = [
@@ -841,18 +841,20 @@ window.POCONO_SEARCH_INDEX = [
   },
   {
     "url": "executive-brief.html",
-    "title": "Executive Brief | Pocono AI in 5 Minutes",
-    "desc": "The 5-minute executive summary of Pocono AI and the Sentinel Node — what the company is, what the appliance is, the problem it solves, deployment model, governance model, implementation process, pilot structure, pricing, and expected outcomes. Calibrated for board meetings and buying decisions, not marketing funnels.",
+    "title": "Executive Brief — Pocono AI",
+    "desc": "Pocono AI in five minutes: what the Sentinel Node is, how it is installed and governed, how a paid pilot works, and what it sets out to show.",
     "headings": [
-      "What Pocono AI Is",
-      "What the Sentinel Node Is",
-      "The Problem",
-      "Deployment Model",
-      "Governance Model",
-      "Implementation",
-      "Pilot Structure",
-      "Pricing",
-      "Expected Outcomes"
+      "The short version of Pocono AI for the people who don't have time for the long one.",
+      "What Pocono AI is",
+      "What the Sentinel Node™ is",
+      "The problem it solves",
+      "Deployment model",
+      "Governance model",
+      "Implementation process",
+      "Pilot structure"
+    ],
+    "keywords": [
+      "minute summary company appliance pricing expected outcomes calibrated board meetings buying decisions marketing funnels"
     ]
   },
   {
@@ -908,26 +910,34 @@ window.POCONO_SEARCH_INDEX = [
   {
     "url": "why-pocono-ai.html",
     "title": "Why Pocono AI | Hardware Custody vs. Cloud AI Claims",
-    "desc": "The definitive case for hardware-custody AI. Why physical network isolation beats every cloud BAA contract ever written.",
+    "desc": "Why an AI box in your own office, on your own network, asks for less trust than a cloud service, and which questions to ask any vendor of local AI.",
     "headings": [
-      "Hardware Custody",
-      "vs. Cloud BAA",
-      "Physical Isolation",
-      "Zero-Exfiltration Architecture",
-      "The Sovereign Difference"
+      "Why Hardware Custody Beats Every Cloud AI Claim",
+      "The Argument in Three Sentences",
+      "The One Question Every Buyer Should Ask",
+      "Questions to ask any vendor of local AI",
+      "Pocono AI vs. Hathr.AI, OpenAI Healthcare, Microsoft Nuance & Azure",
+      "Pocono AI vs. Epic + Nuance (EHR-Native AI)",
+      "The custody chain",
+      "Why This Matters More in 2026 Than It Did in 2023"
+    ],
+    "keywords": [
+      "definitive case physical isolation contract ever written"
     ]
   },
   {
     "url": "use-cases.html",
-    "title": "Use Cases | Pocono AI, LLC",
-    "desc": "Real use cases — what physicians and attorneys actually query, how the system responds, measured outcomes and time savings.",
+    "title": "Use Cases",
+    "desc": "What physicians, attorneys and their staff can ask a Sentinel Node, and what it is built to return, with a person reviewing every draft.",
     "headings": [
-      "Physician Use Cases",
-      "Attorney Use Cases",
-      "EHR Documentation",
-      "Prior Auth",
-      "Discovery Review",
-      "Compliance Queries"
+      "What It Actually Does, Every Day",
+      "⚕️ Independent Medical Practices",
+      "⚖️ Independent Law Firms",
+      "📋 Administrative & Practice Management",
+      "See It Working on Your Documents"
+    ],
+    "keywords": [
+      "pocono real query system responds measured outcomes time savings"
     ]
   },
   {
@@ -1060,15 +1070,14 @@ window.POCONO_SEARCH_INDEX = [
   },
   {
     "url": "simulation.html",
-    "title": "12-Panel Simulation | Pocono AI, LLC",
-    "desc": "Watch 12 expert panelists — investors, physicians, attorneys, patient advocates — deliberate sovereign AI for healthcare.",
+    "title": "12-Panel Simulation",
+    "desc": "Watch 12 expert panelists — investors, physicians, attorneys, patient advocates — deliberate sovereign AI deployment. Fully offline. Research-grounded.",
     "headings": [
-      "The Panel",
-      "Investor Perspective",
-      "Physician Perspective",
-      "Attorney Perspective",
-      "Patient Advocate",
-      "The Verdict"
+      "The 12-Panel Convening",
+      "The panel debated the economics. Run them yourself."
+    ],
+    "keywords": [
+      "pocono healthcare"
     ]
   },
   {
@@ -1118,14 +1127,15 @@ window.POCONO_SEARCH_INDEX = [
   },
   {
     "url": "sentinel-demo.html",
-    "title": "Sample Library — Sentinel Node RAG Workflow (Pre-computed Demo) | Pocono AI",
-    "desc": "Pre-computed sample answers in your browser (for the real software, open the live demo at yourlivingecho.com). Ask any question about a clinical note, legal memo, or compliance document.",
+    "title": "Sample Library — Sentinel Node RAG Workflow (Pre-computed Demo)",
+    "desc": "222 sample answers for doctors, lawyers and IT, written in advance from made-up records, each with its source. They run in your browser.",
     "headings": [
-      "Try the Demo",
-      "Clinical Note Query",
-      "Legal Memo Query",
-      "Compliance Query",
-      "How RAG Works"
+      "The real software at yourlivingecho.com: coming soon",
+      "Ask It a Question. Watch It Cite the Answer.",
+      "What the demo is proving before you click around.",
+      "Watch the Real Sentinel Node™ Workflow First",
+      "What Your Current AI Vendor Retains — In Their Own Words",
+      "See it on a real Sentinel Node"
     ],
     "keywords": [
       "demo",
@@ -1134,7 +1144,8 @@ window.POCONO_SEARCH_INDEX = [
       "sample",
       "sample library",
       "example answers",
-      "rag demo"
+      "rag demo",
+      "pocono open about clinical note legal memo compliance document"
     ]
   },
   {
@@ -1466,14 +1477,16 @@ window.POCONO_SEARCH_INDEX = [
   {
     "url": "competitive-analysis.html",
     "title": "Competitive Analysis | Pocono AI vs. Cloud AI",
-    "desc": "Honest comparison vs AirgapAI, Nuance DAX, Hathr.AI, Abridge, and cloud AI alternatives. Independent practices need local AI.",
+    "desc": "Honest comparison of Pocono AI Sentinel Node vs. AirgapAI, Nuance DAX, Hathr.AI, Abridge, and cloud legal AI across 12 criteria and 12 expert perspectives.",
     "headings": [
-      "Competitors Analyzed",
-      "Nuance DAX",
-      "Hathr.AI",
-      "AirgapAI",
-      "Abridge",
-      "Why Pocono AI Wins"
+      "How Does the Sentinel Node Compare?",
+      "Side-by-Side Comparison",
+      "12 Simulated Expert Perspectives",
+      "Harvey raised $200M at an $11B valuation. Legora just hit $5.6B. They are not competing for your client.",
+      "Choose Based on What You Can Afford to Lose"
+    ],
+    "keywords": [
+      "alternatives independent practices need local"
     ]
   },
   {
@@ -2122,7 +2135,7 @@ window.POCONO_SEARCH_INDEX = [
     "title": "Transparency Declaration",
     "desc": "Pocono AI transparency declaration: zero telemetry, no analytics scripts, no tracking pixels, no advertising cookies. YouTube video embeds disclosed. Audited each release.",
     "headings": [
-      "Transparency Declaration — v529",
+      "Transparency Declaration — v530",
       "Zero-Telemetry Declaration",
       "YouTube Embeds — Disclosed",
       "Google Forms — Disclosed Inquiry Channel",
@@ -3287,15 +3300,13 @@ window.POCONO_SEARCH_INDEX = [
   },
   {
     "url": "videos.html",
-    "title": "Films — What Got Left Out?, Who Has Your Data? | Pocono AI",
-    "desc": "Short films from Pocono AI: Record Five, 45 seconds in a pipeline control room; What Got Left Out?, four stories about the detail that changes a decision; Who Has Your Data? Episode 3; and We Are Hiring.",
+    "title": "Films — What Got Left Out?, Who Has Your Data?",
+    "desc": "Short films from Pocono AI: “Record Five”, 45 seconds in a pipeline control room; “What Got Left Out?”, four stories about the detail that changes a decision; “Who Has Your Data?” Episode 3; and “We Are Hiring”.",
     "headings": [
       "Who has your data? You do.",
       "Films",
-      "Record Five (Oil & Gas, 45 seconds)",
-      "What Got Left Out?",
-      "Who Has Your Data? — Episode 3",
-      "We Are Hiring — Sales & Business Development"
+      "Short cut",
+      "Questions"
     ],
     "keywords": [
       "films",
@@ -3311,12 +3322,11 @@ window.POCONO_SEARCH_INDEX = [
   },
   {
     "url": "what-got-left-out.html",
-    "title": "What Got Left Out? A Pocono AI Film | Pocono AI",
-    "desc": "A chart, a contract, an invoice and a family recording: four short stories about the detail that changes a decision. 4 minutes 28 seconds, with scenes and a full transcript.",
+    "title": "What Got Left Out? A Pocono AI Film",
+    "desc": "A chart, a contract, an invoice and a family recording: four short stories about the detail that changes a decision. A 4 minute 28 second film from Pocono AI, with captions and a full transcript.",
     "headings": [
       "What Got Left Out? A Pocono AI film",
       "Jump to a scene",
-      "Read the transcript",
       "What’s the one thing you can’t afford to miss?"
     ],
     "keywords": [
@@ -3330,7 +3340,8 @@ window.POCONO_SEARCH_INDEX = [
       "medical edition",
       "legal edition",
       "bill what you built",
-      "living echo"
+      "living echo",
+      "minutes seconds scenes"
     ]
   },
   {
