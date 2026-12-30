@@ -632,9 +632,14 @@
         (document.head || document.documentElement).appendChild(st);
       }
       document.body.appendChild(btn);
+      var was = window.scrollY || 0;
       btn.addEventListener('click', function() { window.scrollTo({ top: 0, behavior: 'smooth' }); });
       window.addEventListener('scroll', function() {
-        btn.classList.toggle('visible', (window.scrollY || window.pageYOffset) > 400);
+        var y = window.scrollY || window.pageYOffset, small = window.innerWidth <= 600;
+        // W-542: on a phone it covered words while a visitor read on; there it shows only on the way back up
+        if (Math.abs(y - was) < 4) return;
+        btn.classList.toggle('visible', y > 400 && (!small || y < was));
+        was = y;
       }, { passive: true });
     }
     if (document.readyState === 'loading') {
