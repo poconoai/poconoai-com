@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en"><!-- v537 2026-12-30 home_menus_stages-full-site-stamp -->
+<html lang="en"><!-- v538 2026-12-30 worked_examples-full-site-stamp -->
 <head>
   <meta charset="UTF-8">
   <meta name="referrer" content="strict-origin-when-cross-origin">
@@ -30,8 +30,8 @@
   <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
   <link rel="alternate icon" href="favicon.ico">
-  <link rel="stylesheet" href="styles.css?v=537">
-  <link rel="stylesheet" href="nav-v2026.css?v=537">
+  <link rel="stylesheet" href="styles.css?v=538">
+  <link rel="stylesheet" href="nav-v2026.css?v=538">
   <link rel="sitemap" type="application/xml" href="/sitemap.xml">
   <link rel="canonical" href="https://poconoai.com/contact.html">
 
@@ -662,7 +662,7 @@
 <header role="banner">
   <div class="header-inner">
     <a href="/" class="logo" aria-label="Pocono AI Home">
-      <img src="/logo.svg?v=537" alt="" width="36" height="36" decoding="async" loading="eager" aria-hidden="true" style="display:inline-block;">
+      <img src="/logo.svg?v=538" alt="" width="36" height="36" decoding="async" loading="eager" aria-hidden="true" style="display:inline-block;">
       Pocono <span>AI</span>
     </a>
     <nav id="desktop-nav" aria-label="Main navigation">
@@ -1005,6 +1005,7 @@
       </div>
 
       <!-- mailto: fallback form — no backend required -->
+      <p style="margin:0 0 18px;padding:12px 16px;border:1px solid rgba(93,173,226,0.45);border-radius:10px;color:#c8d8e4;line-height:1.6;"><strong style="color:#fff;">Are you a patient?</strong> Please do not write about your health here. Questions about results, records or appointments go to your own practice. <a href="/patients.html" style="color:#5dade2;">Patients &amp; Families</a></p>
       <form action="mailto:marcus@poconoai.com"
             method="get"
             enctype="text/plain"
@@ -1025,8 +1026,9 @@
             <input class="ct-input" type="text" id="ct-role" name="Role" placeholder="Physician, Attorney, Practice Manager…">
           </div>
           <div class="ct-field">
-            <label class="ct-label" for="ct-email">Work email address <span aria-hidden="true">*</span></label>
-            <input class="ct-input" type="email" id="ct-email" name="Email" placeholder="you@yourpractice.com" autocomplete="email" required aria-required="true" aria-describedby="ct-email-err">
+            <label class="ct-label" for="ct-email">Your email address <span aria-hidden="true">*</span></label>
+            <input class="ct-input" type="email" id="ct-email" name="Email" placeholder="you@example.com" autocomplete="email" required aria-required="true" aria-describedby="ct-email-hint ct-email-err">
+            <span class="ct-hint" id="ct-email-hint">Any address you read is fine. It does not have to be a work address.</span>
             <span class="ct-error" id="ct-email-err" hidden></span>
           </div>
           <div class="ct-field ct-field--full">
@@ -1359,15 +1361,15 @@
 
     <div style="border-top:1px solid rgba(255,255,255,0.07);padding-top:20px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;">
       <p style="margin:0;font-size:0.9em;">&copy; 2026 Pocono AI, LLC &nbsp;&#183;&nbsp; Easton, PA &nbsp;&#183;&nbsp; <a href="mailto:marcus@poconoai.com" style="color:#8899aa;text-decoration:underline;">marcus@poconoai.com</a> &nbsp;&#183;&nbsp; <a href="tel:+15705340602" style="color:#8899aa;text-decoration:underline;">(570) 534-0602</a></p>
-      <p style="margin:0;font-size:0.88em;"><a href="/audit.html" style="color:#5dade2;text-decoration:none;">Transparency v537</a></p>
+      <p style="margin:0;font-size:0.88em;"><a href="/audit.html" style="color:#5dade2;text-decoration:none;">Transparency v538</a></p>
     </div>
   </div>
 </footer>
-<script src="/search.js?v=537" defer></script>
-<script src="/live-demo.js?v=537" defer></script>
+<script src="/search.js?v=538" defer></script>
+<script src="/live-demo.js?v=538" defer></script>
 <!-- /INCLUDE:FOOTER -->
 
-<script src="nav.js?v=537" defer></script>
+<script src="nav.js?v=538" defer></script>
 
 <script>
 /* ── contact.html v317 ── */
@@ -1424,6 +1426,8 @@
     contractor: { orgLabel: 'Company and trade', org: 'Kestrel Valley Electric · electrical', role: 'Owner, office manager, construction supervisor…',
                   email: 'you@yourcompany.com', msg: 'Your trade, about how many jobs a month, and where extras usually slip through. Please leave out job files, customer names and invoices.' }
   };
+  TOPIC_COPY.investor = { orgLabel: 'Fund or organization (if any)', org: 'Leave empty if you invest for yourself', role: 'Investor, advisor, family office…',
+                          email: 'you@example.com', msg: 'What you would like to see: the deck, the financial model, the round documents, or a call.' };
   var DEFAULT_COPY = null;
   function applyTopicCopy() {
     var sel = document.getElementById('ct-inquiry-type'); if (!sel) return;

@@ -232,7 +232,6 @@ sitemap, and on-site search. None are deleted.
 | empire-v2.html | Company | how-we-hire (Deep Cuts; standalone, no nav) |
 | playground.html | Company | how-we-hire (standalone, no nav) |
 | portal.html | — | client login (standalone, no nav) |
-| search-console-checklist.html | (internal ops) | not linked publicly |
 | sitemap.html | — | footer |
 | 404.html | — | error page (no nav) |
 

@@ -1,4 +1,4 @@
-/* POCONO AI — Search Index v537 | 249 entries. Every public page is in it; tools/whole_site.py checks that before every push.
+/* POCONO AI — Search Index v538 | 249 entries. Every public page is in it; tools/whole_site.py checks that before every push.
    search.js reads url, title, desc, headings and keywords of each entry; keywords are the words people type that the page itself does not use.
    A new page gets its entry with: python3 tools/whole_site.py --write */
 window.POCONO_SEARCH_INDEX = [
