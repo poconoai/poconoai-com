@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Pocono AI sitemap.xml: v530 2026-12-30 -->
+<!-- Pocono AI sitemap.xml: v531 2026-12-30 -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://poconoai.com/about.html</loc>
@@ -171,7 +171,7 @@
   </url>
   <url>
     <loc>https://poconoai.com/regulated-ai-infrastructure.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -207,7 +207,7 @@
   </url>
   <url>
     <loc>https://poconoai.com/data-sovereignty-ai.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -681,7 +681,7 @@
   </url>
   <url>
     <loc>https://poconoai.com/trust-receipts.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -723,7 +723,7 @@
   </url>
   <url>
     <loc>https://poconoai.com/workflows.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>

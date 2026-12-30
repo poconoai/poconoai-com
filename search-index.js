@@ -1,4 +1,4 @@
-/* POCONO AI — Search Index v530 | 247 entries. Every public page is in it; tools/whole_site.py checks that before every push.
+/* POCONO AI — Search Index v531 | 247 entries. Every public page is in it; tools/whole_site.py checks that before every push.
    search.js reads url, title, desc, headings and keywords of each entry; keywords are the words people type that the page itself does not use.
    A new page gets its entry with: python3 tools/whole_site.py --write */
 window.POCONO_SEARCH_INDEX = [
@@ -812,15 +812,20 @@ window.POCONO_SEARCH_INDEX = [
   },
   {
     "url": "regulated-ai-solutions.html",
-    "title": "Regulated AI Solutions by Use Case | Pocono AI",
-    "desc": "Local, on-premises AI organized by use case — for independent medical practices, small law firms, governance leaders, and technical evaluators. Hub for Sentinel Node solutions.",
+    "title": "Regulated AI Solutions by Use Case",
+    "desc": "Local, on-premises AI organized by use case — for independent medical practices, small law firms, governance leaders, and technical evaluators.",
     "headings": [
-      "For Independent Medical Practices",
-      "For Small Law Firms",
-      "For Compliance and Governance Leaders",
-      "For Technical Evaluators",
-      "For Investors and Advisors",
-      "Where to Start"
+      "Regulated AI Solutions, by Use Case",
+      "For independent medical practices",
+      "For small law firms",
+      "For compliance and governance leaders",
+      "For technical evaluators",
+      "For investors and advisors",
+      "Where to start",
+      "Find the path that fits your work"
+    ],
+    "keywords": [
+      "pocono sentinel node"
     ]
   },
   {
@@ -1006,14 +1011,14 @@ window.POCONO_SEARCH_INDEX = [
   },
   {
     "url": "trust-receipts.html",
-    "title": "Trust Receipts | Verified Claims | Pocono AI, LLC",
-    "desc": "Every security claim Pocono AI makes, backed by the actual mechanism, code, and citation. No marketing theater.",
+    "title": "Trust Receipts | Verified Claims",
+    "desc": "Trust Receipts: every security claim Pocono AI makes, backed by the actual mechanism, code, and citation. Show, don't tell.",
     "headings": [
-      "Zero-Exfiltration Receipt",
-      "HIPAA Receipt",
-      "Encryption Receipt",
-      "Air-Gap Receipt",
-      "Audit Log Receipt"
+      "Most security companies handwave . We publish the receipt.",
+      "If a claim isn't here, we don't make it."
+    ],
+    "keywords": [
+      "marketing theater"
     ]
   },
   {
@@ -1031,7 +1036,7 @@ window.POCONO_SEARCH_INDEX = [
   {
     "url": "solutions.html",
     "title": "Sentinel Node Products & Solutions",
-    "desc": "Every Sentinel Node product in one place, 35 in all: for medical practices, law firms, contractors, any office and the home, each with its stage.",
+    "desc": "All 35 Sentinel Node products in one place: for medical practices, law firms, contractors, any office and the home, each with its stage.",
     "headings": [
       "Sentinel Node products and solutions",
       "Every product on the Sentinel Node",
@@ -2104,7 +2109,9 @@ window.POCONO_SEARCH_INDEX = [
       "Administrative Delays Have Real Human Costs",
       "Deposition Preparation, Reconstructed"
     ],
-    "keywords": "workflow, workflows, prior authorization, clinical documentation, payer review, medical workflow, legal workflow, litigation, evidence retrieval, semantic retrieval, human-in-the-loop, audit trail, ze"
+    "keywords": [
+      "workflow, workflows, prior authorization, clinical documentation, payer review, medical workflow, legal workflow, litigation, evidence retrieval, semantic retrieval, human-in-the-loop, audit trail, ze"
+    ]
   },
   {
     "url": "workflow-demonstrations.html",
@@ -2119,7 +2126,7 @@ window.POCONO_SEARCH_INDEX = [
       "Audit trail export — for a regulator, an auditor, or your own counsel",
       "Physician sign-off — the act the system refuses to skip"
     ],
-    "keywords": ""
+    "keywords": []
   },
   {
     "url": "what-happens-after-contact.html",
@@ -2135,7 +2142,7 @@ window.POCONO_SEARCH_INDEX = [
     "title": "Transparency Declaration",
     "desc": "Pocono AI transparency declaration: zero telemetry, no analytics scripts, no tracking pixels, no advertising cookies. YouTube video embeds disclosed. Audited each release.",
     "headings": [
-      "Transparency Declaration — v530",
+      "Transparency Declaration — v531",
       "Zero-Telemetry Declaration",
       "YouTube Embeds — Disclosed",
       "Google Forms — Disclosed Inquiry Channel",
@@ -2279,7 +2286,9 @@ window.POCONO_SEARCH_INDEX = [
       "Related Resources",
       "Evaluate regulated AI infrastructure for your organization"
     ],
-    "keywords": "regulated AI infrastructure, healthcare AI infrastructure, law firm AI infrastructure, compliant AI infrastructure, private AI infrastructure, on-premises AI regulated, governed AI deployment, regulat"
+    "keywords": [
+      "regulated AI infrastructure, healthcare AI infrastructure, law firm AI infrastructure, compliant AI infrastructure, private AI infrastructure, on-premises AI regulated, governed AI deployment, regulat"
+    ]
   },
   {
     "url": "pilot-workflow.html",
@@ -2729,7 +2738,9 @@ window.POCONO_SEARCH_INDEX = [
       "Related Resources",
       "Evaluate data-sovereign AI for your practice or firm"
     ],
-    "keywords": "data sovereignty AI, AI data sovereignty, sovereign AI, data control AI, local AI data, private AI data, regulated AI data sovereignty, HIPAA data sovereignty, attorney data sovereignty, medical data "
+    "keywords": [
+      "data sovereignty AI, AI data sovereignty, sovereign AI, data control AI, local AI data, private AI data, regulated AI data sovereignty, HIPAA data sovereignty, attorney data sovereignty, medical data "
+    ]
   },
   {
     "url": "continuity-and-resilience.html",

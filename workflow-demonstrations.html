@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en"><!-- v530 2026-12-30 the_tax_return_a_797-full-site-stamp -->
+<html lang="en"><!-- v531 2026-12-30 products_and_workflows-full-site-stamp -->
 <head>
 <meta charset="UTF-8">
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
@@ -29,9 +29,9 @@
 <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
 <link rel="alternate icon" href="favicon.ico">
 <link rel="canonical" href="https://poconoai.com/workflow-demonstrations.html">
-<link rel="stylesheet" href="styles.css?v=530">
-<link rel="stylesheet" href="nav-v2026.css?v=530">
-<link rel="stylesheet" href="brand-v292.css?v=530">
+<link rel="stylesheet" href="styles.css?v=531">
+<link rel="stylesheet" href="nav-v2026.css?v=531">
+<link rel="stylesheet" href="brand-v292.css?v=531">
 
 <style>
 /* ═══ Workflow Demonstrations — v274 ═══ */
@@ -264,7 +264,7 @@
 <header role="banner">
   <div class="header-inner">
     <a href="/" class="logo" aria-label="Pocono AI Home">
-      <img src="/logo.svg?v=530" alt="" width="36" height="36" decoding="async" loading="eager" aria-hidden="true" style="display:inline-block;">
+      <img src="/logo.svg?v=531" alt="" width="36" height="36" decoding="async" loading="eager" aria-hidden="true" style="display:inline-block;">
       Pocono <span>AI</span>
     </a>
     <nav id="desktop-nav" aria-label="Main navigation">
@@ -505,6 +505,7 @@
       authorization appeals, clinical policy retrieval, citation-bound legal
       drafting, escalated governance review, audit trail export, and the
       physician sign-off that the system refuses to skip.
+The cases, names and hashes are made up, and the times are our estimates, not measurements.
     </p>
   </section>
 
@@ -569,12 +570,84 @@
         <dl><dt>Clinician time</dt><dd>8&ndash;15 min review &amp; sign</dd>
 <dt>Source of policy quotes</dt><dd>the payer&rsquo;s ingested medical policy PDF</dd>
 <dt>Citation traceability</dt><dd>every claim linked to a page &amp; section</dd>
-<dt>Audit trail</dt><dd>one sealed record &mdash; question, evidence, draft, sign-off</dd></dl>
+<dt>Audit trail</dt><dd>one record &mdash; question, evidence, draft, sign-off</dd></dl>
       </div>
     </div>
 
     <div class="wd-seq">
-      ('\n    <div class="wd-step">\n      <div class="wd-step-meta">\n        <span class="wd-step-num">01</span>\n        <span class="wd-step-actor">Front-office staff</span>\n        <span class="wd-step-time">T+0</span>\n      </div>\n      <div class="wd-step-body">\n        <h4>Denial ingested</h4>\n        <p>The denial letter is dropped into the case folder. The Sentinel Node ingests it locally &mdash; no upload, no email.</p>\n        <span class="wd-step-artifact">ingested: denial-letter.pdf &middot; hashed &middot; node-A</span>\n      </div>\n    </div>', '\n    <div class="wd-step">\n      <div class="wd-step-meta">\n        <span class="wd-step-num">02</span>\n        <span class="wd-step-actor">Sentinel Node</span>\n        <span class="wd-step-time">T+0:02</span>\n      </div>\n      <div class="wd-step-body">\n        <h4>Policy retrieval</h4>\n        <p>The node identifies the relevant medical policy from the practice&rsquo;s pre-ingested payer policy library and surfaces the controlling sections.</p>\n        <span class="wd-step-artifact gate">retrieved: 4 passages &middot; 2 sources &middot; rerank applied</span>\n      </div>\n    </div>', '\n    <div class="wd-step">\n      <div class="wd-step-meta">\n        <span class="wd-step-num">03</span>\n        <span class="wd-step-actor">Sentinel Node</span>\n        <span class="wd-step-time">T+0:03</span>\n      </div>\n      <div class="wd-step-body">\n        <h4>Citation-bound drafting</h4>\n        <p>A draft appeal is generated. Each clinical and procedural assertion is tagged with the source passage it relies on.</p>\n        <span class="wd-step-artifact">draft: 4 citations &middot; 0 uncited claims</span>\n      </div>\n    </div>', '\n    <div class="wd-step">\n      <div class="wd-step-meta">\n        <span class="wd-step-num">04</span>\n        <span class="wd-step-actor">Citation gate</span>\n        <span class="wd-step-time">T+0:03</span>\n      </div>\n      <div class="wd-step-body">\n        <h4>Verification</h4>\n        <p>Every sentence in the draft is checked against the retrieved evidence. Any claim without a source is suppressed and logged.</p>\n        <span class="wd-step-artifact gate">gate: passed &middot; 0 suppressions</span>\n      </div>\n    </div>', '\n    <div class="wd-step">\n      <div class="wd-step-meta">\n        <span class="wd-step-num">05</span>\n        <span class="wd-step-actor">Clinician</span>\n        <span class="wd-step-time">T+0:10</span>\n      </div>\n      <div class="wd-step-body">\n        <h4>Human review &amp; sign</h4>\n        <p>The clinician opens the case, reads the draft, inspects the cited passages, edits if needed, and signs. Nothing leaves the node before this.</p>\n        <span class="wd-step-artifact warn">reviewer: dr.r.taylor &middot; action: approve_sign</span>\n      </div>\n    </div>', '\n    <div class="wd-step">\n      <div class="wd-step-meta">\n        <span class="wd-step-num">06</span>\n        <span class="wd-step-actor">Sentinel Node</span>\n        <span class="wd-step-time">T+0:11</span>\n      </div>\n      <div class="wd-step-body">\n        <h4>Sealed receipt</h4>\n        <p>The case is sealed into an append-only audit record &mdash; question, evidence, draft, reviewer identity, signature, timestamp — reviewable and hash-chained today.</p>\n        <span class="wd-step-artifact">sealed: case-4471 &middot; this_hash sha256:4ff7&hellip;d291</span>\n      </div>\n    </div>')
+
+    <div class="wd-step">
+      <div class="wd-step-meta">
+        <span class="wd-step-num">01</span>
+        <span class="wd-step-actor">Front-office staff</span>
+        <span class="wd-step-time">T+0</span>
+      </div>
+      <div class="wd-step-body">
+        <h4>Denial ingested</h4>
+        <p>The denial letter is dropped into the case folder. The Sentinel Node ingests it locally &mdash; no upload, no email.</p>
+        <span class="wd-step-artifact">ingested: denial-letter.pdf &middot; hashed &middot; node-A</span>
+      </div>
+    </div>
+    <div class="wd-step">
+      <div class="wd-step-meta">
+        <span class="wd-step-num">02</span>
+        <span class="wd-step-actor">Sentinel Node</span>
+        <span class="wd-step-time">T+0:02</span>
+      </div>
+      <div class="wd-step-body">
+        <h4>Policy retrieval</h4>
+        <p>The node identifies the relevant medical policy from the practice&rsquo;s pre-ingested payer policy library and surfaces the controlling sections.</p>
+        <span class="wd-step-artifact gate">retrieved: 4 passages &middot; 2 sources &middot; rerank applied</span>
+      </div>
+    </div>
+    <div class="wd-step">
+      <div class="wd-step-meta">
+        <span class="wd-step-num">03</span>
+        <span class="wd-step-actor">Sentinel Node</span>
+        <span class="wd-step-time">T+0:03</span>
+      </div>
+      <div class="wd-step-body">
+        <h4>Citation-bound drafting</h4>
+        <p>A draft appeal is generated. Each clinical and procedural assertion is tagged with the source passage it relies on.</p>
+        <span class="wd-step-artifact">draft: 4 citations &middot; 0 uncited claims</span>
+      </div>
+    </div>
+    <div class="wd-step">
+      <div class="wd-step-meta">
+        <span class="wd-step-num">04</span>
+        <span class="wd-step-actor">Citation gate</span>
+        <span class="wd-step-time">T+0:03</span>
+      </div>
+      <div class="wd-step-body">
+        <h4>Verification</h4>
+        <p>Every sentence in the draft is checked against the retrieved evidence. Any claim without a source is suppressed and logged.</p>
+        <span class="wd-step-artifact gate">gate: passed &middot; 0 suppressions</span>
+      </div>
+    </div>
+    <div class="wd-step">
+      <div class="wd-step-meta">
+        <span class="wd-step-num">05</span>
+        <span class="wd-step-actor">Clinician</span>
+        <span class="wd-step-time">T+0:10</span>
+      </div>
+      <div class="wd-step-body">
+        <h4>Human review &amp; sign</h4>
+        <p>The clinician opens the case, reads the draft, inspects the cited passages, edits if needed, and signs. Nothing leaves the node before this.</p>
+        <span class="wd-step-artifact warn">reviewer: dr.r.taylor &middot; action: approve_sign</span>
+      </div>
+    </div>
+    <div class="wd-step">
+      <div class="wd-step-meta">
+        <span class="wd-step-num">06</span>
+        <span class="wd-step-actor">Sentinel Node</span>
+        <span class="wd-step-time">T+0:11</span>
+      </div>
+      <div class="wd-step-body">
+        <h4>Sealed receipt</h4>
+        <p>The case is sealed into an append-only audit record &mdash; question, evidence, draft, reviewer identity, signature, timestamp — reviewable and hash-chained today.</p>
+        <span class="wd-step-artifact">sealed: case-4471 &middot; this_hash sha256:4ff7&hellip;d291</span>
+      </div>
+    </div>
     </div>
     <div class="wd-out">
       <p class="wd-out-label">Sealed artifact at end of flow</p>
@@ -606,7 +679,79 @@
     </div>
 
     <div class="wd-seq">
-      ('\n    <div class="wd-step">\n      <div class="wd-step-meta">\n        <span class="wd-step-num">01</span>\n        <span class="wd-step-actor">Clinician</span>\n        <span class="wd-step-time">T+0</span>\n      </div>\n      <div class="wd-step-body">\n        <h4>Question</h4>\n        <p>&ldquo;Does Anthem PA require a six-week symptom history for cardiac MRI in non-ischemic cardiomyopathy?&rdquo;</p>\n        \n      </div>\n    </div>', '\n    <div class="wd-step">\n      <div class="wd-step-meta">\n        <span class="wd-step-num">02</span>\n        <span class="wd-step-actor">Sentinel Node</span>\n        <span class="wd-step-time">T+0:01</span>\n      </div>\n      <div class="wd-step-body">\n        <h4>Library check</h4>\n        <p>The node confirms the payer&rsquo;s 2025 medical policy is ingested and current. If it weren&rsquo;t, the node would refuse to guess and would say so.</p>\n        <span class="wd-step-artifact">library: anthem &middot; 2025 medical policy &middot; v2025-04 &middot; current</span>\n      </div>\n    </div>', '\n    <div class="wd-step">\n      <div class="wd-step-meta">\n        <span class="wd-step-num">03</span>\n        <span class="wd-step-actor">Sentinel Node</span>\n        <span class="wd-step-time">T+0:01</span>\n      </div>\n      <div class="wd-step-body">\n        <h4>Retrieval</h4>\n        <p>Relevant passages are surfaced with rerank, deduplication, and a confidence score.</p>\n        <span class="wd-step-artifact gate">retrieved: 3 passages &middot; max score 0.91</span>\n      </div>\n    </div>', '\n    <div class="wd-step">\n      <div class="wd-step-meta">\n        <span class="wd-step-num">04</span>\n        <span class="wd-step-actor">Sentinel Node</span>\n        <span class="wd-step-time">T+0:01</span>\n      </div>\n      <div class="wd-step-body">\n        <h4>Bounded answer</h4>\n        <p>The model summarizes the retrieved passages and quotes the controlling language. Every assertion is citation-tagged.</p>\n        <span class="wd-step-artifact">answer: 2 citations &middot; gate: passed</span>\n      </div>\n    </div>', '\n    <div class="wd-step">\n      <div class="wd-step-meta">\n        <span class="wd-step-num">05</span>\n        <span class="wd-step-actor">Clinician</span>\n        <span class="wd-step-time">T+0:02</span>\n      </div>\n      <div class="wd-step-body">\n        <h4>Verification</h4>\n        <p>The clinician clicks any citation and the underlying PDF opens to the highlighted page &mdash; in the appliance, never in the cloud.</p>\n        \n      </div>\n    </div>', '\n    <div class="wd-step">\n      <div class="wd-step-meta">\n        <span class="wd-step-num">06</span>\n        <span class="wd-step-actor">Sentinel Node</span>\n        <span class="wd-step-time">T+0:02</span>\n      </div>\n      <div class="wd-step-body">\n        <h4>Logged consult</h4>\n        <p>The retrieval consult is recorded as an audit entry, just like any other workflow output.</p>\n        <span class="wd-step-artifact">logged: consult-08812</span>\n      </div>\n    </div>')
+
+    <div class="wd-step">
+      <div class="wd-step-meta">
+        <span class="wd-step-num">01</span>
+        <span class="wd-step-actor">Clinician</span>
+        <span class="wd-step-time">T+0</span>
+      </div>
+      <div class="wd-step-body">
+        <h4>Question</h4>
+        <p>&ldquo;Does Anthem PA require a six-week symptom history for cardiac MRI in non-ischemic cardiomyopathy?&rdquo;</p>
+        
+      </div>
+    </div>
+    <div class="wd-step">
+      <div class="wd-step-meta">
+        <span class="wd-step-num">02</span>
+        <span class="wd-step-actor">Sentinel Node</span>
+        <span class="wd-step-time">T+0:01</span>
+      </div>
+      <div class="wd-step-body">
+        <h4>Library check</h4>
+        <p>The node confirms the payer&rsquo;s 2025 medical policy is ingested and current. If it weren&rsquo;t, the node would refuse to guess and would say so.</p>
+        <span class="wd-step-artifact">library: anthem &middot; 2025 medical policy &middot; v2025-04 &middot; current</span>
+      </div>
+    </div>
+    <div class="wd-step">
+      <div class="wd-step-meta">
+        <span class="wd-step-num">03</span>
+        <span class="wd-step-actor">Sentinel Node</span>
+        <span class="wd-step-time">T+0:01</span>
+      </div>
+      <div class="wd-step-body">
+        <h4>Retrieval</h4>
+        <p>Relevant passages are surfaced with rerank, deduplication, and a confidence score.</p>
+        <span class="wd-step-artifact gate">retrieved: 3 passages &middot; max score 0.91</span>
+      </div>
+    </div>
+    <div class="wd-step">
+      <div class="wd-step-meta">
+        <span class="wd-step-num">04</span>
+        <span class="wd-step-actor">Sentinel Node</span>
+        <span class="wd-step-time">T+0:01</span>
+      </div>
+      <div class="wd-step-body">
+        <h4>Bounded answer</h4>
+        <p>The model summarizes the retrieved passages and quotes the controlling language. Every assertion is citation-tagged.</p>
+        <span class="wd-step-artifact">answer: 2 citations &middot; gate: passed</span>
+      </div>
+    </div>
+    <div class="wd-step">
+      <div class="wd-step-meta">
+        <span class="wd-step-num">05</span>
+        <span class="wd-step-actor">Clinician</span>
+        <span class="wd-step-time">T+0:02</span>
+      </div>
+      <div class="wd-step-body">
+        <h4>Verification</h4>
+        <p>The clinician clicks any citation and the underlying PDF opens to the highlighted page &mdash; in the appliance, never in the cloud.</p>
+        
+      </div>
+    </div>
+    <div class="wd-step">
+      <div class="wd-step-meta">
+        <span class="wd-step-num">06</span>
+        <span class="wd-step-actor">Sentinel Node</span>
+        <span class="wd-step-time">T+0:02</span>
+      </div>
+      <div class="wd-step-body">
+        <h4>Logged consult</h4>
+        <p>The retrieval consult is recorded as an audit entry, just like any other workflow output.</p>
+        <span class="wd-step-artifact">logged: consult-08812</span>
+      </div>
+    </div>
     </div>
     <div class="wd-out">
       <p class="wd-out-label">Sealed artifact at end of flow</p>
@@ -632,13 +777,97 @@
         <h3>&#9612; Sentinel drafting</h3>
         <dl><dt>Drafting source</dt><dd>the firm&rsquo;s ingested case file + cited authorities</dd>
 <dt>Citation quality</dt><dd>every cite verified against the ingested record</dd>
-<dt>Confidentiality</dt><dd>nothing leaves the appliance &mdash; privilege intact</dd>
-<dt>Diligence trail</dt><dd>the entire drafting session is replayable from the audit chain</dd></dl>
+<dt>Confidentiality</dt><dd>nothing leaves the appliance &mdash; by default</dd>
+<dt>Diligence trail</dt><dd>each step of the drafting is in the audit record</dd></dl>
       </div>
     </div>
 
     <div class="wd-seq">
-      ('\n    <div class="wd-step">\n      <div class="wd-step-meta">\n        <span class="wd-step-num">01</span>\n        <span class="wd-step-actor">Paralegal</span>\n        <span class="wd-step-time">T+0</span>\n      </div>\n      <div class="wd-step-body">\n        <h4>Case file ingested</h4>\n        <p>Pleadings, deposition transcripts, exhibits, and cited authorities are dropped into the matter&rsquo;s case folder on the node.</p>\n        <span class="wd-step-artifact">ingested: 47 documents &middot; OCR &middot; deduplicated</span>\n      </div>\n    </div>', '\n    <div class="wd-step">\n      <div class="wd-step-meta">\n        <span class="wd-step-num">02</span>\n        <span class="wd-step-actor">Attorney</span>\n        <span class="wd-step-time">T+0:05</span>\n      </div>\n      <div class="wd-step-body">\n        <h4>Request</h4>\n        <p>&ldquo;Draft a 200-word statement of facts covering the events of March 12, citing the deposition exhibits.&rdquo;</p>\n        \n      </div>\n    </div>', '\n    <div class="wd-step">\n      <div class="wd-step-meta">\n        <span class="wd-step-num">03</span>\n        <span class="wd-step-actor">Sentinel Node</span>\n        <span class="wd-step-time">T+0:05</span>\n      </div>\n      <div class="wd-step-body">\n        <h4>Retrieval &amp; rerank</h4>\n        <p>The relevant deposition pages and exhibits are surfaced. The model is bound to cite only from these.</p>\n        <span class="wd-step-artifact gate">retrieved: 6 passages &middot; from 4 exhibits</span>\n      </div>\n    </div>', '\n    <div class="wd-step">\n      <div class="wd-step-meta">\n        <span class="wd-step-num">04</span>\n        <span class="wd-step-actor">Sentinel Node</span>\n        <span class="wd-step-time">T+0:06</span>\n      </div>\n      <div class="wd-step-body">\n        <h4>Citation-bound draft</h4>\n        <p>The draft is generated. Each fact is tagged with the specific exhibit and page it relies on.</p>\n        <span class="wd-step-artifact">draft: 5 citations &middot; 0 uncited claims</span>\n      </div>\n    </div>', '\n    <div class="wd-step">\n      <div class="wd-step-meta">\n        <span class="wd-step-num">05</span>\n        <span class="wd-step-actor">Citation gate</span>\n        <span class="wd-step-time">T+0:06</span>\n      </div>\n      <div class="wd-step-body">\n        <h4>Verification</h4>\n        <p>The gate confirms every factual assertion in the draft maps to an ingested source. Uncited claims are suppressed.</p>\n        <span class="wd-step-artifact gate">gate: passed</span>\n      </div>\n    </div>', '\n    <div class="wd-step">\n      <div class="wd-step-meta">\n        <span class="wd-step-num">06</span>\n        <span class="wd-step-actor">Attorney</span>\n        <span class="wd-step-time">T+0:12</span>\n      </div>\n      <div class="wd-step-body">\n        <h4>Human review &amp; sign</h4>\n        <p>The attorney reviews. Clicking any citation opens the underlying exhibit at the cited page. The attorney edits as needed and signs.</p>\n        <span class="wd-step-artifact warn">reviewer: counsel.j.parks &middot; action: approve_sign</span>\n      </div>\n    </div>', '\n    <div class="wd-step">\n      <div class="wd-step-meta">\n        <span class="wd-step-num">07</span>\n        <span class="wd-step-actor">Sentinel Node</span>\n        <span class="wd-step-time">T+0:13</span>\n      </div>\n      <div class="wd-step-body">\n        <h4>Sealed receipt</h4>\n        <p>The drafting session, evidence used, edits made, and final signed text are sealed into the matter&rsquo;s audit chain.</p>\n        <span class="wd-step-artifact">sealed: matter-2026-118 &middot; entry 00913</span>\n      </div>\n    </div>')
+
+    <div class="wd-step">
+      <div class="wd-step-meta">
+        <span class="wd-step-num">01</span>
+        <span class="wd-step-actor">Paralegal</span>
+        <span class="wd-step-time">T+0</span>
+      </div>
+      <div class="wd-step-body">
+        <h4>Case file ingested</h4>
+        <p>Pleadings, deposition transcripts, exhibits, and cited authorities are dropped into the matter&rsquo;s case folder on the node.</p>
+        <span class="wd-step-artifact">ingested: 47 documents &middot; OCR &middot; deduplicated</span>
+      </div>
+    </div>
+    <div class="wd-step">
+      <div class="wd-step-meta">
+        <span class="wd-step-num">02</span>
+        <span class="wd-step-actor">Attorney</span>
+        <span class="wd-step-time">T+0:05</span>
+      </div>
+      <div class="wd-step-body">
+        <h4>Request</h4>
+        <p>&ldquo;Draft a 200-word statement of facts covering the events of March 12, citing the deposition exhibits.&rdquo;</p>
+        
+      </div>
+    </div>
+    <div class="wd-step">
+      <div class="wd-step-meta">
+        <span class="wd-step-num">03</span>
+        <span class="wd-step-actor">Sentinel Node</span>
+        <span class="wd-step-time">T+0:05</span>
+      </div>
+      <div class="wd-step-body">
+        <h4>Retrieval &amp; rerank</h4>
+        <p>The relevant deposition pages and exhibits are surfaced. The model is bound to cite only from these.</p>
+        <span class="wd-step-artifact gate">retrieved: 6 passages &middot; from 4 exhibits</span>
+      </div>
+    </div>
+    <div class="wd-step">
+      <div class="wd-step-meta">
+        <span class="wd-step-num">04</span>
+        <span class="wd-step-actor">Sentinel Node</span>
+        <span class="wd-step-time">T+0:06</span>
+      </div>
+      <div class="wd-step-body">
+        <h4>Citation-bound draft</h4>
+        <p>The draft is generated. Each fact is tagged with the specific exhibit and page it relies on.</p>
+        <span class="wd-step-artifact">draft: 5 citations &middot; 0 uncited claims</span>
+      </div>
+    </div>
+    <div class="wd-step">
+      <div class="wd-step-meta">
+        <span class="wd-step-num">05</span>
+        <span class="wd-step-actor">Citation gate</span>
+        <span class="wd-step-time">T+0:06</span>
+      </div>
+      <div class="wd-step-body">
+        <h4>Verification</h4>
+        <p>The gate confirms every factual assertion in the draft maps to an ingested source. Uncited claims are suppressed.</p>
+        <span class="wd-step-artifact gate">gate: passed</span>
+      </div>
+    </div>
+    <div class="wd-step">
+      <div class="wd-step-meta">
+        <span class="wd-step-num">06</span>
+        <span class="wd-step-actor">Attorney</span>
+        <span class="wd-step-time">T+0:12</span>
+      </div>
+      <div class="wd-step-body">
+        <h4>Human review &amp; sign</h4>
+        <p>The attorney reviews. Clicking any citation opens the underlying exhibit at the cited page. The attorney edits as needed and signs.</p>
+        <span class="wd-step-artifact warn">reviewer: counsel.j.parks &middot; action: approve_sign</span>
+      </div>
+    </div>
+    <div class="wd-step">
+      <div class="wd-step-meta">
+        <span class="wd-step-num">07</span>
+        <span class="wd-step-actor">Sentinel Node</span>
+        <span class="wd-step-time">T+0:13</span>
+      </div>
+      <div class="wd-step-body">
+        <h4>Sealed receipt</h4>
+        <p>The drafting session, evidence used, edits made, and final signed text are sealed into the matter&rsquo;s audit chain.</p>
+        <span class="wd-step-artifact">sealed: matter-2026-118 &middot; entry 00913</span>
+      </div>
+    </div>
     </div>
     <div class="wd-out">
       <p class="wd-out-label">Sealed artifact at end of flow</p>
@@ -670,7 +899,79 @@
     </div>
 
     <div class="wd-seq">
-      ('\n    <div class="wd-step">\n      <div class="wd-step-meta">\n        <span class="wd-step-num">01</span>\n        <span class="wd-step-actor">Sentinel Node</span>\n        <span class="wd-step-time">T+0</span>\n      </div>\n      <div class="wd-step-body">\n        <h4>Conflict detected</h4>\n        <p>Retrieval surfaces two policy passages that disagree about the 90-day cardiology consult requirement.</p>\n        <span class="wd-step-artifact warn">evidence: 2 sources &middot; conflict flagged</span>\n      </div>\n    </div>', '\n    <div class="wd-step">\n      <div class="wd-step-meta">\n        <span class="wd-step-num">02</span>\n        <span class="wd-step-actor">Sentinel Node</span>\n        <span class="wd-step-time">T+0:01</span>\n      </div>\n      <div class="wd-step-body">\n        <h4>Draft held</h4>\n        <p>The model produces a draft but flags the conflict. The citation gate moves the case into elevated review.</p>\n        <span class="wd-step-artifact warn">state: Human Review Required</span>\n      </div>\n    </div>', '\n    <div class="wd-step">\n      <div class="wd-step-meta">\n        <span class="wd-step-num">03</span>\n        <span class="wd-step-actor">Reviewer</span>\n        <span class="wd-step-time">T+0:05</span>\n      </div>\n      <div class="wd-step-body">\n        <h4>Triage</h4>\n        <p>The clinician opens the case. The reason for escalation is on the screen, with both conflicting sources visible.</p>\n        \n      </div>\n    </div>', '\n    <div class="wd-step">\n      <div class="wd-step-meta">\n        <span class="wd-step-num">04</span>\n        <span class="wd-step-actor">Reviewer</span>\n        <span class="wd-step-time">T+0:08</span>\n      </div>\n      <div class="wd-step-body">\n        <h4>Decision</h4>\n        <p>The clinician selects which source governs this case &mdash; or sends it back to retrieval for more evidence.</p>\n        <span class="wd-step-artifact">action: choose_governing_source(B)</span>\n      </div>\n    </div>', '\n    <div class="wd-step">\n      <div class="wd-step-meta">\n        <span class="wd-step-num">05</span>\n        <span class="wd-step-actor">Sentinel Node</span>\n        <span class="wd-step-time">T+0:08</span>\n      </div>\n      <div class="wd-step-body">\n        <h4>Continue with reviewer ruling</h4>\n        <p>The draft is regenerated using the chosen source as the controlling authority. The reviewer&rsquo;s decision becomes part of the record.</p>\n        \n      </div>\n    </div>', '\n    <div class="wd-step">\n      <div class="wd-step-meta">\n        <span class="wd-step-num">06</span>\n        <span class="wd-step-actor">Sentinel Node</span>\n        <span class="wd-step-time">T+0:09</span>\n      </div>\n      <div class="wd-step-body">\n        <h4>Sealed</h4>\n        <p>The full sequence &mdash; conflict, escalation, reviewer choice, justification, regenerated draft &mdash; is sealed.</p>\n        <span class="wd-step-artifact">sealed: case-4472 &middot; conflict + resolution recorded</span>\n      </div>\n    </div>')
+
+    <div class="wd-step">
+      <div class="wd-step-meta">
+        <span class="wd-step-num">01</span>
+        <span class="wd-step-actor">Sentinel Node</span>
+        <span class="wd-step-time">T+0</span>
+      </div>
+      <div class="wd-step-body">
+        <h4>Conflict detected</h4>
+        <p>Retrieval surfaces two policy passages that disagree about the 90-day cardiology consult requirement.</p>
+        <span class="wd-step-artifact warn">evidence: 2 sources &middot; conflict flagged</span>
+      </div>
+    </div>
+    <div class="wd-step">
+      <div class="wd-step-meta">
+        <span class="wd-step-num">02</span>
+        <span class="wd-step-actor">Sentinel Node</span>
+        <span class="wd-step-time">T+0:01</span>
+      </div>
+      <div class="wd-step-body">
+        <h4>Draft held</h4>
+        <p>The model produces a draft but flags the conflict. The citation gate moves the case into elevated review.</p>
+        <span class="wd-step-artifact warn">state: Human Review Required</span>
+      </div>
+    </div>
+    <div class="wd-step">
+      <div class="wd-step-meta">
+        <span class="wd-step-num">03</span>
+        <span class="wd-step-actor">Reviewer</span>
+        <span class="wd-step-time">T+0:05</span>
+      </div>
+      <div class="wd-step-body">
+        <h4>Triage</h4>
+        <p>The clinician opens the case. The reason for escalation is on the screen, with both conflicting sources visible.</p>
+        
+      </div>
+    </div>
+    <div class="wd-step">
+      <div class="wd-step-meta">
+        <span class="wd-step-num">04</span>
+        <span class="wd-step-actor">Reviewer</span>
+        <span class="wd-step-time">T+0:08</span>
+      </div>
+      <div class="wd-step-body">
+        <h4>Decision</h4>
+        <p>The clinician selects which source governs this case &mdash; or sends it back to retrieval for more evidence.</p>
+        <span class="wd-step-artifact">action: choose_governing_source(B)</span>
+      </div>
+    </div>
+    <div class="wd-step">
+      <div class="wd-step-meta">
+        <span class="wd-step-num">05</span>
+        <span class="wd-step-actor">Sentinel Node</span>
+        <span class="wd-step-time">T+0:08</span>
+      </div>
+      <div class="wd-step-body">
+        <h4>Continue with reviewer ruling</h4>
+        <p>The draft is regenerated using the chosen source as the controlling authority. The reviewer&rsquo;s decision becomes part of the record.</p>
+        
+      </div>
+    </div>
+    <div class="wd-step">
+      <div class="wd-step-meta">
+        <span class="wd-step-num">06</span>
+        <span class="wd-step-actor">Sentinel Node</span>
+        <span class="wd-step-time">T+0:09</span>
+      </div>
+      <div class="wd-step-body">
+        <h4>Sealed</h4>
+        <p>The full sequence &mdash; conflict, escalation, reviewer choice, justification, regenerated draft &mdash; is sealed.</p>
+        <span class="wd-step-artifact">sealed: case-4472 &middot; conflict + resolution recorded</span>
+      </div>
+    </div>
     </div>
     <div class="wd-out">
       <p class="wd-out-label">Sealed artifact at end of flow</p>
@@ -696,13 +997,61 @@
         <h3>&#9612; Sentinel audit posture</h3>
         <dl><dt>Where logs live</dt><dd>on the node, append-only, hash-linked</dd>
 <dt>Producible on demand</dt><dd>exportable from the local appliance &mdash; no vendor in the loop</dd>
-<dt>Tamper evidence</dt><dd>any modification breaks the chain mathematically</dd>
-<dt>Reproducibility</dt><dd>the full decision sequence reconstructs from the chain</dd></dl>
+<dt>Tamper evidence</dt><dd>a changed or missing entry shows when the record is checked</dd>
+<dt>Reproducibility</dt><dd>each step of a decision can be looked up in the record</dd></dl>
       </div>
     </div>
 
     <div class="wd-seq">
-      ('\n    <div class="wd-step">\n      <div class="wd-step-meta">\n        <span class="wd-step-num">01</span>\n        <span class="wd-step-actor">Compliance lead</span>\n        <span class="wd-step-time">T+0</span>\n      </div>\n      <div class="wd-step-body">\n        <h4>Request scoped</h4>\n        <p>An auditor asks for every AI-assisted prior auth appeal in Q2. The compliance lead opens the export tool on the node.</p>\n        \n      </div>\n    </div>', '\n    <div class="wd-step">\n      <div class="wd-step-meta">\n        <span class="wd-step-num">02</span>\n        <span class="wd-step-actor">Sentinel Node</span>\n        <span class="wd-step-time">T+0:01</span>\n      </div>\n      <div class="wd-step-body">\n        <h4>Filter &amp; export</h4>\n        <p>The node filters the reviewable audit log on workflow type and date range. The export bundles the matching entries with their reviewer signatures; the Stage 2 audit-layer adds the chain&rsquo;s cryptographic integrity proof.</p>\n        <span class="wd-step-artifact">export: q2-prior-auth-appeals.audit.json.signed</span>\n      </div>\n    </div>', '\n    <div class="wd-step">\n      <div class="wd-step-meta">\n        <span class="wd-step-num">03</span>\n        <span class="wd-step-actor">Sentinel Node</span>\n        <span class="wd-step-time">T+0:01</span>\n      </div>\n      <div class="wd-step-body">\n        <h4>Verification artifact</h4>\n        <p>Alongside the entries, the export includes a verifier &mdash; a small program that re-checks the hash chain offline.</p>\n        <span class="wd-step-artifact">artifact: verify-chain.bin</span>\n      </div>\n    </div>', '\n    <div class="wd-step">\n      <div class="wd-step-meta">\n        <span class="wd-step-num">04</span>\n        <span class="wd-step-actor">Auditor</span>\n        <span class="wd-step-time">T+later</span>\n      </div>\n      <div class="wd-step-body">\n        <h4>Independent verification</h4>\n        <p>The auditor runs the verifier on their own machine. Either the chain checks out, or it doesn&rsquo;t. There is no third party to trust.</p>\n        <span class="wd-step-artifact">verify: ok &middot; 412 entries &middot; chain head sha256:8a0f&hellip;</span>\n      </div>\n    </div>')
+
+    <div class="wd-step">
+      <div class="wd-step-meta">
+        <span class="wd-step-num">01</span>
+        <span class="wd-step-actor">Compliance lead</span>
+        <span class="wd-step-time">T+0</span>
+      </div>
+      <div class="wd-step-body">
+        <h4>Request scoped</h4>
+        <p>An auditor asks for every AI-assisted prior auth appeal in Q2. The compliance lead opens the export tool on the node.</p>
+        
+      </div>
+    </div>
+    <div class="wd-step">
+      <div class="wd-step-meta">
+        <span class="wd-step-num">02</span>
+        <span class="wd-step-actor">Sentinel Node</span>
+        <span class="wd-step-time">T+0:01</span>
+      </div>
+      <div class="wd-step-body">
+        <h4>Filter &amp; export</h4>
+        <p>The node filters the reviewable audit log on workflow type and date range. The export bundles the matching entries with the name of each reviewer and the fingerprints that link them. Signed entries come next.</p>
+        <span class="wd-step-artifact">export: q2-prior-auth-appeals.audit.json.signed</span>
+      </div>
+    </div>
+    <div class="wd-step">
+      <div class="wd-step-meta">
+        <span class="wd-step-num">03</span>
+        <span class="wd-step-actor">Sentinel Node</span>
+        <span class="wd-step-time">T+0:01</span>
+      </div>
+      <div class="wd-step-body">
+        <h4>Verification artifact</h4>
+        <p>Alongside the entries, the export includes a verifier &mdash; a small program that re-checks the hash chain offline.</p>
+        <span class="wd-step-artifact">artifact: verify-chain.bin</span>
+      </div>
+    </div>
+    <div class="wd-step">
+      <div class="wd-step-meta">
+        <span class="wd-step-num">04</span>
+        <span class="wd-step-actor">Auditor</span>
+        <span class="wd-step-time">T+later</span>
+      </div>
+      <div class="wd-step-body">
+        <h4>Independent verification</h4>
+        <p>The auditor runs the verifier on their own machine. Either the chain checks out, or it doesn&rsquo;t. There is no third party to trust.</p>
+        <span class="wd-step-artifact">verify: ok &middot; 412 entries &middot; chain head sha256:8a0f&hellip;</span>
+      </div>
+    </div>
     </div>
     <div class="wd-out">
       <p class="wd-out-label">Sealed artifact at end of flow</p>
@@ -734,7 +1083,67 @@
     </div>
 
     <div class="wd-seq">
-      ('\n    <div class="wd-step">\n      <div class="wd-step-meta">\n        <span class="wd-step-num">01</span>\n        <span class="wd-step-actor">Reviewer arrives</span>\n        <span class="wd-step-time">T+0</span>\n      </div>\n      <div class="wd-step-body">\n        <h4>Authenticated session</h4>\n        <p>The reviewer authenticates against the node &mdash; their identity, role, and credential ID are bound to the session.</p>\n        <span class="wd-step-artifact">session: dr.r.taylor &middot; role: physician &middot; npi:1234567890</span>\n      </div>\n    </div>', '\n    <div class="wd-step">\n      <div class="wd-step-meta">\n        <span class="wd-step-num">02</span>\n        <span class="wd-step-actor">Reviewer</span>\n        <span class="wd-step-time">T+0:03</span>\n      </div>\n      <div class="wd-step-body">\n        <h4>Inspect evidence</h4>\n        <p>The reviewer sees the cited passages and the draft side by side. Every citation is one click away from the source page.</p>\n        \n      </div>\n    </div>', '\n    <div class="wd-step">\n      <div class="wd-step-meta">\n        <span class="wd-step-num">03</span>\n        <span class="wd-step-actor">Reviewer</span>\n        <span class="wd-step-time">T+0:06</span>\n      </div>\n      <div class="wd-step-body">\n        <h4>Edit (optional)</h4>\n        <p>If the reviewer changes the draft, the original and the edited version are both retained, with a diff stored as part of the record.</p>\n        <span class="wd-step-artifact">edit_diff: 14 chars added, 22 removed</span>\n      </div>\n    </div>', '\n    <div class="wd-step">\n      <div class="wd-step-meta">\n        <span class="wd-step-num">04</span>\n        <span class="wd-step-actor">Reviewer</span>\n        <span class="wd-step-time">T+0:08</span>\n      </div>\n      <div class="wd-step-body">\n        <h4>Sign</h4>\n        <p>The reviewer signs. The action, their identity, the final text, and the timestamp are committed to the audit chain.</p>\n        <span class="wd-step-artifact warn">action: approve_sign &middot; signed_at: 2026-05-22T14:08:33-04:00</span>\n      </div>\n    </div>', '\n    <div class="wd-step">\n      <div class="wd-step-meta">\n        <span class="wd-step-num">05</span>\n        <span class="wd-step-actor">Sentinel Node</span>\n        <span class="wd-step-time">T+0:08</span>\n      </div>\n      <div class="wd-step-body">\n        <h4>Receipt issued</h4>\n        <p>A receipt is generated &mdash; the kind a regulator, a court, or a malpractice carrier can verify against the appliance.</p>\n        <span class="wd-step-artifact">receipt: case-4471 &middot; sha256:4ff7&hellip;d291</span>\n      </div>\n    </div>')
+
+    <div class="wd-step">
+      <div class="wd-step-meta">
+        <span class="wd-step-num">01</span>
+        <span class="wd-step-actor">Reviewer arrives</span>
+        <span class="wd-step-time">T+0</span>
+      </div>
+      <div class="wd-step-body">
+        <h4>Authenticated session</h4>
+        <p>The reviewer authenticates against the node &mdash; their identity, role, and credential ID are bound to the session.</p>
+        <span class="wd-step-artifact">session: dr.r.taylor &middot; role: physician &middot; npi:1234567890</span>
+      </div>
+    </div>
+    <div class="wd-step">
+      <div class="wd-step-meta">
+        <span class="wd-step-num">02</span>
+        <span class="wd-step-actor">Reviewer</span>
+        <span class="wd-step-time">T+0:03</span>
+      </div>
+      <div class="wd-step-body">
+        <h4>Inspect evidence</h4>
+        <p>The reviewer sees the cited passages and the draft side by side. Every citation is one click away from the source page.</p>
+        
+      </div>
+    </div>
+    <div class="wd-step">
+      <div class="wd-step-meta">
+        <span class="wd-step-num">03</span>
+        <span class="wd-step-actor">Reviewer</span>
+        <span class="wd-step-time">T+0:06</span>
+      </div>
+      <div class="wd-step-body">
+        <h4>Edit (optional)</h4>
+        <p>If the reviewer changes the draft, the original and the edited version are both retained, with a diff stored as part of the record.</p>
+        <span class="wd-step-artifact">edit_diff: 14 chars added, 22 removed</span>
+      </div>
+    </div>
+    <div class="wd-step">
+      <div class="wd-step-meta">
+        <span class="wd-step-num">04</span>
+        <span class="wd-step-actor">Reviewer</span>
+        <span class="wd-step-time">T+0:08</span>
+      </div>
+      <div class="wd-step-body">
+        <h4>Sign</h4>
+        <p>The reviewer signs. The action, their identity, the final text, and the timestamp are committed to the audit chain.</p>
+        <span class="wd-step-artifact warn">action: approve_sign &middot; signed_at: 2026-05-22T14:08:33-04:00</span>
+      </div>
+    </div>
+    <div class="wd-step">
+      <div class="wd-step-meta">
+        <span class="wd-step-num">05</span>
+        <span class="wd-step-actor">Sentinel Node</span>
+        <span class="wd-step-time">T+0:08</span>
+      </div>
+      <div class="wd-step-body">
+        <h4>Receipt issued</h4>
+        <p>A receipt is generated &mdash; the kind a regulator, a court, or a malpractice carrier can verify against the appliance.</p>
+        <span class="wd-step-artifact">receipt: case-4471 &middot; sha256:4ff7&hellip;d291</span>
+      </div>
+    </div>
     </div>
     <div class="wd-out">
       <p class="wd-out-label">Sealed artifact at end of flow</p>
@@ -953,17 +1362,17 @@
 
     <div style="border-top:1px solid rgba(255,255,255,0.07);padding-top:20px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;">
       <p style="margin:0;font-size:0.9em;">&copy; 2026 Pocono AI, LLC &nbsp;&#183;&nbsp; Easton, PA &nbsp;&#183;&nbsp; <a href="mailto:marcus@poconoai.com" style="color:#8899aa;text-decoration:underline;">marcus@poconoai.com</a> &nbsp;&#183;&nbsp; <a href="tel:+15705340602" style="color:#8899aa;text-decoration:underline;">(570) 534-0602</a></p>
-      <p style="margin:0;font-size:0.88em;"><a href="/audit.html" style="color:#5dade2;text-decoration:none;">Transparency v530</a></p>
+      <p style="margin:0;font-size:0.88em;"><a href="/audit.html" style="color:#5dade2;text-decoration:none;">Transparency v531</a></p>
     </div>
   </div>
 </footer>
-<script src="/search.js?v=530" defer></script>
-<script src="/live-demo.js?v=530" defer></script>
+<script src="/search.js?v=531" defer></script>
+<script src="/live-demo.js?v=531" defer></script>
 <!-- /INCLUDE:FOOTER -->
 
 
-<script src="nav.js?v=530" defer></script>
-<script src="pilot-cta.js?v=530" defer></script>
+<script src="nav.js?v=531" defer></script>
+<script src="pilot-cta.js?v=531" defer></script>
 
 </body>
 </html>
