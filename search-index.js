@@ -1,4 +1,4 @@
-/* POCONO AI — Search Index v531 | 247 entries. Every public page is in it; tools/whole_site.py checks that before every push.
+/* POCONO AI — Search Index v532 | 247 entries. Every public page is in it; tools/whole_site.py checks that before every push.
    search.js reads url, title, desc, headings and keywords of each entry; keywords are the words people type that the page itself does not use.
    A new page gets its entry with: python3 tools/whole_site.py --write */
 window.POCONO_SEARCH_INDEX = [
@@ -1579,14 +1579,19 @@ window.POCONO_SEARCH_INDEX = [
   },
   {
     "url": "maturity-disclosure.html",
-    "title": "Maturity Disclosure — What We Have / What We Don't Yet Claim | Pocono AI",
-    "desc": "A candid statement of Pocono AI's stage: pre-seed, founder-led, no completed production pilot. What the architecture and demonstrations actually do today, the claims boundary, and how we talk about HIPAA alignment and liability reduction.",
+    "title": "What We Have / What We Don’t Yet Claim",
+    "desc": "A candid maturity disclosure from Pocono AI: exactly what exists today, what is still pre-production, and the claims we will not make until evidence supports them.",
     "headings": [
-      "What We Have Today",
-      "What We Do Not Yet Claim",
-      "The Claims Boundary",
-      "How We Talk About Compliance",
-      "Company Stage"
+      "What we have, and what we do not yet claim.",
+      "What exists now",
+      "What is not yet claimed",
+      "The claims boundary, in one paragraph.",
+      "How we talk about compliance.",
+      "Where we are as a company.",
+      "Now that you know exactly where we stand."
+    ],
+    "keywords": [
+      "statement stage seed founder completed pilot architecture demonstrations actually hipaa alignment liability reduction"
     ]
   },
   {
@@ -1681,12 +1686,16 @@ window.POCONO_SEARCH_INDEX = [
   },
   {
     "url": "where-we-are.html",
-    "title": "Where the Software Stands: Released, Being Tested, Planned | Pocono AI",
+    "title": "Where the Software Stands: Released, Being Tested, Planned",
     "desc": "The current version of Sentinel Node, the versions that are built and still being tested, and what is planned next.",
     "headings": [
-      "release status versions roadmap changelog what is new",
-      "Built, and being tested one after the other",
-      "What the words mean"
+      "Where the software stands.",
+      "Tested and documented.",
+      "Built, and on the way through our tests and our own review.",
+      "So that nobody has to guess."
+    ],
+    "keywords": [
+      "pocono"
     ]
   },
   {
@@ -1748,46 +1757,67 @@ window.POCONO_SEARCH_INDEX = [
   },
   {
     "url": "funeral-homes.html",
-    "title": "Funeral Homes: Price Lists and Statements | Pocono AI",
-    "desc": "Preview. Price lists and statements by the Funeral Rule, and what still has to be done.",
+    "title": "Funeral Homes: Price Lists and Statements",
+    "desc": "The price lists the FTC Funeral Rule asks for, the statement a family takes home, who approved what, and what still has to be done. On your own box. Preview.",
     "headings": [
-      "funeral home price list FTC Funeral Rule casket vault statement embalming cremation",
+      "A clear list. Time for the family.",
       "In the rule’s own words.",
       "What they want, and nothing else.",
-      "A preview, and what that means"
+      "So that nothing is forgotten.",
+      "Only if they want it.",
+      "A preview, and what that means.",
+      "Do you run a funeral home?"
+    ],
+    "keywords": [
+      "pocono"
     ]
   },
   {
     "url": "contractors-edition.html",
-    "title": "Contractors Edition: Extra Work, Signed | Pocono AI",
-    "desc": "Preview. Extra work signed on the site, the days of your contract, and what is still owed.",
+    "title": "Contractors Edition: Extra Work, Signed",
+    "desc": "Write extra work down on the site, let the customer sign, count the days in your contract, and see what is done and on no bill. On your own box. Preview.",
     "headings": [
-      "contractors change orders extra work signature lien retainage subcontractor insurance daily log",
+      "“While you’re here…” Get it signed.",
       "Before you begin, not after.",
       "Work nobody signed for comes first.",
-      "A preview, and what that means"
+      "It counts Pennsylvania’s days.",
+      "A preview, and what that means.",
+      "Did you ever do extra work for free?"
+    ],
+    "keywords": [
+      "pocono still owed"
     ]
   },
   {
     "url": "staff-training.html",
-    "title": "Staff Training: Your Own Rules as Lessons | Pocono AI",
-    "desc": "Preview. Short lessons made of your own rules, questions, who is due, classes and certificates.",
+    "title": "Staff Training: Your Own Rules as Lessons",
+    "desc": "Short lessons made of your own policies, questions that show where the answer stands, who is due, classes and certificates. On your own box. Preview.",
     "headings": [
-      "staff training HIPAA OSHA bloodborne lessons quiz policy certificates CPR license expiry",
+      "Your rules. Learned, not just filed.",
       "One page, one question, one minute.",
+      "By name, by job, by day.",
       "Less than some people tell you.",
-      "A preview, and what that means"
+      "A preview, and what that means.",
+      "Do you train the people at your office?"
+    ],
+    "keywords": [
+      "pocono"
     ]
   },
   {
     "url": "work-safety.html",
-    "title": "Safety: The Injury Log, and What Is Dangerous | Pocono AI",
-    "desc": "Preview. OSHA’s questions for each injury, the hours to call, the yearly summary, dangers and checks.",
+    "title": "Safety: The Injury Log, and What Is Dangerous",
+    "desc": "OSHA’s questions for each injury with the rule beside them, the hours to call, days, the yearly summary, dangers and checks. On your own box. Preview.",
     "headings": [
-      "safety OSHA 300 300A 301 log injury recordable first aid near miss hazard inspection",
+      "Somebody got hurt. Now what?",
+      "Call 911. Then OSHA, when it is serious.",
       "The rule asks. You answer. You decide.",
       "Anybody can tell. Somebody has to fix it.",
-      "A preview, and what that means"
+      "A preview, and what that means.",
+      "Do you look after safety?"
+    ],
+    "keywords": [
+      "pocono"
     ]
   },
   {
@@ -1803,14 +1833,20 @@ window.POCONO_SEARCH_INDEX = [
   },
   {
     "url": "tax-return.html",
-    "title": "Tax Return: Your Own 1040, Line by Line | Pocono AI",
-    "desc": "Preview. Form 1040, PA-40 and your town’s return, each line with where its number comes from.",
+    "title": "Tax Return: Your Own 1040, Line by Line",
+    "desc": "Your 1040, Pennsylvania's PA-40 and your town's return, worked out line by line on your own box. A preview: print, sign and mail. Not on sale yet.",
     "headings": [
-      "tax return 1040 1040-EZ PA-40 local earned income tax W-2 schedule refund Pennsylvania Easton Keystone",
+      "Every number, and where it came from.",
       "Every line, with where it comes from.",
+      "Federal, state and town.",
       "The IRS’s own forms, ready to print, sign and mail.",
-      "It reads. You compare.",
-      "A preview, and what that means"
+      "Federal: $0. One state return: $9.95.",
+      "Talk your tax return through.",
+      "Two things worth knowing in Pennsylvania.",
+      "Which states Tax Return works out."
+    ],
+    "keywords": [
+      "pocono form each"
     ]
   },
   {
@@ -1826,35 +1862,51 @@ window.POCONO_SEARCH_INDEX = [
   },
   {
     "url": "renewals.html",
-    "title": "Renewals: The Last Day to Say No | Pocono AI",
-    "desc": "Preview. Finds in contracts how they renew and counts back to the last day to say no, and to the day the letter must leave.",
+    "title": "Renewals: The Last Day to Say No",
+    "desc": "Finds in your contracts how they renew, and counts back to the day your letter must leave. A person confirms every term. On your own box. Preview.",
     "headings": [
-      "renewals contracts auto-renewal notice period last day to cancel licenses insurance lease subscription",
+      "When is the last day to say no?",
       "Not the day it ends. The day you must act.",
+      "The contract’s own sentence, with its page.",
       "Done means sent, and confirmed.",
-      "A preview, and what that means"
+      "It knows when your office is closed.",
+      "A preview, and what that means.",
+      "Bring your five oldest contracts."
+    ],
+    "keywords": [
+      "pocono"
     ]
   },
   {
     "url": "front-desk.html",
-    "title": "Front Desk: Who Was Never Called Back | Pocono AI",
-    "desc": "Preview. Reads the list a phone system exports and shows who was not answered and never called back, and the hours that lose calls.",
+    "title": "Front Desk: Who Was Never Called Back",
+    "desc": "Reads the list your phone system exports and shows who was not answered and never called back, and the hours that lose calls. On your own box. Preview.",
     "headings": [
-      "front desk missed calls call back list phone system export voicemail to text hours lost calls",
+      "Who called, and never heard back?",
       "Three calls in one day stand above one.",
       "Where are you losing them?",
-      "A preview, and what that means"
+      "Read them before you play them.",
+      "A preview, and what that means.",
+      "Bring one month of calls."
+    ],
+    "keywords": [
+      "pocono"
     ]
   },
   {
     "url": "meeting-room.html",
-    "title": "Meeting Room: Who Does What by When | Pocono AI",
-    "desc": "Preview. Decisions and tasks from a meeting, each tied to the words that were said. Records only when everybody in the room has said yes.",
+    "title": "Meeting Room: Who Does What by When",
+    "desc": "Decisions and tasks from a meeting, each tied to the words. Records only when everybody has said yes. On a box in your building. Preview.",
     "headings": [
-      "meeting room notes minutes action items decisions tasks recording consent transcription who does what",
+      "Who said they would do it?",
       "One no, and nothing is recorded.",
       "Decisions and tasks, each with the words behind them.",
-      "A preview, and what that means"
+      "Your meeting stays in your building.",
+      "A preview, and what that means.",
+      "Your next Monday morning?"
+    ],
+    "keywords": [
+      "pocono were"
     ]
   },
   {
@@ -1870,13 +1922,17 @@ window.POCONO_SEARCH_INDEX = [
   },
   {
     "url": "for-tax-firms.html",
-    "title": "Tax Firm Edition: Due Dates, Missing Papers, Signatures | Pocono AI",
-    "desc": "Preview. For small tax firms: returns by due date, papers still missing, signatures and letters. It computes no tax and files nothing. Field study February 1 to April 15, 2027.",
+    "title": "Tax Firm Edition: Due Dates, Missing Papers, Signatures",
+    "desc": "For small tax firms: returns by due date, papers still missing, signatures and letters, on a box in your office. Preview, with a field study in the 2027 season.",
     "headings": [
-      "tax firm tax preparer accountant CPA W-2 1099 K-1 Form 8879 engagement letter IRS notice due dates",
-      "What would slip through in March",
-      "Does it save you time? Help us find out",
-      "What it never does"
+      "Whose W-2 is still missing?",
+      "What would slip through in March.",
+      "Does it save you time? Help us find out.",
+      "Short, and worth reading.",
+      "A preview, and what that means."
+    ],
+    "keywords": [
+      "pocono computes files nothing february april"
     ]
   },
   {
@@ -2142,7 +2198,7 @@ window.POCONO_SEARCH_INDEX = [
     "title": "Transparency Declaration",
     "desc": "Pocono AI transparency declaration: zero telemetry, no analytics scripts, no tracking pixels, no advertising cookies. YouTube video embeds disclosed. Audited each release.",
     "headings": [
-      "Transparency Declaration — v531",
+      "Transparency Declaration — v532",
       "Zero-Telemetry Declaration",
       "YouTube Embeds — Disclosed",
       "Google Forms — Disclosed Inquiry Channel",
@@ -3866,7 +3922,7 @@ window.POCONO_SEARCH_INDEX = [
   },
   {
     "url": "documentation-hub/projects/tax-firm.html",
-    "title": "Tax Firm Edition: Project Page | Pocono AI Docs",
+    "title": "Tax Firm Edition: Project Page",
     "desc": "The project page of Tax Firm Edition: what it does, what is still a preview, what is missing, and where it stands.",
     "headings": [
       "Tax Firm Edition",
@@ -3877,12 +3933,13 @@ window.POCONO_SEARCH_INDEX = [
       "More"
     ],
     "keywords": [
-      "tax firm"
+      "tax firm",
+      "pocono docs"
     ]
   },
   {
     "url": "documentation-hub/projects/tax-return.html",
-    "title": "Tax Return: Project Page | Pocono AI Docs",
+    "title": "Tax Return: Project Page",
     "desc": "The project page of Tax Return: what it does, what it does not do yet, how the numbers are made, what was tested, versions, states and price.",
     "headings": [
       "Tax Return",
@@ -3895,7 +3952,8 @@ window.POCONO_SEARCH_INDEX = [
       "What was tested"
     ],
     "keywords": [
-      "tax return"
+      "tax return",
+      "pocono docs"
     ]
   },
   {
@@ -3948,8 +4006,8 @@ window.POCONO_SEARCH_INDEX = [
   },
   {
     "url": "evidence-ledger.html",
-    "title": "The Evidence Ledger: What the AI Was Given, and What It Left Out | Pocono AI",
-    "desc": "Sentinel Node 4.23.215 to 4.23.217: every AI-assisted answer keeps a record of every passage its search found, what became of each and why. Tested on synthetic records: 38 of 38 release-gate suites passed, 6,086 tests passed across 285 files.",
+    "title": "The Evidence Ledger: What the AI Was Given, and What It Left Out",
+    "desc": "Every AI answer on a Sentinel Node keeps a record of each passage its search found, what became of it and why. Tested on made-up records only.",
     "headings": [
       "Every AI answer keeps a record of what it was given, and what it left out.",
       "Every passage the search found, and what became of it.",
@@ -3960,12 +4018,13 @@ window.POCONO_SEARCH_INDEX = [
       "What is not done yet."
     ],
     "keywords": [
-      "evidence ledger"
+      "evidence ledger",
+      "pocono assisted synthetic gate suites passed tests across files"
     ]
   },
   {
     "url": "new-boxes-2026.html",
-    "title": "New Boxes on Your Tax Papers for 2026: W-2, 1099-NEC, 1099-K, 1099-MISC, 1099-R | Pocono AI",
+    "title": "New Boxes on Your Tax Papers for 2026: W-2, 1099-NEC, 1099-K, 1099-MISC, 1099-R",
     "desc": "What the new boxes on the Form W-2 and the Forms 1099 for 2026 mean: tips, overtime, the job code, and Trump accounts. In plain words, from the IRS's own forms.",
     "headings": [
       "New boxes on your tax papers for 2026.",
@@ -3975,7 +4034,8 @@ window.POCONO_SEARCH_INDEX = [
       "Tax Return asks by the new names."
     ],
     "keywords": [
-      "new boxes 2026"
+      "new boxes 2026",
+      "pocono"
     ]
   }
 ];

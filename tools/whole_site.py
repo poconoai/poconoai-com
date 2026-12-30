@@ -8,7 +8,8 @@ It goes through every page and checks that
   4. every public page is in sitemap.xml, and nothing else,
   5. every public page is on the page sitemap.html, and the number in its heading is right,
   6. every link inside the site leads to something that exists, down to the part of a page,
-  7. no page's description breaks off in the middle of a sentence.
+  7. no page's description breaks off in the middle of a sentence,
+  8. no sign is written twice, and no page loads a font or a script from another website.
 It ends with 1 when something is not right. With --write it first adds what is missing to the search list and corrects the numbers and days.
 A page is public when it is a whole page, does not send the reader on, does not ask search engines to stay away, and is its own canonical address."""
 import html
@@ -129,6 +130,14 @@ for r in whole:
 
 # 7. a description that breaks off in the middle of a sentence
 trouble += [f"the description breaks off: {r['page']}" for r in whole if not r["onward"] and re.search(r"(…|\.\.\.)$", r["desc"])]
+
+# 8. signs written twice, and fonts or scripts from another website
+for p in sorted(SITE.rglob("*.html")):
+    r = p.relative_to(SITE).as_posix()
+    if ".git" in p.parts or r in ("audit.html", "transparency.html"): continue
+    t = p.read_text(encoding="utf-8")
+    if re.search(r"&amp;(rsquo|lsquo|mdash|ndash|amp|ldquo|rdquo|middot|nbsp);", t): trouble.append(f"a sign is written twice (&amp;rsquo;): {r}")
+    if re.search(r"""(?:<script[^>]+src=|<link[^>]+rel=["']?stylesheet[^>]+href=|@import url\()["']https?://(?!poconoai\.com)""", t) or "fonts.googleapis.com" in t: trouble.append(f"loads a font or a script from another website: {r}")
 
 by = {}
 for h, why, p in sorted(seen):
