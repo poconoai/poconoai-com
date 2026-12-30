@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Pocono AI sitemap.xml: v526 2026-12-29 -->
+<!-- Pocono AI sitemap.xml: v527 2026-12-30 -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://poconoai.com/about.html</loc>
@@ -63,7 +63,7 @@
   </url>
   <url>
     <loc>https://poconoai.com/audit.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -105,7 +105,7 @@
   </url>
   <url>
     <loc>https://poconoai.com/clinical-deployment.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -249,7 +249,7 @@
   </url>
   <url>
     <loc>https://poconoai.com/ehr-burden-research.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -285,13 +285,13 @@
   </url>
   <url>
     <loc>https://poconoai.com/for-attorneys.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://poconoai.com/for-physicians.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -315,7 +315,7 @@
   </url>
   <url>
     <loc>https://poconoai.com/fragmented-legal-information.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -381,19 +381,19 @@
   </url>
   <url>
     <loc>https://poconoai.com/investors-hub.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://poconoai.com/investors.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://poconoai.com/valuation-dashboard.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -405,7 +405,7 @@
   </url>
   <url>
     <loc>https://poconoai.com/law-firm-pilot.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -453,7 +453,7 @@
   </url>
   <url>
     <loc>https://poconoai.com/nurses-ai-briefing.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -495,13 +495,13 @@
   </url>
   <url>
     <loc>https://poconoai.com/patient-advocacy.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://poconoai.com/physicians-denials-appeals.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -561,25 +561,25 @@
   </url>
   <url>
     <loc>https://poconoai.com/regulated-ai-solutions.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://poconoai.com/research.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://poconoai.com/roi.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://poconoai.com/security.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -627,13 +627,13 @@
   </url>
   <url>
     <loc>https://poconoai.com/simulation.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://poconoai.com/sitemap.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -687,7 +687,7 @@
   </url>
   <url>
     <loc>https://poconoai.com/trust.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -705,7 +705,7 @@
   </url>
   <url>
     <loc>https://poconoai.com/what-happens-after-contact.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -759,7 +759,7 @@
   </url>
   <url>
     <loc>https://poconoai.com/platform.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1365,19 +1365,19 @@
   </url>
   <url>
     <loc>https://poconoai.com/plain.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://poconoai.com/transparency.html</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://poconoai.com/day-one-deployment.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1425,7 +1425,7 @@
   </url>
   <url>
     <loc>https://poconoai.com/local-ai-empire-v2.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
   </url>
