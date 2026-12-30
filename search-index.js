@@ -1,4 +1,4 @@
-/* POCONO AI — Search Index v534 | 247 entries. Every public page is in it; tools/whole_site.py checks that before every push.
+/* POCONO AI — Search Index v535 | 247 entries. Every public page is in it; tools/whole_site.py checks that before every push.
    search.js reads url, title, desc, headings and keywords of each entry; keywords are the words people type that the page itself does not use.
    A new page gets its entry with: python3 tools/whole_site.py --write */
 window.POCONO_SEARCH_INDEX = [
@@ -95,9 +95,10 @@ window.POCONO_SEARCH_INDEX = [
   },
   {
     "url": "founder-node.html",
-    "title": "Founder Mode (Founder Node) — A Cited Record for Founders | Pocono AI",
-    "desc": "Founder Mode on the Sentinel Node: Founder Node (preview) keeps a founder's record of the organization's decisions, obligations and roles, each with its source; shows what stands out and what is missing; and turns decisions into delegation packages the founder signs off. No AI model; the founder decides.",
+    "title": "Founder Mode (Founder Node) — A Cited Record for Founders",
+    "desc": "Founder Mode on the Sentinel Node: a cited record of your organization's decisions, obligations and roles, what is missing, and delegation packages you sign off.",
     "headings": [
+      "A cited record of what your organization decided, owes and expects.",
       "From your inputs to a step you approve",
       "What stays with the founder",
       "See the preview",
@@ -118,12 +119,13 @@ window.POCONO_SEARCH_INDEX = [
       "delegation packages",
       "daily brief",
       "small business owner",
-      "owner"
+      "owner",
+      "pocono keeps each source shows stands turns into signs model decides"
     ]
   },
   {
     "url": "enterprise.html",
-    "title": "Sentinel Enterprise — A Team Workspace on Your Own Appliance",
+    "title": "Sentinel Enterprise — A Team Workspace on a Box in Your Office",
     "desc": "Sentinel Enterprise is a small office's team workspace on a Sentinel Node: chat, tasks, a team calendar, a versioned document library and browser calls.",
     "headings": [
       "Your team’s chat, tasks, calendar and files, on a box in your office.",
@@ -148,7 +150,8 @@ window.POCONO_SEARCH_INDEX = [
       "small business",
       "sentinel enterprise",
       "crm",
-      "pocono channels projects hours tickets with versions audio consent only recording sales board edition collaboration lite"
+      "pocono channels projects hours tickets with versions audio consent only recording sales board edition collaboration lite",
+      "appliance"
     ]
   },
   {
@@ -2245,7 +2248,7 @@ window.POCONO_SEARCH_INDEX = [
     "title": "Transparency Declaration",
     "desc": "Pocono AI transparency declaration: zero telemetry, no analytics scripts, no tracking pixels, no advertising cookies. YouTube video embeds disclosed. Audited each release.",
     "headings": [
-      "Transparency Declaration — v534",
+      "Transparency Declaration — v535",
       "Zero-Telemetry Declaration",
       "YouTube Embeds — Disclosed",
       "Google Forms — Disclosed Inquiry Channel",
