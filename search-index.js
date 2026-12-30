@@ -1,4 +1,4 @@
-/* POCONO AI — Search Index v532 | 247 entries. Every public page is in it; tools/whole_site.py checks that before every push.
+/* POCONO AI — Search Index v533 | 247 entries. Every public page is in it; tools/whole_site.py checks that before every push.
    search.js reads url, title, desc, headings and keywords of each entry; keywords are the words people type that the page itself does not use.
    A new page gets its entry with: python3 tools/whole_site.py --write */
 window.POCONO_SEARCH_INDEX = [
@@ -37,9 +37,19 @@ window.POCONO_SEARCH_INDEX = [
   },
   {
     "url": "medical-interoperability.html",
-    "title": "MyChart and Epic records in Sentinel Node Medical Edition",
-    "desc": "Patient sign-in in the Epic public sandbox, with fictional records. Clinician review of vaccinations, vital signs and lab reports, and of lab results given in words. Practice connections and FHIR R4.",
-    "headings": ["What arrived from MyChart in A-451", "Earlier test results", "Records out"]
+    "title": "Medical Edition: Records In, Records Out, Tested on Synthetic Patients",
+    "desc": "MyChart records arrive as a preview that a clinician reviews. What we tested with a fictional patient in Epic's public sandbox, and what is not done yet.",
+    "headings": [
+      "The records come to the AI. Records in, records out.",
+      "A patient’s record from Epic, as a preview a person approves.",
+      "What arrived from MyChart in A-451",
+      "Standard FHIR, for the practice’s own apps and systems.",
+      "Release 4.23.211, build 2026-12-15-0107.",
+      "What is not done yet."
+    ],
+    "keywords": [
+      "sentinel node sign review vaccinations vital signs reports results given words connections"
+    ]
   },
   {
     "url": "oil-gas.html",
@@ -767,17 +777,20 @@ window.POCONO_SEARCH_INDEX = [
   },
   {
     "url": "ai-prior-authorization-without-cloud-exposure.html",
-    "title": "AI Prior Authorization Without Cloud Exposure | Pocono AI",
-    "desc": "Local AI support for prior authorization that never routes patient data to the cloud. Drafts cited justifications, flags uncertainty, and logs every step for clinical review.",
+    "title": "AI Prior Authorization Without Cloud Exposure",
+    "desc": "Local AI support for prior authorization that never routes patient data to the cloud. Drafts cited justifications, flags uncertainty, logs every step.",
     "headings": [
-      "Who This Is For",
-      "The Problem",
-      "How Pocono AI Approaches It",
-      "A Realistic Workflow: Imaging Denial Appeal",
-      "Why No-Cloud Matters for Prior Authorization",
-      "Human Review and the Audit Trail",
-      "What Pocono AI Does Not Claim",
-      "Frequently Asked Questions"
+      "AI Prior-Authorization Support With No Cloud Exposure",
+      "Who this is for",
+      "The problem",
+      "How Pocono AI approaches it",
+      "A realistic workflow: an imaging denial appeal",
+      "Why no-cloud matters for prior authorization",
+      "Human review and the audit trail",
+      "What Pocono AI does not claim"
+    ],
+    "keywords": [
+      "clinical"
     ]
   },
   {
@@ -2198,7 +2211,7 @@ window.POCONO_SEARCH_INDEX = [
     "title": "Transparency Declaration",
     "desc": "Pocono AI transparency declaration: zero telemetry, no analytics scripts, no tracking pixels, no advertising cookies. YouTube video embeds disclosed. Audited each release.",
     "headings": [
-      "Transparency Declaration — v532",
+      "Transparency Declaration — v533",
       "Zero-Telemetry Declaration",
       "YouTube Embeds — Disclosed",
       "Google Forms — Disclosed Inquiry Channel",
@@ -2413,7 +2426,9 @@ window.POCONO_SEARCH_INDEX = [
       "Related operational authority",
       "For Clinicians: The AI Does Not Own the Note"
     ],
-    "keywords": "clinical AI training, physician AI training, nurse AI training, medical staff AI onboarding, AI verification habits, citation review training, healthcare AI deployment training"
+    "keywords": [
+      "clinical AI training, physician AI training, nurse AI training, medical staff AI onboarding, AI verification habits, citation review training, healthcare AI deployment training"
+    ]
   },
   {
     "url": "physicians-hub.html",
@@ -2429,7 +2444,9 @@ window.POCONO_SEARCH_INDEX = [
       "\"What about liability and review?\"",
       "Browse by topic"
     ],
-    "keywords": "physician AI workflows, clinical AI deployment, prior authorization AI, EHR burden, clinical documentation, patient safety AI, physician training AI, on-premises clinical AI, Pocono AI physicians hub"
+    "keywords": [
+      "physician AI workflows, clinical AI deployment, prior authorization AI, EHR burden, clinical documentation, patient safety AI, physician training AI, on-premises clinical AI, Pocono AI physicians hub"
+    ]
   },
   {
     "url": "physicians-denials-appeals.html",
@@ -2443,7 +2460,9 @@ window.POCONO_SEARCH_INDEX = [
       "Operational realism",
       "Related clinical authority"
     ],
-    "keywords": "prior authorization denial appeal, clinical appeal letter AI, denial letter drafting, citation grounded appeal, medical necessity AI, peer review letter, prior auth case study"
+    "keywords": [
+      "prior authorization denial appeal, clinical appeal letter AI, denial letter drafting, citation grounded appeal, medical necessity AI, peer review letter, prior auth case study"
+    ]
   },
   {
     "url": "operational-impact-model.html",
@@ -3746,7 +3765,7 @@ window.POCONO_SEARCH_INDEX = [
   },
   {
     "url": "documentation-hub/projects/medical.html",
-    "title": "Medical Edition: Project Page | Pocono AI Docs",
+    "title": "Medical Edition: Project Page",
     "desc": "The project page of Medical Edition: what it does, what is still a preview, what is missing, and where it stands.",
     "headings": [
       "Medical Edition",
@@ -3757,7 +3776,8 @@ window.POCONO_SEARCH_INDEX = [
       "More"
     ],
     "keywords": [
-      "medical"
+      "medical",
+      "pocono docs"
     ]
   },
   {
