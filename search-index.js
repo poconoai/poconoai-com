@@ -1,4 +1,4 @@
-/* POCONO AI — Search Index v540 | 249 entries. Every public page is in it; tools/whole_site.py checks that before every push.
+/* POCONO AI — Search Index v541 | 249 entries. Every public page is in it; tools/whole_site.py checks that before every push.
    search.js reads url, title, desc, headings and keywords of each entry; keywords are the words people type that the page itself does not use.
    A new page gets its entry with: python3 tools/whole_site.py --write */
 window.POCONO_SEARCH_INDEX = [
@@ -314,6 +314,8 @@ window.POCONO_SEARCH_INDEX = [
       "Founding Beta"
     ],
     "keywords": [
+      "refund",
+      "cancel",
       "living echo price",
       "living echo pricing",
       "living echo cost",
@@ -1159,6 +1161,7 @@ window.POCONO_SEARCH_INDEX = [
       "See it on a real Sentinel Node"
     ],
     "keywords": [
+      "sample answers",
       "demo",
       "live demo",
       "try it",
@@ -1179,6 +1182,9 @@ window.POCONO_SEARCH_INDEX = [
       "Role-Based Access Control",
       "Audit Logging",
       "Perimeter Defense"
+    ],
+    "keywords": [
+      "security"
     ]
   },
   {
@@ -1218,6 +1224,9 @@ window.POCONO_SEARCH_INDEX = [
       "Zero-Telemetry Commitment",
       "Your Rights",
       "Contact"
+    ],
+    "keywords": [
+      "privacy"
     ]
   },
   {
@@ -1244,6 +1253,7 @@ window.POCONO_SEARCH_INDEX = [
       "Common Questions"
     ],
     "keywords": [
+      "costs",
       "price",
       "prices",
       "pricing",
@@ -1328,6 +1338,9 @@ window.POCONO_SEARCH_INDEX = [
       "Growth Milestones & Path to Revenue"
     ],
     "keywords": [
+      "investor relations",
+      "roadmap",
+      "funding",
       "investor",
       "investors",
       "invest",
@@ -1458,6 +1471,10 @@ window.POCONO_SEARCH_INDEX = [
       "An Appliance in Your Firm",
       "Pilot Timeline About 12 Weeks",
       "Pilot Discussion"
+    ],
+    "keywords": [
+      "refund",
+      "cancel"
     ]
   },
   {
@@ -1580,6 +1597,9 @@ window.POCONO_SEARCH_INDEX = [
       "Data Flow",
       "Integration",
       "Security Controls"
+    ],
+    "keywords": [
+      "architecture"
     ]
   },
   {
@@ -1591,6 +1611,9 @@ window.POCONO_SEARCH_INDEX = [
       "Credentials & Technical Stack",
       "Early Market Signal — April 2026",
       "Why This Company Exists"
+    ],
+    "keywords": [
+      "founder"
     ]
   },
   {
@@ -1680,6 +1703,7 @@ window.POCONO_SEARCH_INDEX = [
       "Pilot pricing — Founding Cohort (Phase 1)"
     ],
     "keywords": [
+      "pilots",
       "pilot",
       "paid pilot",
       "60-day pilot",
@@ -1729,6 +1753,7 @@ window.POCONO_SEARCH_INDEX = [
       "Your records, your decisions."
     ],
     "keywords": [
+      "pharmacy",
       "pocono days left appeal against person freezer used"
     ]
   },
@@ -1889,6 +1914,8 @@ window.POCONO_SEARCH_INDEX = [
       "Would this fit your practice?"
     ],
     "keywords": [
+      "therapist",
+      "therapists",
       "pocono their author estimates"
     ]
   },
@@ -2038,6 +2065,9 @@ window.POCONO_SEARCH_INDEX = [
       "We are looking for one practice to shape it."
     ],
     "keywords": [
+      "dentist",
+      "dentists",
+      "dental office",
       "pocono typed team finder work that have been determination appeal used"
     ]
   },
@@ -2549,7 +2579,12 @@ window.POCONO_SEARCH_INDEX = [
       "When cloud AI is the right answer — and when it isn't.",
       "See local deployment in practice."
     ],
-    "keywords": ""
+    "keywords": "",
+    "keywords": [
+      "where is my data",
+      "does it use the internet",
+      "chatgpt"
+    ]
   },
   {
     "url": "local-llm-practical-hardware.html",
@@ -2876,6 +2911,10 @@ window.POCONO_SEARCH_INDEX = [
       "Send a message"
     ],
     "keywords": [
+      "phone number",
+      "support",
+      "help",
+      "address",
       "contact",
       "email",
       "phone",
@@ -4140,6 +4179,7 @@ window.POCONO_SEARCH_INDEX = [
       "Help"
     ],
     "keywords": [
+      "families",
       "patient portal",
       "my results",
       "guardian access",

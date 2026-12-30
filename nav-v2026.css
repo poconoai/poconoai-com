@@ -835,7 +835,7 @@ header[role="banner"] a, header[role="banner"] button { text-decoration: none !i
   font-weight: 700;
   letter-spacing: 0.15em;
   text-transform: uppercase;
-  color: rgba(255,255,255,0.30);
+  color: rgba(255,255,255,0.62);
 }
 .nav-dropdown .nav-dd-section:first-child { margin-top: 5px; }
 #menu-more {

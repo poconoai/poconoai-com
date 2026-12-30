@@ -42,11 +42,12 @@
   ".pa-search-head{display:flex;align-items:center;gap:11px;padding:14px 16px;border-bottom:1px solid rgba(255,255,255,0.09);}" +
   ".pa-search-head svg{flex:0 0 auto;color:#00c2a8;}" +
   ".pa-search-input{flex:1;background:transparent;border:0;outline:0;color:#e7f1f7;font-size:16px;font-weight:500;}" +
-  ".pa-search-input::placeholder{color:#5d7080;}" +
+  ".pa-search-head:focus-within{box-shadow:inset 0 -2px 0 #00c2a8;}.pa-search-input:focus-visible{outline:2px solid #00c2a8!important;outline-offset:4px;border-radius:4px;}.pa-search-esc:focus-visible{outline:2px solid #00c2a8!important;outline-offset:2px;}" +
+  ".pa-search-input::placeholder{color:#8ba0b1;}" +
   ".pa-search-esc{flex:0 0 auto;font:700 11px/1 inherit;color:#7f93a4;background:rgba(255,255,255,0.05);" +
   "border:1px solid rgba(255,255,255,0.14);border-radius:6px;padding:5px 8px;cursor:pointer;}" +
   ".pa-search-results{overflow-y:auto;padding:6px;flex:1;}" +
-  ".pa-search-group{padding:10px 12px 4px;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#5d7080;}" +
+  ".pa-search-group{padding:10px 12px 4px;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#8ba0b1;}" +
   ".pa-search-opt{display:block;text-decoration:none;padding:9px 12px;border-radius:10px;cursor:pointer;border:1px solid transparent;}" +
   ".pa-search-opt .pa-opt-title{color:#e7f1f7;font-size:14px;font-weight:600;display:flex;align-items:center;gap:8px;}" +
   ".pa-search-opt .pa-opt-tag{flex:0 0 auto;font-size:10px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;" +
@@ -58,7 +59,7 @@
   ".pa-search-empty{padding:34px 20px;text-align:center;color:#7f93a4;font-size:14px;}" +
   ".pa-search-empty strong{color:#cfe0ea;}" +
   ".pa-search-foot{display:flex;gap:16px;flex-wrap:wrap;padding:10px 16px;border-top:1px solid rgba(255,255,255,0.09);" +
-  "font-size:11px;color:#5d7080;}" +
+  "font-size:11px;color:#8ba0b1;}" +
   ".pa-search-foot kbd{font:700 10px/1 inherit;color:#90a8ba;background:rgba(255,255,255,0.06);" +
   "border:1px solid rgba(255,255,255,0.14);border-radius:5px;padding:3px 6px;margin-right:4px;}" +
   ".pa-sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);border:0;}" +
@@ -132,6 +133,8 @@
     if (qRaw && title.indexOf(qRaw)===0) s+=30;        // prefix match on full query
     if (qRaw && title.indexOf(qRaw)>=0)  s+=12;
     if (qRaw && keys.indexOf(qRaw)>=0)   s+=40;        // the visitor typed one of the page's own phrases
+    if (qRaw && (Array.isArray(item.keywords)?item.keywords:[]).some(function(k){ return String(k).toLowerCase()===qRaw; })) s+=60; // exactly that phrase
+    if (/documentation-hub\//.test(url)) s*=0.6;       // W-541: the product's own page comes before its page in the documentation
     s += Math.max(0, 12 - title.length/8);             // mild preference for concise titles
     return s * (hits / tokens.length);
   }
@@ -201,7 +204,7 @@
         '</div>' +
         '<div class="pa-search-results" id="pa-search-listbox" role="listbox" aria-label="Search results"></div>' +
         '<div class="pa-search-foot"><span><kbd>\u2191</kbd><kbd>\u2193</kbd> navigate</span><span><kbd>\u21B5</kbd> open</span>'+
-        '<span><kbd>esc</kbd> close</span><span style="margin-left:auto;color:#3f5260;">Pocono AI search</span></div>' +
+        '<span><kbd>esc</kbd> close</span><span style="margin-left:auto;color:#8ba0b1;">Pocono AI search</span></div>' +
         '<div class="pa-sr-only" aria-live="polite"></div>' +
       '</div>';
     document.body.appendChild(overlay);

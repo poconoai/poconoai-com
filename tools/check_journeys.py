@@ -1,0 +1,304 @@
+#!/usr/bin/env python3
+"""tools/check_journeys.py: four visitors, from the home page to what they came for, in a real browser (stage 23).
+
+  1. a buyer (medical practice, law firm, contractor) finds the pilot, its terms, and a form with the interest chosen;
+  2. an investor finds the current stage and asks for materials;
+  3. a patient reaches the fictional portal in two choices, opens a result and sees who can read it;
+  4. a curious visitor sees what the product is, and an example, on the first pages.
+It also checks: every address in sitemap.xml, sitemap.html and the search bar opens; no link or anchor on any page leads
+nowhere; the usual searches put the right page first; pages work while outside services do not answer; signing out
+of the fictional portal and pressing Back shows nothing; what a visitor types is sent nowhere and kept nowhere.
+Runs on the local copy only: every request that would leave this computer is refused and written down.
+Needs Python Playwright and Chrome (CHROME=/path/to/chrome). Ends with 1 when something is not right.
+The application behind a sign-in is not tested here."""
+import html
+import os
+import re
+import sys
+import threading
+from functools import partial
+from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
+from pathlib import Path
+from urllib.parse import unquote, urljoin, urlsplit
+
+from playwright.sync_api import sync_playwright
+
+SITE = Path(__file__).resolve().parent.parent
+trouble, done = [], []
+
+
+class Quiet(SimpleHTTPRequestHandler):
+    def log_message(self, *a):
+        pass
+
+
+def want(cond, what):
+    (done if cond else trouble).append(what)
+    return cond
+
+
+# ------------------------------------------------------------------ files: nothing leads nowhere
+def file_of(path):
+    path = unquote(path).lstrip("/")
+    f = SITE / path if path else SITE / "index.html"
+    if f.is_dir():
+        f = f / "index.html"
+    return f
+
+
+def ids_of(f, cache={}):
+    if f not in cache:
+        t = f.read_text(encoding="utf-8", errors="replace")
+        cache[f] = (t, set(re.findall(r"""\b(?:id|name)\s*=\s*["']([^"']+)["']""", t)))
+    return cache[f]
+
+
+def links():
+    listed = [u.replace("https://poconoai.com", "") for u in re.findall(r"<loc>([^<]+)", (SITE / "sitemap.xml").read_text())]
+    for u in listed:
+        want(file_of(u).is_file(), f"sitemap.xml lists {u}, which does not exist") if not file_of(u).is_file() else None
+    index = re.sub(r"/\*.*?\*/", "", (SITE / "search-index.js").read_text(encoding="utf-8"), flags=re.S)
+    urls = re.findall(r'"?url"?\s*:\s*"([^"]+)"', index)
+    pages = {file_of(u) for u in listed} | {SITE / "404.html", SITE / "patient-demo/index.html"}
+    n = 0
+    targets = [(SITE / "search-index.js", u) for u in urls]
+    for f in sorted(pages):
+        if not f.is_file():
+            continue
+        t = re.sub(r"<!--.*?-->|<script\b.*?</script>", "", ids_of(f)[0], flags=re.S | re.I)
+        targets += [(f, html.unescape(h)) for h in re.findall(r"""<a\b[^>]*?\bhref\s*=\s*["']([^"']*)["']""", t, flags=re.I)]
+        targets += [(f, html.unescape(h)) for h in re.findall(r"""<(?:img|source|video|script|iframe)\b[^>]*?\b(?:src|poster)\s*=\s*["']([^"']+)["']""", t, flags=re.I)]
+    bad = {}
+    for f, h in targets:
+        if re.match(r"(mailto|tel|sms|javascript|data|blob):", h) or h in ("", "#"):
+            continue
+        base = "https://poconoai.com/" + ("" if f.name == "search-index.js" else str(f.relative_to(SITE)))
+        u = urlsplit(urljoin(base, h))
+        if u.netloc != "poconoai.com":
+            continue
+        n += 1
+        to = file_of(u.path)
+        if not to.is_file():
+            bad.setdefault(f"{h}: no such file", []).append(str(f.relative_to(SITE)))
+        elif u.fragment and to.suffix == ".html" and not u.fragment.startswith(("/", ":~:")):
+            text, ids = ids_of(to)
+            if unquote(u.fragment) not in ids and u.fragment != "top" and not re.search(r"""['"]%s['"]""" % re.escape(u.fragment), text):
+                bad.setdefault(f"{h}: no such place on that page", []).append(str(f.relative_to(SITE)))
+    for k, v in sorted(bad.items()):
+        trouble.append(f"{k} (from {len(v)}: {', '.join(v[:3])})")
+    done.append(f"{n} links and pictures on {len(pages)} pages lead somewhere")
+
+
+# ------------------------------------------------------------------ the browser
+SEARCHES = [("patient portal", "/patients.html"), ("my results", "/patients.html"), ("guardian access", "/patients.html"),
+            ("evidence ledger", "/evidence-ledger.html"), ("pricing", "/pricing.html"), ("investors", "/investors.html"),
+            ("contact", "/contact.html"), ("careers", "/careers.html"), ("bill what you built", "/for-contractors.html|/bill-what-you-built.html"),
+            ("law firm pilot", "/law-firm-pilot.html"), ("privacy", "/privacy.html"), ("living echo", "/living-memorials/"),
+            ("dentist", "/for-dentists.html"), ("where the software stands", "/where-we-are.html")]
+SECRET = "Zebulon Quartermain 555-0142"
+
+
+def visitor(browser, base, w, h, scale=1, js=True):
+    ctx = browser.new_context(viewport={"width": w, "height": h}, device_scale_factor=scale, java_script_enabled=js)
+    out = []
+
+    def gate(route):
+        if route.request.url.startswith(base):
+            route.continue_()
+        else:
+            out.append((route.request.method, route.request.url, route.request.post_data or ""))
+            route.abort()
+    ctx.route("**/*", gate)
+    page = ctx.new_page()
+    page.errors = []
+    page.on("pageerror", lambda e: page.errors.append(str(e)[:140]))
+    return ctx, page, out
+
+
+def at(page, base):
+    u = page.url.replace(base, "")
+    return u
+
+
+def press(page, scope, name, where):
+    """Press the first link or button with this name that a visitor can see."""
+    loc = page.locator(scope).get_by_role("link", name=name).or_(page.locator(scope).get_by_role("button", name=name))
+    for i in range(loc.count()):
+        if loc.nth(i).is_visible():
+            loc.nth(i).click()
+            page.wait_for_load_state("load")
+            return True
+    trouble.append(f"{where}: nothing called {name!r} can be seen on {page.url}")
+    return False
+
+
+def menu(page, name, where):
+    """From the menu bar, or from the phone menu when the bar is not there."""
+    bar = page.locator("#desktop-nav")
+    if bar.is_visible():
+        return press(page, "#desktop-nav", name, where)
+    page.locator("#mobile-menu").click()
+    page.wait_for_timeout(400)
+    return press(page, "#mobile-nav-panel", name, where)
+
+
+def first_screen(page):
+    """The words that stand on the first screen, without scrolling."""
+    return page.evaluate("""() => [...document.querySelectorAll('main h1, main h2, main p, main a')].filter(e => { const r = e.getBoundingClientRect();
+        return e.checkVisibility() && r.top >= 0 && r.top < innerHeight; }).map(e => e.textContent.trim().replace(/\\s+/g, ' ')).join(' | ')""")
+
+
+def journeys(browser, base, size, w, h, scale):
+    # 1. buyers
+    for kind, page_of, words, topic in (
+            ("Medical practice", "/for-physicians.html", ["60 days", "month to month"], "medical"),
+            ("Law firm", "/for-attorneys.html", ["pilot"], "legal"),
+            ("Contractor or trade", "/for-contractors.html", ["30-day"], "contractor")):
+        who = f"{size}: {kind}"
+        ctx, page, out = visitor(browser, base, w, h, scale)
+        page.goto(base + "/")
+        if press(page, "main", kind, who):
+            want(at(page, base).startswith(page_of), f"{who}: the home page leads to {page_of}")
+            body = page.inner_text("main")
+            for word in words:
+                want(word.lower() in body.lower(), f"{who}: its page says '{word}'")
+            want(page.locator("#worked-example").count() == 1, f"{who}: its page has a worked example")
+            ask = page.locator(f'main a[href*="contact.html?topic={topic}"]')
+            if want(ask.count() > 0, f"{who}: its page leads to the form with its interest"):
+                page.goto(base + "/" + ask.first.get_attribute("href").lstrip("/"))
+                page.wait_for_timeout(200)
+                chosen = page.evaluate("(() => { const s = document.getElementById('ct-inquiry-type'); return s.options[s.selectedIndex].text; })()")
+                want(page.evaluate("document.getElementById('ct-inquiry-type').selectedIndex") > 0, f"{who}: the form opens with the interest chosen ({chosen})")
+        want(not page.errors, f"{who}: no script error {page.errors[:1]}")
+        ctx.close()
+
+    # 2. an investor
+    who = f"{size}: investor"
+    ctx, page, out = visitor(browser, base, w, h, scale)
+    page.goto(base + "/")
+    if menu(page, "Investors", who):
+        want(at(page, base).startswith("/investors.html"), f"{who}: the menu leads to the investor page")
+        body = page.inner_text("main").lower()
+        want("pre-seed" in body and "pilot" in body, f"{who}: the page states the stage")
+        ask = page.locator('main a[href*="topic=investor"]').first
+        ask.click()
+        page.wait_for_load_state("load")
+        page.wait_for_timeout(200)
+        want("nvest" in page.evaluate("(() => { const s = document.getElementById('ct-inquiry-type'); return s.options[s.selectedIndex].text; })()"), f"{who}: the form opens with investor chosen")
+    ctx.close()
+
+    # 3. a patient: two choices from the home page to the portal
+    who = f"{size}: patient"
+    ctx, page, out = visitor(browser, base, w, h, scale)
+    page.goto(base + "/")
+    if menu(page, "Patients", who):
+        want(at(page, base).startswith("/patients.html"), f"{who}: the menu leads to the patient page")
+        want("not open" in page.inner_text("main").lower() or "not yet" in page.inner_text("main").lower(), f"{who}: the page says that real access is not open")
+        want(page.locator("main form, main input, main textarea").count() == 0, f"{who}: the patient page asks for nothing")
+        go = page.locator('main a[href*="patient-demo"]').first
+        go.click()
+        page.wait_for_selector("html.pd-js")
+        want("/patient-demo/" in page.url, f"{who}: the second choice opens the fictional portal")
+        page.get_by_role("button", name="Enter as the fictional patient").click()
+        page.wait_for_url("**#/home")
+        page.get_by_role("link", name="Open results").click()
+        page.get_by_role("link", name="Open the Hemoglobin A1c result").click()
+        page.wait_for_timeout(200)
+        want("Who can see this result" in page.inner_text("body"), f"{who}: the result says who can see it")
+        page.locator("#pd-exit").click()
+        page.wait_for_url("**#/left")
+        page.go_back()
+        page.wait_for_timeout(300)
+        want("5.4%" not in page.inner_text("body"), f"{who}: Back after leaving shows no result")
+    ctx.close()
+
+    # 4. a curious visitor
+    who = f"{size}: curious visitor"
+    ctx, page, out = visitor(browser, base, w, h, scale)
+    page.goto(base + "/")
+    seen = first_screen(page)
+    want("AI that stays inside your building" in seen and "appliance" in seen, f"{who}: the first screen says what it is")
+    want("See an example" in seen, f"{who}: the first screen offers an example")
+    press(page, "main", "See an example", who)
+    page.wait_for_timeout(500)
+    want("$555" in page.inner_text("main") and page.evaluate("document.getElementById('example').getBoundingClientRect().top < innerHeight"), f"{who}: the example is shown")
+    ctx.close()
+
+
+def searches(browser, base):
+    ctx, page, out = visitor(browser, base, 1280, 800)
+    page.goto(base + "/")
+    for words, right in SEARCHES:
+        page.keyboard.press("Control+k")
+        page.wait_for_selector(".pa-search-overlay.pa-open .pa-search-input")
+        page.fill(".pa-search-input", words)
+        page.wait_for_timeout(250)
+        got = page.evaluate("[...document.querySelectorAll('.pa-search-opt')].slice(0,3).map(a => a.getAttribute('href'))")
+        ok = got and any(got[0].split("#")[0].split("?")[0].endswith(r) for r in right.split("|"))
+        want(ok, f"search '{words}' puts {right} first (got {got[:2]})")
+        page.keyboard.press("Escape")
+        page.wait_for_timeout(120)
+    # what is typed goes nowhere and stays nowhere
+    page.keyboard.press("Control+k")
+    page.fill(".pa-search-input", SECRET)
+    page.wait_for_timeout(300)
+    page.goto(base + "/contact.html")
+    for field in ("ct-name", "ct-org"):
+        page.fill("#" + field, SECRET)
+    page.fill("#ct-email", "zebulon@example.com")
+    page.goto(base + "/patients.html")
+    kept = page.evaluate("JSON.stringify([Object.entries(localStorage), Object.entries(sessionStorage), document.cookie])")
+    word = "zebulon"
+    want(word not in kept.lower(), "what a visitor types is not kept in the browser")
+    want(not any(word in (u + d).lower() for _, u, d in out), "what a visitor types is sent to no other site")
+    ctx.close()
+
+
+def outages(browser, base):
+    """Outside services do not answer in any of these visits (every request that leaves is refused)."""
+    ctx, page, out = visitor(browser, base, 390, 844)
+    for p in ("/", "/solutions.html", "/for-physicians.html", "/contact.html", "/living-memorials/", "/videos.html", "/careers.html"):
+        page.goto(base + p)
+        want(page.locator("h1").first.is_visible(), f"{p} works while outside services do not answer")
+    want(not page.errors, f"no script error while outside services do not answer {page.errors[:2]}")
+    hosts = sorted({urlsplit(u).netloc for _, u, _ in out})
+    query = [u for _, u, _ in out if re.search(r"(name|email|mrn|patient|dob)=", u, re.I)]
+    want(not query, f"no address of another site carries a person's details {query[:2]}")
+    ctx.close()
+    ctx, page, out = visitor(browser, base, 390, 844)
+    for p in ("/patients.html", "/patient-demo/"):
+        page.goto(base + p)
+        page.wait_for_timeout(600)
+    print("   other sites asked from the patient pages:", sorted({urlsplit(u).netloc for _, u, _ in out}) or "none", "| from the other pages:", hosts)
+    ctx.close()
+    ctx, page, out = visitor(browser, base, 390, 844, js=False)
+    for p, link in (("/", "/patients.html"), ("/patients.html", "/patient-demo/"), ("/for-physicians.html", "/contact.html")):
+        page.goto(base + p)
+        want(page.locator(f'main a[href*="{link}"]').first.is_visible(), f"{p} leads to {link} without scripts")
+    ctx.close()
+
+
+def main():
+    links()
+    srv = ThreadingHTTPServer(("127.0.0.1", 0), partial(Quiet, directory=str(SITE)))
+    threading.Thread(target=srv.serve_forever, daemon=True).start()
+    base = f"http://127.0.0.1:{srv.server_address[1]}"
+    with sync_playwright() as pw:
+        b = pw.chromium.launch(executable_path=os.environ.get("CHROME", "/usr/bin/google-chrome"), args=["--no-sandbox"])
+        for size in (("phone 390", 390, 844, 1), ("desktop", 1280, 800, 1)):
+            try:
+                journeys(b, base, *size)
+            except Exception as e:                       # a visitor who gets stuck is a finding, not a crash
+                trouble.append(f"{size[0]}: a visitor got stuck: {str(e)[:220]}")
+        searches(b, base)
+        outages(b, base)
+        b.close()
+    srv.shutdown()
+    for t in trouble:
+        print("NOT RIGHT  " + t)
+    print(f"four journeys at 2 sizes, {len(SEARCHES)} searches, all links: {len(done)} points right, {len(trouble)} not")
+    return 1 if trouble else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

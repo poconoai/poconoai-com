@@ -39,6 +39,10 @@ Run from the site root; each exits 1 with the page and the reason when something
 - `node tools/test_patient_demo.js` and `python3 tools/check_patient_demo.py` — the fictional patient portal in
   `patient-demo/`: its access rules, and a walk through it in a real browser. It is static and separate from the live demo.
 - `python3 tools/check_menu_bar.py` — the menu bar fits between the logo and the buttons at eight window widths.
+- `python3 tools/check_journeys.py` — a buyer, an investor, a patient and a curious visitor get from the home page to what
+  they came for, on a phone and a desktop; every link leads somewhere; the usual searches put the right page first.
+- `python3 tools/check_accessibility.py` (about 4 minutes; or name pages) — contrast, names, headings, keyboard focus and
+  screen edges on every page at six sizes, with the menus and the search window open. Its rules: `tools/accessibility_rules.js`.
 - `node tools/test_live_demo_readiness.js` — `live-demo.js` decides correctly in every state (no status file, coming
   soon, timeout, unreachable, wrong status, unexpected answer, ready).
 
