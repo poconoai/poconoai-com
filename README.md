@@ -38,6 +38,7 @@ Run from the site root; each exits 1 with the page and the reason when something
   a 320 or 360 px phone, a tablet or a 200%-zoom screen on the main pages.
 - `node tools/test_patient_demo.js` and `python3 tools/check_patient_demo.py` — the fictional patient portal in
   `patient-demo/`: its access rules, and a walk through it in a real browser. It is static and separate from the live demo.
+- `python3 tools/check_menu_bar.py` — the menu bar fits between the logo and the buttons at eight window widths.
 - `node tools/test_live_demo_readiness.js` — `live-demo.js` decides correctly in every state (no status file, coming
   soon, timeout, unreachable, wrong status, unexpected answer, ready).
 
