@@ -1,4 +1,4 @@
-/* POCONO AI — Search Index v528 | 247 entries. Every public page is in it; tools/whole_site.py checks that before every push.
+/* POCONO AI — Search Index v529 | 247 entries. Every public page is in it; tools/whole_site.py checks that before every push.
    search.js reads url, title, desc, headings and keywords of each entry; keywords are the words people type that the page itself does not use.
    A new page gets its entry with: python3 tools/whole_site.py --write */
 window.POCONO_SEARCH_INDEX = [
@@ -12,13 +12,12 @@ window.POCONO_SEARCH_INDEX = [
   },
   {
     "url": "daylight.html",
-    "title": "Daylight — A Plan That Fits the Energy You Have Today | Pocono AI",
-    "desc": "For chronic pain, fatigue, low energy, ADHD-style focus changes, disability and caregivers: a three-question check-in, a capacity plan of at most five actions, High-Pain mode, private journal, caregiver sharing. No internet. Free in the Home Node. Purpose and Capacity OS. Beta.",
+    "title": "Daylight — A Plan That Fits the Energy You Have Today",
+    "desc": "Daylight (beta) is for one person whose energy, pain or focus changes through the day: a three-question check-in and a plan of at most five actions.",
     "headings": [
+      "A plan that fits the energy you have today.",
       "How a day works",
       "What it includes",
-      "Yours to keep and share",
-      "Plain limits",
       "How to get Daylight",
       "Questions"
     ],
@@ -32,7 +31,8 @@ window.POCONO_SEARCH_INDEX = [
       "capacity",
       "day planner",
       "spoon theory",
-      "sentinel daylight"
+      "sentinel daylight",
+      "pocono adhd style caregivers high mode private journal caregiver sharing internet free home node purpose"
     ]
   },
   {
@@ -113,15 +113,13 @@ window.POCONO_SEARCH_INDEX = [
   },
   {
     "url": "enterprise.html",
-    "title": "Sentinel Enterprise — A Team Workspace on Your Own Appliance | Pocono AI",
-    "desc": "Team workspace for a small office on its own appliance: team chat, channels, @pm tasks, projects, hours log, bug tracker, tickets, team calendar, document library with versions, browser video and audio calls, consent-only recording, sales board. Enterprise edition. Collaboration, CRM-lite.",
+    "title": "Sentinel Enterprise — A Team Workspace on Your Own Appliance",
+    "desc": "Sentinel Enterprise is a small office's team workspace on a Sentinel Node: chat, tasks, a team calendar, a versioned document library and browser calls.",
     "headings": [
-      "The team's own inbox",
-      "Encrypted on your own box",
+      "Your team’s chat, tasks, calendar and files, on a box in your office.",
       "From a conversation to a task",
+      "The team’s own inbox",
       "What it includes",
-      "Working today",
-      "Plain limits",
       "Works alongside your other products",
       "See it on a configured box",
       "Questions"
@@ -139,19 +137,19 @@ window.POCONO_SEARCH_INDEX = [
       "bug tracker",
       "small business",
       "sentinel enterprise",
-      "crm"
+      "crm",
+      "pocono channels projects hours tickets with versions audio consent only recording sales board edition collaboration lite"
     ]
   },
   {
     "url": "bail-pi.html",
-    "title": "Bail & PI Desk — Case Management for Bail Agencies and PI Firms | Pocono AI",
-    "desc": "For bail bond agencies, bail bondsmen and licensed private investigators (PI): bonds, co-signers, court dates and reminders, forfeiture deadlines, check-ins, payments and receipts, collateral; investigations with chain of custody, signed reports, investigator time and invoices; optional AI case review from the case's own records, every sentence cited. No tracking. Pilot.",
+    "title": "Bail & PI Desk — Case Management for Bail Agencies and PI Firms",
+    "desc": "Bail & PI Desk (pilot) keeps bonds and investigations on a Sentinel Node in your office: one Today list for court dates, deadlines, check-ins and payments.",
     "headings": [
+      "Every court date, deadline and payment on one list, in your own office.",
       "One Today list across every case you may see",
       "Both sides of the office",
-      "Bonds",
-      "Investigations",
-      "AI case review, from the case's own records",
+      "AI case review, from the case’s own records",
       "What it never does",
       "A pilot with one agency at a time",
       "Questions"
@@ -170,7 +168,8 @@ window.POCONO_SEARCH_INDEX = [
       "sentinel bail & pi",
       "sentinel bail",
       "bail and pi",
-      "bail & pi desk"
+      "bail & pi desk",
+      "pocono bond bondsmen licensed investigators signers reminders forfeiture receipts collateral chain custody signed reports invoices optional sentence cited tracking"
     ]
   },
   {
@@ -214,16 +213,17 @@ window.POCONO_SEARCH_INDEX = [
   },
   {
     "url": "bill-what-you-built.html",
-    "title": "Bill What You Built — Find the Extras That Never Made the Invoice | Pocono AI",
-    "desc": "For contractors (electrician, plumber, HVAC, remodelling) and any business that bills for its work: finds unbilled change orders, extras and add-ons in one job's paperwork, each with quoted proof from the contract, customer messages, work tickets and invoices. You decide every item. 30-day contractor pilot. BWYB.",
+    "title": "Bill What You Built — Find the Extras That Never Made the Invoice",
+    "desc": "Bill What You Built reads one job's paperwork and lists work that may not have been billed, each item with quoted proof from the job's own papers.",
     "headings": [
+      "Find the extras your crew did that never made the invoice.",
+      "Bill What You Built demo: coming soon.",
       "The problem",
       "How it works",
       "An example, with made-up paperwork",
       "What it reads",
       "What stays with you",
-      "The contractor pilot",
-      "Questions"
+      "The contractor pilot"
     ],
     "keywords": [
       "bill what you build",
@@ -251,7 +251,8 @@ window.POCONO_SEARCH_INDEX = [
       "revenue leakage",
       "time and materials",
       "daily logs",
-      "sentinel bwyb"
+      "sentinel bwyb",
+      "pocono remodelling business bills finds contract customer messages tickets invoices decide every"
     ]
   },
   {
@@ -315,13 +316,17 @@ window.POCONO_SEARCH_INDEX = [
   {
     "url": "living-memorials/estate-professionals.html",
     "title": "Living Echo for Estate and Fiduciary Professionals",
-    "desc": "Estate plans transfer assets. Living Echo helps estate attorneys, trust counsel, and fiduciary professionals support clients preserving the knowledge, intent, values, and family guidance that assets cannot capture. Attorney review required; not legal advice.",
+    "desc": "Estate plans transfer assets. Living Echo helps an estate attorney's clients preserve the knowledge, intent and values that assets cannot capture.",
     "headings": [
       "Living Echo for Estate and Fiduciary Professionals",
       "Why Estate Professionals Should Care",
       "What Living Echo Adds",
       "Professional Use Cases",
-      "Fiduciary-Aware Guardrails"
+      "Fiduciary-Aware Guardrails",
+      "See the Full Continuity Platform"
+    ],
+    "keywords": [
+      "attorneys trust counsel support preserving family guidance review required legal advice"
     ]
   },
   {
@@ -369,19 +374,15 @@ window.POCONO_SEARCH_INDEX = [
   {
     "url": "living-memorials/enterprise-estate-continuity.html",
     "title": "Enterprise Estate Continuity | Founder & Institutional Memory Preservation | Living Echo",
-    "desc": "Enterprise Estate Continuity preserves founder intent, institutional memory, succession context, operating doctrine, relationship knowledge, decision rationale, and continuity instructions for businesses, estates, fiduciaries, advisors, family enterprises, and key-person-risk situations. Does not replace estate planning, legal documents, executors, trustees, fiduciaries, company operating agreements, or human leadership.",
+    "desc": "Enterprise Estate Continuity keeps founder intent, institutional memory, succession context and instructions for businesses, estates and fiduciaries.",
     "headings": [
-      "estate continuity founder continuity key person risk succession institutional memory business continuity",
       "Enterprise Estate Continuity",
-      "When the Founder or Key Person Is Gone",
+      "What Estate Continuity does today",
+      "Quick answers",
+      "When the Founder or Key Person Is Gone, the Knowledge Often Goes With Them",
       "What Enterprise Estate Continuity Preserves",
-      "Founder Incapacity Planning",
-      "Founder Death Continuity",
-      "Business Succession Memory",
-      "Institutional Knowledge Preservation",
-      "Trustee / Successor Context",
-      "Family Enterprise Continuity",
-      "Key-Person-Risk Documentation",
+      "Built for Continuity-Critical Roles",
+      "Why Sentinel Node Governance Matters Here",
       "What This Does Not Replace"
     ],
     "keywords": [
@@ -393,20 +394,23 @@ window.POCONO_SEARCH_INDEX = [
       "continuity binder",
       "emergency runbook",
       "family business",
-      "sentinel estate continuity"
+      "sentinel estate continuity",
+      "operating doctrine relationship decision rationale advisors enterprises risk situations planning legal documents executors trustees company agreements human leadership"
     ]
   },
   {
     "url": "veteran-node/",
-    "title": "Veteran Node | Pocono AI",
-    "desc": "Veteran Node on a Sentinel Node (beta): a veteran's own binders, drafts that cite the papers, approval by the veteran only. No VA connection; Veterans Crisis Line 988, press 1.",
+    "title": "Veteran Node | Consent-First Coordination for the Veteran Ecosystem",
+    "desc": "Veteran Node helps veterans, families, advocates, nonprofits, employers and trusted partners coordinate their next steps with Action Cards.",
     "headings": [
       "Veteran Node",
-      "Your Binders",
-      "Only the Veteran Approves",
-      "Action Cards",
-      "Current State",
-      "Veterans Crisis Line"
+      "Your records, your binders, your approval.",
+      "Quick answers",
+      "Veteran Node — Live Workflow Demo",
+      "A fragmented ecosystem leaving too much on the veteran.",
+      "Eight capabilities. One working slice. All governed.",
+      "Five principles that are not policy — they are enforcement.",
+      "What Veteran Node is not."
     ],
     "keywords": [
       "veteran",
@@ -419,7 +423,8 @@ window.POCONO_SEARCH_INDEX = [
       "transition",
       "crisis line",
       "sentinel veteran",
-      "veteran node"
+      "veteran node",
+      "pocono beta drafts cite papers only connection press"
     ]
   },
   {
@@ -452,35 +457,39 @@ window.POCONO_SEARCH_INDEX = [
   },
   {
     "url": "start-here.html",
-    "title": "Start Here — Pocono AI in 3 Minutes",
-    "desc": "The fastest path into Pocono AI: what the Sentinel Node is, who it is for (independent clinics and small law firms), how a governed AI workflow runs, and how to start a 60-day pilot. Governance-native, local-first, audit-first.",
+    "title": "Start Here — A 3-Minute Tour for Each Audience",
+    "desc": "New to Pocono AI? Understand what the Sentinel Node is, who it's for, what it costs, and what the 60-day proof-of-value pilot looks like before committing.",
     "headings": [
-      "Start Here",
-      "What is the Sentinel Node",
-      "How it works",
-      "Start a pilot",
-      "For physicians",
-      "For attorneys"
+      "First, the shared definition.",
+      "If you run or advise a medical practice",
+      "If you work with privileged legal material",
+      "If you carry IT, compliance, or operations",
+      "If you are evaluating Pocono AI as an investor or partner",
+      "Didn’t see your role above?",
+      "Ready to go deeper?"
+    ],
+    "keywords": [
+      "minutes fastest path into independent clinics small firms governed workflow runs governance native local audit"
     ]
   },
   {
     "url": "global/",
-    "title": "Global Federated AI Rollout — Local Leadership, Local Law, Local Trust | Pocono AI",
-    "desc": "Pocono AI's federated international model: we are not exporting AI, we are federating it. Local leadership, local law, local trust, and shared governance-native infrastructure for regulated medicine and law. Seeking qualified regional partners across priority regions.",
+    "title": "Global Federated AI Rollout — Local Leadership, Local Law, Local Trust",
+    "desc": "Pocono AI's global model is federated, not exported: local leadership, local law, local trust and a shared AI infrastructure for medicine and law.",
     "headings": [
       "Global Federated AI Rollout",
-      "We are not exporting AI. We are federating it.",
       "Why local leadership matters",
+      "Active country market theses",
       "Regional model",
       "What is shared globally",
       "What is local regionally",
       "Governance structure",
-      "Technical architecture",
-      "Pilot model",
-      "Partnership & ownership models",
-      "Trust is local before it is global"
+      "Technical architecture"
     ],
-    "keywords": "global hub global federated AI local leadership local law local data custody"
+    "keywords": [
+      "global hub global federated AI local leadership local law local data custody",
+      "international exporting federating native regulated seeking qualified partners across priority regions"
+    ]
   },
   {
     "url": "documentation-hub/transparency/",
@@ -599,55 +608,52 @@ window.POCONO_SEARCH_INDEX = [
   },
   {
     "url": "how-it-works.html",
-    "title": "How It Works — Local AI Drafts, Human Review, Audit Trail | Pocono AI",
-    "desc": "How Sentinel Node works in plain language: documents stay in a controlled local environment, the AI retrieves from approved sources and drafts with citations, and a qualified human reviews every output before use.",
+    "title": "How It Works — Local AI Drafts, Human Review, Audit Trail",
+    "desc": "How Sentinel Node works in plain language: documents stay in your office, the AI drafts with citations, and a qualified person reviews every output.",
     "headings": [
+      "How the Sentinel Node works",
       "The workflow, step by step",
-      "Documents enter a controlled local environment",
-      "A draft is produced with citations",
-      "A qualified human reviews",
-      "An audit record is preserved",
-      "Same workflow, different documents"
+      "What stays under your control",
+      "What does not happen",
+      "Same workflow, different documents",
+      "Want the engineering detail?"
+    ],
+    "keywords": [
+      "pocono controlled environment retrieves from approved sources before"
     ]
   },
   {
     "url": "tools-demos.html",
-    "title": "Tools & Demos — Live Sentinel Node Demo, Trial Room & Risk Models | Pocono AI",
-    "desc": "Proof, not toys. The live Sentinel Node RAG demo, the Sentinel Trial Room, and interactive risk, ROI, and compliance tools: liability simulator, operational impact model, shadow IT audit, breach calculator, and what-if scenario engine.",
+    "title": "Tools & Demos — Live Sentinel Node Demo, Trial Room & Risk Models",
+    "desc": "Proof, not toys. Search the library of cited sample answers, explore the Trial Room, and model liability exposure, operational impact and breach cost.",
     "headings": [
-      "Proof, not toys",
-      "Interactive demonstrations",
-      "Live demo — RAG workflow",
-      "Sentinel Trial Room",
-      "Risk & ROI tools",
-      "AI liability exposure simulator",
-      "Operational impact model",
-      "Shadow IT audit",
-      "Breach cost calculator",
-      "What-If scenario engine",
-      "Compliance tools",
-      "Compliance attestation generator",
-      "Trust receipts",
-      "Audit lifecycle"
+      "Proof, not toys.",
+      "Find tools by audience",
+      "For clinics",
+      "For law firms",
+      "For governance",
+      "For investors & strategy",
+      "Three starting points",
+      "\"Show me the system actually working.\""
+    ],
+    "keywords": [
+      "pocono interactive compliance simulator shadow audit calculator what scenario engine"
     ]
   },
   {
     "url": "platform.html",
-    "title": "Sentinel Node Platform — Local AI Inference, RAG & Architecture | Pocono AI",
-    "desc": "The platform overview hub: local inference, private RAG retrieval, zero-exfiltration architecture, data sovereignty, zero telemetry, and hybrid orchestration. How the Sentinel Node runs inside your walls.",
+    "title": "Sentinel Node Platform — Local AI Inference, RAG & Architecture",
+    "desc": "The Pocono AI platform at a glance: local inference, private retrieval from your own documents, data sovereignty and policy-bounded hybrid AI.",
     "headings": [
-      "The Sentinel Node platform",
-      "Sentinel Node overview",
-      "System architecture",
-      "Hardware specifications",
-      "Local AI inference",
-      "Private RAG appliance",
-      "Local vs cloud",
-      "Zero-exfiltration AI",
-      "Data sovereignty",
-      "Zero telemetry",
-      "Hybrid orchestration",
-      "Deployment guide"
+      "The Sentinel Node platform.",
+      "Three starting points",
+      "\"What is the Sentinel Node, in one page?\"",
+      "\"How does it actually run inside my network?\"",
+      "\"What hardware am I actually deploying?\"",
+      "Browse the platform"
+    ],
+    "keywords": [
+      "overview zero exfiltration telemetry orchestration runs walls"
     ]
   },
   {
@@ -1014,14 +1020,16 @@ window.POCONO_SEARCH_INDEX = [
   },
   {
     "url": "solutions.html",
-    "title": "Solutions Overview | Pocono AI, LLC",
-    "desc": "Sovereign local AI for independent medical practices, law firms, and healthcare organizations. On-premises, zero-telemetry.",
+    "title": "Sentinel Node Products & Solutions",
+    "desc": "Every Sentinel Node product in one place, 35 in all: for medical practices, law firms, contractors, any office and the home, each with its stage.",
     "headings": [
-      "For Medical Practices",
-      "For Law Firms",
-      "For Health Systems",
-      "Deployment Options",
-      "Integration"
+      "Sentinel Node products and solutions",
+      "Every product on the Sentinel Node",
+      "Choose the path by buyer problem, not by AI feature.",
+      "Who the Sentinel Node Serves",
+      "What Every Deployment Includes",
+      "The Zero-Integration Deployment Model",
+      "Which Solution Fits Your Practice?"
     ],
     "keywords": [
       "products",
@@ -1033,7 +1041,8 @@ window.POCONO_SEARCH_INDEX = [
       "13 products",
       "all 13 products",
       "product catalog",
-      "sentinel node products"
+      "sentinel node products",
+      "overview pocono sovereign local independent healthcare organizations premises telemetry"
     ]
   },
   {
@@ -1092,15 +1101,19 @@ window.POCONO_SEARCH_INDEX = [
   },
   {
     "url": "sentinel-trial-room.html",
-    "title": "Sentinel Trial Room — Watch Governance Stop Harm Before It Happens | Pocono AI",
-    "desc": "A fictional interactive governance demonstration. Watch a risky AI draft get stopped, audited, and resolved by a human reviewer: evidence gaps surfaced, export blocked until review, reviewer decisions recorded to a local audit chain. Synthetic demonstration data only.",
+    "title": "Sentinel Trial Room™ — Watch Governance Stop Harm Before It Happens",
+    "desc": "Step inside a fictional simulation and watch Sentinel Node stop risky AI output, require human review, record an audit sequence and block an export.",
     "headings": [
-      "Sentinel Trial Room",
+      "Sentinel Trial Room ™",
       "Pick a regulated workflow to put on trial",
       "The input packet, the draft, and the gate",
       "Make the call. Watch it get recorded.",
       "Before and after a governed control surface",
-      "One control surface, five different stakes"
+      "One control surface, five different stakes",
+      "Governance is not a policy document. It is a control surface."
+    ],
+    "keywords": [
+      "pocono interactive demonstration stopped audited resolved reviewer evidence gaps surfaced blocked until decisions local chain synthetic data only"
     ]
   },
   {
@@ -1213,13 +1226,13 @@ window.POCONO_SEARCH_INDEX = [
   },
   {
     "url": "portal.html",
-    "title": "Client Portal | Pocono AI, LLC",
+    "title": "Client Portal",
     "desc": "The Pocono AI client portal is not open yet. It is planned for billing, support requests and documents, with no connection to a customer's Sentinel Node.",
     "headings": [
-      "Support Portal",
-      "Ticket System",
-      "Documentation"
-    ]
+      "Client Portal",
+      "The portal is not open yet"
+    ],
+    "keywords": []
   },
   {
     "url": "patient-advocacy.html",
@@ -1270,15 +1283,17 @@ window.POCONO_SEARCH_INDEX = [
   },
   {
     "url": "investors.html",
-    "title": "Investor Relations | Pocono AI, LLC",
-    "desc": "Pre-seed round open — raising $2 million. Sovereign AI infrastructure for HIPAA-regulated industries. Traction, market data, use of funds.",
+    "title": "Investor Relations",
+    "desc": "Investor Relations, Pocono AI, LLC. Pre-seed round open: raising $2 million for local-first AI infrastructure for clinics and law firms.",
     "headings": [
-      "Pre-Seed Round",
+      "Built to reduce liability exposure , not just deploy AI.",
+      "At a Glance",
+      "The Problem",
+      "Our Solution",
       "Market Opportunity",
-      "Traction",
-      "Use of Funds",
-      "Founding Team",
-      "Contact"
+      "Pricing Model",
+      "Traction & Validation",
+      "Growth Milestones & Path to Revenue"
     ],
     "keywords": [
       "investor",
@@ -1292,26 +1307,30 @@ window.POCONO_SEARCH_INDEX = [
       "round",
       "raise",
       "fundraising",
-      "angel"
+      "angel",
+      "sovereign hipaa regulated industries data funds"
     ]
   },
   {
     "url": "index.html",
-    "title": "Pocono AI | AI That Runs Inside Your Office — No Cloud, No Risk",
-    "desc": "Reclaim 1.5–3 hours per day from EHR work without sending patient data to the cloud. The Sentinel Node runs entirely on your premises.",
+    "title": "Pocono AI — Sentinel Node: Local AI for Practices, Firms, Contractors & Households",
+    "desc": "Sentinel Node: a local AI appliance in your building, with products for medical practices, law firms, contractors, small offices and households.",
     "headings": [
-      "The Sentinel Node",
-      "For Physicians",
-      "For Attorneys",
-      "Why Local AI",
-      "How It Works",
-      "Book a Call"
+      "AI that stays inside your building.",
+      "Watch the film",
+      "Every AI answer keeps a record of what it was given, and what it left out.",
+      "Tell it about your year. It fills in your tax forms.",
+      "The records come to the AI. The AI never goes to the cloud.",
+      "What Sentinel Node is",
+      "Live demos on made-up records: coming soon",
+      "Quick answers"
     ],
     "keywords": [
       "home",
       "pocono ai",
       "homepage",
-      "about pocono ai"
+      "about pocono ai",
+      "runs office risk reclaim hours from work without sending patient data entirely premises"
     ]
   },
   {
@@ -1328,16 +1347,17 @@ window.POCONO_SEARCH_INDEX = [
   },
   {
     "url": "for-physicians.html",
-    "title": "Medical Edition — Local AI for Independent Medical Practices | Pocono AI",
-    "desc": "Eliminate 1.5–3 hours of daily EHR burden with on-premises, zero-exfiltration AI. No cloud. No BAA theater. Real HIPAA compliance.",
+    "title": "Medical Edition — Local AI for Independent Medical Practices",
+    "desc": "Medical Edition (pilot) for independent practices: prior-authorization and appeal packets drafted from the chart, every point cited, approved by a physician.",
     "headings": [
-      "physician doctor medical clinic practice healthcare clinical EHR chart notes physician burnout",
-      "Reclaim 1.5–3 Hours Per Day",
-      "EHR Documentation",
-      "Prior Auth Assistance",
-      "HIPAA Compliance",
-      "How It Works",
-      "Pricing"
+      "Your patients need you. Not your keyboard.",
+      "Did she finish physical therapy?",
+      "See what the AI left out, and put it back.",
+      "Your patients’ records in. Your records out over FHIR.",
+      "Medical Edition demo: coming soon.",
+      "One node. One workflow. Sixty days.",
+      "Cardiology Results Closure Pilot",
+      "What Medical Edition does today"
     ],
     "keywords": [
       "medical",
@@ -1357,7 +1377,8 @@ window.POCONO_SEARCH_INDEX = [
       "sentinel medical",
       "physicians",
       "doctors",
-      "medical practice"
+      "medical practice",
+      "pocono eliminate hours daily burden with premises zero exfiltration cloud theater real compliance"
     ]
   },
   {
@@ -1566,13 +1587,14 @@ window.POCONO_SEARCH_INDEX = [
   },
   {
     "url": "team.html",
-    "title": "Team & Leadership | Pocono AI, LLC",
-    "desc": "The Pocono AI team: Marcus O'Dell (Founder and Visionary Technologist), Micah Yoder (interim CEO, returns to CTO), Justin Hockin (CFO), Talia Teiuliyn (Executive / Operations), Jensen Wirth (Business Development), Brian Teague and Gwen Raub (AI Engineering), Travis Vought (Founding Strategic Advisor), Brian Wirth, Micky Dupree, Dr. Shreyash Kesarwani, and in memory of the late Kaylynn Weikel (VP Patient Relations).",
+    "title": "Team & Leadership",
+    "desc": "Pocono AI is founder-led and is building a small team and advisory network around clinical workflow, governance, operations and local AI infrastructure.",
     "headings": [
+      "Building Pocono AI",
       "Founder / Leadership",
+      "Technology & Engineering",
       "Patient Advocacy / Clinical Outreach",
       "Business Leadership / Advisory",
-      "Founding Strategic Advisor",
       "Strategic Communications",
       "Clinical Innovation & Systems Partner"
     ],
@@ -1601,7 +1623,8 @@ window.POCONO_SEARCH_INDEX = [
       "chief technology wizard",
       "technology wizard",
       "interim ceo",
-      "we're hiring"
+      "we're hiring",
+      "visionary technologist returns development travis vought founding advisor micky dupree shreyash kesarwani memory late relations"
     ]
   },
   {
@@ -1938,7 +1961,7 @@ window.POCONO_SEARCH_INDEX = [
   {
     "url": "global/europe/",
     "title": "Pocono AI Europe — Local AI for Data Sovereignty and Regulated Trust",
-    "desc": "Pocono AI Europe explores local-first, governed AI for data sovereignty, regulated professional workflows, human review, and audit-ready trust aligned with GDPR and…",
+    "desc": "Pocono AI Europe explores local-first, governed AI: data sovereignty, regulated professional work, human review and a record that can be reviewed.",
     "headings": [
       "Europe does not need uncontrolled AI workflows that export sensitive data.",
       "The European context: regulation is not a barrier. It is the design requirement.",
@@ -1949,7 +1972,10 @@ window.POCONO_SEARCH_INDEX = [
       "Partner invitation",
       "Sources and further reading"
     ],
-    "keywords": "Europe data sovereignty GDPR EU AI Act Schrems II EDPB local AI governed AI regulated workflows cross-border data transfer professional responsibility human review audit trail medical legal practice"
+    "keywords": [
+      "Europe data sovereignty GDPR EU AI Act Schrems II EDPB local AI governed AI regulated workflows cross-border data transfer professional responsibility human review audit trail medical legal practice",
+      "ready aligned with"
+    ]
   },
   {
     "url": "global/taiwan/",
@@ -2089,14 +2115,14 @@ window.POCONO_SEARCH_INDEX = [
     "headings": [
       "The engagement sequence, not a sales sequence."
     ],
-    "keywords": ""
+    "keywords": []
   },
   {
     "url": "transparency.html",
     "title": "Transparency Declaration",
     "desc": "Pocono AI transparency declaration: zero telemetry, no analytics scripts, no tracking pixels, no advertising cookies. YouTube video embeds disclosed. Audited each release.",
     "headings": [
-      "Transparency Declaration — v528",
+      "Transparency Declaration — v529",
       "Zero-Telemetry Declaration",
       "YouTube Embeds — Disclosed",
       "Google Forms — Disclosed Inquiry Channel",
@@ -2179,25 +2205,18 @@ window.POCONO_SEARCH_INDEX = [
     ]
   },
   {
-    "title": "Sentinel Node — Drafting & Engineering Edition",
     "url": "engineering-drafting/",
-    "desc": "Governed AI for engineering and drafting teams: drawings, specifications, redlines, RFIs, submittals, change orders, revision comparison, discrepancy reports, CAD/BIM-adjacent documentation, QA/QC checklists, and project record custody. Local-first custody, human review, zero telemetry, audit trails. Documentation and workflow support — not autonomous engineering judgment, not a licensed engineering, architecture, or surveying service.",
+    "title": "Sentinel Node — Drafting & Engineering Edition | Governed AI for Drawings, Specs, and Project Knowledge",
+    "desc": "Drafting & Engineering Edition (beta) of Sentinel Node: project records with documents and DXF drawing text, and drafts from three engineering templates.",
     "headings": [
-      "engineering drafting CAD BIM technical documentation redline RFI submittal specifications drawings",
-      "sentinel sentinel node local AI zero telemetry on-premises appliance governed AI private AI",
       "Sentinel Node — Drafting & Engineering Edition",
-      "Redline summaries",
-      "RFI draft assistance",
-      "Submittal packet summaries",
-      "Specification lookup",
-      "Revision comparison",
-      "Change-order support",
-      "Discrepancy reports",
-      "CAD/BIM-adjacent documentation",
-      "QA/QC checklist assistance",
-      "Project record custody",
-      "What It Does Not Do",
-      "Human Review and Responsible Charge"
+      "Engineering & Drafting at a Glance",
+      "What the Engineering Edition does today",
+      "Quick answers",
+      "Where Engineering Time Gets Lost",
+      "A Governed AI Layer Around Engineering Documentation",
+      "Where Firms Want Help Next",
+      "What It Does Not Do"
     ],
     "keywords": [
       "engineering",
@@ -2212,7 +2231,8 @@ window.POCONO_SEARCH_INDEX = [
       "engineering / drafting",
       "engineering and drafting",
       "drafting & engineering",
-      "design-build"
+      "design-build",
+      "teams specifications redlines rfis submittals change orders revision comparison discrepancy reports adjacent checklists record custody local first human review zero telemetry audit trails workflow support autonomous judgment licensed architecture surveying service"
     ]
   },
   {
@@ -2572,7 +2592,7 @@ window.POCONO_SEARCH_INDEX = [
   {
     "url": "global/index.html",
     "title": "Global Federated AI Rollout — Local Leadership, Local Law, Local Trust",
-    "desc": "Pocono AI's global model is federated, not exported: local leadership, local law, local trust, and a shared governance-native AI infrastructure for medicine, law, and…",
+    "desc": "Pocono AI's global model is federated, not exported: local leadership, local law, local trust and a shared AI infrastructure for medicine and law.",
     "headings": [
       "Global Federated AI Rollout",
       "Why local leadership matters",
@@ -2583,7 +2603,9 @@ window.POCONO_SEARCH_INDEX = [
       "Governance structure",
       "Technical architecture"
     ],
-    "keywords": "federated AI, governance-native AI, local-first AI, regional AI partnership, regulated AI infrastructure, sovereign AI medicine law, global AI rollout, Pocono AI"
+    "keywords": [
+      "federated AI, governance-native AI, local-first AI, regional AI partnership, regulated AI infrastructure, sovereign AI medicine law, global AI rollout, Pocono AI"
+    ]
   },
   {
     "url": "fragmented-legal-information.html",
@@ -2639,8 +2661,8 @@ window.POCONO_SEARCH_INDEX = [
   },
   {
     "url": "day-one-deployment.html",
-    "title": "Day One Deployment Guide — Sentinel Node",
-    "desc": "What happens when the Sentinel Node arrives on-site. Plain-language guide to hardware setup, document ingestion, staff training, governance, and human review for medical…",
+    "title": "Day One Deployment: Hardware, Training & Governance",
+    "desc": "What happens when the Sentinel Node arrives: a plain-language guide to hardware setup, document ingestion, staff training, governance and human review.",
     "headings": [
       "What Happens on Day One",
       "Clean Data In. Cited Answers Out.",
@@ -2650,7 +2672,10 @@ window.POCONO_SEARCH_INDEX = [
       "Training Library",
       "Ready to see what deployment looks like in your environment?"
     ],
-    "keywords": "Sentinel Node deployment, on-premises AI deployment, local AI deployment guide, healthcare AI deployment, legal AI deployment, document ingestion AI, AI staff training, AI governance audit, human-in-t"
+    "keywords": [
+      "Sentinel Node deployment, on-premises AI deployment, local AI deployment guide, healthcare AI deployment, legal AI deployment, document ingestion AI, AI staff training, AI governance audit, human-in-t",
+      "site medical"
+    ]
   },
   {
     "url": "day-in-the-clinic.html",
@@ -2705,13 +2730,14 @@ window.POCONO_SEARCH_INDEX = [
     "keywords": "Sentinel Node deployment topology, on-prem AI appliance, local AI infrastructure, signed updates, fail-safe AI, healthcare AI deployment, law firm AI infrastructure, Pocono AI"
   },
   {
-    "title": "Contact Pocono AI — Pilot, Partner, and Investor Conversations",
     "url": "contact.html",
-    "desc": "Founder-direct contact. Medical and law-firm pilot conversations, technical partnerships, investor materials, and the Pocono AI interest list. Easton, PA — afternoons Eastern.",
+    "title": "Contact Pocono AI — Pilot, Partner, and Investor Conversations",
+    "desc": "Founder-direct contact. Medical and law-firm pilot conversations, technical partnerships, investor materials. Easton, PA — afternoons Eastern.",
     "headings": [
       "Start a Serious Conversation",
       "Warm the Net — Pocono AI Interest List",
-      "beta interest list warm the net contact inquiry pilot signup early access partner advisor investor lender referral"
+      "Seven routes. All of them serious.",
+      "Send a message"
     ],
     "keywords": [
       "contact",
@@ -2939,7 +2965,7 @@ window.POCONO_SEARCH_INDEX = [
   {
     "url": "installer-training.html",
     "title": "Installer Training: Deployment, Local Controls, and Handoff Readiness",
-    "desc": "Installer training for Sentinel Node deployment: pre-install readiness, hardware custody, local network, approved sources, egress verification, audit log, Day Zero/Day…",
+    "desc": "Installer training for Sentinel Node: readiness before the visit, custody of the hardware, the local network, approved sources, audit log and go-live.",
     "headings": [
       "Installer Training: Deployment, Local Controls, and Handoff Readiness",
       "Who This Training Is For",
@@ -2950,7 +2976,9 @@ window.POCONO_SEARCH_INDEX = [
       "Model, Retrieval, and No-External-Dependency Audit",
       "Audit Log Verification"
     ],
-    "keywords": "installer training deployment training installer checklist deployment handoff egress verification no external dependencies local only operation hardware custody network configuration approved sources audit log go/no-go checklist Day Zero Day One MSP deployment partner technical partner"
+    "keywords": [
+      "installer training deployment training installer checklist deployment handoff egress verification no external dependencies local only operation hardware custody network configuration approved sources audit log go/no-go checklist Day Zero Day One MSP deployment partner technical partner"
+    ]
   },
   {
     "url": "customer-training.html",
@@ -2970,8 +2998,8 @@ window.POCONO_SEARCH_INDEX = [
   },
   {
     "url": "training.html",
-    "title": "Training Hub — Customer Training and Installer Training",
-    "desc": "Sentinel Node Training & Deployment Readiness: pilot training structure, installer readiness, end-user safety guidance, human-review reinforcement, bad-output workflow…",
+    "title": "Sentinel Node Training & Deployment Readiness",
+    "desc": "Sentinel Node training: pilot structure, installer readiness, safety for the people who use it, human review, and what to do when an output is wrong.",
     "headings": [
       "Training is Part of the Safety Architecture",
       "Training is split into two distinct tracks",
@@ -2982,12 +3010,15 @@ window.POCONO_SEARCH_INDEX = [
       "End User Readiness",
       "Human Review Is Required"
     ],
-    "keywords": "training hub customer training installer training deployment training pilot training responsible reviewer patient packet prior authorization denial response H&P document chaos bad output drill missing evidence installer checklist egress verification no external dependencies deployment handoff"
+    "keywords": [
+      "training hub customer training installer training deployment training pilot training responsible reviewer patient packet prior authorization denial response H&P document chaos bad output drill missing evidence installer checklist egress verification no external dependencies deployment handoff",
+      "guidance reinforcement workflow"
+    ]
   },
   {
     "url": "sentinel-node/installation-simulator.html",
     "title": "Sentinel Node Installation Simulator",
-    "desc": "Walk through how Sentinel Node deploys local-first AI into regulated practices: network discovery, isolated subnet/VLAN planning, firewall rules, approved-source loading…",
+    "desc": "Walk through a Sentinel Node installation: network discovery, an isolated subnet or VLAN, firewall rules, approved sources, human review and go-live.",
     "headings": [
       "Pocono AI Sentinel Node Training Installer Simulation",
       "Configuration Practice — Install Rehearsal",
@@ -2997,7 +3028,10 @@ window.POCONO_SEARCH_INDEX = [
       "Preflight Checklist & Install Emulator",
       "Full Simulator Transcript"
     ],
-    "keywords": "Sentinel Node Installation Simulator installation simulator network discovery DHCP discovery DHCP preflight isolated subnet VLAN router firewall UniFi Meraki FortiGate SonicWall pfSense Netgate firewall rules trust boundary appliance bootstrap approved-source loading approved source ingestion human review draft-only AI audit trail go-live report MSP training pilot deployment local AI deployment zero telemetry approved-source retrieval ingestion pipeline OCR chunking embedding vector database hybrid retrieval citation draft workspace reviewer roles approval states SHA-256 hash chain immutable audit log verification tests launch modes investor overview MSP training pilot site internal installer deployment rehearsal Configuration Practice Mode practice mode subnet planning VLAN planning DHCP reservation static IP audit verification go-live readiness readiness check pass warning critical do not deploy needs review guided walkthrough manual mode adjustable pacing slow speed controls pause WatchGuard Firebox Sophos Firewall Palo Alto Networks PAN-OS verification engine flat network safe baseline common failure"
+    "keywords": [
+      "Sentinel Node Installation Simulator installation simulator network discovery DHCP discovery DHCP preflight isolated subnet VLAN router firewall UniFi Meraki FortiGate SonicWall pfSense Netgate firewall rules trust boundary appliance bootstrap approved-source loading approved source ingestion human review draft-only AI audit trail go-live report MSP training pilot deployment local AI deployment zero telemetry approved-source retrieval ingestion pipeline OCR chunking embedding vector database hybrid retrieval citation draft workspace reviewer roles approval states SHA-256 hash chain immutable audit log verification tests launch modes investor overview MSP training pilot site internal installer deployment rehearsal Configuration Practice Mode practice mode subnet planning VLAN planning DHCP reservation static IP audit verification go-live readiness readiness check pass warning critical do not deploy needs review guided walkthrough manual mode adjustable pacing slow speed controls pause WatchGuard Firebox Sophos Firewall Palo Alto Networks PAN-OS verification engine flat network safe baseline common failure",
+      "deploys first into regulated practices"
+    ]
   },
   {
     "url": "push-button-deliverables.html",
@@ -3053,29 +3087,23 @@ window.POCONO_SEARCH_INDEX = [
   },
   {
     "url": "rehability/marcus-memory-helper/",
-    "title": "Marcus's Memory Helper — First Rehability Plugin | Pocono AI",
-    "desc": "Marcus's Memory Helper is the first Rehability plugin: six local-first assistive tools available now. Pain Episode Capture records pain level, location, triggers, and what helped before you forget. Medical Appointment Prep turns recent notes into a structured visit package. Doctor/Advocate Letter Builder drafts letters to pain doctors, hospitals, and patient advocates. Medication/Treatment Trial Tracker logs what you tried, dosing, effects, and side effects. Daily Memory Log captures what happened and what's next. Conversation/Call Summary turns rough notes into structured action items. All tools: local storage, no cloud calls, human review required on all exports, non-medical boundary.",
+    "title": "Marcus's Memory Helper — First Rehability Plugin",
+    "desc": "Marcus's Memory Helper: six local-first tools for pain capture, appointment prep, medication, letters, a daily log and call summaries.",
     "headings": [
-      "pain episode capture appointment prep medication tracker letter builder daily log call summary",
-      "A plugin under Sentinel Home Rehability",
-      "Designed for hard days",
-      "Six tools built and available",
-      "Pain Episode Capture",
-      "Medical Appointment Prep",
-      "Doctor Advocate Letter Builder",
-      "Medication Treatment Trial Tracker",
-      "Daily Memory Log",
-      "Conversation Call Summary",
-      "Planned tools",
-      "Who's Who planned next plugin",
-      "Local AI your device your data",
-      "Who should reach out"
+      "🧠 Marcus's Memory Helper",
+      "A plugin under Sentinel Home / Rehability.",
+      "Designed for hard days.",
+      "Six tools. Built and available.",
+      "Planned tools.",
+      "Local AI. Your device. Your data.",
+      "Who should reach out."
     ],
     "keywords": [
       "memory helper",
       "marcus memory helper",
       "memory aid",
-      "reminders"
+      "reminders",
+      "pocono assistive episode records level location triggers what helped before forget medical turns recent notes into structured visit package doctor advocate letter builder drafts doctors hospitals patient advocates treatment trial tracker logs tried dosing effects side captures happened next conversation summary rough action items storage cloud calls human review required exports boundary"
     ]
   },
   {
@@ -3099,8 +3127,8 @@ window.POCONO_SEARCH_INDEX = [
   },
   {
     "url": "plain.html",
-    "title": "Pocono AI, in plain language | poconoai.com",
-    "desc": "Pocono AI explained in plain language for investors, doctors, nurses, and lawyers. No jargon. No acronyms. Just what it does, how it works, and what it means...",
+    "title": "Pocono AI, in plain language",
+    "desc": "Pocono AI explained in plain language for investors, doctors, nurses and lawyers: what it does, how it works and what it means for you. No jargon.",
     "headings": [
       "Pocono AI, in plain language",
       "What this business does, in plain English",
@@ -3119,20 +3147,23 @@ window.POCONO_SEARCH_INDEX = [
       "how it works",
       "for investors",
       "for doctors",
-      "for lawyers"
+      "for lawyers",
+      "poconoai acronyms just"
     ]
   },
   {
     "url": "sitemap.html",
-    "title": "Sitemap | Pocono AI, LLC",
+    "title": "Sitemap",
     "desc": "Full sitemap for Pocono AI — all pages, research briefs, whitepapers, and resources for sovereign on-premises AI infrastructure.",
     "headings": [
       "Site Directory",
       "Home",
       "Start Here",
-      "Documentation Hub",
-      "Solutions — Overview",
-      "Solutions — Medical Practices"
+      "All Products",
+      "Products — Regulated Practices",
+      "Products — Trades and Firms",
+      "Products — Any Office",
+      "Products — At Home"
     ],
     "keywords": [
       "sitemap",

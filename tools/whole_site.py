@@ -7,7 +7,8 @@ It goes through every page and checks that
   3. every page has the search bar (the games do not: there the keyboard belongs to the game),
   4. every public page is in sitemap.xml, and nothing else,
   5. every public page is on the page sitemap.html, and the number in its heading is right,
-  6. every link inside the site leads to something that exists, down to the part of a page.
+  6. every link inside the site leads to something that exists, down to the part of a page,
+  7. no page's description breaks off in the middle of a sentence.
 It ends with 1 when something is not right. With --write it first adds what is missing to the search list and corrects the numbers and days.
 A page is public when it is a whole page, does not send the reader on, does not ask search engines to stay away, and is its own canonical address."""
 import html
@@ -98,6 +99,7 @@ list_ = m[m.index("<!-- SITEMAP:GENERATED START -->"):m.index("<!-- SITEMAP:GENE
 shown = [address(h.lstrip("./")) for h in re.findall(r'<li><a href="([^"#?:]+)(?:#[^"]*)?"', list_)]
 trouble += [f"not on the sitemap page: {r['page']}" for r in public if r["url"] not in shown]
 trouble += [f"on the sitemap page, but not there: {u}" for u in shown if u not in files and (u + "index.html") not in files]
+trouble += [f"twice on the sitemap page: {u or 'index.html'}" for u in sorted(set(shown)) if shown.count(u) > 1]
 if WRITE:
     m = re.sub(r"Every page on poconoai\.com — \d+ entries", f"Every page on poconoai.com — {len(shown)} entries", m)
     page.write_text(m, encoding="utf-8")
@@ -124,6 +126,10 @@ for r in whole:
             seen.add((h, "leads nowhere", r["page"]))
         elif part and to.endswith(".html") and part not in ids.get(to, set()) and part != "top" and to not in opens_itself:
             seen.add((h, "that part of the page is not there", r["page"]))
+
+# 7. a description that breaks off in the middle of a sentence
+trouble += [f"the description breaks off: {r['page']}" for r in whole if not r["onward"] and re.search(r"(…|\.\.\.)$", r["desc"])]
+
 by = {}
 for h, why, p in sorted(seen):
     by.setdefault((h, why), []).append(p)
