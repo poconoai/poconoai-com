@@ -41,6 +41,7 @@ const SITE_ROOT    = path.resolve(__dirname, '..');
 const PARTIALS_DIR = path.join(SITE_ROOT, 'partials');
 
 const SKIP_DIRS = new Set([
+  'patient-demo',
   'partials', 'tools', 'node_modules', '.git',
   'output', 'outputs', 'build', 'dist', 'archive', 'backup', '_site', 'packages',
   'achive',             // 2026-12: misspelled archive folder, frozen like archive/

@@ -36,6 +36,8 @@ Run from the site root; each exits 1 with the page and the reason when something
   (`sn/tools/public_product_manifest.py --out …/data/product-manifest.json`). Never edit the manifest by hand.
 - `python3 tools/check_phone_layout.py` (v432; needs Python Playwright and Chrome) — no text runs past the side of
   a 320 or 360 px phone, a tablet or a 200%-zoom screen on the main pages.
+- `node tools/test_patient_demo.js` and `python3 tools/check_patient_demo.py` — the fictional patient portal in
+  `patient-demo/`: its access rules, and a walk through it in a real browser. It is static and separate from the live demo.
 - `node tools/test_live_demo_readiness.js` — `live-demo.js` decides correctly in every state (no status file, coming
   soon, timeout, unreachable, wrong status, unexpected answer, ready).
 
@@ -46,7 +48,7 @@ Switching the demo: `python3 tools/live_demo_switch.py soon|live` changes the li
 
 ## Pages the build does not touch
 
-Self-contained families keep their own header and footer and are edited by hand: `documentation-hub/`, `global/`,
+Self-contained families keep their own header and footer and are edited by hand: `documentation-hub/`, `global/`, `patient-demo/`,
 `living-memorials/`, `sentinel-home/`, `engineering-drafting/`, `games/`, `archive/`, `achive/`. Single files skipped on
 purpose: `404.html`, `header.html`, `plain.html`, `portal.html`, `playground.html`, `resonance-mandala.html`,
 `empire-v2.html`. The list lives in `SKIP_DIRS` / `SKIP_FILES` at the top of `tools/build-partials.js`.

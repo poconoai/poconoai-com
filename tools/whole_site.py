@@ -23,7 +23,7 @@ SITE = Path(__file__).resolve().parent.parent
 BASE = "https://poconoai.com/"
 WRITE = "--write" in sys.argv
 STAMP = re.compile(r"<!-- v(\d+) (\d{4}-\d\d-\d\d) \S+-full-site-stamp -->")
-NO_SEARCH = ("games/", "assets/games/", "homestead.html", "local-ai-empire-v2.html", "404.html")           # the keyboard belongs to the game; the page for a wrong address has its own links
+NO_SEARCH = ("patient-demo/", "games/", "assets/games/", "homestead.html", "local-ai-empire-v2.html", "404.html")           # the keyboard belongs to the game; the page for a wrong address has its own links
 
 
 def clean(s):

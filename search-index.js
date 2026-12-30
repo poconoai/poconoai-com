@@ -1,4 +1,4 @@
-/* POCONO AI — Search Index v535 | 247 entries. Every public page is in it; tools/whole_site.py checks that before every push.
+/* POCONO AI — Search Index v536 | 249 entries. Every public page is in it; tools/whole_site.py checks that before every push.
    search.js reads url, title, desc, headings and keywords of each entry; keywords are the words people type that the page itself does not use.
    A new page gets its entry with: python3 tools/whole_site.py --write */
 window.POCONO_SEARCH_INDEX = [
@@ -4126,6 +4126,45 @@ window.POCONO_SEARCH_INDEX = [
     "keywords": [
       "new boxes 2026",
       "pocono"
+    ]
+  },
+  {
+    "url": "patients.html",
+    "title": "Patient Portal: Patients & Families",
+    "desc": "How a patient portal on Sentinel Node works, who can see a record, and a fictional portal you can try. Real patient access is not open yet.",
+    "headings": [
+      "Who can see what",
+      "My results",
+      "Guardian access",
+      "Only by an invitation from your practice",
+      "Help"
+    ],
+    "keywords": [
+      "patient portal",
+      "my results",
+      "guardian access",
+      "patient sign in",
+      "patient login",
+      "family",
+      "proxy",
+      "my record",
+      "test results",
+      "caregiver"
+    ]
+  },
+  {
+    "url": "patient-demo/",
+    "title": "Try the Fictional Patient Portal",
+    "desc": "Made-up people and records. Look around as a patient or a guardian. No sign-in, nothing to type.",
+    "headings": [
+      "Released result",
+      "Appointments",
+      "Messages"
+    ],
+    "keywords": [
+      "patient portal demo",
+      "portal demonstration",
+      "fictional portal"
     ]
   }
 ];
