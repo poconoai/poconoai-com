@@ -1227,7 +1227,7 @@ window.POCONO_SEARCH_INDEX = [
   {
     "url": "patient-advocacy.html",
     "title": "AI & Prior Auth Cost Patients | Pocono AI Research",
-    "desc": "29% of physicians report a serious adverse event from prior auth delays. 8% report a patient death. The human cost of administrative burden.",
+    "desc": "In the AMA's 2024 survey, 29% of physicians said prior authorization led to a serious adverse event for a patient. The human cost of administrative burden, with sources.",
     "headings": [
       "The Human Cost",
       "Prior Auth Delays",
@@ -1398,25 +1398,25 @@ window.POCONO_SEARCH_INDEX = [
   {
     "url": "law-firm-pilot.html",
     "title": "AI Diligence That Law Firms Can Trust — Pocono AI Pilot",
-    "desc": "Dedicated law firm pilot landing page. Local AI appliance for confidentiality-sensitive practice. 30-60 day pilot deployment. Attorney-client privilege protection. Zero cloud telemetry. Small law firm AI, boutique law firm pilot, on-premise legal AI, AI document review, privilege protected.",
+    "desc": "Dedicated law firm pilot landing page. Local AI appliance for confidentiality-sensitive practice. Typically pilot-ready in 30 to 60 days; pilot results in about 12 weeks. Attorney-client privilege protection. Zero cloud telemetry. Small law firm AI, boutique law firm pilot, on-premise legal AI, AI document review, privilege protected.",
     "headings": [
       "AI Diligence That Law Firms Can Trust",
       "Local AI Faster Review Privilege Intact",
       "Why Law Firms Choose Pocono AI",
       "100% Local Processing",
       "Privilege by Architecture",
-      "You Own the Infrastructure",
-      "Pilot Timeline 30 to 60 Days",
+      "An Appliance in Your Firm",
+      "Pilot Timeline About 12 Weeks",
       "Pilot Discussion"
     ]
   },
   {
     "url": "ehr-burden-research.html",
     "title": "EHR Documentation Burden — 5.9 Hours | Pocono AI Research",
-    "desc": "Sinsky et al. documented 5.9 hours of daily EHR burden per physician. Full citation, research context, clinical implications.",
+    "desc": "Arndt et al. documented 5.9 hours of daily EHR burden per physician. Full citation, research context, clinical implications.",
     "headings": [
       "The 5.9-Hour Finding",
-      "Sinsky et al. 2016",
+      "Arndt et al. 2017",
       "Clinical Implications",
       "The Pocono AI Response",
       "Prior Authorization Compounding"
