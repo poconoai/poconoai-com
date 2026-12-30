@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en"><!-- v539 2026-12-30 old_price_sheets-full-site-stamp -->
+<html lang="en"><!-- v540 2026-12-30 readable_and_reachable-full-site-stamp -->
 <head>
 <script>
 (function(){'use strict';if(window.playablesSDK)return;var H='playablesGameEventHandler',A='_MetaPlayablesBridge',R=3,gs=false,fs=false,es=false,fc=0,oRAF=window.requestAnimationFrame;function hI(){return!!(window.webkit&&window.webkit.messageHandlers&&window.webkit.messageHandlers[H])}function hA(){return!!(window[A]&&typeof window[A].postEvent==='function')}function iI(){return!!(window.parent&&window.parent!==window)}function sE(n,p){var m={type:n,payload:p||{},timestamp:Date.now()};if(hI()){try{window.webkit.messageHandlers[H].postMessage(m)}catch(e){}return}if(hA()){try{var x=p||{};x.__secureToken=window.__fbAndroidBridgeAuthToken||'';x.timestamp=m.timestamp;window[A].postEvent(n,JSON.stringify(x))}catch(e){}return}if(iI()){try{window.parent.postMessage(m,'*')}catch(e){}return}}function oF(){if(gs)return;fc++;if(fc>=R){gs=true;sE('game_ready',{frame_count:fc,detected_at:Date.now()});return}oRAF.call(window,oF)}if(oRAF){window.requestAnimationFrame=function(c){if(!gs){return oRAF.call(window,function(t){fc++;if(fc>=R&&!gs){gs=true;sE('game_ready',{frame_count:fc,detected_at:Date.now()})}c(t)})}return oRAF.call(window,c)}}function sF(){var ev=['touchstart','mousedown','keydown'];function oFI(){if(fs)return;fs=true;sE('user_interaction_start',null);for(var i=0;i<ev.length;i++)document.removeEventListener(ev[i],oFI,true)}for(var i=0;i<ev.length;i++)document.addEventListener(ev[i],oFI,true)}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',sF);else sF();window.playablesSDK={complete:function(s){sE('game_ended',{score:s,completed:true})},error:function(m){if(es)return;es=true;sE('error',{message:m||'Unknown error',auto_captured:false})},sendEvent:function(n,p){if(!n||typeof n!=='string')return;sE(n,p)}};if(oRAF)oRAF.call(window,oF)})();
@@ -12,7 +12,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Local AI Empire v3 — Pocono AI Sentinel Defense", "url": "https://poconoai.com/local-ai-empire-v2.html", "isPartOf": {"@id": "https://poconoai.com/#website"}, "publisher": {"@id": "https://poconoai.com/#organization"}, "inLanguage": "en-US", "description": "Sovereign on-premises AI for independent medical practices and law firms. Zero data exfiltration. Zero telemetry. On an appliance in your office. Defend the Sentinel Node."}</script>
 <link rel="canonical" href="https://poconoai.com/local-ai-empire-v2.html">
-<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="Sovereign on-premises AI for independent medical practices and law firms. Zero data exfiltration. Zero telemetry. On an appliance in your office. Defend the Sentinel Node.">
 <meta name="keywords" content="Pocono AI, Sentinel Node, zero exfiltration, zero telemetry, vendor lock, cloud liability, local AI, sovereign AI, on-premises AI">
 <style>
@@ -37,7 +37,7 @@ canvas{display:block;position:absolute;top:0;left:0;width:100%;height:100%}
 #splash{position:fixed;inset:0;background:radial-gradient(ellipse at 50% 20%,#071e2e 0%,#020c14 60%,#000 100%);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;z-index:100;padding:20px}
 .splash-logo{font-size:clamp(11px,2vw,15px);letter-spacing:6px;text-transform:uppercase;color:#38bdf8;margin-bottom:8px;font-family:'Courier New',monospace}
 #splash h1{font-size:clamp(28px,6vw,58px);margin:0 0 6px;font-weight:900;text-transform:uppercase;letter-spacing:4px;background:linear-gradient(135deg,#22d3ee 0%,#3b82f6 50%,#22d3ee 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;filter:drop-shadow(0 0 20px rgba(34,211,238,.5))}
-.splash-sub{font-size:clamp(10px,1.5vw,13px);letter-spacing:3px;color:#475569;text-transform:uppercase;margin-bottom:16px}
+.splash-sub{font-size:clamp(10px,1.5vw,13px);letter-spacing:3px;color:#7e8896;text-transform:uppercase;margin-bottom:16px}
 .splash-story{max-width:560px;font-size:clamp(13px,1.8vw,15px);color:#94a3b8;line-height:1.7;margin:0 auto 24px;padding:16px 20px;border:1px solid rgba(34,211,238,.15);border-radius:8px;background:rgba(0,0,0,.4)}
 .splash-story strong{color:#22d3ee}
 .splash-threats{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-bottom:24px;max-width:600px}
@@ -50,7 +50,7 @@ canvas{display:block;position:absolute;top:0;left:0;width:100%;height:100%}
 .btnPlay::before{content:'';position:absolute;inset:0;background:linear-gradient(45deg,transparent,rgba(34,211,238,.1),transparent);transform:translateX(-100%);transition:transform .4s}
 .btnPlay:hover::before{transform:translateX(100%)}
 .btnPlay:hover{background:rgba(14,165,233,.2);color:#fff;box-shadow:0 0 40px rgba(14,165,233,.7)}
-.splash-controls{margin-top:18px;font-size:11px;color:#334155;letter-spacing:2px;text-transform:uppercase}
+.splash-controls{margin-top:18px;font-size:11px;color:#7e8794;letter-spacing:2px;text-transform:uppercase}
 
 /* MOBILE CONTROLS */
 #mobile{position:fixed;inset:0;pointer-events:none;z-index:50;display:none}
@@ -67,7 +67,7 @@ canvas{display:block;position:absolute;top:0;left:0;width:100%;height:100%}
 /* Look zone - covers right 40% of screen */
 #look-zone{position:absolute;right:0;top:0;width:55%;height:calc(100% - 160px);pointer-events:auto;touch-action:none;background:transparent;z-index:2}
 #look-stick{position:absolute;width:60px;height:60px;border-radius:50%;background:rgba(34,211,238,.12);border:1.5px solid rgba(34,211,238,.3);top:50%;left:50%;transform:translate(-50%,-50%);pointer-events:none}
-#look-label{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);color:rgba(34,211,238,.3);font-size:10px;letter-spacing:2px;pointer-events:none;text-align:center;line-height:1.4}
+#look-label{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);color:rgba(34,211,238,0.62);font-size:10px;letter-spacing:2px;pointer-events:none;text-align:center;line-height:1.4}
 
 /* HUD */
 #hud{position:absolute;top:0;left:0;right:0;pointer-events:none;z-index:15}

@@ -14,7 +14,9 @@
      * No external scripts loaded by this code
 
    UX:
-     * Desktop: lower-right card. Phone: a compact card across the bottom, body text hidden
+     * W-540: it never covers a choice. On a phone, tablet or zoomed screen the card stands in the page, after the
+       content. On a wide screen it floats at the lower right and steps aside while a link, button, field or film is under it
+     * Not shown to patients, families, investors or on policy pages
      * Appears 6 seconds after the page is ready
      * Respects prefers-reduced-motion (no slide)
      * Keyboard accessible (Tab, Enter, Escape)
@@ -33,8 +35,9 @@
 
   var path = (location.pathname || '').toLowerCase();
   var thisFile = path.split('/').pop();
-  var SKIP = ['pilot-brief.html', 'law-firm-pilot.html', 'pilot-workflow.html', 'pilot-program.html', 'contact.html', 'careers.html'];
-  if (SKIP.indexOf(thisFile) !== -1) return;
+  var SKIP = ['patients.html', 'patient-advocacy.html', 'investors.html', 'investors-hub.html', 'home-control.html', 'funeral-homes.html', 'privacy.html', 'terms.html',
+    'pilot-brief.html', 'law-firm-pilot.html', 'pilot-workflow.html', 'pilot-program.html', 'contact.html', 'careers.html'];
+  if (SKIP.indexOf(thisFile) !== -1 || /\/(sentinel-home|living-memorials|rehability|patient-demo)\//.test(path)) return;
 
   var copy;
   if (/(contractor|bill-what|bwyb)/.test(path)) {
@@ -64,15 +67,16 @@
     '#pai-pilot-cta.is-dismissing{opacity:0;transform:translateY(12px);}' +
     '#pai-pilot-cta .pai-pilot-cta-close{position:absolute;top:8px;right:8px;width:30px;height:30px;display:flex;align-items:center;justify-content:center;' +
       'padding:0;margin:0;border:1px solid rgba(255,255,255,0.14);border-radius:50%;background:rgba(255,255,255,0.04);color:#90a8ba;cursor:pointer;}' +
-    '#pai-pilot-cta .pai-pilot-cta-close:hover,#pai-pilot-cta .pai-pilot-cta-close:focus-visible{color:#fff;border-color:#00c2a8;outline:none;}' +
+    '#pai-pilot-cta .pai-pilot-cta-close:hover,#pai-pilot-cta .pai-pilot-cta-close:focus-visible{color:#fff;border-color:#00c2a8;outline:2px solid #00c2a8;outline-offset:2px;}' +
     '#pai-pilot-cta .pai-pilot-cta-label{display:block;margin:0 34px 4px 0;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#00c2a8;}' +
     '#pai-pilot-cta .pai-pilot-cta-heading{margin:0 34px 6px 0;padding:0;border:0;font-size:16px;line-height:1.3;font-weight:700;color:#fff;}' +
     '#pai-pilot-cta .pai-pilot-cta-body{margin:0 0 12px;font-size:13.5px;line-height:1.55;color:#c2ccd6;}' +
     '#pai-pilot-cta .pai-pilot-cta-link{display:inline-flex;align-items:center;padding:8px 14px;border-radius:999px;background:#00c2a8;color:#04111a;' +
       'font-weight:700;font-size:13.5px;text-decoration:none;}' +
     '#pai-pilot-cta .pai-pilot-cta-link:hover,#pai-pilot-cta .pai-pilot-cta-link:focus-visible{filter:brightness(1.08);outline:2px solid #00c2a8;outline-offset:2px;}' +
-    '@media (max-width:600px){#pai-pilot-cta{left:12px;right:12px;bottom:12px;width:auto;max-width:none;padding:12px 14px;}' +
-      '#pai-pilot-cta .pai-pilot-cta-body{display:none;}#pai-pilot-cta .pai-pilot-cta-heading{font-size:15px;margin-bottom:8px;}}' +
+    '#pai-pilot-cta.is-visible.is-aside{opacity:0;visibility:hidden;pointer-events:none;}' +
+    '@media (max-width:1099px),(max-height:599px){#pai-pilot-cta{position:relative;right:auto;bottom:auto;width:auto;max-width:640px;margin:32px 16px;box-shadow:none;}}' +
+    '@media (min-width:672px) and (max-width:1099px){#pai-pilot-cta{margin:32px auto;}}' +
     '@media (prefers-reduced-motion:reduce){#pai-pilot-cta{transition:none;transform:none;}}' +
     '@media print{#pai-pilot-cta{display:none!important;}}';
 
@@ -105,8 +109,27 @@
       '<p class="pai-pilot-cta-heading">' + esc(copy.heading) + '</p>' +
       '<p class="pai-pilot-cta-body">' + esc(copy.body) + '</p>' +
       '<a class="pai-pilot-cta-link" href="' + copy.href + '">' + esc(copy.cta) + ' →</a>';
-    document.body.appendChild(card);
+    var main = document.querySelector('main');
+    if (main && main.parentNode) main.parentNode.insertBefore(card, main.nextSibling); else document.body.appendChild(card);
     setTimeout(function () { card.classList.add('is-visible'); }, 20);
+
+    // Wide screens: step aside while something a visitor can use is under the card.
+    var due = false;
+    function covers() {
+      due = false;
+      if (getComputedStyle(card).position !== 'fixed' || card.contains(document.activeElement)) { card.classList.remove('is-aside'); return; }
+      var c = card.getBoundingClientRect(), hit = false;
+      document.querySelectorAll('main a[href],main button,main input,main select,main textarea,main summary,main video,main iframe,main [tabindex="0"],footer a[href],footer button').forEach(function (el) {
+        if (hit) return;
+        var r = el.getBoundingClientRect();
+        if (r.width && r.right > c.left && r.left < c.right && r.bottom > c.top && r.top < c.bottom) hit = true;
+      });
+      card.classList.toggle('is-aside', hit);
+    }
+    function look() { if (!due) { due = true; requestAnimationFrame(covers); } }
+    window.addEventListener('scroll', look, { passive: true });
+    window.addEventListener('resize', look);
+    covers();
 
     function dismiss(ev) {
       if (ev) { ev.preventDefault(); ev.stopPropagation(); }
@@ -115,6 +138,8 @@
       card.classList.add('is-dismissing');
       setTimeout(function () { if (card && card.parentNode) card.parentNode.removeChild(card); }, 260);
       document.removeEventListener('keydown', onKey);
+      window.removeEventListener('scroll', look);
+      window.removeEventListener('resize', look);
     }
     function onKey(e) { if (e.key === 'Escape' && card.contains(document.activeElement)) dismiss(e); }
     card.querySelector('.pai-pilot-cta-close').addEventListener('click', dismiss);

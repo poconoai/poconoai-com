@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en"><!-- v539 2026-12-30 old_price_sheets-full-site-stamp -->
+<html lang="en"><!-- v540 2026-12-30 readable_and_reachable-full-site-stamp -->
 <head>
     <meta charset="UTF-8">
     <meta name="referrer" content="strict-origin-when-cross-origin">
@@ -30,9 +30,9 @@
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
 <link rel="alternate icon" href="favicon.ico">
-    <link rel="stylesheet" href="styles.css?v=539">
-    <link rel="stylesheet" href="nav-v2026.css?v=539">
-<link rel="stylesheet" href="brand-v292.css?v=539">
+    <link rel="stylesheet" href="styles.css?v=540">
+    <link rel="stylesheet" href="nav-v2026.css?v=540">
+<link rel="stylesheet" href="brand-v292.css?v=540">
     <link rel="sitemap" type="application/xml" href="/sitemap.xml">
     <link rel="canonical" href="https://poconoai.com/clinical-deployment.html">
 
@@ -145,7 +145,7 @@
 <header role="banner">
   <div class="header-inner">
     <a href="/" class="logo" aria-label="Pocono AI Home">
-      <img src="/logo.svg?v=539" alt="" width="36" height="36" decoding="async" loading="eager" aria-hidden="true" style="display:inline-block;">
+      <img src="/logo.svg?v=540" alt="" width="36" height="36" decoding="async" loading="eager" aria-hidden="true" style="display:inline-block;">
       Pocono <span>AI</span>
     </a>
     <nav id="desktop-nav" aria-label="Main navigation">
@@ -274,7 +274,7 @@
 
   <!-- Hub tiles: Sentinel Node, Documentation Hub, Training Hub, Global Hub -->
   <div style="padding:14px 16px 10px;border-bottom:1px solid rgba(255,255,255,0.07);">
-    <p style="font-size:0.65em;font-weight:700;text-transform:uppercase;letter-spacing:0.15em;color:rgba(255,255,255,0.28);margin:0 0 10px;padding:0 2px;">Hubs</p>
+    <p style="font-size:0.65em;font-weight:700;text-transform:uppercase;letter-spacing:0.15em;color:rgba(255,255,255,0.6);margin:0 0 10px;padding:0 2px;">Hubs</p>
     <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">
       <a href="/sentinel-node.html" style="display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:56px;background:rgba(213,169,79,0.1);border:1px solid rgba(213,169,79,0.35);border-radius:10px;color:#d5a94f;text-decoration:none;font-size:0.76em;font-weight:700;text-align:center;padding:8px 4px;line-height:1.3;">Sentinel Node</a>
       <a href="/documentation-hub/" style="display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:56px;background:rgba(0,194,168,0.1);border:1px solid rgba(0,194,168,0.35);border-radius:10px;color:#00c2a8;text-decoration:none;font-size:0.76em;font-weight:700;text-align:center;padding:8px 4px;line-height:1.3;">Docs Hub</a>
@@ -285,7 +285,7 @@
 
   <!-- every product, by name (2026-12-09) -->
   <div class="mob-static-links" aria-label="Products">
-    <p style="font-size:0.65em;font-weight:700;text-transform:uppercase;letter-spacing:0.15em;color:rgba(255,255,255,0.28);margin:0;padding:14px 22px 4px;">Products</p>
+    <p style="font-size:0.65em;font-weight:700;text-transform:uppercase;letter-spacing:0.15em;color:rgba(255,255,255,0.6);margin:0;padding:14px 22px 4px;">Products</p>
     <a href="/solutions.html#products" style="font-weight:700;">All 35 products</a>
     <details class="mob-group"><summary>Regulated practices <span>10</span></summary>
     <a href="/for-physicians.html">Medical Edition</a>
@@ -488,7 +488,7 @@
       <div class="cd-workflow-grid">
 
         <article class="cd-workflow-card">
-          <h4>Prior authorization assembly (Tier B &rarr; Tier A)</h4>
+          <h4 aria-level="3">Prior authorization assembly (Tier B &rarr; Tier A)</h4>
           <ul class="cd-flow-steps">
             <li class="cd-flow-step"><span class="cd-step-tag">Step 1</span>Nurse queries: "Build a prior-auth packet for patient #12345, GLP-1 prescription, documenting prior failed therapies and current A1C."</li>
             <li class="cd-flow-step"><span class="cd-step-tag">Step 2</span>Node retrieves chunks from the patient's record: A1C history, prior medication trial notes, current BMI documentation, prior cardiovascular workup.</li>
@@ -500,7 +500,7 @@
         </article>
 
         <article class="cd-workflow-card">
-          <h4>Pre-visit chart prep (Tier A)</h4>
+          <h4 aria-level="3">Pre-visit chart prep (Tier A)</h4>
           <ul class="cd-flow-steps">
             <li class="cd-flow-step"><span class="cd-step-tag">Step 1</span>Physician queries: "Summarize patient #67890's last three visits, focus on diabetes management and current med list."</li>
             <li class="cd-flow-step"><span class="cd-step-tag">Step 2</span>Node retrieves the three most recent encounter notes and the active medication list from the locally-indexed record.</li>
@@ -511,7 +511,7 @@
         </article>
 
         <article class="cd-workflow-card">
-          <h4>Referral package generation (Tier A)</h4>
+          <h4 aria-level="3">Referral package generation (Tier A)</h4>
           <ul class="cd-flow-steps">
             <li class="cd-flow-step"><span class="cd-step-tag">Step 1</span>Physician queries: "Generate a cardiology referral for patient #45678, include chest pain history, EKG findings, family history."</li>
             <li class="cd-flow-step"><span class="cd-step-tag">Step 2</span>Node retrieves relevant cardiac history chunks, lab values, and imaging reports.</li>
@@ -522,7 +522,7 @@
         </article>
 
         <article class="cd-workflow-card">
-          <h4>Patient communication context (Tier C)</h4>
+          <h4 aria-level="3">Patient communication context (Tier C)</h4>
           <ul class="cd-flow-steps">
             <li class="cd-flow-step"><span class="cd-step-tag">Step 1</span>Front desk receives patient call asking about a billing question.</li>
             <li class="cd-flow-step"><span class="cd-step-tag">Step 2</span>Staff queries: "Show last three communications with patient #11223 and current outstanding balance &mdash; billing context only."</li>
@@ -585,22 +585,22 @@
       <div class="cd-timeline">
         <div class="cd-timeline-step">
           <div class="cd-tl-num">Week 1&ndash;2</div>
-          <h4>Scoping &amp; document inventory</h4>
+          <h4 aria-level="3">Scoping &amp; document inventory</h4>
           <p>Identify which document classes get indexed (clinical notes, labs, imaging reports, billing records). Define RBAC tiers and assign staff to each.</p>
         </div>
         <div class="cd-timeline-step">
           <div class="cd-tl-num">Week 2&ndash;3</div>
-          <h4>Hardware delivery &amp; network siting</h4>
+          <h4 aria-level="3">Hardware delivery &amp; network siting</h4>
           <p>Sentinel Node arrives. Practice IT (or our deployment partner) places it on a dedicated VLAN with no outbound internet route during inference.</p>
         </div>
         <div class="cd-timeline-step">
           <div class="cd-tl-num">Week 3&ndash;5</div>
-          <h4>Indexing &amp; pilot workflows</h4>
+          <h4 aria-level="3">Indexing &amp; pilot workflows</h4>
           <p>Initial document set indexed. Two or three priority workflows configured (typically prior-auth and chart-prep). First Tier A and Tier B users onboarded.</p>
         </div>
         <div class="cd-timeline-step">
           <div class="cd-tl-num">Week 5&ndash;8</div>
-          <h4>Live operation &amp; review</h4>
+          <h4 aria-level="3">Live operation &amp; review</h4>
           <p>All tiers active. 30-day workflow review. Adjustments to scoping, prompts, and RBAC as needed before formal Proof-of-Value sign-off at day 60.</p>
         </div>
       </div>
@@ -843,16 +843,16 @@
 
     <div style="border-top:1px solid rgba(255,255,255,0.07);padding-top:20px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;">
       <p style="margin:0;font-size:0.9em;">&copy; 2026 Pocono AI, LLC &nbsp;&#183;&nbsp; Easton, PA &nbsp;&#183;&nbsp; <a href="mailto:marcus@poconoai.com" style="color:#8899aa;text-decoration:underline;">marcus@poconoai.com</a> &nbsp;&#183;&nbsp; <a href="tel:+15705340602" style="color:#8899aa;text-decoration:underline;">(570) 534-0602</a></p>
-      <p style="margin:0;font-size:0.88em;"><a href="/audit.html" style="color:#5dade2;text-decoration:none;">Transparency v539</a></p>
+      <p style="margin:0;font-size:0.88em;"><a href="/audit.html" style="color:#5dade2;text-decoration:none;">Transparency v540</a></p>
     </div>
   </div>
 </footer>
-<script src="/search.js?v=539" defer></script>
-<script src="/live-demo.js?v=539" defer></script>
+<script src="/search.js?v=540" defer></script>
+<script src="/live-demo.js?v=540" defer></script>
 <!-- /INCLUDE:FOOTER -->
 
-<script src="nav.js?v=539" defer></script>
-<script src="pilot-cta.js?v=539" defer></script>
+<script src="nav.js?v=540" defer></script>
+<script src="pilot-cta.js?v=540" defer></script>
 
 <div style="position:fixed;bottom:0;left:0;right:0;background:#12707a;color:white;text-align:center;padding:12px;z-index:9999;display:none;" class="mobile-cta">Email Marcus: marcus@poconoai.com</div>
 

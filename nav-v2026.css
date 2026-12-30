@@ -531,7 +531,7 @@ header[role="banner"].scrolled {
   padding: 14px;
   text-align: center;
   background: var(--teal, #188B96);
-  color: #fff !important;
+  color: #04111a !important;
   font-family: 'Syne', sans-serif;
   font-weight: 700;
   font-size: 0.83em;
@@ -696,7 +696,7 @@ header[role="banner"] a, header[role="banner"] button { text-decoration: none !i
 }
 .nav-cta-primary {
   background: var(--teal, #188B96);
-  color: #fff !important;
+  color: #04111a !important;
   border: 1px solid var(--teal, #188B96);
 }
 .nav-cta-primary:hover { background: #1ba0ad; border-color: #1ba0ad; transform: translateY(-1px); }
@@ -886,3 +886,6 @@ header[role="banner"] a, header[role="banner"] button { text-decoration: none !i
 .foot-groups > div { display: flex; flex-direction: column; gap: 6px; }
 .foot-groups p { margin: 0 0 2px; }
 .foot-groups p a { font-weight: 700 !important; text-decoration: none; }
+
+/* W-540 (stage 22, 2026-12-30): readable contrast. Filled teal buttons carry dark lettering, whatever a page's own link colour is. */
+a.hub-btn:not(.ghost), a.intl-cta-btn { color: #04111a !important; }

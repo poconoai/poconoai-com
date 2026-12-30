@@ -101,6 +101,17 @@
   document.addEventListener('DOMContentLoaded', function() {
     SEARCH.init();
 
+    /* W-540 (stage 22): a table or code box that scrolls sideways can be reached and scrolled with the keyboard */
+    function reachScrollers() {
+      document.querySelectorAll('main table, main pre, main div').forEach(function (el) {
+        if (el.scrollWidth <= el.clientWidth + 2 || el.hasAttribute('tabindex')) return;
+        var how = getComputedStyle(el).overflowX;
+        if ((how === 'auto' || how === 'scroll') && !el.querySelector('a[href],button,input,select,textarea')) el.setAttribute('tabindex', '0');
+      });
+    }
+    window.addEventListener('load', reachScrollers);
+    window.addEventListener('resize', reachScrollers);
+
     /* ── ELEMENTS ── */
     var header      = document.querySelector('header');
     var menuBtn     = document.getElementById('mobile-menu');
@@ -498,6 +509,20 @@
           }
         }
       });
+    });
+
+    /* W-540 (stage 22): in the open phone menu, Tab goes round the menu and its button, and Escape returns to the button */
+    document.addEventListener('keydown', function(e) {
+      if (!mobileOpen || !mobilePanel || !menuBtn) return;
+      if (e.key === 'Escape') { menuBtn.focus(); return; }
+      if (e.key !== 'Tab') return;
+      var stops = Array.prototype.filter.call(mobilePanel.querySelectorAll('a[href],button,summary'), function(el) { return el.offsetParent !== null; });
+      if (!stops.length) return;
+      var at = document.activeElement, last = stops[stops.length - 1];
+      if (!e.shiftKey && at === last) { e.preventDefault(); menuBtn.focus(); }
+      else if (!e.shiftKey && at === menuBtn) { e.preventDefault(); stops[0].focus(); }
+      else if (e.shiftKey && at === menuBtn) { e.preventDefault(); last.focus(); }
+      else if (e.shiftKey && at === stops[0]) { e.preventDefault(); menuBtn.focus(); }
     });
 
     /* ── KEYBOARD: global Escape ── */

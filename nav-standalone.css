@@ -36,3 +36,7 @@ header[role="banner"] a, #mobile-nav-panel a, #nav-drop-root a, .nav-dropdown a 
 .menu-echo #mobile-nav-panel a[style*="border:1px"] { border: 1px solid rgba(138, 102, 32, 0.3) !important; }
 .menu-echo .nav-mega-feature { background: rgba(201, 151, 63, 0.16) !important; border-color: rgba(138, 102, 32, 0.35) !important; }
 .menu-echo .nav-mega-feature span, .menu-echo .nav-featured { color: #8a6620 !important; }
+
+/* W-540 (stage 22, 2026-12-30): the paper-coloured Living Echo pages: small marks and the coming-soon line are readable. */
+.menu-echo .nav-chevron, .menu-echo .mob-group summary span { opacity: 1 !important; color: #433f38 !important; }
+.menu-echo #mobile-nav-panel .sn-demo-soon, .menu-echo .nav-dropdown .sn-demo-soon { color: #5f584c !important; opacity: 1 !important; }

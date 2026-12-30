@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en"><!-- v539 2026-12-30 old_price_sheets-full-site-stamp -->
+<html lang="en"><!-- v540 2026-12-30 readable_and_reachable-full-site-stamp -->
 <head>
     <meta charset="UTF-8">
     <meta name="referrer" content="strict-origin-when-cross-origin">
@@ -28,8 +28,8 @@
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
-<link rel="alternate icon" href="favicon.ico"><link rel="stylesheet" href="styles.css?v=539">
-  <link rel="stylesheet" href="/site-components.css?v=539">
+<link rel="alternate icon" href="favicon.ico"><link rel="stylesheet" href="styles.css?v=540">
+  <link rel="stylesheet" href="/site-components.css?v=540">
     <link rel="canonical" href="https://poconoai.com/deployment.html">
 
     <style>
@@ -373,8 +373,8 @@
             .timeline-item::before { left: -30px; }
         }
     </style>
-<link rel="stylesheet" href="nav-v2026.css?v=539">
-<link rel="stylesheet" href="brand-v292.css?v=539">
+<link rel="stylesheet" href="nav-v2026.css?v=540">
+<link rel="stylesheet" href="brand-v292.css?v=540">
 <script>
 // Pocono AI v169 — Zero-flash banner dismissal.
 // Strategy: inject <style> tag synchronously BEFORE banner HTML parses,
@@ -584,6 +584,10 @@
   ]
 }
 </script>
+<style>/* W-540, stage 22: readable contrast and visible keyboard focus */
+.phase-badge,.phase-badge.phase-2{color:#04111a!important}.phase-badge.phase-3{color:#fff!important}.phase-badge.phase-4{background:#047857!important;color:#fff!important}
+</style>
+<style>/* W-540, stage 22: visible keyboard focus */ .timeline-item:focus-visible{outline:3px solid #7af0dc!important;outline-offset:3px!important}</style>
 </head>
 <body>
 <a href="#main" class="skip-link">Skip to content</a>
@@ -600,7 +604,7 @@
 <header role="banner">
   <div class="header-inner">
     <a href="/" class="logo" aria-label="Pocono AI Home">
-      <img src="/logo.svg?v=539" alt="" width="36" height="36" decoding="async" loading="eager" aria-hidden="true" style="display:inline-block;">
+      <img src="/logo.svg?v=540" alt="" width="36" height="36" decoding="async" loading="eager" aria-hidden="true" style="display:inline-block;">
       Pocono <span>AI</span>
     </a>
     <nav id="desktop-nav" aria-label="Main navigation">
@@ -729,7 +733,7 @@
 
   <!-- Hub tiles: Sentinel Node, Documentation Hub, Training Hub, Global Hub -->
   <div style="padding:14px 16px 10px;border-bottom:1px solid rgba(255,255,255,0.07);">
-    <p style="font-size:0.65em;font-weight:700;text-transform:uppercase;letter-spacing:0.15em;color:rgba(255,255,255,0.28);margin:0 0 10px;padding:0 2px;">Hubs</p>
+    <p style="font-size:0.65em;font-weight:700;text-transform:uppercase;letter-spacing:0.15em;color:rgba(255,255,255,0.6);margin:0 0 10px;padding:0 2px;">Hubs</p>
     <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">
       <a href="/sentinel-node.html" style="display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:56px;background:rgba(213,169,79,0.1);border:1px solid rgba(213,169,79,0.35);border-radius:10px;color:#d5a94f;text-decoration:none;font-size:0.76em;font-weight:700;text-align:center;padding:8px 4px;line-height:1.3;">Sentinel Node</a>
       <a href="/documentation-hub/" style="display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:56px;background:rgba(0,194,168,0.1);border:1px solid rgba(0,194,168,0.35);border-radius:10px;color:#00c2a8;text-decoration:none;font-size:0.76em;font-weight:700;text-align:center;padding:8px 4px;line-height:1.3;">Docs Hub</a>
@@ -740,7 +744,7 @@
 
   <!-- every product, by name (2026-12-09) -->
   <div class="mob-static-links" aria-label="Products">
-    <p style="font-size:0.65em;font-weight:700;text-transform:uppercase;letter-spacing:0.15em;color:rgba(255,255,255,0.28);margin:0;padding:14px 22px 4px;">Products</p>
+    <p style="font-size:0.65em;font-weight:700;text-transform:uppercase;letter-spacing:0.15em;color:rgba(255,255,255,0.6);margin:0;padding:14px 22px 4px;">Products</p>
     <a href="/solutions.html#products" style="font-weight:700;">All 35 products</a>
     <details class="mob-group"><summary>Regulated practices <span>10</span></summary>
     <a href="/for-physicians.html">Medical Edition</a>
@@ -943,7 +947,7 @@
 
         <div class="timeline-track">
 
-            <div class="timeline-item" data-day="1" onclick="toggleMilestone(this)">
+            <div class="timeline-item" data-day="1" role="button" tabindex="0" aria-expanded="false" onclick="toggleMilestone(this)" onkeydown="if(event.target===this&&(event.key==='Enter'||event.key===' ')){event.preventDefault();toggleMilestone(this)}">
                 <div class="milestone-card">
                     <div class="milestone-top">
                         <span class="milestone-day">Day 1</span>
@@ -959,7 +963,7 @@
                 </div>
             </div>
 
-            <div class="timeline-item" data-day="2" onclick="toggleMilestone(this)">
+            <div class="timeline-item" data-day="2" role="button" tabindex="0" aria-expanded="false" onclick="toggleMilestone(this)" onkeydown="if(event.target===this&&(event.key==='Enter'||event.key===' ')){event.preventDefault();toggleMilestone(this)}">
                 <div class="milestone-card">
                     <div class="milestone-top">
                         <span class="milestone-day">Day 2–3</span>
@@ -975,7 +979,7 @@
                 </div>
             </div>
 
-            <div class="timeline-item" data-day="4" onclick="toggleMilestone(this)">
+            <div class="timeline-item" data-day="4" role="button" tabindex="0" aria-expanded="false" onclick="toggleMilestone(this)" onkeydown="if(event.target===this&&(event.key==='Enter'||event.key===' ')){event.preventDefault();toggleMilestone(this)}">
                 <div class="milestone-card">
                     <div class="milestone-top">
                         <span class="milestone-day">Day 4–5</span>
@@ -992,7 +996,7 @@
                 </div>
             </div>
 
-            <div class="timeline-item" data-day="7" onclick="toggleMilestone(this)">
+            <div class="timeline-item" data-day="7" role="button" tabindex="0" aria-expanded="false" onclick="toggleMilestone(this)" onkeydown="if(event.target===this&&(event.key==='Enter'||event.key===' ')){event.preventDefault();toggleMilestone(this)}">
                 <div class="milestone-card">
                     <div class="milestone-top">
                         <span class="milestone-day">Day 7</span>
@@ -1008,7 +1012,7 @@
                 </div>
             </div>
 
-            <div class="timeline-item" data-day="10" onclick="toggleMilestone(this)">
+            <div class="timeline-item" data-day="10" role="button" tabindex="0" aria-expanded="false" onclick="toggleMilestone(this)" onkeydown="if(event.target===this&&(event.key==='Enter'||event.key===' ')){event.preventDefault();toggleMilestone(this)}">
                 <div class="milestone-card">
                     <div class="milestone-top">
                         <span class="milestone-day">Day 10–12</span>
@@ -1024,7 +1028,7 @@
                 </div>
             </div>
 
-            <div class="timeline-item" data-day="14" onclick="toggleMilestone(this)">
+            <div class="timeline-item" data-day="14" role="button" tabindex="0" aria-expanded="false" onclick="toggleMilestone(this)" onkeydown="if(event.target===this&&(event.key==='Enter'||event.key===' ')){event.preventDefault();toggleMilestone(this)}">
                 <div class="milestone-card">
                     <div class="milestone-top">
                         <span class="milestone-day">Day 14</span>
@@ -1051,7 +1055,7 @@
 
         <div class="timeline-track">
 
-            <div class="timeline-item phase-2-item" data-day="15" onclick="toggleMilestone(this)">
+            <div class="timeline-item phase-2-item" data-day="15" role="button" tabindex="0" aria-expanded="false" onclick="toggleMilestone(this)" onkeydown="if(event.target===this&&(event.key==='Enter'||event.key===' ')){event.preventDefault();toggleMilestone(this)}">
                 <div class="milestone-card">
                     <div class="milestone-top">
                         <span class="milestone-day">Day 15–16</span>
@@ -1067,7 +1071,7 @@
                 </div>
             </div>
 
-            <div class="timeline-item phase-2-item" data-day="17" onclick="toggleMilestone(this)">
+            <div class="timeline-item phase-2-item" data-day="17" role="button" tabindex="0" aria-expanded="false" onclick="toggleMilestone(this)" onkeydown="if(event.target===this&&(event.key==='Enter'||event.key===' ')){event.preventDefault();toggleMilestone(this)}">
                 <div class="milestone-card">
                     <div class="milestone-top">
                         <span class="milestone-day">Day 17–22</span>
@@ -1083,7 +1087,7 @@
                 </div>
             </div>
 
-            <div class="timeline-item phase-2-item" data-day="23" onclick="toggleMilestone(this)">
+            <div class="timeline-item phase-2-item" data-day="23" role="button" tabindex="0" aria-expanded="false" onclick="toggleMilestone(this)" onkeydown="if(event.target===this&&(event.key==='Enter'||event.key===' ')){event.preventDefault();toggleMilestone(this)}">
                 <div class="milestone-card">
                     <div class="milestone-top">
                         <span class="milestone-day">Day 23–26</span>
@@ -1099,7 +1103,7 @@
                 </div>
             </div>
 
-            <div class="timeline-item phase-2-item" data-day="28" onclick="toggleMilestone(this)">
+            <div class="timeline-item phase-2-item" data-day="28" role="button" tabindex="0" aria-expanded="false" onclick="toggleMilestone(this)" onkeydown="if(event.target===this&&(event.key==='Enter'||event.key===' ')){event.preventDefault();toggleMilestone(this)}">
                 <div class="milestone-card">
                     <div class="milestone-top">
                         <span class="milestone-day">Day 28–29</span>
@@ -1115,7 +1119,7 @@
                 </div>
             </div>
 
-            <div class="timeline-item phase-2-item" data-day="30" onclick="toggleMilestone(this)">
+            <div class="timeline-item phase-2-item" data-day="30" role="button" tabindex="0" aria-expanded="false" onclick="toggleMilestone(this)" onkeydown="if(event.target===this&&(event.key==='Enter'||event.key===' ')){event.preventDefault();toggleMilestone(this)}">
                 <div class="milestone-card">
                     <div class="milestone-top">
                         <span class="milestone-day">Day 30</span>
@@ -1142,7 +1146,7 @@
 
         <div class="timeline-track">
 
-            <div class="timeline-item phase-3-item" data-day="31" onclick="toggleMilestone(this)">
+            <div class="timeline-item phase-3-item" data-day="31" role="button" tabindex="0" aria-expanded="false" onclick="toggleMilestone(this)" onkeydown="if(event.target===this&&(event.key==='Enter'||event.key===' ')){event.preventDefault();toggleMilestone(this)}">
                 <div class="milestone-card">
                     <div class="milestone-top">
                         <span class="milestone-day">Day 31–33</span>
@@ -1158,7 +1162,7 @@
                 </div>
             </div>
 
-            <div class="timeline-item phase-3-item" data-day="35" onclick="toggleMilestone(this)">
+            <div class="timeline-item phase-3-item" data-day="35" role="button" tabindex="0" aria-expanded="false" onclick="toggleMilestone(this)" onkeydown="if(event.target===this&&(event.key==='Enter'||event.key===' ')){event.preventDefault();toggleMilestone(this)}">
                 <div class="milestone-card">
                     <div class="milestone-top">
                         <span class="milestone-day">Day 35–38</span>
@@ -1174,7 +1178,7 @@
                 </div>
             </div>
 
-            <div class="timeline-item phase-3-item" data-day="40" onclick="toggleMilestone(this)">
+            <div class="timeline-item phase-3-item" data-day="40" role="button" tabindex="0" aria-expanded="false" onclick="toggleMilestone(this)" onkeydown="if(event.target===this&&(event.key==='Enter'||event.key===' ')){event.preventDefault();toggleMilestone(this)}">
                 <div class="milestone-card">
                     <div class="milestone-top">
                         <span class="milestone-day">Day 40–43</span>
@@ -1190,7 +1194,7 @@
                 </div>
             </div>
 
-            <div class="timeline-item phase-3-item" data-day="45" onclick="toggleMilestone(this)">
+            <div class="timeline-item phase-3-item" data-day="45" role="button" tabindex="0" aria-expanded="false" onclick="toggleMilestone(this)" onkeydown="if(event.target===this&&(event.key==='Enter'||event.key===' ')){event.preventDefault();toggleMilestone(this)}">
                 <div class="milestone-card">
                     <div class="milestone-top">
                         <span class="milestone-day">Day 45</span>
@@ -1217,7 +1221,7 @@
 
         <div class="timeline-track">
 
-            <div class="timeline-item phase-4-item" data-day="46" onclick="toggleMilestone(this)">
+            <div class="timeline-item phase-4-item" data-day="46" role="button" tabindex="0" aria-expanded="false" onclick="toggleMilestone(this)" onkeydown="if(event.target===this&&(event.key==='Enter'||event.key===' ')){event.preventDefault();toggleMilestone(this)}">
                 <div class="milestone-card">
                     <div class="milestone-top">
                         <span class="milestone-day">Day 46–55</span>
@@ -1233,7 +1237,7 @@
                 </div>
             </div>
 
-            <div class="timeline-item phase-4-item" data-day="57" onclick="toggleMilestone(this)">
+            <div class="timeline-item phase-4-item" data-day="57" role="button" tabindex="0" aria-expanded="false" onclick="toggleMilestone(this)" onkeydown="if(event.target===this&&(event.key==='Enter'||event.key===' ')){event.preventDefault();toggleMilestone(this)}">
                 <div class="milestone-card">
                     <div class="milestone-top">
                         <span class="milestone-day">Day 57–59</span>
@@ -1249,7 +1253,7 @@
                 </div>
             </div>
 
-            <div class="timeline-item phase-4-item" data-day="60" onclick="toggleMilestone(this)">
+            <div class="timeline-item phase-4-item" data-day="60" role="button" tabindex="0" aria-expanded="false" onclick="toggleMilestone(this)" onkeydown="if(event.target===this&&(event.key==='Enter'||event.key===' ')){event.preventDefault();toggleMilestone(this)}">
                 <div class="milestone-card">
                     <div class="milestone-top">
                         <span class="milestone-day">Day 60</span>
@@ -1489,22 +1493,23 @@
 
     <div style="border-top:1px solid rgba(255,255,255,0.07);padding-top:20px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;">
       <p style="margin:0;font-size:0.9em;">&copy; 2026 Pocono AI, LLC &nbsp;&#183;&nbsp; Easton, PA &nbsp;&#183;&nbsp; <a href="mailto:marcus@poconoai.com" style="color:#8899aa;text-decoration:underline;">marcus@poconoai.com</a> &nbsp;&#183;&nbsp; <a href="tel:+15705340602" style="color:#8899aa;text-decoration:underline;">(570) 534-0602</a></p>
-      <p style="margin:0;font-size:0.88em;"><a href="/audit.html" style="color:#5dade2;text-decoration:none;">Transparency v539</a></p>
+      <p style="margin:0;font-size:0.88em;"><a href="/audit.html" style="color:#5dade2;text-decoration:none;">Transparency v540</a></p>
     </div>
   </div>
 </footer>
-<script src="/search.js?v=539" defer></script>
-<script src="/live-demo.js?v=539" defer></script>
+<script src="/search.js?v=540" defer></script>
+<script src="/live-demo.js?v=540" defer></script>
 <!-- /INCLUDE:FOOTER -->
 
 <script>
     function toggleMilestone(el) {
         const wasActive = el.classList.contains('active');
         // Close all
-        document.querySelectorAll('.timeline-item').forEach(i => i.classList.remove('active'));
+        document.querySelectorAll('.timeline-item').forEach(i => { i.classList.remove('active'); i.setAttribute('aria-expanded', 'false'); });
         // Open this one if it wasn't already open
         if (!wasActive) {
             el.classList.add('active');
+            el.setAttribute('aria-expanded', 'true');
             updateProgress(parseInt(el.dataset.day) || 1);
         } else {
             updateProgress(0);
@@ -1551,7 +1556,7 @@
     });
 </script>
 
-<script src="nav.js?v=539" defer></script>
-<script src="pilot-cta.js?v=539" defer></script>
+<script src="nav.js?v=540" defer></script>
+<script src="pilot-cta.js?v=540" defer></script>
 </body>
 </html>
