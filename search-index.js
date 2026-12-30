@@ -1,4 +1,4 @@
-/* POCONO AI — Search Index v533 | 247 entries. Every public page is in it; tools/whole_site.py checks that before every push.
+/* POCONO AI — Search Index v534 | 247 entries. Every public page is in it; tools/whole_site.py checks that before every push.
    search.js reads url, title, desc, headings and keywords of each entry; keywords are the words people type that the page itself does not use.
    A new page gets its entry with: python3 tools/whole_site.py --write */
 window.POCONO_SEARCH_INDEX = [
@@ -1713,26 +1713,37 @@ window.POCONO_SEARCH_INDEX = [
   },
   {
     "url": "for-pharmacies.html",
-    "title": "Pharmacy Edition: Paid Below Cost, Billed vs. Bought, Controlled Counts | Pocono AI",
-    "desc": "Preview for independent pharmacies: claims paid below cost and the days left to appeal, units billed against units bought, two-person controlled counts, refrigerator and freezer logs, audit letters. Not yet used in a pharmacy.",
+    "title": "Pharmacy Edition: Paid Below Cost, Billed vs. Bought, Controlled Counts",
+    "desc": "For independent pharmacies: claims paid below cost, units billed and units bought, controlled counts by two people, refrigerator logs and audit letters. Preview.",
     "headings": [
-      "pharmacy pharmacist PBM MAC appeal NADAC audit invoice reconciliation controlled substance count DEA Form 106 vaccine refrigerator",
-      "Paid below cost",
-      "Billed against bought",
-      "Controlled counts",
-      "Refrigerators",
-      "Audit letters"
+      "Find it in your own records before the auditor does.",
+      "One page tells you what is waiting.",
+      "A plan paid less than the drug cost you. The clock is running.",
+      "The comparison an auditor makes, made by you first.",
+      "Two people count. Neither sees the other’s number.",
+      "It was warm while nobody was there. For how long, and what now?",
+      "A list of prescriptions and a date.",
+      "Your records, your decisions."
+    ],
+    "keywords": [
+      "pocono days left appeal against person freezer used"
     ]
   },
   {
     "url": "drug-cabinet.html",
-    "title": "Drug Cabinet: Controlled-Drug Counts and Refrigerator Checks | Pocono AI",
-    "desc": "Preview. For medical and dental offices: a log of controlled drugs, counts by two people and the daily refrigerator check. It files nothing.",
+    "title": "Drug Cabinet: Controlled-Drug Counts and Refrigerator Checks",
+    "desc": "For medical and dental offices: a log of controlled drugs, counts by two people, and the daily refrigerator check, on a box in your building. Preview.",
     "headings": [
-      "controlled substance log count two people witness waste DEA Form 106 vaccine refrigerator temperature log",
-      "What should be there, and what is",
-      "The check at the start of the day",
-      "What it never does"
+      "Two people counted. Does it add up?",
+      "What should be there, and what is.",
+      "The check at the start of the day.",
+      "Short, and worth reading.",
+      "It knows when your office is closed.",
+      "A preview, and what that means.",
+      "We are looking for the first office."
+    ],
+    "keywords": [
+      "pocono files nothing"
     ]
   },
   {
@@ -1864,13 +1875,18 @@ window.POCONO_SEARCH_INDEX = [
   },
   {
     "url": "for-therapists.html",
-    "title": "For Therapists: Private Notes Kept Apart | Pocono AI",
-    "desc": "Preview. Progress notes to sign, private notes only their author can open, plans, authorizations, releases and estimates.",
+    "title": "For Therapists: Private Notes Kept Apart",
+    "desc": "Progress notes to sign, private notes only you can open, plans, authorizations and releases. No session is recorded. On a box in your building. Preview.",
     "headings": [
-      "therapists psychotherapy notes progress notes treatment plan authorization release of information good faith estimate counselor psychologist",
+      "Your thoughts stay yours.",
       "Not two folders. Two different doors.",
+      "The week, on one page.",
       "It words. It does not think for you.",
-      "A preview, and what that means"
+      "A preview, and what that means.",
+      "Would this fit your practice?"
+    ],
+    "keywords": [
+      "pocono their author estimates"
     ]
   },
   {
@@ -1961,13 +1977,19 @@ window.POCONO_SEARCH_INDEX = [
   },
   {
     "url": "for-veterinarians.html",
-    "title": "Veterinary Edition: Missed Charges, Lab Results and Reminders | Pocono AI",
-    "desc": "Preview. For veterinary offices: what was done and never billed, lab results the owner does not know yet, and what is due. It bills nothing and calls nobody.",
+    "title": "Veterinary Edition: Missed Charges, Lab Results and Reminders",
+    "desc": "For veterinary offices: what was done and never billed, lab results the owner does not know yet, and what is due, on a box in your building. Preview.",
     "headings": [
-      "veterinary missed charges animal hospital vet lab results reminders estimates pet insurance sterilizer referral",
-      "Done, and on no invoice",
-      "Nobody calls about the vaccine",
-      "What it never does"
+      "You did the work. Did anybody bill it?",
+      "Done, and on no invoice.",
+      "What needs somebody today.",
+      "Nobody calls about the vaccine.",
+      "Short, and worth reading.",
+      "A preview, and what that means.",
+      "We are looking for the first office."
+    ],
+    "keywords": [
+      "pocono bills nothing"
     ]
   },
   {
@@ -1983,25 +2005,37 @@ window.POCONO_SEARCH_INDEX = [
   },
   {
     "url": "drug-research.html",
-    "title": "Drug Research: What the Official Drug Label Says, Word for Word | Pocono AI",
-    "desc": "Preview. Ask what an official drug label says and see its own words, with the section and a link to the text. For physicians, dentists, pharmacists and others who work with regulated drugs. No interaction checker, no advice for a patient.",
+    "title": "Drug Research: What the Official Drug Label Says, Word for Word",
+    "desc": "Ask what an official drug label says and see its own words, with the section and a link. Labels stay on a box in your building. For licensed professionals. Preview.",
     "headings": [
-      "drug label prescribing information DailyMed openFDA boxed warning pharmacist prescriber dentist research",
-      "The label's words, with nothing in between",
-      "What it never does",
-      "Who can use it"
+      "Ask what the drug label says. See its own words.",
+      "The label’s words, with nothing in between.",
+      "Built in A-454 and tested on real label files and made-up ones.",
+      "It tells you what the label says. You decide.",
+      "Your practice, pharmacy or institution decides.",
+      "What is still missing.",
+      "We are looking for the first prescriber or pharmacist."
+    ],
+    "keywords": [
+      "pocono text physicians dentists pharmacists others work regulated drugs interaction checker advice patient"
     ]
   },
   {
     "url": "for-dentists.html",
-    "title": "Sentinel Dental: the Tooth Chart, Perio Chart and Insurance Packets, Local | Pocono AI",
-    "desc": "Sentinel Dental: a tooth chart, a perio chart and coded procedures typed in by the dental team, a finder for work that may not have been coded, and pre-determination and appeal packets a dentist approves. Not yet used in a practice.",
+    "title": "Sentinel Dental: the Tooth Chart, Perio Chart and Insurance Packets, Local",
+    "desc": "A tooth chart, a perio chart, coded procedures and insurance packets a dentist approves, on a box in the practice. What works today, and what does not yet.",
     "headings": [
-      "dental dentist dentistry perio periodontal tooth chart CDT pre-determination appeal denial hygienist",
-      "Sentinel Dental: the chart and the insurance paperwork",
-      "Bring your own CDT list",
-      "What this first slice does not do",
-      "A first dental pilot"
+      "Sentinel Dental: the chart and the insurance paperwork, on a box in your office.",
+      "More than half of the dentists asked named insurance problems.",
+      "Built in Sentinel Node 4.23.176 and 4.23.177, tested on invented records.",
+      "Bring your own CDT list.",
+      "What this first slice does not do.",
+      "Eight lists to help a dental office miss less.",
+      "It knows when your office is closed.",
+      "We are looking for one practice to shape it."
+    ],
+    "keywords": [
+      "pocono typed team finder work that have been determination appeal used"
     ]
   },
   {
@@ -2211,7 +2245,7 @@ window.POCONO_SEARCH_INDEX = [
     "title": "Transparency Declaration",
     "desc": "Pocono AI transparency declaration: zero telemetry, no analytics scripts, no tracking pixels, no advertising cookies. YouTube video embeds disclosed. Audited each release.",
     "headings": [
-      "Transparency Declaration — v533",
+      "Transparency Declaration — v534",
       "Zero-Telemetry Declaration",
       "YouTube Embeds — Disclosed",
       "Google Forms — Disclosed Inquiry Channel",
@@ -3432,7 +3466,7 @@ window.POCONO_SEARCH_INDEX = [
   },
   {
     "url": "documentation-hub/projects/bail-pi.html",
-    "title": "Bail & PI Desk: Project Page | Pocono AI Docs",
+    "title": "Bail & PI Desk: Project Page",
     "desc": "The project page of Bail & PI Desk: what it does, what is still a preview, what is missing, and where it stands.",
     "headings": [
       "Bail & PI Desk",
@@ -3443,12 +3477,13 @@ window.POCONO_SEARCH_INDEX = [
       "More"
     ],
     "keywords": [
-      "bail"
+      "bail",
+      "pocono docs"
     ]
   },
   {
     "url": "documentation-hub/projects/bids.html",
-    "title": "Bids: Project Page | Pocono AI Docs",
+    "title": "Bids: Project Page",
     "desc": "The project page of Bids: what it does, what is still a preview, what is missing, and where it stands.",
     "headings": [
       "Bids",
@@ -3459,12 +3494,13 @@ window.POCONO_SEARCH_INDEX = [
       "More"
     ],
     "keywords": [
-      "bids"
+      "bids",
+      "pocono docs"
     ]
   },
   {
     "url": "documentation-hub/projects/bill-what-you-built.html",
-    "title": "Bill What You Built: Project Page | Pocono AI Docs",
+    "title": "Bill What You Built: Project Page",
     "desc": "The project page of Bill What You Built: what it does, what is still a preview, what is missing, and where it stands.",
     "headings": [
       "Bill What You Built",
@@ -3475,12 +3511,13 @@ window.POCONO_SEARCH_INDEX = [
       "More"
     ],
     "keywords": [
-      "bill what you built"
+      "bill what you built",
+      "pocono docs"
     ]
   },
   {
     "url": "documentation-hub/projects/contractors-edition.html",
-    "title": "Contractors Edition: Project Page | Pocono AI Docs",
+    "title": "Contractors Edition: Project Page",
     "desc": "The project page of Contractors Edition: what it does, what is still a preview, what is missing, and where it stands.",
     "headings": [
       "Contractors Edition",
@@ -3491,12 +3528,13 @@ window.POCONO_SEARCH_INDEX = [
       "More"
     ],
     "keywords": [
-      "contractors edition"
+      "contractors edition",
+      "pocono docs"
     ]
   },
   {
     "url": "documentation-hub/projects/daylight.html",
-    "title": "Daylight: Project Page | Pocono AI Docs",
+    "title": "Daylight: Project Page",
     "desc": "The project page of Daylight: what it does, what is still a preview, what is missing, and where it stands.",
     "headings": [
       "Daylight",
@@ -3507,12 +3545,13 @@ window.POCONO_SEARCH_INDEX = [
       "More"
     ],
     "keywords": [
-      "daylight"
+      "daylight",
+      "pocono docs"
     ]
   },
   {
     "url": "documentation-hub/projects/dentistry.html",
-    "title": "Dentistry Edition: Project Page | Pocono AI Docs",
+    "title": "Dentistry Edition: Project Page",
     "desc": "The project page of Dentistry Edition: what it does, what is still a preview, what is missing, and where it stands.",
     "headings": [
       "Dentistry Edition",
@@ -3523,12 +3562,13 @@ window.POCONO_SEARCH_INDEX = [
       "More"
     ],
     "keywords": [
-      "dentistry"
+      "dentistry",
+      "pocono docs"
     ]
   },
   {
     "url": "documentation-hub/projects/drug-cabinet.html",
-    "title": "Drug Cabinet: Project Page | Pocono AI Docs",
+    "title": "Drug Cabinet: Project Page",
     "desc": "The project page of Drug Cabinet: what it does, what is still a preview, what is missing, and where it stands.",
     "headings": [
       "Drug Cabinet",
@@ -3539,12 +3579,13 @@ window.POCONO_SEARCH_INDEX = [
       "More"
     ],
     "keywords": [
-      "drug cabinet"
+      "drug cabinet",
+      "pocono docs"
     ]
   },
   {
     "url": "documentation-hub/projects/drug-research.html",
-    "title": "Drug Research: Project Page | Pocono AI Docs",
+    "title": "Drug Research: Project Page",
     "desc": "The project page of Drug Research: what it does, what is still a preview, what is missing, and where it stands.",
     "headings": [
       "Drug Research",
@@ -3555,12 +3596,13 @@ window.POCONO_SEARCH_INDEX = [
       "More"
     ],
     "keywords": [
-      "drug research"
+      "drug research",
+      "pocono docs"
     ]
   },
   {
     "url": "documentation-hub/projects/engineering.html",
-    "title": "Drafting & Engineering: Project Page | Pocono AI Docs",
+    "title": "Drafting & Engineering: Project Page",
     "desc": "The project page of Drafting & Engineering: what it does, what is still a preview, what is missing, and where it stands.",
     "headings": [
       "Drafting & Engineering",
@@ -3571,12 +3613,13 @@ window.POCONO_SEARCH_INDEX = [
       "More"
     ],
     "keywords": [
-      "engineering"
+      "engineering",
+      "pocono docs"
     ]
   },
   {
     "url": "documentation-hub/projects/enterprise.html",
-    "title": "Enterprise team workspace: Project Page | Pocono AI Docs",
+    "title": "Enterprise team workspace: Project Page",
     "desc": "The project page of Enterprise team workspace: what it does, what is still a preview, what is missing, and where it stands.",
     "headings": [
       "Enterprise team workspace",
@@ -3587,12 +3630,13 @@ window.POCONO_SEARCH_INDEX = [
       "More"
     ],
     "keywords": [
-      "enterprise"
+      "enterprise",
+      "pocono docs"
     ]
   },
   {
     "url": "documentation-hub/projects/estate-continuity.html",
-    "title": "Estate Continuity: Project Page | Pocono AI Docs",
+    "title": "Estate Continuity: Project Page",
     "desc": "The project page of Estate Continuity: what it does, what is still a preview, what is missing, and where it stands.",
     "headings": [
       "Estate Continuity",
@@ -3603,12 +3647,13 @@ window.POCONO_SEARCH_INDEX = [
       "More"
     ],
     "keywords": [
-      "estate continuity"
+      "estate continuity",
+      "pocono docs"
     ]
   },
   {
     "url": "documentation-hub/projects/first-hour.html",
-    "title": "First Hour: Project Page | Pocono AI Docs",
+    "title": "First Hour: Project Page",
     "desc": "The project page of First Hour: what it does, what is still a preview, what is missing, and where it stands.",
     "headings": [
       "First Hour",
@@ -3619,12 +3664,13 @@ window.POCONO_SEARCH_INDEX = [
       "More"
     ],
     "keywords": [
-      "first hour"
+      "first hour",
+      "pocono docs"
     ]
   },
   {
     "url": "documentation-hub/projects/founder-node.html",
-    "title": "Founder Mode (Founder Node): Project Page | Pocono AI Docs",
+    "title": "Founder Mode (Founder Node): Project Page",
     "desc": "The project page of Founder Mode (Founder Node): what it does, what is still a preview, what is missing, and where it stands.",
     "headings": [
       "Founder Mode (Founder Node)",
@@ -3635,12 +3681,13 @@ window.POCONO_SEARCH_INDEX = [
       "More"
     ],
     "keywords": [
-      "founder node"
+      "founder node",
+      "pocono docs"
     ]
   },
   {
     "url": "documentation-hub/projects/front-desk.html",
-    "title": "Front Desk: Project Page | Pocono AI Docs",
+    "title": "Front Desk: Project Page",
     "desc": "The project page of Front Desk: what it does, what is still a preview, what is missing, and where it stands.",
     "headings": [
       "Front Desk",
@@ -3651,12 +3698,13 @@ window.POCONO_SEARCH_INDEX = [
       "More"
     ],
     "keywords": [
-      "front desk"
+      "front desk",
+      "pocono docs"
     ]
   },
   {
     "url": "documentation-hub/projects/funeral-homes.html",
-    "title": "Funeral Homes: Project Page | Pocono AI Docs",
+    "title": "Funeral Homes: Project Page",
     "desc": "The project page of Funeral Homes: what it does, what is still a preview, what is missing, and where it stands.",
     "headings": [
       "Funeral Homes",
@@ -3667,12 +3715,13 @@ window.POCONO_SEARCH_INDEX = [
       "More"
     ],
     "keywords": [
-      "funeral homes"
+      "funeral homes",
+      "pocono docs"
     ]
   },
   {
     "url": "documentation-hub/projects/home-control.html",
-    "title": "Home Control: Project Page | Pocono AI Docs",
+    "title": "Home Control: Project Page",
     "desc": "The project page of Home Control: what it does, what is still a preview, what is missing, and where it stands.",
     "headings": [
       "Home Control",
@@ -3683,7 +3732,8 @@ window.POCONO_SEARCH_INDEX = [
       "More"
     ],
     "keywords": [
-      "home control"
+      "home control",
+      "pocono docs"
     ]
   },
   {
@@ -3701,7 +3751,7 @@ window.POCONO_SEARCH_INDEX = [
   },
   {
     "url": "documentation-hub/projects/large-rooms.html",
-    "title": "Large Rooms: Project Page | Pocono AI Docs",
+    "title": "Large Rooms: Project Page",
     "desc": "The project page of Large Rooms: what it does, what is still a preview, what is missing, and where it stands.",
     "headings": [
       "Large Rooms",
@@ -3712,12 +3762,13 @@ window.POCONO_SEARCH_INDEX = [
       "More"
     ],
     "keywords": [
-      "large rooms"
+      "large rooms",
+      "pocono docs"
     ]
   },
   {
     "url": "documentation-hub/projects/legal.html",
-    "title": "Legal Edition: Project Page | Pocono AI Docs",
+    "title": "Legal Edition: Project Page",
     "desc": "The project page of Legal Edition: what it does, what is still a preview, what is missing, and where it stands.",
     "headings": [
       "Legal Edition",
@@ -3728,12 +3779,13 @@ window.POCONO_SEARCH_INDEX = [
       "More"
     ],
     "keywords": [
-      "legal"
+      "legal",
+      "pocono docs"
     ]
   },
   {
     "url": "documentation-hub/projects/live-translation.html",
-    "title": "Live Translation: Project Page | Pocono AI Docs",
+    "title": "Live Translation: Project Page",
     "desc": "The project page of Live Translation: what it does, what is still a preview, what is missing, and where it stands.",
     "headings": [
       "Live Translation",
@@ -3744,12 +3796,13 @@ window.POCONO_SEARCH_INDEX = [
       "More"
     ],
     "keywords": [
-      "live translation"
+      "live translation",
+      "pocono docs"
     ]
   },
   {
     "url": "documentation-hub/projects/living-echo.html",
-    "title": "Your Living Echo: Project Page | Pocono AI Docs",
+    "title": "Your Living Echo: Project Page",
     "desc": "The project page of Your Living Echo: what it does, what is still a preview, what is missing, and where it stands.",
     "headings": [
       "Your Living Echo",
@@ -3760,7 +3813,8 @@ window.POCONO_SEARCH_INDEX = [
       "More"
     ],
     "keywords": [
-      "living echo"
+      "living echo",
+      "pocono docs"
     ]
   },
   {
@@ -3782,7 +3836,7 @@ window.POCONO_SEARCH_INDEX = [
   },
   {
     "url": "documentation-hub/projects/meeting-room.html",
-    "title": "Meeting Room: Project Page | Pocono AI Docs",
+    "title": "Meeting Room: Project Page",
     "desc": "The project page of Meeting Room: what it does, what is still a preview, what is missing, and where it stands.",
     "headings": [
       "Meeting Room",
@@ -3793,12 +3847,13 @@ window.POCONO_SEARCH_INDEX = [
       "More"
     ],
     "keywords": [
-      "meeting room"
+      "meeting room",
+      "pocono docs"
     ]
   },
   {
     "url": "documentation-hub/projects/memory-helper.html",
-    "title": "Memory Helper & Rehability: Project Page | Pocono AI Docs",
+    "title": "Memory Helper & Rehability: Project Page",
     "desc": "The project page of Memory Helper & Rehability: what it does, what is still a preview, what is missing, and where it stands.",
     "headings": [
       "Memory Helper & Rehability",
@@ -3809,12 +3864,13 @@ window.POCONO_SEARCH_INDEX = [
       "More"
     ],
     "keywords": [
-      "memory helper"
+      "memory helper",
+      "pocono docs"
     ]
   },
   {
     "url": "documentation-hub/projects/oil-gas.html",
-    "title": "Oil & Gas Industrial Edition: Project Page | Pocono AI Docs",
+    "title": "Oil & Gas Industrial Edition: Project Page",
     "desc": "The project page of Oil & Gas Industrial Edition: what it does, what is still a preview, what is missing, and where it stands.",
     "headings": [
       "Oil & Gas Industrial Edition",
@@ -3825,12 +3881,13 @@ window.POCONO_SEARCH_INDEX = [
       "More"
     ],
     "keywords": [
-      "oil gas"
+      "oil gas",
+      "pocono docs"
     ]
   },
   {
     "url": "documentation-hub/projects/pharmacy.html",
-    "title": "Pharmacy Edition: Project Page | Pocono AI Docs",
+    "title": "Pharmacy Edition: Project Page",
     "desc": "The project page of Pharmacy Edition: what it does, what is still a preview, what is missing, and where it stands.",
     "headings": [
       "Pharmacy Edition",
@@ -3841,12 +3898,13 @@ window.POCONO_SEARCH_INDEX = [
       "More"
     ],
     "keywords": [
-      "pharmacy"
+      "pharmacy",
+      "pocono docs"
     ]
   },
   {
     "url": "documentation-hub/projects/renewals.html",
-    "title": "Renewals: Project Page | Pocono AI Docs",
+    "title": "Renewals: Project Page",
     "desc": "The project page of Renewals: what it does, what is still a preview, what is missing, and where it stands.",
     "headings": [
       "Renewals",
@@ -3857,12 +3915,13 @@ window.POCONO_SEARCH_INDEX = [
       "More"
     ],
     "keywords": [
-      "renewals"
+      "renewals",
+      "pocono docs"
     ]
   },
   {
     "url": "documentation-hub/projects/rule-research.html",
-    "title": "Rule Research: Project Page | Pocono AI Docs",
+    "title": "Rule Research: Project Page",
     "desc": "The project page of Rule Research: what it does, what is still a preview, what is missing, and where it stands.",
     "headings": [
       "Rule Research",
@@ -3873,12 +3932,13 @@ window.POCONO_SEARCH_INDEX = [
       "More"
     ],
     "keywords": [
-      "rule research"
+      "rule research",
+      "pocono docs"
     ]
   },
   {
     "url": "documentation-hub/projects/safety.html",
-    "title": "Safety: Project Page | Pocono AI Docs",
+    "title": "Safety: Project Page",
     "desc": "The project page of Safety: what it does, what is still a preview, what is missing, and where it stands.",
     "headings": [
       "Safety",
@@ -3889,12 +3949,13 @@ window.POCONO_SEARCH_INDEX = [
       "More"
     ],
     "keywords": [
-      "safety"
+      "safety",
+      "pocono docs"
     ]
   },
   {
     "url": "documentation-hub/projects/security-plan.html",
-    "title": "Security Plan: Project Page | Pocono AI Docs",
+    "title": "Security Plan: Project Page",
     "desc": "The project page of Security Plan: what it does, what is still a preview, what is missing, and where it stands.",
     "headings": [
       "Security Plan",
@@ -3905,12 +3966,13 @@ window.POCONO_SEARCH_INDEX = [
       "More"
     ],
     "keywords": [
-      "security plan"
+      "security plan",
+      "pocono docs"
     ]
   },
   {
     "url": "documentation-hub/projects/sentinel-node.html",
-    "title": "Sentinel Node: Project Page | Pocono AI Docs",
+    "title": "Sentinel Node: Project Page",
     "desc": "The project page of Sentinel Node: what it does, what is still a preview, what is missing, and where it stands.",
     "headings": [
       "Sentinel Node",
@@ -3921,12 +3983,13 @@ window.POCONO_SEARCH_INDEX = [
       "More"
     ],
     "keywords": [
-      "sentinel node"
+      "sentinel node",
+      "pocono docs"
     ]
   },
   {
     "url": "documentation-hub/projects/staff-training.html",
-    "title": "Staff Training: Project Page | Pocono AI Docs",
+    "title": "Staff Training: Project Page",
     "desc": "The project page of Staff Training: what it does, what is still a preview, what is missing, and where it stands.",
     "headings": [
       "Staff Training",
@@ -3937,7 +4000,8 @@ window.POCONO_SEARCH_INDEX = [
       "More"
     ],
     "keywords": [
-      "staff training"
+      "staff training",
+      "pocono docs"
     ]
   },
   {
@@ -3978,7 +4042,7 @@ window.POCONO_SEARCH_INDEX = [
   },
   {
     "url": "documentation-hub/projects/therapists.html",
-    "title": "Therapists Edition: Project Page | Pocono AI Docs",
+    "title": "Therapists Edition: Project Page",
     "desc": "The project page of Therapists Edition: what it does, what is still a preview, what is missing, and where it stands.",
     "headings": [
       "Therapists Edition",
@@ -3989,12 +4053,13 @@ window.POCONO_SEARCH_INDEX = [
       "More"
     ],
     "keywords": [
-      "therapists"
+      "therapists",
+      "pocono docs"
     ]
   },
   {
     "url": "documentation-hub/projects/veteran-node.html",
-    "title": "Veteran Node: Project Page | Pocono AI Docs",
+    "title": "Veteran Node: Project Page",
     "desc": "The project page of Veteran Node: what it does, what is still a preview, what is missing, and where it stands.",
     "headings": [
       "Veteran Node",
@@ -4005,12 +4070,13 @@ window.POCONO_SEARCH_INDEX = [
       "More"
     ],
     "keywords": [
-      "veteran node"
+      "veteran node",
+      "pocono docs"
     ]
   },
   {
     "url": "documentation-hub/projects/veterinary.html",
-    "title": "Veterinary Edition: Project Page | Pocono AI Docs",
+    "title": "Veterinary Edition: Project Page",
     "desc": "The project page of Veterinary Edition: what it does, what is still a preview, what is missing, and where it stands.",
     "headings": [
       "Veterinary Edition",
@@ -4021,7 +4087,8 @@ window.POCONO_SEARCH_INDEX = [
       "More"
     ],
     "keywords": [
-      "veterinary"
+      "veterinary",
+      "pocono docs"
     ]
   },
   {
