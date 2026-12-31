@@ -37,6 +37,33 @@ def want(cond, what):
     return cond
 
 
+# ------------------------------------------------------------------ files: what is offered, and what is not yet
+def offers():
+    """W-559: a product at the Pilot stage has one way to ask for it, the form with its name chosen. A preview offers
+    no pilot, no price and no order. The stages come from the application's catalog (data/product-manifest.json)."""
+    import json
+    stage = {p["website_name"]: p for p in json.loads((SITE / "data/product-manifest.json").read_text())["products"]}
+    plain = lambda t: re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", t))).strip()
+    chosen = set(re.findall(r'<option value="([^"]+)"', (SITE / "contact.html").read_text(encoding="utf-8")))
+    for card in re.findall(r'<article class="pl-card"[^>]*>(.*?)</article>', (SITE / "solutions.html").read_text(encoding="utf-8"), re.S):
+        name = re.search(r"<h4>([^<]+)</h4>", card)
+        p = stage.get(html.unescape(name.group(1)).strip()) if name else None
+        page = next((h.split("#")[0] for h in re.findall(r'href="(/[^"]+)"', card) if "contact" not in h), None)
+        if not p or not page:
+            continue
+        t = file_of(page).read_text(encoding="utf-8", errors="replace")
+        t = re.sub(r"<!--.*?-->|<script.*?</script>|<style.*?</style>", "", t[t.index("<main"):t.index("</main>")], flags=re.S)
+        links = [(plain(b), h) for h, b in re.findall(r'<a\b[^>]*href="([^"]+)"[^>]*>(.*?)</a>', t, re.S)]
+        topics = {m.group(1) for _, h in links for m in [re.search(r"contact\.html\?topic=([\w-]+)", h)] if m}
+        if p["stage"] == "pilot":
+            want(len(topics) == 1 and topics <= chosen, f"{p['website_name']}: one way to ask for the pilot, with its name chosen in the form {sorted(topics)}")
+            want(not [h for _, h in links if re.search(r"contact\.html(#|$)", h)], f"{p['website_name']}: no button opens the form with nothing chosen")
+        if p["stage"] == "preview":
+            bad = [w for w, h in links if re.search(r"\b(buy|order now|subscribe|start (a |your )?pilot|request a pilot|ask about a [\w ]*pilot)\b", w, re.I)]
+            want(not bad, f"{p['website_name']} is a preview: no button sells it or offers a pilot {bad[:2]}")
+            want(re.search(r"\bpreview\b", plain(t)[:900], re.I), f"{p['website_name']}: the page says near its top that it is a preview")
+
+
 # ------------------------------------------------------------------ files: nothing leads nowhere
 def file_of(path):
     path = unquote(path).lstrip("/")
@@ -540,6 +567,7 @@ def outages(browser, base):
 
 def main():
     links()
+    offers()
     srv = ThreadingHTTPServer(("127.0.0.1", 0), partial(Quiet, directory=str(SITE)))
     threading.Thread(target=srv.serve_forever, daemon=True).start()
     base = f"http://127.0.0.1:{srv.server_address[1]}"
