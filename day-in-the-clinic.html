@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en"><!-- v552 2026-12-30 homepage_one_question-full-site-stamp -->
+<html lang="en"><!-- v553 2026-12-30 one_reading_scale-full-site-stamp -->
 <head>
 <meta charset="UTF-8">
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
@@ -18,9 +18,9 @@
 <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
 <link rel="sitemap" type="application/xml" href="/sitemap.xml">
 <link rel="canonical" href="https://poconoai.com/day-in-the-clinic.html">
-<link rel="stylesheet" href="styles.css?v=552">
-<link rel="stylesheet" href="nav-v2026.css?v=552">
-<link rel="stylesheet" href="brand-v292.css?v=552">
+<link rel="stylesheet" href="styles.css?v=553">
+<link rel="stylesheet" href="nav-v2026.css?v=553">
+<link rel="stylesheet" href="brand-v292.css?v=553">
 <meta property="og:title" content="A Day Inside a Small Medical Practice | Pocono AI">
 <meta property="og:type" content="article">
 <meta property="og:description" content="A realistic walkthrough of how a small medical practice uses Sentinel Node across one workday — prior auth, referral coordination, a system refusal, and physician sign-off.">
@@ -39,37 +39,37 @@
 
 /* Hero */
 .cl-hero { padding: 32px 0 24px; }
-.cl-kicker { display: inline-flex; align-items: center; gap: 10px; color: #2dd4bf; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; font-size: .76rem; margin-bottom: 14px; padding: 6px 14px; border: 1px solid rgba(45,212,191,.34); border-radius: 100px; background: rgba(0,194,168,.06); }
+.cl-kicker { display: inline-flex; align-items: center; gap: 10px; color: #2dd4bf; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; font-size: 0.8rem; margin-bottom: 14px; padding: 6px 14px; border: 1px solid rgba(45,212,191,.34); border-radius: 100px; background: rgba(0,194,168,.06); }
 .cl-title { font-size: clamp(2rem,5.2vw,3.6rem); line-height: 1.05; letter-spacing: -.025em; color: #fff; margin: 0 0 18px; font-weight: 800; }
 .cl-title em { font-style: normal; color: #2dd4bf; }
 .cl-lede { font-size: clamp(1.04rem,1.7vw,1.22rem); line-height: 1.65; color: #b9d9ee; max-width: 880px; margin: 0 0 22px; }
 
 /* Disclosure */
-.disclosure { border: 1px solid rgba(148,163,184,.22); background: rgba(148,163,184,.06); border-radius: 14px; padding: 16px 18px; margin: 18px 0 32px; font-size: .92rem; line-height: 1.6; color: #9bb3c4; }
+.disclosure { border: 1px solid rgba(148,163,184,.22); background: rgba(148,163,184,.06); border-radius: 14px; padding: 16px 18px; margin: 18px 0 32px; font-size: 0.9375rem; line-height: 1.6; color: #9bb3c4; }
 .disclosure b { color: #cfdfeb; }
 
 /* Cast */
 .cast { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin: 32px 0; }
 .cast-card { border: 1px solid rgba(255,255,255,.1); background: rgba(15,23,42,.45); border-radius: 14px; padding: 16px; }
-.cast-name { color: #fff; font-weight: 700; margin: 0 0 4px; font-size: .98rem; }
-.cast-role { color: #2dd4bf; font-size: .72rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; margin: 0 0 8px; }
-.cast-desc { color: #8fb1c7; font-size: .84rem; line-height: 1.55; margin: 0; }
+.cast-name { color: #fff; font-weight: 700; margin: 0 0 4px; font-size: 1rem; }
+.cast-role { color: #2dd4bf; font-size: 0.8rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; margin: 0 0 8px; }
+.cast-desc { color: #8fb1c7; font-size: 0.875rem; line-height: 1.55; margin: 0; }
 
 /* Narrative section */
 .cl-narrative { border: 1px solid rgba(45,212,191,.16); border-radius: 22px; background: linear-gradient(155deg, rgba(5,22,34,.82), rgba(2,8,18,.9)); padding: clamp(22px,3vw,38px); margin: 22px 0; }
 .cl-narrative h2 { color: #fff; font-size: clamp(1.4rem,2.6vw,2rem); font-weight: 800; margin: 0 0 8px; letter-spacing: -.015em; }
-.cl-narrative .scene-time { color: #2dd4bf; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: .76rem; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; margin-bottom: 14px; display: block; }
-.cl-narrative p { color: #b9d9ee; line-height: 1.75; margin: 0 0 14px; font-size: .97rem; }
+.cl-narrative .scene-time { color: #2dd4bf; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.8rem; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; margin-bottom: 14px; display: block; }
+.cl-narrative p { color: #b9d9ee; line-height: 1.75; margin: 0 0 14px; font-size: 0.9375rem; }
 .cl-narrative p:last-child { margin-bottom: 0; }
 .cl-narrative p b { color: #fff; }
 .cl-narrative p em { color: #fff; font-style: normal; }
 
 /* Screen mock */
-.cl-screen { border: 1px solid rgba(45,212,191,.22); border-radius: 18px; background: #06111d; padding: 16px 18px; margin: 18px 0; font-size: .83rem; line-height: 1.6; }
+.cl-screen { border: 1px solid rgba(45,212,191,.22); border-radius: 18px; background: #06111d; padding: 16px 18px; margin: 18px 0; font-size: 0.875rem; line-height: 1.6; }
 .cl-screen-bar { display: flex; gap: 7px; margin-bottom: 12px; padding-bottom: 10px; border-bottom: 1px solid rgba(255,255,255,.07); align-items: center; }
 .cl-screen-dot { width: 9px; height: 9px; border-radius: 50%; background: rgba(45,212,191,.5); }
-.cl-screen-label { color: #678294; font-size: .72rem; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; margin-left: 6px; }
-.cl-screen p { margin: 6px 0; font-size: .82rem; }
+.cl-screen-label { color: #678294; font-size: 0.8rem; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; margin-left: 6px; }
+.cl-screen p { margin: 6px 0; font-size: 0.875rem; }
 .cl-screen .k { color: #678294; }
 .cl-screen .v { color: #b0cde0; }
 .cl-screen .hi { color: #2dd4bf; font-weight: 800; }
@@ -78,7 +78,7 @@
 .cl-screen .err { color: #fca5a5; font-weight: 800; }
 
 /* Status tags */
-.tag { display: inline-flex; padding: 3px 9px; border-radius: 100px; font-size: .68rem; font-weight: 800; text-transform: uppercase; letter-spacing: .08em; margin-left: 8px; }
+.tag { display: inline-flex; padding: 3px 9px; border-radius: 100px; font-size: 0.75rem; font-weight: 800; text-transform: uppercase; letter-spacing: .08em; margin-left: 8px; }
 .tag-pending { border: 1px solid rgba(251,191,36,.38); color: #fde68a; }
 .tag-ok { border: 1px solid rgba(74,222,128,.38); color: #86efac; }
 .tag-refuse { border: 1px solid rgba(248,113,113,.38); color: #fca5a5; }
@@ -86,8 +86,8 @@
 
 /* Governance moment — the refusal box */
 .governance-moment { border: 1px solid rgba(248,113,113,.28); background: rgba(248,113,113,.04); border-radius: 16px; padding: 20px 22px; margin: 18px 0; }
-.governance-moment .gm-head { color: #fca5a5; font-size: .7rem; font-weight: 800; text-transform: uppercase; letter-spacing: .12em; margin-bottom: 10px; }
-.governance-moment p { color: #fed7d7; font-size: .9rem; line-height: 1.65; margin: 0 0 8px; }
+.governance-moment .gm-head { color: #fca5a5; font-size: 0.75rem; font-weight: 800; text-transform: uppercase; letter-spacing: .12em; margin-bottom: 10px; }
+.governance-moment p { color: #fed7d7; font-size: 0.9375rem; line-height: 1.65; margin: 0 0 8px; }
 .governance-moment p:last-child { margin-bottom: 0; }
 .governance-moment b { color: #fff; }
 
@@ -97,18 +97,18 @@
 /* End-of-day recap */
 .recap-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin: 22px 0; }
 .recap-card { border: 1px solid rgba(255,255,255,.1); background: rgba(15,23,42,.4); border-radius: 14px; padding: 18px; }
-.recap-card h3 { color: #fff; font-weight: 800; font-size: .98rem; margin: 0 0 8px; }
-.recap-card p { color: #8fb1c7; font-size: .87rem; line-height: 1.6; margin: 0; }
+.recap-card h3 { color: #fff; font-weight: 800; font-size: 1rem; margin: 0 0 8px; }
+.recap-card p { color: #8fb1c7; font-size: 0.875rem; line-height: 1.6; margin: 0; }
 
 /* CTA */
 .cl-cta { margin: 48px 0 24px; padding: 32px 28px; border: 1px solid rgba(45,212,191,.28); border-radius: 22px; background: linear-gradient(145deg, rgba(5,22,34,.7), rgba(2,8,18,.4)); text-align: center; }
 .cl-cta h3 { margin: 0 0 10px; color: #fff; font-size: clamp(1.3rem,2.4vw,1.7rem); font-weight: 800; }
 .cl-cta p { margin: 0 auto 22px; color: #b9d9ee; max-width: 600px; line-height: 1.65; }
 .cl-btn-row { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
-.cl-btn { display: inline-flex; align-items: center; gap: 8px; padding: 13px 22px; border-radius: 100px; text-decoration: none; font-weight: 700; font-size: .94rem; }
+.cl-btn { display: inline-flex; align-items: center; gap: 8px; padding: 13px 22px; border-radius: 100px; text-decoration: none; font-weight: 700; font-size: 0.9375rem; }
 .cl-btn.primary { background: linear-gradient(135deg, rgba(45,212,191,.22), rgba(59,130,246,.14)); color: #eaffff; border: 1px solid rgba(45,212,191,.5); }
 .cl-btn.secondary { background: rgba(15,23,42,.55); color: #9bdcff; border: 1px solid rgba(148,163,184,.28); }
-.micro { color: #6b8499; font-size: .82rem; font-style: italic; margin: 16px 0 0; padding-top: 14px; border-top: 1px solid rgba(255,255,255,.06); text-align: center; }
+.micro { color: #6b8499; font-size: 0.875rem; font-style: italic; margin: 16px 0 0; padding-top: 14px; border-top: 1px solid rgba(255,255,255,.06); text-align: center; }
 
 @media (max-width: 820px) {
   .cast { grid-template-columns: repeat(2, 1fr); }
@@ -136,7 +136,7 @@
 <header role="banner">
   <div class="header-inner">
     <a href="/" class="logo" aria-label="Pocono AI Home">
-      <img src="/logo.svg?v=552" alt="" width="36" height="36" decoding="async" loading="eager" aria-hidden="true" style="display:inline-block;">
+      <img src="/logo.svg?v=553" alt="" width="36" height="36" decoding="async" loading="eager" aria-hidden="true" style="display:inline-block;">
       Pocono <span>AI</span>
     </a>
     <nav id="desktop-nav" aria-label="Main navigation">
@@ -594,7 +594,7 @@
   </div>
 </div>
 
-<p style="text-align:center;color:#6b8499;font-size:.84rem;font-style:italic;margin-top:8px;line-height:1.7;max-width:680px;margin-left:auto;margin-right:auto;">Ridgeline Family Medicine is a fictitious composite practice. Dr. Osei, Dr. Reyes, Carmen Delgado, and Rosa Fuentes do not exist. The operational details about how Sentinel Node retrieves, refuses, flags, and audits reflect actual system behavior.</p>
+<p style="text-align:center;color:#6b8499;font-size:0.875rem;font-style:italic;margin-top:8px;line-height:1.7;max-width:680px;margin-left:auto;margin-right:auto;">Ridgeline Family Medicine is a fictitious composite practice. Dr. Osei, Dr. Reyes, Carmen Delgado, and Rosa Fuentes do not exist. The operational details about how Sentinel Node retrieves, refuses, flags, and audits reflect actual system behavior.</p>
 
 <!-- CTA -->
 <div class="cl-cta">
@@ -612,15 +612,15 @@
 
 <!-- Concept cluster v341 -->
 <section style="max-width:1100px;margin:40px auto 0;padding:28px 24px 32px;border-top:1px solid rgba(255,255,255,0.07);">
-  <p style="margin:0 0 14px;font-size:0.72em;font-weight:800;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.46);">Why Local AI — Core Concepts</p>
+  <p style="margin:0 0 14px;font-size:0.8em;font-weight:800;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.46);">Why Local AI — Core Concepts</p>
   <div style="display:flex;flex-wrap:wrap;gap:10px;">
-    <a href="sentinel-node.html" style="display:inline-block;padding:8px 14px;background:rgba(0,194,168,0.08);border:1px solid rgba(0,194,168,0.28);border-radius:8px;color:#2dd4bf;text-decoration:none;font-size:0.86rem;font-weight:600;">Sentinel Node</a>
-    <a href="local-ai-inference.html" style="display:inline-block;padding:8px 14px;background:rgba(0,194,168,0.06);border:1px solid rgba(0,194,168,0.2);border-radius:8px;color:#9eb9cc;text-decoration:none;font-size:0.86rem;">Local AI Inference</a>
-    <a href="data-sovereignty-ai.html" style="display:inline-block;padding:8px 14px;background:rgba(0,194,168,0.06);border:1px solid rgba(0,194,168,0.2);border-radius:8px;color:#9eb9cc;text-decoration:none;font-size:0.86rem;">Data Sovereignty</a>
-    <a href="zero-telemetry-ai.html" style="display:inline-block;padding:8px 14px;background:rgba(0,194,168,0.06);border:1px solid rgba(0,194,168,0.2);border-radius:8px;color:#9eb9cc;text-decoration:none;font-size:0.86rem;">Zero Telemetry</a>
-    <a href="zero-exfiltration-ai.html" style="display:inline-block;padding:8px 14px;background:rgba(0,194,168,0.06);border:1px solid rgba(0,194,168,0.2);border-radius:8px;color:#9eb9cc;text-decoration:none;font-size:0.86rem;">Zero Exfiltration</a>
-    <a href="ai-governance-layer.html" style="display:inline-block;padding:8px 14px;background:rgba(0,194,168,0.06);border:1px solid rgba(0,194,168,0.2);border-radius:8px;color:#9eb9cc;text-decoration:none;font-size:0.86rem;">AI Governance Layer</a>
-    <a href="regulated-ai-infrastructure.html" style="display:inline-block;padding:8px 14px;background:rgba(0,194,168,0.06);border:1px solid rgba(0,194,168,0.2);border-radius:8px;color:#9eb9cc;text-decoration:none;font-size:0.86rem;">Regulated AI Infrastructure</a>
+    <a href="sentinel-node.html" style="display:inline-block;padding:8px 14px;background:rgba(0,194,168,0.08);border:1px solid rgba(0,194,168,0.28);border-radius:8px;color:#2dd4bf;text-decoration:none;font-size:0.875rem;font-weight:600;">Sentinel Node</a>
+    <a href="local-ai-inference.html" style="display:inline-block;padding:8px 14px;background:rgba(0,194,168,0.06);border:1px solid rgba(0,194,168,0.2);border-radius:8px;color:#9eb9cc;text-decoration:none;font-size:0.875rem;">Local AI Inference</a>
+    <a href="data-sovereignty-ai.html" style="display:inline-block;padding:8px 14px;background:rgba(0,194,168,0.06);border:1px solid rgba(0,194,168,0.2);border-radius:8px;color:#9eb9cc;text-decoration:none;font-size:0.875rem;">Data Sovereignty</a>
+    <a href="zero-telemetry-ai.html" style="display:inline-block;padding:8px 14px;background:rgba(0,194,168,0.06);border:1px solid rgba(0,194,168,0.2);border-radius:8px;color:#9eb9cc;text-decoration:none;font-size:0.875rem;">Zero Telemetry</a>
+    <a href="zero-exfiltration-ai.html" style="display:inline-block;padding:8px 14px;background:rgba(0,194,168,0.06);border:1px solid rgba(0,194,168,0.2);border-radius:8px;color:#9eb9cc;text-decoration:none;font-size:0.875rem;">Zero Exfiltration</a>
+    <a href="ai-governance-layer.html" style="display:inline-block;padding:8px 14px;background:rgba(0,194,168,0.06);border:1px solid rgba(0,194,168,0.2);border-radius:8px;color:#9eb9cc;text-decoration:none;font-size:0.875rem;">AI Governance Layer</a>
+    <a href="regulated-ai-infrastructure.html" style="display:inline-block;padding:8px 14px;background:rgba(0,194,168,0.06);border:1px solid rgba(0,194,168,0.2);border-radius:8px;color:#9eb9cc;text-decoration:none;font-size:0.875rem;">Regulated AI Infrastructure</a>
   </div>
 </section>
 </main>
@@ -632,24 +632,24 @@
 <!-- INCLUDE:FOOTER -->
 <!-- v399 desktop-nav-normalization (2026-06-19) -->
 <!-- 2026-12-09: a Products column naming all 12 products; For Contractors opens /for-contractors.html -->
-<footer role="contentinfo" style="background:#051622;border-top:1px solid rgba(255,255,255,0.08);padding:40px 24px 28px;font-size:0.85em;color:#8899aa;">
+<footer role="contentinfo" style="background:#051622;border-top:1px solid rgba(255,255,255,0.08);padding:40px 24px 28px;font-size:0.875em;color:#8899aa;">
   <div style="max-width:1180px;margin:0 auto;">
 
     <div class="foot-pitch" style="display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;padding:0 0 28px;margin-bottom:28px;border-bottom:1px solid rgba(255,255,255,0.07);">
       <div style="max-width:560px;">
-        <p style="margin:0 0 6px;font-size:1.05em;font-weight:700;color:#fff;">Sentinel Node: local AI that stays in your building.</p>
-        <p style="margin:0;font-size:0.95em;line-height:1.5;">Drafts with citations. Human review required. Sensitive documents stay under practice control. Simple path, deep proof.</p>
+        <p style="margin:0 0 6px;font-size:1.0714em;font-weight:700;color:#fff;">Sentinel Node: local AI that stays in your building.</p>
+        <p style="margin:0;font-size:1em;line-height:1.5;">Drafts with citations. Human review required. Sensitive documents stay under practice control. Simple path, deep proof.</p>
       </div>
       <div style="display:flex;gap:10px;flex-wrap:wrap;">
-        <a href="/contact.html#pilot" style="display:inline-flex;align-items:center;padding:11px 22px;border-radius:999px;background:#00c2a8;color:#04111a !important;font-weight:700;text-decoration:none;font-size:0.95em;">Request Pilot</a>
-        <span class="sn-demo-soon" style="display:inline-flex;align-items:center;padding:11px 22px;border-radius:999px;border:1px solid rgba(212,175,106,0.6);color:#e6c98a;font-weight:700;text-decoration:none;font-size:0.95em;cursor:default;background:transparent;border:1px dashed rgba(201,214,224,0.45);color:#c9d6e0;box-shadow:none;" title="The live demonstrator is being set up">Live demo coming soon</span><!--sn-live-demo:PGEgaHJlZj0iaHR0cHM6Ly9kZW1vLnlvdXJsaXZpbmdlY2hvLmNvbS9nb2xkZW4tcGF0aHMiIHRhcmdldD0iX2JsYW5rIiByZWw9Im5vb3BlbmVyIiBkYXRhLWxpdmUtZGVtbz0iYWxsIiBzdHlsZT0iZGlzcGxheTppbmxpbmUtZmxleDthbGlnbi1pdGVtczpjZW50ZXI7cGFkZGluZzoxMXB4IDIycHg7Ym9yZGVyLXJhZGl1czo5OTlweDtib3JkZXI6MXB4IHNvbGlkIHJnYmEoMjEyLDE3NSwxMDYsMC42KTtjb2xvcjojZTZjOThhO2ZvbnQtd2VpZ2h0OjcwMDt0ZXh0LWRlY29yYXRpb246bm9uZTtmb250LXNpemU6MC45NWVtOyI+VHJ5IGl0IGxpdmU8c3BhbiBhcmlhLWhpZGRlbj0idHJ1ZSI+Jm5ic3A7JiM4NTk5Ozwvc3Bhbj48c3BhbiBzdHlsZT0icG9zaXRpb246YWJzb2x1dGU7d2lkdGg6MXB4O2hlaWdodDoxcHg7bWFyZ2luOi0xcHg7b3ZlcmZsb3c6aGlkZGVuO2NsaXA6cmVjdCgwIDAgMCAwKTt3aGl0ZS1zcGFjZTpub3dyYXA7Ym9yZGVyOjA7Ij4gKG9wZW5zIHlvdXJsaXZpbmdlY2hvLmNvbSBpbiBhIG5ldyB0YWIpPC9zcGFuPjwvYT4=-->
+        <a href="/contact.html#pilot" style="display:inline-flex;align-items:center;padding:11px 22px;border-radius:999px;background:#00c2a8;color:#04111a !important;font-weight:700;text-decoration:none;font-size:1em;">Request Pilot</a>
+        <span class="sn-demo-soon" style="display:inline-flex;align-items:center;padding:11px 22px;border-radius:999px;border:1px solid rgba(212,175,106,0.6);color:#e6c98a;font-weight:700;text-decoration:none;font-size:1em;cursor:default;background:transparent;border:1px dashed rgba(201,214,224,0.45);color:#c9d6e0;box-shadow:none;" title="The live demonstrator is being set up">Live demo coming soon</span><!--sn-live-demo:PGEgaHJlZj0iaHR0cHM6Ly9kZW1vLnlvdXJsaXZpbmdlY2hvLmNvbS9nb2xkZW4tcGF0aHMiIHRhcmdldD0iX2JsYW5rIiByZWw9Im5vb3BlbmVyIiBkYXRhLWxpdmUtZGVtbz0iYWxsIiBzdHlsZT0iZGlzcGxheTppbmxpbmUtZmxleDthbGlnbi1pdGVtczpjZW50ZXI7cGFkZGluZzoxMXB4IDIycHg7Ym9yZGVyLXJhZGl1czo5OTlweDtib3JkZXI6MXB4IHNvbGlkIHJnYmEoMjEyLDE3NSwxMDYsMC42KTtjb2xvcjojZTZjOThhO2ZvbnQtd2VpZ2h0OjcwMDt0ZXh0LWRlY29yYXRpb246bm9uZTtmb250LXNpemU6MC45NWVtOyI+VHJ5IGl0IGxpdmU8c3BhbiBhcmlhLWhpZGRlbj0idHJ1ZSI+Jm5ic3A7JiM4NTk5Ozwvc3Bhbj48c3BhbiBzdHlsZT0icG9zaXRpb246YWJzb2x1dGU7d2lkdGg6MXB4O2hlaWdodDoxcHg7bWFyZ2luOi0xcHg7b3ZlcmZsb3c6aGlkZGVuO2NsaXA6cmVjdCgwIDAgMCAwKTt3aGl0ZS1zcGFjZTpub3dyYXA7Ym9yZGVyOjA7Ij4gKG9wZW5zIHlvdXJsaXZpbmdlY2hvLmNvbSBpbiBhIG5ldyB0YWIpPC9zcGFuPjwvYT4=-->
       </div>
     </div>
 
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:24px 32px;margin-bottom:32px;text-align:left;">
 
       <div class="foot-products"><!-- FOOT-PRODUCTS -->
-        <p style="margin:0 0 10px;font-size:0.72em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.66);">Products</p>
+        <p style="margin:0 0 10px;font-size:0.857em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.66);">Products</p>
         <a href="/solutions.html#products" style="color:#00c2a8;text-decoration:none;font-weight:600;">All 35 Products</a>
         <div class="foot-groups">
          <div>
@@ -704,7 +704,7 @@
       <!-- /FOOT-PRODUCTS --></div>
 
       <div>
-        <p style="margin:0 0 10px;font-size:0.72em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.66);">For You</p>
+        <p style="margin:0 0 10px;font-size:0.857em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.66);">For You</p>
         <div style="display:flex;flex-direction:column;gap:6px;">
           <a href="/start-here.html" style="color:#00c2a8;text-decoration:none;font-weight:600;">Start Here (3 min)</a>
           <a href="/patients.html" style="color:#00c2a8;text-decoration:none;font-weight:600;">Patients &amp; Families</a>
@@ -726,7 +726,7 @@
       </div>
 
       <div>
-        <p style="margin:0 0 10px;font-size:0.72em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.66);">Documentation Hub</p>
+        <p style="margin:0 0 10px;font-size:0.857em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.66);">Documentation Hub</p>
         <div style="display:flex;flex-direction:column;gap:6px;">
           <a href="/documentation-hub/" style="color:#00c2a8;text-decoration:none;font-weight:600;">Hub Home &mdash; Deep Proof</a>
           <a href="/training.html" style="color:#a78bfa;text-decoration:none;font-weight:600;">Training Hub</a>
@@ -744,7 +744,7 @@
       </div>
 
       <div>
-        <p style="margin:0 0 10px;font-size:0.72em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.66);">Global Federated AI</p>
+        <p style="margin:0 0 10px;font-size:0.857em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.66);">Global Federated AI</p>
         <div style="display:flex;flex-direction:column;gap:6px;">
           <a href="/global/" style="color:#7af0dc;text-decoration:none;font-weight:600;">Global Federated Hub</a>
           <a href="/global/australia/" style="color:#00c2a8;text-decoration:none;font-weight:600;">Australia</a>
@@ -756,7 +756,7 @@
       </div>
 
       <div>
-        <p style="margin:0 0 10px;font-size:0.72em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.66);">Company</p>
+        <p style="margin:0 0 10px;font-size:0.857em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.66);">Company</p>
         <div style="display:flex;flex-direction:column;gap:6px;">
           <a href="/about.html" style="color:#8899aa;text-decoration:none;">About Pocono AI</a>
           <a href="/videos.html" style="color:#8899aa;text-decoration:none;">Films</a>
@@ -773,7 +773,7 @@
       </div>
 
       <div>
-        <p style="margin:0 0 10px;font-size:0.72em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.66);">Founder Projects</p>
+        <p style="margin:0 0 10px;font-size:0.857em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.66);">Founder Projects</p>
         <div style="display:flex;flex-direction:column;gap:6px;">
           <a href="/veteran-node/" style="color:#c9973f;text-decoration:none;font-weight:700;">Veteran Node &#x2605;</a>
           <a href="/rehability/" style="color:#a78bfa;text-decoration:none;font-weight:700;">Rehability &#x2605;</a>
@@ -786,7 +786,7 @@
       </div>
 
       <div>
-        <p style="margin:0 0 10px;font-size:0.72em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.66);">Resources &amp; Legal</p>
+        <p style="margin:0 0 10px;font-size:0.857em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.66);">Resources &amp; Legal</p>
         <div style="display:flex;flex-direction:column;gap:6px;">
           <a href="/sitemap.html" style="color:#8899aa;text-decoration:none;">All Pages (Sitemap)</a>
           <a href="/audit.html" style="color:#8899aa;text-decoration:none;">Transparency &amp; Audit Log</a>
@@ -802,22 +802,22 @@
     </div>
 
     <div style="border-top:1px solid rgba(255,255,255,0.07);padding-top:18px;margin-bottom:14px;">
-      <p style="margin:0;font-size:0.82em;line-height:1.6;color:#6f8295;max-width:1000px;">Pocono AI does not provide medical, legal, or engineering advice, does not practice medicine, law, or licensed engineering, and does not make clinical, legal, or engineering decisions. Outputs are drafts or support materials that require review by a qualified professional; final professional judgment remains with the licensed physician, attorney, or engineer. Tools and simulations on this site are educational and use synthetic data.</p>
+      <p style="margin:0;font-size:0.93em;line-height:1.6;color:#6f8295;max-width:1000px;">Pocono AI does not provide medical, legal, or engineering advice, does not practice medicine, law, or licensed engineering, and does not make clinical, legal, or engineering decisions. Outputs are drafts or support materials that require review by a qualified professional; final professional judgment remains with the licensed physician, attorney, or engineer. Tools and simulations on this site are educational and use synthetic data.</p>
     </div>
 
     <div style="border-top:1px solid rgba(255,255,255,0.07);padding-top:20px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;">
-      <p style="margin:0;font-size:0.9em;">&copy; 2026 Pocono AI, LLC &nbsp;&#183;&nbsp; Easton, PA &nbsp;&#183;&nbsp; <a href="mailto:marcus@poconoai.com" style="color:#8899aa;text-decoration:underline;">marcus@poconoai.com</a> &nbsp;&#183;&nbsp; <a href="tel:+15705340602" style="color:#8899aa;text-decoration:underline;">(570) 534-0602</a></p>
-      <p style="margin:0;font-size:0.88em;"><a href="/audit.html" style="color:#5dade2;text-decoration:none;">Transparency v552</a></p>
+      <p style="margin:0;font-size:0.93em;">&copy; 2026 Pocono AI, LLC &nbsp;&#183;&nbsp; Easton, PA &nbsp;&#183;&nbsp; <a href="mailto:marcus@poconoai.com" style="color:#8899aa;text-decoration:underline;">marcus@poconoai.com</a> &nbsp;&#183;&nbsp; <a href="tel:+15705340602" style="color:#8899aa;text-decoration:underline;">(570) 534-0602</a></p>
+      <p style="margin:0;font-size:0.93em;"><a href="/audit.html" style="color:#5dade2;text-decoration:none;">Transparency v553</a></p>
     </div>
   </div>
 </footer>
-<script src="/search.js?v=552" defer></script>
-<script src="/live-demo.js?v=552" defer></script>
+<script src="/search.js?v=553" defer></script>
+<script src="/live-demo.js?v=553" defer></script>
 <!-- /INCLUDE:FOOTER -->
-<script src="nav.js?v=552" defer></script>
+<script src="nav.js?v=553" defer></script>
 
 
-<script src="nav-v2026.js?v=552" defer></script>
-<script src="pilot-cta.js?v=552" defer></script>
+<script src="nav-v2026.js?v=553" defer></script>
+<script src="pilot-cta.js?v=553" defer></script>
 </body>
 </html>

@@ -41,3 +41,4 @@ header[role="banner"] a, #mobile-nav-panel a, #nav-drop-root a, .nav-dropdown a 
 .menu-echo .nav-chevron, .menu-echo .mob-group summary span { opacity: 1 !important; color: #433f38 !important; }
 .menu-echo #mobile-nav-panel .sn-demo-soon, .menu-echo .nav-dropdown .sn-demo-soon { color: #5f584c !important; opacity: 1 !important; }
 .menu-echo .nav-mega a small { opacity: 0.9 !important; }
+@media (max-width: 480px) { #sim-header { height: auto !important; flex-wrap: wrap; } #sim-header .sim-brand { flex-wrap: wrap; min-width: 0; white-space: normal; } }

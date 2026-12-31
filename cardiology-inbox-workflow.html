@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en"><!-- v552 2026-12-30 homepage_one_question-full-site-stamp -->
+<html lang="en"><!-- v553 2026-12-30 one_reading_scale-full-site-stamp -->
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -13,9 +13,9 @@
 <link rel="apple-touch-icon" sizes="180x180" href="favicon-180x180.png">
 <link rel="sitemap" type="application/xml" href="/sitemap.xml">
 <link rel="canonical" href="https://poconoai.com/cardiology-inbox-workflow.html">
-<link rel="stylesheet" href="styles.css?v=552">
-<link rel="stylesheet" href="nav-v2026.css?v=552">
-<link rel="stylesheet" href="brand-v292.css?v=552">
+<link rel="stylesheet" href="styles.css?v=553">
+<link rel="stylesheet" href="nav-v2026.css?v=553">
+<link rel="stylesheet" href="brand-v292.css?v=553">
 <meta property="og:title" content="A Day Inside the Cardiology Inbox | Pocono AI">
 <meta property="og:type" content="article">
 <meta property="og:description" content="How a small cardiology practice uses Sentinel Node to manage abnormal labs, echo reports, and Holter data — local AI with physician review and a local audit trail.">
@@ -33,23 +33,23 @@
 
 /* Hero */
 .card-hero { padding: 24px 0 26px; border-bottom: 1px solid rgba(255,255,255,0.06); margin-bottom: 28px; }
-.card-eyebrow { color: #5dade2; font-size: 0.78em; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; margin: 0 0 14px; }
+.card-eyebrow { color: #5dade2; font-size: 0.8em; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; margin: 0 0 14px; }
 .card-h1 { font-size: clamp(1.55rem, 3.4vw, 2.35rem); line-height: 1.18; margin: 0 0 14px; color: var(--white,#fff); font-weight: 700; }
 .card-lede { font-size: clamp(0.98rem, 1.4vw, 1.08rem); line-height: 1.65; color: var(--light-text,#d0dde6); margin: 0 0 22px; max-width: 760px; }
 .card-cta-row { display: flex; flex-wrap: wrap; gap: 12px; }
-.card-cta-primary { display: inline-block; padding: 12px 22px; background: #00c2a8; color: #051622; font-weight: 700; font-size: 0.93rem; text-decoration: none; border-radius: 7px; }
-.card-cta-secondary { display: inline-block; padding: 12px 22px; background: transparent; color: #00c2a8; font-weight: 600; font-size: 0.9rem; text-decoration: none; border: 1px solid rgba(0,194,168,0.42); border-radius: 7px; }
+.card-cta-primary { display: inline-block; padding: 12px 22px; background: #00c2a8; color: #04111a; font-weight: 700; font-size: 0.9375rem; text-decoration: none; border-radius: 999px; }
+.card-cta-secondary { display: inline-block; padding: 12px 22px; background: transparent; color: #00c2a8; font-weight: 600; font-size: 0.9375rem; text-decoration: none; border: 1px solid rgba(0,194,168,0.42); border-radius: 7px; }
 .card-cta-primary:hover { background: #00d8b8; }
 .card-cta-secondary:hover { background: rgba(0,194,168,0.08); }
 
 /* Disclaimer strip */
-.card-disclaimer { background: rgba(255,193,7,0.05); border: 1px solid rgba(255,193,7,0.22); border-radius: 8px; padding: 14px 18px; margin: 0 0 32px; font-size: 0.88em; line-height: 1.6; color: #d4c89a; }
+.card-disclaimer { background: rgba(255,193,7,0.05); border: 1px solid rgba(255,193,7,0.22); border-radius: 8px; padding: 14px 18px; margin: 0 0 32px; font-size: 0.875em; line-height: 1.6; color: #d4c89a; }
 .card-disclaimer strong { color: #ffd454; }
 
 /* Section headings */
 .card-section { margin: 48px 0; }
 .card-h2 { font-size: clamp(1.2rem, 2.2vw, 1.55rem); line-height: 1.28; margin: 0 0 8px; color: var(--white,#fff); font-weight: 700; }
-.card-section-eyebrow { color: #5dade2; font-size: 0.72em; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; margin: 0 0 10px; }
+.card-section-eyebrow { color: #5dade2; font-size: 0.8em; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; margin: 0 0 10px; }
 .card-section-lede { color: var(--light-text,#d0dde6); line-height: 1.65; margin: 0 0 22px; max-width: 760px; }
 
 /* Simulator */
@@ -57,68 +57,68 @@
 .sim-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
 .sim-controls { display: flex; flex-direction: column; gap: 16px; }
 .sim-control-group { background: rgba(0,0,0,0.25); border-radius: 7px; padding: 12px 14px; }
-.sim-control-label { display: block; font-size: 0.72em; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #8fa6b8; margin: 0 0 8px; }
+.sim-control-label { display: block; font-size: 0.8em; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #8fa6b8; margin: 0 0 8px; }
 .sim-seg { display: flex; gap: 6px; flex-wrap: wrap; }
-.sim-seg button { background: rgba(255,255,255,0.04); color: #c5d3dc; border: 1px solid rgba(255,255,255,0.08); padding: 7px 13px; font-size: 0.82em; border-radius: 5px; cursor: pointer; font-family: inherit; }
+.sim-seg button { background: rgba(255,255,255,0.04); color: #c5d3dc; border: 1px solid rgba(255,255,255,0.08); padding: 7px 13px; font-size: 0.875em; border-radius: 5px; cursor: pointer; font-family: inherit; }
 .sim-seg button:focus-visible { outline: 2px solid #00c2a8; outline-offset: 2px; }
 .sim-seg button[aria-pressed="true"] { background: #00c2a8; color: #051622; border-color: #00c2a8; font-weight: 700; }
 .sim-toggle-list { display: flex; flex-direction: column; gap: 8px; }
-.sim-toggle { display: flex; align-items: center; gap: 10px; font-size: 0.88em; color: #c5d3dc; cursor: pointer; padding: 4px 0; }
+.sim-toggle { display: flex; align-items: center; gap: 10px; font-size: 0.875em; color: #c5d3dc; cursor: pointer; padding: 4px 0; }
 .sim-toggle input { width: 18px; height: 18px; cursor: pointer; accent-color: #00c2a8; }
 .sim-toggle:hover { color: #fff; }
 .sim-output { background: rgba(0,0,0,0.32); border-radius: 8px; padding: 18px 20px; }
-.sim-output h3 { color: #00c2a8; font-size: 0.78em; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; margin: 0 0 14px; }
-.sim-metric { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 9px 0; border-bottom: 1px solid rgba(255,255,255,0.05); font-size: 0.9em; }
+.sim-output h3 { color: #00c2a8; font-size: 0.8em; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; margin: 0 0 14px; }
+.sim-metric { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 9px 0; border-bottom: 1px solid rgba(255,255,255,0.05); font-size: 0.9375em; }
 .sim-metric:last-of-type { border-bottom: none; }
 .sim-metric-label { color: #8fa6b8; flex: 1; }
-.sim-metric-value { color: #fff; font-weight: 700; font-variant-numeric: tabular-nums; font-size: 1.05em; }
-.sim-illustrative-note { margin-top: 14px; font-size: 0.78em; color: #8fa6b8; line-height: 1.55; font-style: italic; }
+.sim-metric-value { color: #fff; font-weight: 700; font-variant-numeric: tabular-nums; font-size: 1.0625em; }
+.sim-illustrative-note { margin-top: 14px; font-size: 0.8em; color: #8fa6b8; line-height: 1.55; font-style: italic; }
 @media (max-width: 760px) { .sim-grid { grid-template-columns: 1fr; } }
 
 /* Workflow comparison */
 .wf-event { background: rgba(255,255,255,0.02); border: 1px solid rgba(255,255,255,0.07); border-radius: 10px; padding: 22px 24px; margin: 0 0 18px; }
-.wf-event-time { color: #5dade2; font-size: 0.74em; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; margin: 0 0 6px; }
-.wf-event-title { color: #fff; font-size: 1.05em; font-weight: 700; margin: 0 0 16px; line-height: 1.35; }
+.wf-event-time { color: #5dade2; font-size: 0.8em; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; margin: 0 0 6px; }
+.wf-event-title { color: #fff; font-size: 1.0625em; font-weight: 700; margin: 0 0 16px; line-height: 1.35; }
 .wf-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
 .wf-col { background: rgba(0,0,0,0.22); border-radius: 7px; padding: 14px 16px; }
-.wf-col-label { display: block; font-size: 0.68em; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; margin: 0 0 10px; }
+.wf-col-label { display: block; font-size: 0.75em; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; margin: 0 0 10px; }
 .wf-col-without .wf-col-label { color: #d4736a; }
 .wf-col-with    .wf-col-label { color: #00c2a8; }
 .wf-col ul { margin: 0; padding-left: 18px; }
-.wf-col li { color: #c5d3dc; line-height: 1.55; font-size: 0.88em; margin-bottom: 6px; }
+.wf-col li { color: #c5d3dc; line-height: 1.55; font-size: 0.875em; margin-bottom: 6px; }
 @media (max-width: 760px) { .wf-cols { grid-template-columns: 1fr; } }
 
 /* Time savings table */
-.ts-table { width: 100%; border-collapse: collapse; margin: 14px 0; font-size: 0.9em; background: rgba(0,0,0,0.18); border-radius: 8px; overflow: hidden; }
-.ts-table th { background: rgba(0,194,168,0.08); color: #00c2a8; font-weight: 600; text-align: left; padding: 11px 14px; font-size: 0.78em; letter-spacing: 0.06em; text-transform: uppercase; border-bottom: 1px solid rgba(0,194,168,0.18); }
+.ts-table { width: 100%; border-collapse: collapse; margin: 14px 0; font-size: 0.9375em; background: rgba(0,0,0,0.18); border-radius: 8px; overflow: hidden; }
+.ts-table th { background: rgba(0,194,168,0.08); color: #00c2a8; font-weight: 600; text-align: left; padding: 11px 14px; font-size: 0.8em; letter-spacing: 0.06em; text-transform: uppercase; border-bottom: 1px solid rgba(0,194,168,0.18); }
 .ts-table td { padding: 11px 14px; color: #d0dde6; border-bottom: 1px solid rgba(255,255,255,0.05); }
 .ts-table tbody tr:last-child td { border-bottom: none; }
 .ts-table td:first-child { color: #fff; font-weight: 600; }
 
 /* Closure status list */
 .closure-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 10px; margin: 18px 0; }
-.closure-status { background: rgba(0,0,0,0.24); border-left: 3px solid #5dade2; padding: 10px 14px; font-size: 0.88em; color: #d0dde6; border-radius: 0 5px 5px 0; }
+.closure-status { background: rgba(0,0,0,0.24); border-left: 3px solid #5dade2; padding: 10px 14px; font-size: 0.875em; color: #d0dde6; border-radius: 0 5px 5px 0; }
 .closure-status.s-overdue { border-left-color: #d4736a; color: #ffd9d4; }
 .closure-status.s-closed  { border-left-color: #00c2a8; color: #c2f0e6; }
 .closure-status.s-new     { border-left-color: #8b9ba8; }
 
 /* White paper callout */
 .wp-callout { background: linear-gradient(135deg, rgba(93,173,226,0.08), rgba(5,22,34,0.96)); border: 1px solid rgba(93,173,226,0.32); border-radius: 12px; padding: 32px 34px; margin: 36px 0; }
-.wp-callout h3 { color: #fff; font-size: 1.18em; margin: 0 0 8px; }
-.wp-callout-eyebrow { color: #5dade2; font-size: 0.72em; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; margin: 0 0 12px; }
+.wp-callout h3 { color: #fff; font-size: 1.1875em; margin: 0 0 8px; }
+.wp-callout-eyebrow { color: #5dade2; font-size: 0.8em; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; margin: 0 0 12px; }
 .wp-callout p { color: #d0dde6; line-height: 1.65; margin: 0 0 16px; }
 .wp-callout-buttons { display: flex; gap: 12px; flex-wrap: wrap; }
-.wp-btn-primary { display: inline-block; padding: 11px 22px; background: #5dade2; color: #051622; font-weight: 700; font-size: 0.9rem; text-decoration: none; border-radius: 6px; }
+.wp-btn-primary { display: inline-block; padding: 11px 22px; background: #5dade2; color: #051622; font-weight: 700; font-size: 0.9375rem; text-decoration: none; border-radius: 6px; }
 .wp-btn-primary:hover { background: #7bc1ec; }
 
 /* Local architecture proof points */
 .proof-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 10px; margin: 18px 0; }
-.proof-item { background: rgba(0,194,168,0.05); border: 1px solid rgba(0,194,168,0.16); border-radius: 6px; padding: 11px 14px; font-size: 0.88em; color: #c2f0e6; }
+.proof-item { background: rgba(0,194,168,0.05); border: 1px solid rgba(0,194,168,0.16); border-radius: 6px; padding: 11px 14px; font-size: 0.875em; color: #c2f0e6; }
 .proof-item::before { content: "▪ "; color: #00c2a8; font-weight: 700; }
 
 /* Final CTA */
 .final-cta { background: linear-gradient(135deg, rgba(0,194,168,0.1), rgba(5,22,34,0.97)); border: 1px solid rgba(0,194,168,0.32); border-radius: 12px; padding: 36px 38px; margin: 36px 0 0; }
-.final-cta h2 { color: #fff; font-size: 1.3em; margin: 0 0 10px; }
+.final-cta h2 { color: #fff; font-size: 1.3125em; margin: 0 0 10px; }
 .final-cta p { color: #d0dde6; line-height: 1.65; margin: 0 0 20px; max-width: 720px; }
 .final-cta-buttons { display: flex; gap: 12px; flex-wrap: wrap; }
 </style>
@@ -139,7 +139,7 @@
 <header role="banner">
   <div class="header-inner">
     <a href="/" class="logo" aria-label="Pocono AI Home">
-      <img src="/logo.svg?v=552" alt="" width="36" height="36" decoding="async" loading="eager" aria-hidden="true" style="display:inline-block;">
+      <img src="/logo.svg?v=553" alt="" width="36" height="36" decoding="async" loading="eager" aria-hidden="true" style="display:inline-block;">
       Pocono <span>AI</span>
     </a>
     <nav id="desktop-nav" aria-label="Main navigation">
@@ -658,7 +658,7 @@
       <div class="closure-status s-overdue">Overdue</div>
     </div>
 
-    <p style="color:#8fa6b8;font-size:0.86em;line-height:1.6;margin:14px 0 0;">The practice should be able to answer one question at any time: <em>what clinically meaningful obligations are still open?</em></p>
+    <p style="color:#8fa6b8;font-size:0.875em;line-height:1.6;margin:14px 0 0;">The practice should be able to answer one question at any time: <em>what clinically meaningful obligations are still open?</em></p>
   </section>
 
   <!-- ── 7. WHITE PAPER CALLOUT ─────────────────────────── -->
@@ -690,7 +690,7 @@
       <div class="proof-item">Role-based queues</div>
     </div>
 
-    <p style="color:#8fa6b8;font-size:0.84em;line-height:1.6;margin:16px 0 0;">Sentinel Node does not diagnose, does not autonomously message patients, does not autonomously clear patients for surgery, does not autonomously change medications, and does not determine emergency urgency on its own. It supports human-reviewed workflow closure.</p>
+    <p style="color:#8fa6b8;font-size:0.875em;line-height:1.6;margin:16px 0 0;">Sentinel Node does not diagnose, does not autonomously message patients, does not autonomously clear patients for surgery, does not autonomously change medications, and does not determine emergency urgency on its own. It supports human-reviewed workflow closure.</p>
   </section>
 
   <!-- ── 9. FINAL CTA ──────────────────────────────────── -->
@@ -715,24 +715,24 @@
 <!-- INCLUDE:FOOTER -->
 <!-- v399 desktop-nav-normalization (2026-06-19) -->
 <!-- 2026-12-09: a Products column naming all 12 products; For Contractors opens /for-contractors.html -->
-<footer role="contentinfo" style="background:#051622;border-top:1px solid rgba(255,255,255,0.08);padding:40px 24px 28px;font-size:0.85em;color:#8899aa;">
+<footer role="contentinfo" style="background:#051622;border-top:1px solid rgba(255,255,255,0.08);padding:40px 24px 28px;font-size:0.875em;color:#8899aa;">
   <div style="max-width:1180px;margin:0 auto;">
 
     <div class="foot-pitch" style="display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;padding:0 0 28px;margin-bottom:28px;border-bottom:1px solid rgba(255,255,255,0.07);">
       <div style="max-width:560px;">
-        <p style="margin:0 0 6px;font-size:1.05em;font-weight:700;color:#fff;">Sentinel Node: local AI that stays in your building.</p>
-        <p style="margin:0;font-size:0.95em;line-height:1.5;">Drafts with citations. Human review required. Sensitive documents stay under practice control. Simple path, deep proof.</p>
+        <p style="margin:0 0 6px;font-size:1.0714em;font-weight:700;color:#fff;">Sentinel Node: local AI that stays in your building.</p>
+        <p style="margin:0;font-size:1em;line-height:1.5;">Drafts with citations. Human review required. Sensitive documents stay under practice control. Simple path, deep proof.</p>
       </div>
       <div style="display:flex;gap:10px;flex-wrap:wrap;">
-        <a href="/contact.html#pilot" style="display:inline-flex;align-items:center;padding:11px 22px;border-radius:999px;background:#00c2a8;color:#04111a !important;font-weight:700;text-decoration:none;font-size:0.95em;">Request Pilot</a>
-        <span class="sn-demo-soon" style="display:inline-flex;align-items:center;padding:11px 22px;border-radius:999px;border:1px solid rgba(212,175,106,0.6);color:#e6c98a;font-weight:700;text-decoration:none;font-size:0.95em;cursor:default;background:transparent;border:1px dashed rgba(201,214,224,0.45);color:#c9d6e0;box-shadow:none;" title="The live demonstrator is being set up">Live demo coming soon</span><!--sn-live-demo:PGEgaHJlZj0iaHR0cHM6Ly9kZW1vLnlvdXJsaXZpbmdlY2hvLmNvbS9nb2xkZW4tcGF0aHMiIHRhcmdldD0iX2JsYW5rIiByZWw9Im5vb3BlbmVyIiBkYXRhLWxpdmUtZGVtbz0iYWxsIiBzdHlsZT0iZGlzcGxheTppbmxpbmUtZmxleDthbGlnbi1pdGVtczpjZW50ZXI7cGFkZGluZzoxMXB4IDIycHg7Ym9yZGVyLXJhZGl1czo5OTlweDtib3JkZXI6MXB4IHNvbGlkIHJnYmEoMjEyLDE3NSwxMDYsMC42KTtjb2xvcjojZTZjOThhO2ZvbnQtd2VpZ2h0OjcwMDt0ZXh0LWRlY29yYXRpb246bm9uZTtmb250LXNpemU6MC45NWVtOyI+VHJ5IGl0IGxpdmU8c3BhbiBhcmlhLWhpZGRlbj0idHJ1ZSI+Jm5ic3A7JiM4NTk5Ozwvc3Bhbj48c3BhbiBzdHlsZT0icG9zaXRpb246YWJzb2x1dGU7d2lkdGg6MXB4O2hlaWdodDoxcHg7bWFyZ2luOi0xcHg7b3ZlcmZsb3c6aGlkZGVuO2NsaXA6cmVjdCgwIDAgMCAwKTt3aGl0ZS1zcGFjZTpub3dyYXA7Ym9yZGVyOjA7Ij4gKG9wZW5zIHlvdXJsaXZpbmdlY2hvLmNvbSBpbiBhIG5ldyB0YWIpPC9zcGFuPjwvYT4=-->
+        <a href="/contact.html#pilot" style="display:inline-flex;align-items:center;padding:11px 22px;border-radius:999px;background:#00c2a8;color:#04111a !important;font-weight:700;text-decoration:none;font-size:1em;">Request Pilot</a>
+        <span class="sn-demo-soon" style="display:inline-flex;align-items:center;padding:11px 22px;border-radius:999px;border:1px solid rgba(212,175,106,0.6);color:#e6c98a;font-weight:700;text-decoration:none;font-size:1em;cursor:default;background:transparent;border:1px dashed rgba(201,214,224,0.45);color:#c9d6e0;box-shadow:none;" title="The live demonstrator is being set up">Live demo coming soon</span><!--sn-live-demo:PGEgaHJlZj0iaHR0cHM6Ly9kZW1vLnlvdXJsaXZpbmdlY2hvLmNvbS9nb2xkZW4tcGF0aHMiIHRhcmdldD0iX2JsYW5rIiByZWw9Im5vb3BlbmVyIiBkYXRhLWxpdmUtZGVtbz0iYWxsIiBzdHlsZT0iZGlzcGxheTppbmxpbmUtZmxleDthbGlnbi1pdGVtczpjZW50ZXI7cGFkZGluZzoxMXB4IDIycHg7Ym9yZGVyLXJhZGl1czo5OTlweDtib3JkZXI6MXB4IHNvbGlkIHJnYmEoMjEyLDE3NSwxMDYsMC42KTtjb2xvcjojZTZjOThhO2ZvbnQtd2VpZ2h0OjcwMDt0ZXh0LWRlY29yYXRpb246bm9uZTtmb250LXNpemU6MC45NWVtOyI+VHJ5IGl0IGxpdmU8c3BhbiBhcmlhLWhpZGRlbj0idHJ1ZSI+Jm5ic3A7JiM4NTk5Ozwvc3Bhbj48c3BhbiBzdHlsZT0icG9zaXRpb246YWJzb2x1dGU7d2lkdGg6MXB4O2hlaWdodDoxcHg7bWFyZ2luOi0xcHg7b3ZlcmZsb3c6aGlkZGVuO2NsaXA6cmVjdCgwIDAgMCAwKTt3aGl0ZS1zcGFjZTpub3dyYXA7Ym9yZGVyOjA7Ij4gKG9wZW5zIHlvdXJsaXZpbmdlY2hvLmNvbSBpbiBhIG5ldyB0YWIpPC9zcGFuPjwvYT4=-->
       </div>
     </div>
 
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:24px 32px;margin-bottom:32px;text-align:left;">
 
       <div class="foot-products"><!-- FOOT-PRODUCTS -->
-        <p style="margin:0 0 10px;font-size:0.72em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.66);">Products</p>
+        <p style="margin:0 0 10px;font-size:0.857em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.66);">Products</p>
         <a href="/solutions.html#products" style="color:#00c2a8;text-decoration:none;font-weight:600;">All 35 Products</a>
         <div class="foot-groups">
          <div>
@@ -787,7 +787,7 @@
       <!-- /FOOT-PRODUCTS --></div>
 
       <div>
-        <p style="margin:0 0 10px;font-size:0.72em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.66);">For You</p>
+        <p style="margin:0 0 10px;font-size:0.857em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.66);">For You</p>
         <div style="display:flex;flex-direction:column;gap:6px;">
           <a href="/start-here.html" style="color:#00c2a8;text-decoration:none;font-weight:600;">Start Here (3 min)</a>
           <a href="/patients.html" style="color:#00c2a8;text-decoration:none;font-weight:600;">Patients &amp; Families</a>
@@ -809,7 +809,7 @@
       </div>
 
       <div>
-        <p style="margin:0 0 10px;font-size:0.72em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.66);">Documentation Hub</p>
+        <p style="margin:0 0 10px;font-size:0.857em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.66);">Documentation Hub</p>
         <div style="display:flex;flex-direction:column;gap:6px;">
           <a href="/documentation-hub/" style="color:#00c2a8;text-decoration:none;font-weight:600;">Hub Home &mdash; Deep Proof</a>
           <a href="/training.html" style="color:#a78bfa;text-decoration:none;font-weight:600;">Training Hub</a>
@@ -827,7 +827,7 @@
       </div>
 
       <div>
-        <p style="margin:0 0 10px;font-size:0.72em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.66);">Global Federated AI</p>
+        <p style="margin:0 0 10px;font-size:0.857em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.66);">Global Federated AI</p>
         <div style="display:flex;flex-direction:column;gap:6px;">
           <a href="/global/" style="color:#7af0dc;text-decoration:none;font-weight:600;">Global Federated Hub</a>
           <a href="/global/australia/" style="color:#00c2a8;text-decoration:none;font-weight:600;">Australia</a>
@@ -839,7 +839,7 @@
       </div>
 
       <div>
-        <p style="margin:0 0 10px;font-size:0.72em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.66);">Company</p>
+        <p style="margin:0 0 10px;font-size:0.857em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.66);">Company</p>
         <div style="display:flex;flex-direction:column;gap:6px;">
           <a href="/about.html" style="color:#8899aa;text-decoration:none;">About Pocono AI</a>
           <a href="/videos.html" style="color:#8899aa;text-decoration:none;">Films</a>
@@ -856,7 +856,7 @@
       </div>
 
       <div>
-        <p style="margin:0 0 10px;font-size:0.72em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.66);">Founder Projects</p>
+        <p style="margin:0 0 10px;font-size:0.857em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.66);">Founder Projects</p>
         <div style="display:flex;flex-direction:column;gap:6px;">
           <a href="/veteran-node/" style="color:#c9973f;text-decoration:none;font-weight:700;">Veteran Node &#x2605;</a>
           <a href="/rehability/" style="color:#a78bfa;text-decoration:none;font-weight:700;">Rehability &#x2605;</a>
@@ -869,7 +869,7 @@
       </div>
 
       <div>
-        <p style="margin:0 0 10px;font-size:0.72em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.66);">Resources &amp; Legal</p>
+        <p style="margin:0 0 10px;font-size:0.857em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.66);">Resources &amp; Legal</p>
         <div style="display:flex;flex-direction:column;gap:6px;">
           <a href="/sitemap.html" style="color:#8899aa;text-decoration:none;">All Pages (Sitemap)</a>
           <a href="/audit.html" style="color:#8899aa;text-decoration:none;">Transparency &amp; Audit Log</a>
@@ -885,17 +885,17 @@
     </div>
 
     <div style="border-top:1px solid rgba(255,255,255,0.07);padding-top:18px;margin-bottom:14px;">
-      <p style="margin:0;font-size:0.82em;line-height:1.6;color:#6f8295;max-width:1000px;">Pocono AI does not provide medical, legal, or engineering advice, does not practice medicine, law, or licensed engineering, and does not make clinical, legal, or engineering decisions. Outputs are drafts or support materials that require review by a qualified professional; final professional judgment remains with the licensed physician, attorney, or engineer. Tools and simulations on this site are educational and use synthetic data.</p>
+      <p style="margin:0;font-size:0.93em;line-height:1.6;color:#6f8295;max-width:1000px;">Pocono AI does not provide medical, legal, or engineering advice, does not practice medicine, law, or licensed engineering, and does not make clinical, legal, or engineering decisions. Outputs are drafts or support materials that require review by a qualified professional; final professional judgment remains with the licensed physician, attorney, or engineer. Tools and simulations on this site are educational and use synthetic data.</p>
     </div>
 
     <div style="border-top:1px solid rgba(255,255,255,0.07);padding-top:20px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;">
-      <p style="margin:0;font-size:0.9em;">&copy; 2026 Pocono AI, LLC &nbsp;&#183;&nbsp; Easton, PA &nbsp;&#183;&nbsp; <a href="mailto:marcus@poconoai.com" style="color:#8899aa;text-decoration:underline;">marcus@poconoai.com</a> &nbsp;&#183;&nbsp; <a href="tel:+15705340602" style="color:#8899aa;text-decoration:underline;">(570) 534-0602</a></p>
-      <p style="margin:0;font-size:0.88em;"><a href="/audit.html" style="color:#5dade2;text-decoration:none;">Transparency v552</a></p>
+      <p style="margin:0;font-size:0.93em;">&copy; 2026 Pocono AI, LLC &nbsp;&#183;&nbsp; Easton, PA &nbsp;&#183;&nbsp; <a href="mailto:marcus@poconoai.com" style="color:#8899aa;text-decoration:underline;">marcus@poconoai.com</a> &nbsp;&#183;&nbsp; <a href="tel:+15705340602" style="color:#8899aa;text-decoration:underline;">(570) 534-0602</a></p>
+      <p style="margin:0;font-size:0.93em;"><a href="/audit.html" style="color:#5dade2;text-decoration:none;">Transparency v553</a></p>
     </div>
   </div>
 </footer>
-<script src="/search.js?v=552" defer></script>
-<script src="/live-demo.js?v=552" defer></script>
+<script src="/search.js?v=553" defer></script>
+<script src="/live-demo.js?v=553" defer></script>
 <!-- /INCLUDE:FOOTER -->
 
 <script>
@@ -962,8 +962,8 @@
 })();
 </script>
 
-<script src="nav.js?v=552" defer></script>
-<script src="pilot-cta.js?v=552" defer></script>
+<script src="nav.js?v=553" defer></script>
+<script src="pilot-cta.js?v=553" defer></script>
 
 </body>
 </html>

@@ -765,7 +765,7 @@ header[role="banner"] a, header[role="banner"] button { text-decoration: none !i
   #mobile-nav-panel { display: none !important; }
 }
 @media (max-width: 1159px) {
-  #desktop-nav { display: none !important; }
+  #desktop-nav, .nav-dropdown { display: none !important; }
   #mobile-menu { display: flex !important; }
 }
 

@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en"><!-- v552 2026-12-30 homepage_one_question-full-site-stamp -->
+<html lang="en"><!-- v553 2026-12-30 one_reading_scale-full-site-stamp -->
 <head>
     <meta charset="UTF-8">
     <meta name="referrer" content="strict-origin-when-cross-origin">
@@ -22,13 +22,13 @@
     <meta name="twitter:description" content="Port lockdown. AES-256 at-rest encryption. RBAC. Perimeter security from the inside out.">
     <meta name="twitter:image" content="https://poconoai.com/hero.jpg"><meta name="theme-color" content="#0B0F13">
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
-    <link rel="stylesheet" href="styles.css?v=552">
-  <link rel="stylesheet" href="/site-components.css?v=552">
+    <link rel="stylesheet" href="styles.css?v=553">
+  <link rel="stylesheet" href="/site-components.css?v=553">
     <link rel="sitemap" type="application/xml" href="/sitemap.xml">
     <link rel="canonical" href="https://poconoai.com/security.html">
 
-<link rel="stylesheet" href="nav-v2026.css?v=552">
-<link rel="stylesheet" href="brand-v292.css?v=552">
+<link rel="stylesheet" href="nav-v2026.css?v=553">
+<link rel="stylesheet" href="brand-v292.css?v=553">
 <script>
 // Pocono AI v169 — Zero-flash banner dismissal.
 // Strategy: inject <style> tag synchronously BEFORE banner HTML parses,
@@ -196,7 +196,7 @@
 <header role="banner">
   <div class="header-inner">
     <a href="/" class="logo" aria-label="Pocono AI Home">
-      <img src="/logo.svg?v=552" alt="" width="36" height="36" decoding="async" loading="eager" aria-hidden="true" style="display:inline-block;">
+      <img src="/logo.svg?v=553" alt="" width="36" height="36" decoding="async" loading="eager" aria-hidden="true" style="display:inline-block;">
       Pocono <span>AI</span>
     </a>
     <nav id="desktop-nav" aria-label="Main navigation">
@@ -445,17 +445,17 @@
         <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;">
             <div style="background:var(--card-dark);border-radius:12px;padding:22px;border-top:3px solid var(--danger);text-align:center;">
                 <span class="gov-icon is-lg" data-icon="zero-egress" aria-hidden="true" style="margin:0 auto 12px;display:block;color:var(--danger);"></span>
-                <h3 style="color:var(--white);font-size:0.95em;margin:0 0 8px;">Physical Port Lockdown</h3>
+                <h3 style="color:var(--white);font-size:0.9375em;margin:0 0 8px;">Physical Port Lockdown</h3>
                 <p style="color:var(--muted);font-size:0.8em;line-height:1.65;margin:0;">The operating system refuses USB devices the installer did not approve. Update files must be signed.</p>
             </div>
             <div style="background:var(--card-dark);border-radius:12px;padding:22px;border-top:3px solid var(--amber);text-align:center;">
                 <span class="gov-icon is-lg" data-icon="sovereignty" aria-hidden="true" style="margin:0 auto 12px;display:block;color:var(--amber);"></span>
-                <h3 style="color:var(--white);font-size:0.95em;margin:0 0 8px;">Encrypted At-Rest Storage</h3>
+                <h3 style="color:var(--white);font-size:0.9375em;margin:0 0 8px;">Encrypted At-Rest Storage</h3>
                 <p style="color:var(--muted);font-size:0.8em;line-height:1.65;margin:0;">Full-disk encryption renders the vectorized database unreadable if the hardware is physically removed.</p>
             </div>
             <div style="background:var(--card-dark);border-radius:12px;padding:22px;border-top:3px solid var(--teal);text-align:center;">
                 <span class="gov-icon is-lg" data-icon="human-review" aria-hidden="true" style="margin:0 auto 12px;display:block;color:var(--teal);"></span>
-                <h3 style="color:var(--white);font-size:0.95em;margin:0 0 8px;">Role-Based Access Control</h3>
+                <h3 style="color:var(--white);font-size:0.9375em;margin:0 0 8px;">Role-Based Access Control</h3>
                 <p style="color:var(--muted);font-size:0.8em;line-height:1.65;margin:0;">Access is set by role and by assignment. A paralegal cannot reach clinical records. A billing clerk cannot reach a law firm&rsquo;s case files.</p>
             </div>
         </div>
@@ -464,13 +464,13 @@
     <!-- SECTION 1: PORT SECURITY -->
     <section class="fade-in-section" style="margin-bottom:40px;">
         <div style="background:linear-gradient(135deg,rgba(224,90,90,0.07),rgba(5,22,34,0.97));border:1px solid rgba(224,90,90,0.25);border-radius:14px;padding:32px 36px;">
-            <span style="color:var(--danger);font-weight:700;text-transform:uppercase;letter-spacing:0.15em;font-size:0.72em;display:block;margin-bottom:10px;">&#9632; Layer 1 · Physical Port Security</span>
-            <h2 style="color:var(--white);margin:0 0 16px;border-bottom:none;font-size:1.3em;">An Angry Paralegal With a USB Drive Is Not a Threat Vector</h2>
+            <span style="color:var(--danger);font-weight:700;text-transform:uppercase;letter-spacing:0.15em;font-size:0.8em;display:block;margin-bottom:10px;">&#9632; Layer 1 · Physical Port Security</span>
+            <h2 style="color:var(--white);margin:0 0 16px;border-bottom:none;font-size:1.3125em;">An Angry Paralegal With a USB Drive Is Not a Threat Vector</h2>
             <p style="color:var(--light-text);line-height:1.8;margin-bottom:22px;">The Sentinel Node's USB policy enforces the same cryptographic trust model used for model weight updates — applied to the machine&rsquo;s USB ports. It is set by the installer in the operating system (USBGuard or udev rules), not in the Sentinel Node&rsquo;s pages.</p>
             <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin-bottom:20px;">
                 <div style="background:rgba(0,0,0,0.3);border-radius:10px;padding:18px 20px;">
-                    <div style="color:var(--danger);font-weight:700;font-size:0.75em;text-transform:uppercase;letter-spacing:0.1em;margin-bottom:10px;">&#8856; Blocked — Unauthorized USB</div>
-                    <ul style="color:var(--light-text);font-size:0.83em;line-height:1.85;padding-left:16px;margin:0;">
+                    <div style="color:var(--danger);font-weight:700;font-size:0.8em;text-transform:uppercase;letter-spacing:0.1em;margin-bottom:10px;">&#8856; Blocked — Unauthorized USB</div>
+                    <ul style="color:var(--light-text);font-size:0.875em;line-height:1.85;padding-left:16px;margin:0;">
                         <li>Unsigned USB media — system refuses to mount</li>
                         <li>Unknown device IDs — blocked at kernel level via udev rules</li>
                         <li>Mass storage devices not on the approved hardware whitelist</li>
@@ -479,8 +479,8 @@
                     </ul>
                 </div>
                 <div style="background:rgba(0,0,0,0.3);border-radius:10px;padding:18px 20px;">
-                    <div style="color:var(--success);font-weight:700;font-size:0.75em;text-transform:uppercase;letter-spacing:0.1em;margin-bottom:10px;">&#10003; Permitted — Authorized Media Only</div>
-                    <ul style="color:var(--light-text);font-size:0.83em;line-height:1.85;padding-left:16px;margin:0;">
+                    <div style="color:var(--success);font-weight:700;font-size:0.8em;text-transform:uppercase;letter-spacing:0.1em;margin-bottom:10px;">&#10003; Permitted — Authorized Media Only</div>
+                    <ul style="color:var(--light-text);font-size:0.875em;line-height:1.85;padding-left:16px;margin:0;">
                         <li>Offline update packages signed with a trusted Ed25519 release key</li>
                         <li>Approved USB devices only &mdash; set by the installer at the operating-system level (USBGuard or udev rules)</li>
                         <li>Manifest, SHA-256 and signature checked before anything is staged; nothing runs from the USB</li>
@@ -490,7 +490,7 @@
                 </div>
             </div>
             <div style="background:rgba(0,0,0,0.3);border-radius:8px;padding:14px 18px;">
-                <p style="color:var(--light-text);font-size:0.83em;margin:0;line-height:1.7;"><strong style="color:var(--white);">What this means in practice:</strong> With the installer&rsquo;s USB rules in place, an unapproved USB drive plugged into the Sentinel Node is not mounted, and the operating system logs the attempt. Even approved media cannot run anything: the Sentinel Node only stages update packages that pass its checks.</p>
+                <p style="color:var(--light-text);font-size:0.875em;margin:0;line-height:1.7;"><strong style="color:var(--white);">What this means in practice:</strong> With the installer&rsquo;s USB rules in place, an unapproved USB drive plugged into the Sentinel Node is not mounted, and the operating system logs the attempt. Even approved media cannot run anything: the Sentinel Node only stages update packages that pass its checks.</p>
             </div>
         </div>
     </section>
@@ -498,25 +498,25 @@
     <!-- SECTION 2: ENCRYPTION AT REST -->
     <section class="fade-in-section" style="margin-bottom:40px;">
         <div style="background:linear-gradient(135deg,rgba(186,117,23,0.07),rgba(5,22,34,0.97));border:1px solid rgba(186,117,23,0.25);border-radius:14px;padding:32px 36px;">
-            <span style="color:var(--amber);font-weight:700;text-transform:uppercase;letter-spacing:0.15em;font-size:0.72em;display:block;margin-bottom:10px;">&#9632; Layer 2 · Encrypted At-Rest Storage</span>
-            <h2 style="color:var(--white);margin:0 0 16px;border-bottom:none;font-size:1.3em;">If Someone Walks Out With the Hardware, They Get an Encrypted Brick</h2>
+            <span style="color:var(--amber);font-weight:700;text-transform:uppercase;letter-spacing:0.15em;font-size:0.8em;display:block;margin-bottom:10px;">&#9632; Layer 2 · Encrypted At-Rest Storage</span>
+            <h2 style="color:var(--white);margin:0 0 16px;border-bottom:none;font-size:1.3125em;">If Someone Walks Out With the Hardware, They Get an Encrypted Brick</h2>
             <p style="color:var(--light-text);line-height:1.8;margin-bottom:22px;">On the managed appliance, Pocono AI&rsquo;s installer sets up full-disk encryption (LUKS2/dm-crypt with hardware-accelerated AES-256) for the volumes holding the operating system, records, search indexes, the audit record and backups. It is an operating-system control: the Sentinel Node software checks for it and warns when it cannot see it. An attacker who physically removes the drives gets encrypted data that is computationally infeasible to recover without the key.</p>
             <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-bottom:20px;">
                 <div style="background:rgba(0,0,0,0.3);border-radius:8px;padding:16px;text-align:center;">
-                    <div style="color:var(--amber);font-size:1.1em;font-weight:800;margin-bottom:6px;">AES-256</div>
-                    <div style="color:var(--muted);font-size:0.72em;line-height:1.5;">Full-disk encryption standard. Hardware-accelerated on Dell Precision processors.</div>
+                    <div style="color:var(--amber);font-size:1.0625em;font-weight:800;margin-bottom:6px;">AES-256</div>
+                    <div style="color:var(--muted);font-size:0.8em;line-height:1.5;">Full-disk encryption standard. Hardware-accelerated on Dell Precision processors.</div>
                 </div>
                 <div style="background:rgba(0,0,0,0.3);border-radius:8px;padding:16px;text-align:center;">
-                    <div style="color:var(--amber);font-size:1.1em;font-weight:800;margin-bottom:6px;">LUKS2</div>
-                    <div style="color:var(--muted);font-size:0.72em;line-height:1.5;">Linux Unified Key Setup — the industry standard for enterprise disk encryption on Linux.</div>
+                    <div style="color:var(--amber);font-size:1.0625em;font-weight:800;margin-bottom:6px;">LUKS2</div>
+                    <div style="color:var(--muted);font-size:0.8em;line-height:1.5;">Linux Unified Key Setup — the industry standard for enterprise disk encryption on Linux.</div>
                 </div>
                 <div style="background:rgba(0,0,0,0.3);border-radius:8px;padding:16px;text-align:center;">
-                    <div style="color:var(--amber);font-size:1.1em;font-weight:800;margin-bottom:6px;">Key Custody</div>
-                    <div style="color:var(--muted);font-size:0.72em;line-height:1.5;">Encryption keys managed by the client organization — not held by Pocono AI. Pocono AI cannot decrypt your data.</div>
+                    <div style="color:var(--amber);font-size:1.0625em;font-weight:800;margin-bottom:6px;">Key Custody</div>
+                    <div style="color:var(--muted);font-size:0.8em;line-height:1.5;">Encryption keys managed by the client organization — not held by Pocono AI. Pocono AI cannot decrypt your data.</div>
                 </div>
             </div>
             <div style="background:rgba(0,0,0,0.3);border-radius:8px;padding:14px 18px;">
-                <p style="color:var(--light-text);font-size:0.83em;margin:0;line-height:1.7;"><strong style="color:var(--white);">What gets encrypted:</strong> The Qdrant vector database (your indexed patient records / case files), the raw document store, the append-only audit record, all OS configuration and credentials, and all temporary inference artifacts. The encryption key is held by the client organization and is required for every system boot — if the hardware is powered off and moved, it will not boot without the key.</p>
+                <p style="color:var(--light-text);font-size:0.875em;margin:0;line-height:1.7;"><strong style="color:var(--white);">What gets encrypted:</strong> The Qdrant vector database (your indexed patient records / case files), the raw document store, the append-only audit record, all OS configuration and credentials, and all temporary inference artifacts. The encryption key is held by the client organization and is required for every system boot — if the hardware is powered off and moved, it will not boot without the key.</p>
             </div>
         </div>
     </section>
@@ -524,11 +524,11 @@
     <!-- SECTION 3: RBAC -->
     <section class="fade-in-section" style="margin-bottom:40px;">
         <div style="background:linear-gradient(135deg,rgba(24,139,150,0.07),rgba(5,22,34,0.97));border:1px solid rgba(24,139,150,0.3);border-radius:14px;padding:32px 36px;">
-            <span style="color:var(--teal);font-weight:700;text-transform:uppercase;letter-spacing:0.15em;font-size:0.72em;display:block;margin-bottom:10px;">&#9632; Layer 3 · Role-Based Access Control (RBAC)</span>
-            <h2 style="color:var(--white);margin:0 0 16px;border-bottom:none;font-size:1.3em;">The Right Data to the Right Role — Nothing More</h2>
+            <span style="color:var(--teal);font-weight:700;text-transform:uppercase;letter-spacing:0.15em;font-size:0.8em;display:block;margin-bottom:10px;">&#9632; Layer 3 · Role-Based Access Control (RBAC)</span>
+            <h2 style="color:var(--white);margin:0 0 16px;border-bottom:none;font-size:1.3125em;">The Right Data to the Right Role — Nothing More</h2>
             <p style="color:var(--light-text);line-height:1.8;margin-bottom:22px;">Being on the office network opens nothing by itself. Each person signs in, and what they can open follows their role and the patients or matters they are assigned to. The box checks this on every request, not only on the page. This is the Medical Edition&rsquo;s table; an administrator can open the full one for every product on the box itself.</p>
             <div style="overflow-x:auto;margin-bottom:20px;">
-                <table style="width:100%;border-collapse:collapse;font-size:0.83em;">
+                <table style="width:100%;border-collapse:collapse;font-size:0.875em;">
                     <thead>
                         <tr style="border-bottom:1px solid rgba(255,255,255,0.1);">
                             <th style="text-align:left;padding:10px 14px;color:var(--muted);font-weight:700;text-transform:uppercase;letter-spacing:0.08em;font-size:0.8em;">Role</th>
@@ -584,7 +584,7 @@
                 </table>
             </div>
             <div style="background:rgba(0,0,0,0.3);border-radius:8px;padding:14px 18px;">
-                <p style="color:var(--light-text);font-size:0.83em;margin:0;line-height:1.7;"><strong style="color:var(--white);">How RBAC is enforced:</strong> The box looks up the signed-in person&rsquo;s role and assignments on every request and refuses what they may not open, however a question is worded. <strong>Before you choose who runs the box:</strong> a box administrator can read documents in the drafting workspaces, and can read an office&rsquo;s chat to help with a problem. Every packet they open that is not their own is written down, and every look into a chat is written down and shown to the people in the room. Give that role to somebody you would trust with the files. An administrator can change a role or close an account at any time, with no restart.</p>
+                <p style="color:var(--light-text);font-size:0.875em;margin:0;line-height:1.7;"><strong style="color:var(--white);">How RBAC is enforced:</strong> The box looks up the signed-in person&rsquo;s role and assignments on every request and refuses what they may not open, however a question is worded. <strong>Before you choose who runs the box:</strong> a box administrator can read documents in the drafting workspaces, and can read an office&rsquo;s chat to help with a problem. Every packet they open that is not their own is written down, and every look into a chat is written down and shown to the people in the room. Give that role to somebody you would trust with the files. An administrator can change a role or close an account at any time, with no restart.</p>
             </div>
         </div>
     </section>
@@ -595,20 +595,20 @@
         <p style="color:var(--light-text);max-width:700px;line-height:1.8;margin-bottom:22px;">Everything that proves who somebody is stays on the box. No sign-in service on the internet is asked, so signing in works with the internet unplugged.</p>
         <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;">
             <div style="background:var(--card-dark);border-radius:8px;padding:18px;">
-                <h3 style="color:var(--white);font-size:0.95em;margin:0 0 8px;">Two-step sign-in</h3>
-                <p style="color:var(--muted);font-size:0.82em;line-height:1.65;margin:0;">After the password, the six digits any authenticator app shows. The administrator chooses who must use it: nobody, administrators, or everyone. Ten recovery codes cover a lost phone.</p>
+                <h3 style="color:var(--white);font-size:0.9375em;margin:0 0 8px;">Two-step sign-in</h3>
+                <p style="color:var(--muted);font-size:0.875em;line-height:1.65;margin:0;">After the password, the six digits any authenticator app shows. The administrator chooses who must use it: nobody, administrators, or everyone. Ten recovery codes cover a lost phone.</p>
             </div>
             <div style="background:var(--card-dark);border-radius:8px;padding:18px;">
-                <h3 style="color:var(--white);font-size:0.95em;margin:0 0 8px;">Passkeys</h3>
-                <p style="color:var(--muted);font-size:0.82em;line-height:1.65;margin:0;">A fingerprint, face or PIN on a person&rsquo;s own device instead of a password. The box keeps only the public half. They work over the office&rsquo;s https address, not over plain http or a number address.</p>
+                <h3 style="color:var(--white);font-size:0.9375em;margin:0 0 8px;">Passkeys</h3>
+                <p style="color:var(--muted);font-size:0.875em;line-height:1.65;margin:0;">A fingerprint, face or PIN on a person&rsquo;s own device instead of a password. The box keeps only the public half. They work over the office&rsquo;s https address, not over plain http or a number address.</p>
             </div>
             <div style="background:var(--card-dark);border-radius:8px;padding:18px;">
-                <h3 style="color:var(--white);font-size:0.95em;margin:0 0 8px;">Guessing is stopped</h3>
-                <p style="color:var(--muted);font-size:0.82em;line-height:1.65;margin:0;">Repeated wrong passwords or wrong codes pause the account. Every sign-in, and every refused one, is in the audit record, never the password or the code.</p>
+                <h3 style="color:var(--white);font-size:0.9375em;margin:0 0 8px;">Guessing is stopped</h3>
+                <p style="color:var(--muted);font-size:0.875em;line-height:1.65;margin:0;">Repeated wrong passwords or wrong codes pause the account. Every sign-in, and every refused one, is in the audit record, never the password or the code.</p>
             </div>
             <div style="background:var(--card-dark);border-radius:8px;padding:18px;">
-                <h3 style="color:var(--white);font-size:0.95em;margin:0 0 8px;">The products with their own accounts</h3>
-                <p style="color:var(--muted);font-size:0.82em;line-height:1.65;margin:0;">Bill What You Built, Bail &amp; PI Desk and Daylight keep separate accounts, and each has two-step sign-in and passkeys too.</p>
+                <h3 style="color:var(--white);font-size:0.9375em;margin:0 0 8px;">The products with their own accounts</h3>
+                <p style="color:var(--muted);font-size:0.875em;line-height:1.65;margin:0;">Bill What You Built, Bail &amp; PI Desk and Daylight keep separate accounts, and each has two-step sign-in and passkeys too.</p>
             </div>
         </div>
     </section>
@@ -619,20 +619,20 @@
         <p style="color:var(--light-text);max-width:700px;line-height:1.8;margin-bottom:22px;">Sign-ins, charts opened, questions, approvals, exports and updates are written to a record on the box that you can read, search and export. It is <strong style="color:var(--white);">append-only</strong>: the program has no page or command that edits or removes an entry, and it is kept until you retire the box. Since November 2026 each entry carries the fingerprint of the one before it, so a changed or missing entry shows when the record is checked. (Signed entries come next.)</p>
         <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;">
             <div style="background:var(--card-dark);border-radius:8px;padding:16px;text-align:center;">
-                <div style="color:var(--ai-blue);font-size:1.3em;font-weight:800;margin-bottom:6px;">Kept</div>
-                <div style="color:var(--muted);font-size:0.72em;line-height:1.5;">No entry is deleted after 90 days, or after any number of days</div>
+                <div style="color:var(--ai-blue);font-size:1.3125em;font-weight:800;margin-bottom:6px;">Kept</div>
+                <div style="color:var(--muted);font-size:0.8em;line-height:1.5;">No entry is deleted after 90 days, or after any number of days</div>
             </div>
             <div style="background:var(--card-dark);border-radius:8px;padding:16px;text-align:center;">
-                <div style="color:var(--teal);font-size:1.3em;font-weight:800;margin-bottom:6px;">No edits</div>
-                <div style="color:var(--muted);font-size:0.72em;line-height:1.5;">No administrator&rsquo;s page changes or removes an entry</div>
+                <div style="color:var(--teal);font-size:1.3125em;font-weight:800;margin-bottom:6px;">No edits</div>
+                <div style="color:var(--muted);font-size:0.8em;line-height:1.5;">No administrator&rsquo;s page changes or removes an entry</div>
             </div>
             <div style="background:var(--card-dark);border-radius:8px;padding:16px;text-align:center;">
-                <div style="color:var(--success);font-size:1.3em;font-weight:800;margin-bottom:6px;">Local Only</div>
-                <div style="color:var(--muted);font-size:0.72em;line-height:1.5;">Stored on the Sentinel Node, never sent to Pocono AI</div>
+                <div style="color:var(--success);font-size:1.3125em;font-weight:800;margin-bottom:6px;">Local Only</div>
+                <div style="color:var(--muted);font-size:0.8em;line-height:1.5;">Stored on the Sentinel Node, never sent to Pocono AI</div>
             </div>
             <div style="background:var(--card-dark);border-radius:8px;padding:16px;text-align:center;">
-                <div style="color:var(--amber);font-size:1.3em;font-weight:800;margin-bottom:6px;">Printable</div>
-                <div style="color:var(--muted);font-size:0.72em;line-height:1.5;">Export or print a period for a compliance officer or an auditor</div>
+                <div style="color:var(--amber);font-size:1.3125em;font-weight:800;margin-bottom:6px;">Printable</div>
+                <div style="color:var(--muted);font-size:0.8em;line-height:1.5;">Export or print a period for a compliance officer or an auditor</div>
             </div>
         </div>
     </section>
@@ -643,15 +643,15 @@
       <p style="color:var(--light-text);max-width:760px;line-height:1.7;">The Sentinel Node package ships installer and operations artifacts so an MSP can review the deployment against a concrete list rather than a brochure: an appliance hardening check script, systemd service hardening, an egress firewall example, a disk-encryption guide, a USB/update-media policy, and a backup, restore, and audit-archive plan. <strong style="color:var(--white);">The application reports posture; the installer and MSP enforce the operating-system controls.</strong></p>
       <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin:18px 0 0;">
         <div style="background:rgba(0,194,168,0.04);border:1px solid rgba(0,194,168,0.16);border-radius:10px;padding:16px 18px;">
-          <p style="margin:0 0 6px;font-size:0.66em;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:var(--teal,#00c2a8);">Support bundles, redacted by default</p>
-          <p style="margin:0;color:var(--light-text);font-size:0.87em;line-height:1.65;">Bundles include only operational metadata &mdash; service and preflight posture, hardening posture, recent audit-event metadata, checksums, and counts. They exclude prompts, drafts, source or OCR text, PHI, privileged content, patient/client/matter names, credentials, tokens, and private keys. Review any artifact before sharing externally.</p>
+          <p style="margin:0 0 6px;font-size:0.75em;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:var(--teal,#00c2a8);">Support bundles, redacted by default</p>
+          <p style="margin:0;color:var(--light-text);font-size:0.875em;line-height:1.65;">Bundles include only operational metadata &mdash; service and preflight posture, hardening posture, recent audit-event metadata, checksums, and counts. They exclude prompts, drafts, source or OCR text, PHI, privileged content, patient/client/matter names, credentials, tokens, and private keys. Review any artifact before sharing externally.</p>
         </div>
         <div style="background:rgba(0,194,168,0.04);border:1px solid rgba(0,194,168,0.16);border-radius:10px;padding:16px 18px;">
-          <p style="margin:0 0 6px;font-size:0.66em;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:var(--teal,#00c2a8);">Customer / MSP responsibility</p>
-          <p style="margin:0;color:var(--light-text);font-size:0.87em;line-height:1.65;">OS hardening, VLAN and firewall policy, disk encryption, USB device policy, and off-device backup retention are owned by the MSP and IT. The application supports these with check scripts and guides but does not enforce OS controls automatically.</p>
+          <p style="margin:0 0 6px;font-size:0.75em;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:var(--teal,#00c2a8);">Customer / MSP responsibility</p>
+          <p style="margin:0;color:var(--light-text);font-size:0.875em;line-height:1.65;">OS hardening, VLAN and firewall policy, disk encryption, USB device policy, and off-device backup retention are owned by the MSP and IT. The application supports these with check scripts and guides but does not enforce OS controls automatically.</p>
         </div>
       </div>
-      <p style="color:var(--muted);font-size:0.82em;line-height:1.6;margin:16px 0 0;font-style:italic;max-width:760px;">Pilot-candidate scaffold, not a production certification. Not a HIPAA, legal, NIST, or ISO certification. <a href="sentinel-pilot-scaffold.html" style="color:var(--teal,#00c2a8);text-decoration:none;font-weight:600;">See the Pilot-Scaffold Update &rarr;</a></p>
+      <p style="color:var(--muted);font-size:0.875em;line-height:1.6;margin:16px 0 0;font-style:italic;max-width:760px;">Pilot-candidate scaffold, not a production certification. Not a HIPAA, legal, NIST, or ISO certification. <a href="sentinel-pilot-scaffold.html" style="color:var(--teal,#00c2a8);text-decoration:none;font-weight:600;">See the Pilot-Scaffold Update &rarr;</a></p>
     </section>
 
     <!-- CTA -->
@@ -659,7 +659,7 @@
         <h2 style="color:white;border-bottom:none;margin-top:0;">Full Technical Architecture Documentation</h2>
         <p style="color:var(--light-text);max-width:520px;margin:0 auto 20px;">The complete security architecture — VLAN isolation, RBAC configuration, port lockdown setup, and audit trail format — is included in the Sentinel Node spec sheet and the 60-Day Proof of Value deployment package.</p>
         <!-- v275 Founding Pilot Cohort inline note -->
-        <p style="color:var(--muted);font-size:0.84em;max-width:480px;margin:0 auto 24px;line-height:1.65;">Phase 1 founding-cohort deployments are scoped against regional capacity and governance fit. Discovery is non-binding.</p>
+        <p style="color:var(--muted);font-size:0.875em;max-width:480px;margin:0 auto 24px;line-height:1.65;">Phase 1 founding-cohort deployments are scoped against regional capacity and governance fit. Discovery is non-binding.</p>
         <a href="sentinel-specs.html" class="cta-button">View Full Specs</a>
         <a href="pricing.html" class="cta-button cta-button-light">Pilots &amp; Pricing</a>
         <a href="trust.html" class="cta-button cta-button-light">Trust &amp; Compliance Overview</a>
@@ -668,8 +668,8 @@
 
     <!-- v347: contextual link to solutions hub -->
     <section style="max-width:1100px;margin:36px auto 0;padding:24px;border-top:1px solid rgba(255,255,255,0.07);text-align:center;">
-      <p style="margin:0 0 8px;color:#9eb9cc;font-size:0.95rem;">Evaluating local AI for a specific workflow or practice type?</p>
-      <a href="regulated-ai-solutions.html" style="color:#2dd4bf;text-decoration:none;font-weight:600;font-size:0.95rem;">See Pocono AI solutions organized by use case &rarr;</a>
+      <p style="margin:0 0 8px;color:#9eb9cc;font-size:0.9375rem;">Evaluating local AI for a specific workflow or practice type?</p>
+      <a href="regulated-ai-solutions.html" style="color:#2dd4bf;text-decoration:none;font-weight:600;font-size:0.9375rem;">See Pocono AI solutions organized by use case &rarr;</a>
     </section>
 
 </main>
@@ -681,24 +681,24 @@
 <!-- INCLUDE:FOOTER -->
 <!-- v399 desktop-nav-normalization (2026-06-19) -->
 <!-- 2026-12-09: a Products column naming all 12 products; For Contractors opens /for-contractors.html -->
-<footer role="contentinfo" style="background:#051622;border-top:1px solid rgba(255,255,255,0.08);padding:40px 24px 28px;font-size:0.85em;color:#8899aa;">
+<footer role="contentinfo" style="background:#051622;border-top:1px solid rgba(255,255,255,0.08);padding:40px 24px 28px;font-size:0.875em;color:#8899aa;">
   <div style="max-width:1180px;margin:0 auto;">
 
     <div class="foot-pitch" style="display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;padding:0 0 28px;margin-bottom:28px;border-bottom:1px solid rgba(255,255,255,0.07);">
       <div style="max-width:560px;">
-        <p style="margin:0 0 6px;font-size:1.05em;font-weight:700;color:#fff;">Sentinel Node: local AI that stays in your building.</p>
-        <p style="margin:0;font-size:0.95em;line-height:1.5;">Drafts with citations. Human review required. Sensitive documents stay under practice control. Simple path, deep proof.</p>
+        <p style="margin:0 0 6px;font-size:1.0714em;font-weight:700;color:#fff;">Sentinel Node: local AI that stays in your building.</p>
+        <p style="margin:0;font-size:1em;line-height:1.5;">Drafts with citations. Human review required. Sensitive documents stay under practice control. Simple path, deep proof.</p>
       </div>
       <div style="display:flex;gap:10px;flex-wrap:wrap;">
-        <a href="/contact.html#pilot" style="display:inline-flex;align-items:center;padding:11px 22px;border-radius:999px;background:#00c2a8;color:#04111a !important;font-weight:700;text-decoration:none;font-size:0.95em;">Request Pilot</a>
-        <span class="sn-demo-soon" style="display:inline-flex;align-items:center;padding:11px 22px;border-radius:999px;border:1px solid rgba(212,175,106,0.6);color:#e6c98a;font-weight:700;text-decoration:none;font-size:0.95em;cursor:default;background:transparent;border:1px dashed rgba(201,214,224,0.45);color:#c9d6e0;box-shadow:none;" title="The live demonstrator is being set up">Live demo coming soon</span><!--sn-live-demo:PGEgaHJlZj0iaHR0cHM6Ly9kZW1vLnlvdXJsaXZpbmdlY2hvLmNvbS9nb2xkZW4tcGF0aHMiIHRhcmdldD0iX2JsYW5rIiByZWw9Im5vb3BlbmVyIiBkYXRhLWxpdmUtZGVtbz0iYWxsIiBzdHlsZT0iZGlzcGxheTppbmxpbmUtZmxleDthbGlnbi1pdGVtczpjZW50ZXI7cGFkZGluZzoxMXB4IDIycHg7Ym9yZGVyLXJhZGl1czo5OTlweDtib3JkZXI6MXB4IHNvbGlkIHJnYmEoMjEyLDE3NSwxMDYsMC42KTtjb2xvcjojZTZjOThhO2ZvbnQtd2VpZ2h0OjcwMDt0ZXh0LWRlY29yYXRpb246bm9uZTtmb250LXNpemU6MC45NWVtOyI+VHJ5IGl0IGxpdmU8c3BhbiBhcmlhLWhpZGRlbj0idHJ1ZSI+Jm5ic3A7JiM4NTk5Ozwvc3Bhbj48c3BhbiBzdHlsZT0icG9zaXRpb246YWJzb2x1dGU7d2lkdGg6MXB4O2hlaWdodDoxcHg7bWFyZ2luOi0xcHg7b3ZlcmZsb3c6aGlkZGVuO2NsaXA6cmVjdCgwIDAgMCAwKTt3aGl0ZS1zcGFjZTpub3dyYXA7Ym9yZGVyOjA7Ij4gKG9wZW5zIHlvdXJsaXZpbmdlY2hvLmNvbSBpbiBhIG5ldyB0YWIpPC9zcGFuPjwvYT4=-->
+        <a href="/contact.html#pilot" style="display:inline-flex;align-items:center;padding:11px 22px;border-radius:999px;background:#00c2a8;color:#04111a !important;font-weight:700;text-decoration:none;font-size:1em;">Request Pilot</a>
+        <span class="sn-demo-soon" style="display:inline-flex;align-items:center;padding:11px 22px;border-radius:999px;border:1px solid rgba(212,175,106,0.6);color:#e6c98a;font-weight:700;text-decoration:none;font-size:1em;cursor:default;background:transparent;border:1px dashed rgba(201,214,224,0.45);color:#c9d6e0;box-shadow:none;" title="The live demonstrator is being set up">Live demo coming soon</span><!--sn-live-demo:PGEgaHJlZj0iaHR0cHM6Ly9kZW1vLnlvdXJsaXZpbmdlY2hvLmNvbS9nb2xkZW4tcGF0aHMiIHRhcmdldD0iX2JsYW5rIiByZWw9Im5vb3BlbmVyIiBkYXRhLWxpdmUtZGVtbz0iYWxsIiBzdHlsZT0iZGlzcGxheTppbmxpbmUtZmxleDthbGlnbi1pdGVtczpjZW50ZXI7cGFkZGluZzoxMXB4IDIycHg7Ym9yZGVyLXJhZGl1czo5OTlweDtib3JkZXI6MXB4IHNvbGlkIHJnYmEoMjEyLDE3NSwxMDYsMC42KTtjb2xvcjojZTZjOThhO2ZvbnQtd2VpZ2h0OjcwMDt0ZXh0LWRlY29yYXRpb246bm9uZTtmb250LXNpemU6MC45NWVtOyI+VHJ5IGl0IGxpdmU8c3BhbiBhcmlhLWhpZGRlbj0idHJ1ZSI+Jm5ic3A7JiM4NTk5Ozwvc3Bhbj48c3BhbiBzdHlsZT0icG9zaXRpb246YWJzb2x1dGU7d2lkdGg6MXB4O2hlaWdodDoxcHg7bWFyZ2luOi0xcHg7b3ZlcmZsb3c6aGlkZGVuO2NsaXA6cmVjdCgwIDAgMCAwKTt3aGl0ZS1zcGFjZTpub3dyYXA7Ym9yZGVyOjA7Ij4gKG9wZW5zIHlvdXJsaXZpbmdlY2hvLmNvbSBpbiBhIG5ldyB0YWIpPC9zcGFuPjwvYT4=-->
       </div>
     </div>
 
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:24px 32px;margin-bottom:32px;text-align:left;">
 
       <div class="foot-products"><!-- FOOT-PRODUCTS -->
-        <p style="margin:0 0 10px;font-size:0.72em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.66);">Products</p>
+        <p style="margin:0 0 10px;font-size:0.857em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.66);">Products</p>
         <a href="/solutions.html#products" style="color:#00c2a8;text-decoration:none;font-weight:600;">All 35 Products</a>
         <div class="foot-groups">
          <div>
@@ -753,7 +753,7 @@
       <!-- /FOOT-PRODUCTS --></div>
 
       <div>
-        <p style="margin:0 0 10px;font-size:0.72em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.66);">For You</p>
+        <p style="margin:0 0 10px;font-size:0.857em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.66);">For You</p>
         <div style="display:flex;flex-direction:column;gap:6px;">
           <a href="/start-here.html" style="color:#00c2a8;text-decoration:none;font-weight:600;">Start Here (3 min)</a>
           <a href="/patients.html" style="color:#00c2a8;text-decoration:none;font-weight:600;">Patients &amp; Families</a>
@@ -775,7 +775,7 @@
       </div>
 
       <div>
-        <p style="margin:0 0 10px;font-size:0.72em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.66);">Documentation Hub</p>
+        <p style="margin:0 0 10px;font-size:0.857em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.66);">Documentation Hub</p>
         <div style="display:flex;flex-direction:column;gap:6px;">
           <a href="/documentation-hub/" style="color:#00c2a8;text-decoration:none;font-weight:600;">Hub Home &mdash; Deep Proof</a>
           <a href="/training.html" style="color:#a78bfa;text-decoration:none;font-weight:600;">Training Hub</a>
@@ -793,7 +793,7 @@
       </div>
 
       <div>
-        <p style="margin:0 0 10px;font-size:0.72em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.66);">Global Federated AI</p>
+        <p style="margin:0 0 10px;font-size:0.857em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.66);">Global Federated AI</p>
         <div style="display:flex;flex-direction:column;gap:6px;">
           <a href="/global/" style="color:#7af0dc;text-decoration:none;font-weight:600;">Global Federated Hub</a>
           <a href="/global/australia/" style="color:#00c2a8;text-decoration:none;font-weight:600;">Australia</a>
@@ -805,7 +805,7 @@
       </div>
 
       <div>
-        <p style="margin:0 0 10px;font-size:0.72em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.66);">Company</p>
+        <p style="margin:0 0 10px;font-size:0.857em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.66);">Company</p>
         <div style="display:flex;flex-direction:column;gap:6px;">
           <a href="/about.html" style="color:#8899aa;text-decoration:none;">About Pocono AI</a>
           <a href="/videos.html" style="color:#8899aa;text-decoration:none;">Films</a>
@@ -822,7 +822,7 @@
       </div>
 
       <div>
-        <p style="margin:0 0 10px;font-size:0.72em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.66);">Founder Projects</p>
+        <p style="margin:0 0 10px;font-size:0.857em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.66);">Founder Projects</p>
         <div style="display:flex;flex-direction:column;gap:6px;">
           <a href="/veteran-node/" style="color:#c9973f;text-decoration:none;font-weight:700;">Veteran Node &#x2605;</a>
           <a href="/rehability/" style="color:#a78bfa;text-decoration:none;font-weight:700;">Rehability &#x2605;</a>
@@ -835,7 +835,7 @@
       </div>
 
       <div>
-        <p style="margin:0 0 10px;font-size:0.72em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.66);">Resources &amp; Legal</p>
+        <p style="margin:0 0 10px;font-size:0.857em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.66);">Resources &amp; Legal</p>
         <div style="display:flex;flex-direction:column;gap:6px;">
           <a href="/sitemap.html" style="color:#8899aa;text-decoration:none;">All Pages (Sitemap)</a>
           <a href="/audit.html" style="color:#8899aa;text-decoration:none;">Transparency &amp; Audit Log</a>
@@ -851,20 +851,20 @@
     </div>
 
     <div style="border-top:1px solid rgba(255,255,255,0.07);padding-top:18px;margin-bottom:14px;">
-      <p style="margin:0;font-size:0.82em;line-height:1.6;color:#6f8295;max-width:1000px;">Pocono AI does not provide medical, legal, or engineering advice, does not practice medicine, law, or licensed engineering, and does not make clinical, legal, or engineering decisions. Outputs are drafts or support materials that require review by a qualified professional; final professional judgment remains with the licensed physician, attorney, or engineer. Tools and simulations on this site are educational and use synthetic data.</p>
+      <p style="margin:0;font-size:0.93em;line-height:1.6;color:#6f8295;max-width:1000px;">Pocono AI does not provide medical, legal, or engineering advice, does not practice medicine, law, or licensed engineering, and does not make clinical, legal, or engineering decisions. Outputs are drafts or support materials that require review by a qualified professional; final professional judgment remains with the licensed physician, attorney, or engineer. Tools and simulations on this site are educational and use synthetic data.</p>
     </div>
 
     <div style="border-top:1px solid rgba(255,255,255,0.07);padding-top:20px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;">
-      <p style="margin:0;font-size:0.9em;">&copy; 2026 Pocono AI, LLC &nbsp;&#183;&nbsp; Easton, PA &nbsp;&#183;&nbsp; <a href="mailto:marcus@poconoai.com" style="color:#8899aa;text-decoration:underline;">marcus@poconoai.com</a> &nbsp;&#183;&nbsp; <a href="tel:+15705340602" style="color:#8899aa;text-decoration:underline;">(570) 534-0602</a></p>
-      <p style="margin:0;font-size:0.88em;"><a href="/audit.html" style="color:#5dade2;text-decoration:none;">Transparency v552</a></p>
+      <p style="margin:0;font-size:0.93em;">&copy; 2026 Pocono AI, LLC &nbsp;&#183;&nbsp; Easton, PA &nbsp;&#183;&nbsp; <a href="mailto:marcus@poconoai.com" style="color:#8899aa;text-decoration:underline;">marcus@poconoai.com</a> &nbsp;&#183;&nbsp; <a href="tel:+15705340602" style="color:#8899aa;text-decoration:underline;">(570) 534-0602</a></p>
+      <p style="margin:0;font-size:0.93em;"><a href="/audit.html" style="color:#5dade2;text-decoration:none;">Transparency v553</a></p>
     </div>
   </div>
 </footer>
-<script src="/search.js?v=552" defer></script>
-<script src="/live-demo.js?v=552" defer></script>
+<script src="/search.js?v=553" defer></script>
+<script src="/live-demo.js?v=553" defer></script>
 <!-- /INCLUDE:FOOTER -->
 
-<script src="nav.js?v=552" defer></script>
-<script src="pilot-cta.js?v=552" defer></script>
+<script src="nav.js?v=553" defer></script>
+<script src="pilot-cta.js?v=553" defer></script>
 </body>
 </html>

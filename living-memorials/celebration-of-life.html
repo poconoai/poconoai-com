@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" class="menu-echo"><!-- v552 2026-12-30 homepage_one_question-full-site-stamp --><!-- Living Echo — Celebration of Life & Origin Story, v399 2026-06-19. Absorbed 5 relocated sections from index (archive, how-it-works, grandmother, long-term vision, research proposal). Prior: Separated from the main Living Echo commercial page. Cleaned when_you_die poster integrated. No funding language. Self-contained; intentionally outside the main-site build (no partial markers). -->
+<html lang="en" class="menu-echo"><!-- v553 2026-12-30 one_reading_scale-full-site-stamp --><!-- Living Echo — Celebration of Life & Origin Story, v399 2026-06-19. Absorbed 5 relocated sections from index (archive, how-it-works, grandmother, long-term vision, research proposal). Prior: Separated from the main Living Echo commercial page. Cleaned when_you_die poster integrated. No funding language. Self-contained; intentionally outside the main-site build (no partial markers). -->
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -38,7 +38,7 @@ html{scroll-behavior:smooth}
 body.lm-body{
   margin:0;background:var(--lm-paper);color:var(--lm-ink);
   font-family:Georgia,'Iowan Old Style','Times New Roman',serif;
-  font-size:1.06rem;line-height:1.75;
+  font-size:1.0625rem;line-height:1.75;
   -webkit-font-smoothing:antialiased;
 }
 .lm-body ::selection{background:rgba(201,151,63,.30)}
@@ -51,9 +51,9 @@ body.lm-body{
 .lm-topbar{position:sticky;top:0;z-index:40;display:flex;justify-content:space-between;align-items:center;gap:14px;
   padding:12px clamp(16px,4vw,34px);background:rgba(253,248,239,.92);backdrop-filter:blur(8px);
   border-bottom:1px solid rgba(138,102,32,.16);font-family:system-ui,-apple-system,'Segoe UI',sans-serif;flex-wrap:wrap}
-.lm-topbar a{color:var(--lm-ink-soft);text-decoration:none;font-size:.9rem}
+.lm-topbar a{color:var(--lm-ink-soft);text-decoration:none;font-size:0.9375rem}
 .lm-topbar a:hover{color:var(--lm-gold-deep)}
-.lm-wordmark{font-family:Georgia,serif;font-style:italic;color:var(--lm-gold-deep);font-size:.98rem;letter-spacing:.02em}
+.lm-wordmark{font-family:Georgia,serif;font-style:italic;color:var(--lm-gold-deep);font-size:1rem;letter-spacing:.02em}
 .lm-topbar-links{display:flex;gap:20px;align-items:center;flex-wrap:wrap}
 
 /* layout primitives */
@@ -62,9 +62,9 @@ body.lm-body{
 .lm-wrap--wide{max-width:940px;margin:0 auto}
 .lm-center{text-align:center}
 .lm-h2{font-weight:400;font-size:clamp(1.5rem,3.4vw,2.1rem);line-height:1.22;margin:0 0 18px}
-.lm-eyebrow{font-family:system-ui,sans-serif;font-size:.74rem;font-weight:600;letter-spacing:.18em;
+.lm-eyebrow{font-family:system-ui,sans-serif;font-size:0.8rem;font-weight:600;letter-spacing:.18em;
   text-transform:uppercase;color:var(--lm-gold-deep);margin:0 0 16px}
-.lm-pull{font-size:1.2rem;line-height:1.5;border-left:3px solid var(--lm-gold);padding-left:22px;
+.lm-pull{font-size:1.1875rem;line-height:1.5;border-left:3px solid var(--lm-gold);padding-left:22px;
   margin:28px 0;color:var(--lm-ink);font-style:italic}
 .lm-soft{color:var(--lm-ink-soft)}
 
@@ -85,10 +85,10 @@ body.lm-body{
   margin:0 0 12px;letter-spacing:-.01em;
 }
 .lm-sub-cel{font-style:italic;color:var(--lm-rose-deep);font-size:clamp(1.05rem,2.4vw,1.3rem);margin:0 0 20px}
-.lm-lede-cel{max-width:58ch;margin:0 auto 30px;font-size:1.08rem;color:var(--lm-ink-soft)}
+.lm-lede-cel{max-width:58ch;margin:0 auto 30px;font-size:1.0625rem;color:var(--lm-ink-soft)}
 
 /* buttons */
-.lm-btn{display:inline-block;font-family:system-ui,sans-serif;font-weight:600;font-size:.96rem;
+.lm-btn{display:inline-block;font-family:system-ui,sans-serif;font-weight:600;font-size:0.9375rem;
   text-decoration:none;border-radius:999px;padding:12px 26px;
   background:var(--lm-leaf-deep);color:#FFF9EC;border:1.5px solid var(--lm-leaf-deep);
   box-shadow:0 5px 16px rgba(68,97,63,.20)}
@@ -107,21 +107,21 @@ body.lm-body{
 .lm-poster-fig a{display:block;border-radius:14px;overflow:hidden;
   box-shadow:var(--lm-shadow);border:1px solid rgba(138,102,32,.18)}
 .lm-poster-fig img{display:block;width:100%;height:auto;cursor:zoom-in}
-.lm-poster-cap{margin-top:10px;font-family:system-ui,sans-serif;font-size:.8rem;color:var(--lm-ink-soft);text-align:center}
+.lm-poster-cap{margin-top:10px;font-family:system-ui,sans-serif;font-size:0.8rem;color:var(--lm-ink-soft);text-align:center}
 
 /* blockquote window */
 .lm-window{margin:0;padding:32px 28px;background:var(--lm-paper-2);
   border:1px solid rgba(138,102,32,.2);border-radius:14px;
   border-left:4px solid var(--lm-gold)}
-.lm-window blockquote{margin:0 0 10px;font-style:italic;font-size:1.08rem;line-height:1.65}
-.lm-window figcaption{font-family:system-ui,sans-serif;font-size:.82rem;color:var(--lm-ink-soft)}
+.lm-window blockquote{margin:0 0 10px;font-style:italic;font-size:1.0625rem;line-height:1.65}
+.lm-window figcaption{font-family:system-ui,sans-serif;font-size:0.875rem;color:var(--lm-ink-soft)}
 
 /* ethics ol */
 .lm-ethics{padding:0 0 0 1.5em;margin:20px 0 0;list-style-type:decimal}
 
 /* --- v398: classes for sections relocated from the commercial index page --- */
 .lm-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px;list-style:none;margin:30px 0 0;padding:0}
-.lm-grid li{background:var(--lm-paper-2);border:1px solid;border-radius:14px;padding:16px 18px;font-size:.98rem;box-shadow:0 6px 18px rgba(99,76,43,.07)}
+.lm-grid li{background:var(--lm-paper-2);border:1px solid;border-radius:14px;padding:16px 18px;font-size:1rem;box-shadow:0 6px 18px rgba(99,76,43,.07)}
 .lm-grid li:nth-child(5n+1){border-color:rgba(94,128,98,.45);background:linear-gradient(180deg,var(--lm-leaf-tint),var(--lm-paper-2) 60%)}
 .lm-grid li:nth-child(5n+2){border-color:rgba(201,151,63,.45);background:linear-gradient(180deg,var(--lm-gold-tint),var(--lm-paper-2) 60%)}
 .lm-grid li:nth-child(5n+3){border-color:rgba(199,127,147,.45);background:linear-gradient(180deg,var(--lm-rose-tint),var(--lm-paper-2) 60%)}
@@ -129,11 +129,11 @@ body.lm-body{
 .lm-grid li:nth-child(5n+5){border-color:rgba(143,184,204,.5);background:linear-gradient(180deg,var(--lm-sky-tint),var(--lm-paper-2) 60%)}
 .lm-steps{list-style:none;counter-reset:lm;margin:30px 0 0;padding:0;max-width:640px}
 .lm-steps li{counter-increment:lm;position:relative;padding:10px 0 10px 56px}
-.lm-steps li::before{content:counter(lm);position:absolute;left:0;top:8px;width:36px;height:36px;border-radius:50%;background:var(--lm-gold-tint);border:1px solid rgba(201,151,63,.5);color:var(--lm-gold-deep);font-family:Georgia,serif;font-style:italic;font-size:1.05rem;display:flex;align-items:center;justify-content:center}
+.lm-steps li::before{content:counter(lm);position:absolute;left:0;top:8px;width:36px;height:36px;border-radius:50%;background:var(--lm-gold-tint);border:1px solid rgba(201,151,63,.5);color:var(--lm-gold-deep);font-family:Georgia,serif;font-style:italic;font-size:1.0625rem;display:flex;align-items:center;justify-content:center}
 .lm-ethics li{margin:0 0 8px;padding-left:4px}
 
 /* footer */
-.lm-foot{padding:32px 22px 40px;text-align:center;font-family:system-ui,sans-serif;font-size:.86rem;color:var(--lm-ink-soft)}
+.lm-foot{padding:32px 22px 40px;text-align:center;font-family:system-ui,sans-serif;font-size:0.875rem;color:var(--lm-ink-soft)}
 .lm-foot a{color:var(--lm-leaf-deep);text-decoration:none}
 .lm-foot a:hover{color:var(--lm-gold-deep)}
 .lm-divider{border:0;border-top:1px solid rgba(138,102,32,.18);margin:0 0 24px}
@@ -146,15 +146,15 @@ body.lm-body{
 
 /* --- v397: Pocono AI interest-list CTA (disclosed external Google Form) --- */
 .lm-interest{margin:0 auto;max-width:640px;text-align:center;padding:30px 26px;background:var(--lm-paper-2);border:1px solid rgba(138,102,32,.2);border-radius:18px}
-.lm-interest h3{font-family:Georgia,serif;font-weight:400;font-size:1.22rem;color:var(--lm-leaf-deep);margin:0 0 8px}
-.lm-interest p{font-size:.96rem;color:var(--lm-ink-soft);max-width:52ch;margin:0 auto 18px;line-height:1.6}
-.lm-interest-note{font-family:system-ui,sans-serif;font-size:.8rem;color:var(--lm-ink-soft);opacity:.85;margin:16px auto 0;max-width:48ch}
+.lm-interest h3{font-family:Georgia,serif;font-weight:400;font-size:1.1875rem;color:var(--lm-leaf-deep);margin:0 0 8px}
+.lm-interest p{font-size:0.9375rem;color:var(--lm-ink-soft);max-width:52ch;margin:0 auto 18px;line-height:1.6}
+.lm-interest-note{font-family:system-ui,sans-serif;font-size:0.8rem;color:var(--lm-ink-soft);opacity:.85;margin:16px auto 0;max-width:48ch}
 .lm-body a.interest-list-cta{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:.9rem 1.5rem;border-radius:999px;font-weight:700;line-height:1.2;white-space:normal;background:var(--lm-gold-deep);color:#FFF9EC;border:1.5px solid var(--lm-gold-deep);text-decoration:none;box-shadow:0 6px 18px rgba(138,102,32,.22)}
 .lm-body a.interest-list-cta:hover,.lm-body a.interest-list-cta:visited,.lm-body a.interest-list-cta:active{color:#FFF9EC}
 .lm-body a.interest-list-cta:hover{background:#74551b}
 </style>
-<link rel="stylesheet" href="/nav-v2026.css?v=552">
-<link rel="stylesheet" href="/nav-standalone.css?v=552">
+<link rel="stylesheet" href="/nav-v2026.css?v=553">
+<link rel="stylesheet" href="/nav-standalone.css?v=553">
 <style>/* W-540, stage 22: readable contrast and visible keyboard focus */
 .lm-foot p,.lm-interest-note{opacity:1!important}
 </style>
@@ -169,7 +169,7 @@ body.lm-body{
 <header role="banner">
   <div class="header-inner">
     <a href="/" class="logo" aria-label="Pocono AI Home">
-      <img src="/logo.svg?v=552" alt="" width="36" height="36" decoding="async" loading="eager" aria-hidden="true" style="display:inline-block;">
+      <img src="/logo.svg?v=553" alt="" width="36" height="36" decoding="async" loading="eager" aria-hidden="true" style="display:inline-block;">
       Pocono <span>AI</span>
     </a>
     <nav id="desktop-nav" aria-label="Main navigation">
@@ -638,17 +638,17 @@ body.lm-body{
   </section>
 
 </main>
-<p class="site-stamp" style="margin:0;padding:18px 16px;text-align:center;font:400 13px/1.6 system-ui,-apple-system,sans-serif;color:#6d6558;"><a href="/transparency.html" style="color:#6d6558;text-decoration:underline;">Transparency v552</a> &middot; <a href="/where-we-are.html" style="color:#6d6558;text-decoration:underline;">Where the software stands</a> &middot; <a href="/privacy.html" style="color:#6d6558;text-decoration:underline;">Privacy</a> &middot; <a href="/terms.html" style="color:#6d6558;text-decoration:underline;">Terms</a></p>
+<p class="site-stamp" style="margin:0;padding:18px 16px;text-align:center;font:400 13px/1.6 system-ui,-apple-system,sans-serif;color:#6d6558;"><a href="/transparency.html" style="color:#6d6558;text-decoration:underline;">Transparency v553</a> &middot; <a href="/where-we-are.html" style="color:#6d6558;text-decoration:underline;">Where the software stands</a> &middot; <a href="/privacy.html" style="color:#6d6558;text-decoration:underline;">Privacy</a> &middot; <a href="/terms.html" style="color:#6d6558;text-decoration:underline;">Terms</a></p>
 
 
 <div class="lm-foot" role="contentinfo">
   <hr class="lm-divider">
   <p>Living Echo &mdash; The Continuity Platform. A private venture built by Pocono AI. Separate from Pocono AI&rsquo;s regulated medical and legal AI infrastructure work.</p>
   <p><a href="/living-memorials/">Living Echo Home</a> &nbsp;&middot;&nbsp; <a href="/living-memorials/pricing.html">Pricing</a> &nbsp;&middot;&nbsp; <a href="/living-memorials/estate-professionals.html">Estate Professionals</a> &nbsp;&middot;&nbsp; <a href="/living-memorials/enterprise-estate-continuity.html">Enterprise Continuity</a> &nbsp;&middot;&nbsp; <a href="/">Pocono AI &rarr;</a></p>
-  <p style="margin-top:14px;font-size:.82rem;opacity:.8">Created with consent, while alive &middot; &copy; 2026 Marcus O&rsquo;Dell</p>
+  <p style="margin-top:14px;font-size:0.875rem;opacity:.8">Created with consent, while alive &middot; &copy; 2026 Marcus O&rsquo;Dell</p>
 </div>
 
-<script src="/nav.js?v=552" defer></script>
-<script src="/search.js?v=552" defer></script>
+<script src="/nav.js?v=553" defer></script>
+<script src="/search.js?v=553" defer></script>
 </body>
 </html>

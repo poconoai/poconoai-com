@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en"><!-- v552 2026-12-30 homepage_one_question-full-site-stamp -->
+<html lang="en"><!-- v553 2026-12-30 one_reading_scale-full-site-stamp -->
 <head>
 <meta name="robots" content="noindex, follow"><!-- v409: playground game, kept out of search like playground.html -->
 <meta charset="UTF-8">
@@ -16,9 +16,9 @@
 <meta property="og:image" content="https://poconoai.com/og-image.jpg">
 <meta name="theme-color" content="#0B0F13">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="styles.css?v=552">
-<link rel="stylesheet" href="nav-v2026.css?v=552">
-<link rel="stylesheet" href="brand-v292.css?v=552">
+<link rel="stylesheet" href="styles.css?v=553">
+<link rel="stylesheet" href="nav-v2026.css?v=553">
+<link rel="stylesheet" href="brand-v292.css?v=553">
 <link rel="canonical" href="https://poconoai.com/empire-v2.html">
 
 <style>
@@ -42,7 +42,7 @@ body { background: #03080f; }
 }
 .empire-eyebrow {
     font-family: 'Syne', sans-serif;
-    font-size: 0.68em;
+    font-size: 0.75em;
     font-weight: 700;
     letter-spacing: 0.22em;
     text-transform: uppercase;
@@ -75,14 +75,14 @@ body { background: #03080f; }
 .empire-page-title span { color: #00a3ff; }
 .empire-page-sub {
     font-family: 'DM Mono', monospace;
-    font-size: 0.78em;
+    font-size: 0.8em;
     color: rgba(208,221,230,0.38);
     margin: 8px 0 0;
     letter-spacing: 0.04em;
 }
 .empire-back-link {
     font-family: 'Syne', sans-serif;
-    font-size: 0.74em;
+    font-size: 0.8em;
     font-weight: 700;
     letter-spacing: 0.1em;
     text-transform: uppercase;
@@ -141,7 +141,7 @@ body { background: #03080f; }
 .empire-hud-left { display: flex; align-items: center; gap: 6px; }
 .empire-brand-stamp {
     font-family: 'Syne', sans-serif;
-    font-size: 0.7em;
+    font-size: 0.75em;
     font-weight: 800;
     letter-spacing: 0.12em;
     text-transform: uppercase;
@@ -152,14 +152,14 @@ body { background: #03080f; }
     white-space: nowrap;
 }
 .empire-resources { display: flex; gap: 14px; flex-wrap: wrap; }
-.empire-res { display: flex; align-items: center; gap: 4px; font-family: 'DM Mono', monospace; font-size: 0.82em; }
-.empire-res-icon { font-size: 0.9em; }
+.empire-res { display: flex; align-items: center; gap: 4px; font-family: 'DM Mono', monospace; font-size: 0.875em; }
+.empire-res-icon { font-size: 0.9375em; }
 .empire-res-val { font-weight: 700; color: #ffffff; min-width: 24px; }
-.empire-res-label { color: rgba(255,255,255,0.28); font-size: 0.85em; }
+.empire-res-label { color: rgba(255,255,255,0.28); font-size: 0.875em; }
 .empire-hud-right { display: flex; align-items: center; gap: 12px; }
 .empire-turn-pill {
     font-family: 'Syne', sans-serif;
-    font-size: 0.7em;
+    font-size: 0.75em;
     font-weight: 700;
     letter-spacing: 0.12em;
     text-transform: uppercase;
@@ -169,8 +169,8 @@ body { background: #03080f; }
     padding: 4px 12px;
     border-radius: 20px;
 }
-.empire-phase-tag { font-family: 'DM Mono', monospace; font-size: 0.72em; color: rgba(208,221,230,0.45); }
-.empire-acts-left { font-family: 'DM Mono', monospace; font-size: 0.7em; color: rgba(0,212,168,0.65); }
+.empire-phase-tag { font-family: 'DM Mono', monospace; font-size: 0.8em; color: rgba(208,221,230,0.45); }
+.empire-acts-left { font-family: 'DM Mono', monospace; font-size: 0.75em; color: rgba(0,212,168,0.65); }
 
 /* ── Game body ── */
 .empire-game-body {
@@ -216,7 +216,7 @@ body { background: #03080f; }
 }
 .empire-tile-info {
     font-family: 'DM Mono', monospace;
-    font-size: 0.75em;
+    font-size: 0.8em;
     color: rgba(208,221,230,0.6);
     line-height: 1.7;
     min-height: 58px;
@@ -224,13 +224,13 @@ body { background: #03080f; }
 .empire-tile-info strong { color: #ffffff; display: block; margin-bottom: 2px; }
 .ti-p  { color: #00d4a8; display: block; }
 .ti-ai { color: #ff5f5f; display: block; }
-.ti-bonus { color: #ffb74d; display: block; font-size: 0.9em; }
+.ti-bonus { color: #ffb74d; display: block; font-size: 0.9375em; }
 .ti-fog { color: rgba(255,255,255,0.28); }
 
 .empire-actions { display: flex; flex-direction: column; gap: 5px; }
 .empire-act {
     font-family: 'Syne', sans-serif;
-    font-size: 0.69em;
+    font-size: 0.75em;
     font-weight: 700;
     letter-spacing: 0.06em;
     text-transform: uppercase;
@@ -249,7 +249,7 @@ body { background: #03080f; }
 .empire-act-cost {
     margin-left: auto;
     font-family: 'DM Mono', monospace;
-    font-size: 0.88em;
+    font-size: 0.875em;
     font-weight: 400;
     opacity: 0.6;
 }
@@ -266,7 +266,7 @@ body { background: #03080f; }
 
 .empire-log {
     font-family: 'DM Mono', monospace;
-    font-size: 0.69em;
+    font-size: 0.75em;
     line-height: 1.65;
     color: rgba(208,221,230,0.4);
     overflow-y: auto;
@@ -298,7 +298,7 @@ body { background: #03080f; }
 }
 .empire-kb {
     font-family: 'DM Mono', monospace;
-    font-size: 0.65em;
+    font-size: 0.75em;
     color: rgba(255,255,255,0.22);
     display: flex;
     flex-wrap: wrap;
@@ -311,13 +311,13 @@ body { background: #03080f; }
     border-radius: 3px;
     padding: 1px 5px;
     font-family: inherit;
-    font-size: 0.95em;
+    font-size: 0.9375em;
     color: rgba(255,255,255,0.45);
 }
 .empire-toolbar-right { display: flex; gap: 7px; }
 .btn-toolbar {
     font-family: 'Syne', sans-serif;
-    font-size: 0.69em;
+    font-size: 0.75em;
     font-weight: 700;
     letter-spacing: 0.09em;
     text-transform: uppercase;
@@ -364,7 +364,7 @@ body { background: #03080f; }
 }
 .splash-eyebrow {
     font-family: 'DM Mono', monospace;
-    font-size: 0.68em;
+    font-size: 0.75em;
     color: rgba(0,212,168,0.6);
     letter-spacing: 0.18em;
     text-transform: uppercase;
@@ -383,7 +383,7 @@ body { background: #03080f; }
 .splash-title em { font-style: normal; color: #00a3ff; }
 .splash-version {
     font-family: 'DM Mono', monospace;
-    font-size: 0.72em;
+    font-size: 0.8em;
     color: rgba(255,255,255,0.22);
     letter-spacing: 0.1em;
     margin: 0 0 28px;
@@ -399,7 +399,7 @@ body { background: #03080f; }
 }
 .splash-cta-btn {
     font-family: 'Syne', sans-serif;
-    font-size: 0.92em;
+    font-size: 0.9375em;
     font-weight: 800;
     letter-spacing: 0.16em;
     text-transform: uppercase;
@@ -418,7 +418,7 @@ body { background: #03080f; }
 .splash-cta-btn:active { transform: translateY(0); }
 .splash-fine {
     font-family: 'DM Mono', monospace;
-    font-size: 0.62em;
+    font-size: 0.75em;
     color: rgba(255,255,255,0.16);
     letter-spacing: 0.06em;
 }
@@ -434,7 +434,7 @@ body { background: #03080f; }
 }
 .howto-eyebrow {
     font-family: 'DM Mono', monospace;
-    font-size: 0.66em;
+    font-size: 0.75em;
     color: rgba(0,212,168,0.55);
     letter-spacing: 0.18em;
     text-transform: uppercase;
@@ -451,7 +451,7 @@ body { background: #03080f; }
 }
 .howto-sub {
     font-family: 'DM Mono', monospace;
-    font-size: 0.76em;
+    font-size: 0.8em;
     color: rgba(208,221,230,0.38);
     margin: 0;
 }
@@ -468,10 +468,10 @@ body { background: #03080f; }
     border-radius: 10px;
     padding: 16px 16px 14px;
 }
-.howto-card-icon { font-size: 1.3em; display: block; margin-bottom: 8px; }
+.howto-card-icon { font-size: 1.3125em; display: block; margin-bottom: 8px; }
 .howto-card-title {
     font-family: 'Syne', sans-serif;
-    font-size: 0.76em;
+    font-size: 0.8em;
     font-weight: 700;
     color: #ffffff;
     letter-spacing: 0.04em;
@@ -479,7 +479,7 @@ body { background: #03080f; }
 }
 .howto-card-body {
     font-family: 'DM Mono', monospace;
-    font-size: 0.68em;
+    font-size: 0.75em;
     color: rgba(208,221,230,0.45);
     line-height: 1.65;
     margin: 0;
@@ -490,7 +490,7 @@ body { background: #03080f; }
 }
 .howto-continue-btn {
     font-family: 'Syne', sans-serif;
-    font-size: 0.88em;
+    font-size: 0.875em;
     font-weight: 800;
     letter-spacing: 0.14em;
     text-transform: uppercase;
@@ -509,7 +509,7 @@ body { background: #03080f; }
 .howto-back-link {
     display: block;
     font-family: 'DM Mono', monospace;
-    font-size: 0.65em;
+    font-size: 0.75em;
     color: rgba(255,255,255,0.22);
     cursor: pointer;
     margin-top: 8px;
@@ -542,7 +542,7 @@ body { background: #03080f; }
 .empire-endgame.visible { display: flex; }
 .endgame-badge {
     font-family: 'Syne', sans-serif;
-    font-size: 0.68em;
+    font-size: 0.75em;
     font-weight: 700;
     letter-spacing: 0.2em;
     text-transform: uppercase;
@@ -562,7 +562,7 @@ body { background: #03080f; }
 }
 .endgame-body {
     font-family: 'DM Mono', monospace;
-    font-size: 0.82em;
+    font-size: 0.875em;
     color: rgba(208,221,230,0.55);
     max-width: 400px;
     line-height: 1.7;
@@ -577,7 +577,7 @@ body { background: #03080f; }
 }
 .endgame-stat-val {
     font-family: 'Syne', sans-serif;
-    font-size: 1.8em;
+    font-size: 1.75em;
     font-weight: 800;
     color: #ffffff;
     display: block;
@@ -585,7 +585,7 @@ body { background: #03080f; }
 }
 .endgame-stat-label {
     font-family: 'DM Mono', monospace;
-    font-size: 0.68em;
+    font-size: 0.75em;
     color: rgba(255,255,255,0.3);
     letter-spacing: 0.06em;
     text-transform: uppercase;
@@ -635,7 +635,7 @@ body { background: #03080f; }
 }
 .empire-info-card p {
     font-family: 'DM Mono', monospace;
-    font-size: 0.74em;
+    font-size: 0.8em;
     color: rgba(208,221,230,0.45);
     line-height: 1.72;
     margin: 0;
@@ -665,7 +665,7 @@ body { background: #03080f; }
 <header role="banner">
   <div class="header-inner">
     <a href="/" class="logo" aria-label="Pocono AI Home">
-      <img src="/logo.svg?v=552" alt="" width="36" height="36" decoding="async" loading="eager" aria-hidden="true" style="display:inline-block;">
+      <img src="/logo.svg?v=553" alt="" width="36" height="36" decoding="async" loading="eager" aria-hidden="true" style="display:inline-block;">
       Pocono <span>AI</span>
     </a>
     <nav id="desktop-nav" aria-label="Main navigation">
@@ -1062,12 +1062,12 @@ body { background: #03080f; }
 </div>
 
 <div style="text-align:center;padding:0 20px 48px;">
-    <a href="playground.html" style="font-family:'Syne',sans-serif;font-size:0.78em;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:rgba(0,212,168,0.45);text-decoration:none;">&larr; Back to Playground</a>
+    <a href="playground.html" style="font-family:'Syne',sans-serif;font-size:0.8em;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:rgba(0,212,168,0.45);text-decoration:none;">&larr; Back to Playground</a>
 </div>
 
 </main>
 
-<footer role="contentinfo" style="background:#040c16;border-top:1px solid rgba(255,255,255,0.07);padding:22px 24px;text-align:center;font-size:0.82em;color:#5a6e7e;">
+<footer role="contentinfo" style="background:#040c16;border-top:1px solid rgba(255,255,255,0.07);padding:22px 24px;text-align:center;font-size:0.875em;color:#5a6e7e;">
     <p style="margin:0;">&copy; 2026 PoconoAI, LLC &middot; Easton, PA &middot;
     <a href="mailto:marcus@poconoai.com" style="color:#5a6e7e;">marcus@poconoai.com</a> &middot;
     <a href="playground.html" style="color:#5a6e7e;">Playground</a> &middot;
@@ -1075,10 +1075,10 @@ body { background: #03080f; }
     <a href="privacy.html" style="color:#4a8fa8;">Privacy</a> &middot;
     <a href="terms.html" style="color:#4a8fa8;">Terms</a></p>
 </footer>
-<p class="site-stamp" style="margin:0;padding:18px 16px;text-align:center;font:400 13px/1.6 system-ui,-apple-system,sans-serif;color:#8899aa;"><a href="/transparency.html" style="color:#8899aa;text-decoration:underline;">Transparency v552</a> &middot; <a href="/where-we-are.html" style="color:#8899aa;text-decoration:underline;">Where the software stands</a> &middot; <a href="/privacy.html" style="color:#8899aa;text-decoration:underline;">Privacy</a> &middot; <a href="/terms.html" style="color:#8899aa;text-decoration:underline;">Terms</a></p>
+<p class="site-stamp" style="margin:0;padding:18px 16px;text-align:center;font:400 13px/1.6 system-ui,-apple-system,sans-serif;color:#8899aa;"><a href="/transparency.html" style="color:#8899aa;text-decoration:underline;">Transparency v553</a> &middot; <a href="/where-we-are.html" style="color:#8899aa;text-decoration:underline;">Where the software stands</a> &middot; <a href="/privacy.html" style="color:#8899aa;text-decoration:underline;">Privacy</a> &middot; <a href="/terms.html" style="color:#8899aa;text-decoration:underline;">Terms</a></p>
 
 
-<script src="nav.js?v=552" defer></script>
+<script src="nav.js?v=553" defer></script>
 
 <!-- ══════════════════════════════════════════════════════════════
      LOCAL AI EMPIRE v2 — COMPLETE GAME ENGINE
@@ -1652,6 +1652,6 @@ window.addEventListener('resize', function(){
 }()); // end IIFE
 </script>
 
-<script src="/search.js?v=552" defer></script>
+<script src="/search.js?v=553" defer></script>
 </body>
 </html>

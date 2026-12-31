@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en"><!-- v552 2026-12-30 homepage_one_question-full-site-stamp -->
+<html lang="en"><!-- v553 2026-12-30 one_reading_scale-full-site-stamp -->
 <head>
 <meta charset="UTF-8">
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
@@ -18,9 +18,9 @@
 <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
 <link rel="sitemap" type="application/xml" href="/sitemap.xml">
 <link rel="canonical" href="https://poconoai.com/evidence-room.html">
-<link rel="stylesheet" href="styles.css?v=552">
-<link rel="stylesheet" href="nav-v2026.css?v=552">
-<link rel="stylesheet" href="brand-v292.css?v=552">
+<link rel="stylesheet" href="styles.css?v=553">
+<link rel="stylesheet" href="nav-v2026.css?v=553">
+<link rel="stylesheet" href="brand-v292.css?v=553">
 <meta property="og:title" content="The Evidence Room — Attack a Live Audit Chain | Pocono AI">
 <meta property="og:type" content="website">
 <meta property="og:description" content="A working chain of custody records your visit to this page, sealed with SHA-256 in your own browser. You are invited to attack it: edit a record, cover your tracks, forge the chain — and watch each layer of the attack get caught.">
@@ -85,12 +85,12 @@
 /* ---- type ---- */
 .evr-scope h1, .evr-scope h2, .evr-scope h3 { line-height: 1.16; margin: 0; color: var(--evr-ink); border: none; }
 .evr-eyebrow {
-  font-family: var(--evr-mono); font-size: .72rem; font-weight: 700;
+  font-family: var(--evr-mono); font-size: 0.8rem; font-weight: 700;
   letter-spacing: .22em; text-transform: uppercase; color: var(--evr-teal-br);
   margin: 0 0 14px; display: flex; align-items: center; gap: 10px;
 }
 .evr-eyebrow .evr-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--evr-red); box-shadow: 0 0 0 0 rgba(255,93,108,.5); flex: none; }
-.evr-lede { color: var(--evr-faint); font-size: 1.04rem; max-width: 62ch; }
+.evr-lede { color: var(--evr-faint); font-size: 1.0625rem; max-width: 62ch; }
 .evr-mono-t { font-family: var(--evr-mono); }
 .evr-k { color: var(--evr-teal); }
 
@@ -101,7 +101,7 @@
 .evr-claim {
   margin: 22px 0 0; padding: 14px 16px; border: 1px solid var(--evr-line);
   border-left: 3px solid var(--evr-teal); border-radius: 8px; background: var(--evr-panel-2);
-  font-size: .95rem; color: var(--evr-faint); max-width: 760px;
+  font-size: 0.9375rem; color: var(--evr-faint); max-width: 760px;
 }
 .evr-claim strong { color: var(--evr-ink); }
 .evr-claim a { color: var(--evr-teal); }
@@ -112,7 +112,7 @@
   -webkit-appearance: none; appearance: none; cursor: pointer; text-decoration: none;
   display: inline-flex; align-items: center; justify-content: center; gap: 8px;
   min-height: 44px; padding: 10px 20px; border-radius: 999px;
-  font-family: var(--evr-sans); font-weight: 700; font-size: .92rem;
+  font-family: var(--evr-sans); font-weight: 700; font-size: 0.9375rem;
   border: 1px solid var(--evr-line-2); background: var(--evr-panel); color: var(--evr-ink);
   transition: border-color .15s, background .15s, transform .15s;
 }
@@ -129,7 +129,7 @@
 .evr-btn-ghost { background: transparent; border-color: var(--evr-line); color: var(--evr-faint); font-weight: 600; }
 .evr-btn-ghost:hover { color: var(--evr-ink); }
 .evr-btn[disabled] { opacity: .45; cursor: not-allowed; }
-.evr-btn-sm { min-height: 34px; padding: 5px 13px; font-size: .8rem; }
+.evr-btn-sm { min-height: 34px; padding: 5px 13px; font-size: 0.8rem; }
 
 /* ---- layout grid ---- */
 .evr-grid { display: grid; grid-template-columns: 1fr; gap: 34px; padding: 38px 0 64px; align-items: start; }
@@ -143,7 +143,7 @@
 .evr-exhibit { padding: 34px 0 8px; border-top: 1px solid var(--evr-line); margin-top: 26px; scroll-margin-top: 90px; }
 .evr-exhibit:first-child { border-top: none; margin-top: 0; padding-top: 6px; }
 .evr-ex-tag {
-  font-family: var(--evr-mono); font-size: .7rem; font-weight: 700; letter-spacing: .2em;
+  font-family: var(--evr-mono); font-size: 0.75rem; font-weight: 700; letter-spacing: .2em;
   text-transform: uppercase; color: var(--evr-dim); display: inline-flex; align-items: center; gap: 10px; margin: 0 0 10px;
 }
 .evr-ex-tag b { color: var(--evr-teal); }
@@ -159,16 +159,16 @@
   font-family: var(--evr-sans); transition: border-color .15s, transform .15s;
 }
 .evr-act:hover { border-color: rgba(0,194,168,.55); }
-.evr-act .t { display: block; font-weight: 700; font-size: .95rem; margin-bottom: 3px; }
-.evr-act .d { display: block; font-size: .8rem; color: var(--evr-dim); font-family: var(--evr-mono); }
-.evr-note { font-size: .82rem; color: var(--evr-dim); font-family: var(--evr-mono); margin-top: 10px; }
+.evr-act .t { display: block; font-weight: 700; font-size: 0.9375rem; margin-bottom: 3px; }
+.evr-act .d { display: block; font-size: 0.8rem; color: var(--evr-dim); font-family: var(--evr-mono); }
+.evr-note { font-size: 0.875rem; color: var(--evr-dim); font-family: var(--evr-mono); margin-top: 10px; }
 
 /* ---- panels / console ---- */
 .evr-panel { border: 1px solid var(--evr-line); border-radius: 14px; background: var(--evr-panel); padding: 18px; margin: 16px 0; }
 .evr-panel-head { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; justify-content: space-between; margin-bottom: 12px; }
-.evr-panel-title { font-family: var(--evr-mono); font-size: .74rem; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: var(--evr-faint); }
+.evr-panel-title { font-family: var(--evr-mono); font-size: 0.8rem; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: var(--evr-faint); }
 .evr-console {
-  font-family: var(--evr-mono); font-size: .82rem; line-height: 1.7; color: var(--evr-faint);
+  font-family: var(--evr-mono); font-size: 0.875rem; line-height: 1.7; color: var(--evr-faint);
   background: var(--evr-well); border: 1px solid var(--evr-line); border-radius: 10px;
   padding: 12px 14px; max-height: 240px; overflow-y: auto;
 }
@@ -185,18 +185,18 @@
 }
 .evr-ledger-head { padding: 14px 16px 12px; border-bottom: 1px solid var(--evr-line); background: var(--evr-panel); }
 .evr-ledger-head .row1 { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
-.evr-ledger-title { font-family: var(--evr-mono); font-size: .74rem; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; color: var(--evr-faint); }
+.evr-ledger-title { font-family: var(--evr-mono); font-size: 0.8rem; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; color: var(--evr-faint); }
 .evr-state {
-  font-family: var(--evr-mono); font-size: .7rem; font-weight: 700; letter-spacing: .12em;
+  font-family: var(--evr-mono); font-size: 0.75rem; font-weight: 700; letter-spacing: .12em;
   padding: 4px 10px; border-radius: 999px; border: 1px solid; white-space: nowrap;
 }
 .evr-state[data-s="ok"]      { color: var(--evr-green); border-color: rgba(57,217,138,.5);  background: rgba(57,217,138,.08); }
 .evr-state[data-s="bad"]     { color: var(--evr-red);   border-color: rgba(255,93,108,.5);  background: rgba(255,93,108,.08); }
 .evr-state[data-s="dispute"] { color: var(--evr-amber); border-color: rgba(242,180,65,.5);  background: rgba(242,180,65,.08); }
-.evr-head-hash { margin-top: 9px; font-family: var(--evr-mono); font-size: .73rem; color: var(--evr-dim); display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.evr-head-hash { margin-top: 9px; font-family: var(--evr-mono); font-size: 0.8rem; color: var(--evr-dim); display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
 .evr-head-hash code { color: var(--evr-teal); letter-spacing: .04em; word-break: break-all; }
 .evr-chip-btn {
-  -webkit-appearance: none; appearance: none; cursor: pointer; font-family: var(--evr-mono); font-size: .68rem; font-weight: 700;
+  -webkit-appearance: none; appearance: none; cursor: pointer; font-family: var(--evr-mono); font-size: 0.75rem; font-weight: 700;
   color: var(--evr-faint); background: transparent; border: 1px solid var(--evr-line); border-radius: 999px; padding: 6px 11px; min-height: 30px;
 }
 .evr-chip-btn:hover { color: var(--evr-ink); border-color: var(--evr-line-2); }
@@ -213,7 +213,7 @@
   position: absolute; left: 0; top: 6px; width: 18px; height: 18px; border-radius: 50%;
   border: 2px solid var(--evr-teal); background: var(--evr-well);
   display: flex; align-items: center; justify-content: center;
-  font-size: 10px; line-height: 1; color: var(--evr-green); font-family: var(--evr-mono); font-weight: 700;
+  font-size: 12px; line-height: 1; color: var(--evr-green); font-family: var(--evr-mono); font-weight: 700;
 }
 .evr-rec[data-s="content"] .node { border-color: var(--evr-red); color: var(--evr-red); }
 .evr-rec[data-s="content"]::before { background: var(--evr-red); }
@@ -223,35 +223,35 @@
 .evr-card { border: 1px solid var(--evr-line); border-radius: 10px; background: var(--evr-panel); padding: 9px 11px 8px; }
 .evr-rec[data-s="content"] .evr-card { border-color: rgba(255,93,108,.55); }
 .evr-rec[data-s="link"]    .evr-card { border-color: rgba(255,93,108,.35); }
-.evr-rec .meta { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; font-family: var(--evr-mono); font-size: .68rem; color: var(--evr-dim); }
+.evr-rec .meta { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; font-family: var(--evr-mono); font-size: 0.75rem; color: var(--evr-dim); }
 .evr-rec .meta .seq { color: var(--evr-teal); font-weight: 700; }
 .evr-actor { padding: 1px 7px; border-radius: 999px; border: 1px solid var(--evr-line); letter-spacing: .08em; }
 .evr-actor[data-a="system"]     { color: var(--evr-dim); }
 .evr-actor[data-a="visitor"]    { color: var(--evr-teal); border-color: rgba(0,194,168,.4); }
 .evr-actor[data-a="reviewer-1"] { color: var(--evr-amber); border-color: rgba(242,180,65,.4); }
-.evr-rec .evr-detail { font-size: .85rem; color: var(--evr-ink); margin: 5px 0 6px; line-height: 1.45; overflow-wrap: break-word; }
-.evr-rec .evr-detail .altered-tag { font-family: var(--evr-mono); font-size: .64rem; color: var(--evr-red); border: 1px solid rgba(255,93,108,.5); border-radius: 4px; padding: 0 5px; margin-left: 6px; letter-spacing: .08em; vertical-align: 1px; white-space: nowrap; }
-.evr-hashes { font-family: var(--evr-mono); font-size: .67rem; color: var(--evr-dim); display: flex; flex-direction: column; gap: 2px; }
+.evr-rec .evr-detail { font-size: 0.875rem; color: var(--evr-ink); margin: 5px 0 6px; line-height: 1.45; overflow-wrap: break-word; }
+.evr-rec .evr-detail .altered-tag { font-family: var(--evr-mono); font-size: 0.75rem; color: var(--evr-red); border: 1px solid rgba(255,93,108,.5); border-radius: 4px; padding: 0 5px; margin-left: 6px; letter-spacing: .08em; vertical-align: 1px; white-space: nowrap; }
+.evr-hashes { font-family: var(--evr-mono); font-size: 0.75rem; color: var(--evr-dim); display: flex; flex-direction: column; gap: 2px; }
 .evr-hashes .h { color: var(--evr-teal); }
 .evr-rec[data-s="content"] .evr-hashes .h { color: var(--evr-red); text-decoration: line-through; }
-.evr-rec .statusline { font-family: var(--evr-mono); font-size: .66rem; margin-top: 5px; font-weight: 700; letter-spacing: .08em; }
+.evr-rec .statusline { font-family: var(--evr-mono); font-size: 0.75rem; margin-top: 5px; font-weight: 700; letter-spacing: .08em; }
 .evr-rec .statusline.ok { color: var(--evr-green); }
 .evr-rec .statusline.bad { color: var(--evr-red); }
 .evr-rec .statusline.warn { color: var(--evr-amber); }
 .evr-rec .tools { margin-top: 7px; }
 .evr-rec textarea {
   width: 100%; min-height: 64px; resize: vertical; border-radius: 8px; border: 1px solid var(--evr-line-2);
-  background: var(--evr-well); color: var(--evr-ink); font-family: var(--evr-sans); font-size: .85rem; padding: 8px 10px;
+  background: var(--evr-well); color: var(--evr-ink); font-family: var(--evr-sans); font-size: 0.875rem; padding: 8px 10px;
 }
 .evr-ledger-foot { border-top: 1px solid var(--evr-line); background: var(--evr-panel); padding: 11px 14px 12px; }
 .evr-ledger-controls { display: flex; flex-wrap: wrap; gap: 8px; }
-.evr-live { font-family: var(--evr-mono); font-size: .72rem; color: var(--evr-faint); margin: 9px 0 0; min-height: 1.2em; }
+.evr-live { font-family: var(--evr-mono); font-size: 0.8rem; color: var(--evr-faint); margin: 9px 0 0; min-height: 1.2em; }
 
 /* ---- witness panel ---- */
 .evr-anchors { list-style: none; margin: 8px 0 0; padding: 0; display: flex; flex-direction: column; gap: 7px; }
 .evr-anchors li {
   display: flex; align-items: center; gap: 9px; flex-wrap: wrap;
-  font-family: var(--evr-mono); font-size: .72rem; color: var(--evr-faint);
+  font-family: var(--evr-mono); font-size: 0.8rem; color: var(--evr-faint);
   border: 1px solid var(--evr-line); border-radius: 8px; padding: 7px 10px; background: var(--evr-well);
 }
 .evr-anchors li code { color: var(--evr-teal); }
@@ -263,10 +263,10 @@
 .evr-review { border: 1px solid var(--evr-line-2); border-radius: 14px; overflow: hidden; margin: 18px 0 8px; max-width: 700px; }
 .evr-review .draft { padding: 16px 18px; background: var(--evr-panel); }
 .evr-review .src   { padding: 14px 18px; background: var(--evr-well); border-top: 1px dashed var(--evr-line-2); }
-.evr-review .lbl { font-family: var(--evr-mono); font-size: .66rem; letter-spacing: .16em; text-transform: uppercase; color: var(--evr-dim); margin: 0 0 7px; }
-.evr-review blockquote { margin: 0; font-size: .96rem; color: var(--evr-ink); line-height: 1.6; }
-.evr-review .src blockquote { color: var(--evr-faint); font-size: .9rem; }
-.evr-review .cite { font-family: var(--evr-mono); font-size: .7rem; color: var(--evr-teal); }
+.evr-review .lbl { font-family: var(--evr-mono); font-size: 0.75rem; letter-spacing: .16em; text-transform: uppercase; color: var(--evr-dim); margin: 0 0 7px; }
+.evr-review blockquote { margin: 0; font-size: 0.9375rem; color: var(--evr-ink); line-height: 1.6; }
+.evr-review .src blockquote { color: var(--evr-faint); font-size: 0.9375rem; }
+.evr-review .cite { font-family: var(--evr-mono); font-size: 0.75rem; color: var(--evr-teal); }
 .evr-review mark, .evr-scope .evr-panel mark { background: rgba(242,180,65,.22); color: var(--evr-amber); border-radius: 3px; padding: 0 3px; font-weight: 700; }
 .evr-review .verdict-row { display: flex; gap: 10px; flex-wrap: wrap; padding: 14px 18px; border-top: 1px solid var(--evr-line); background: var(--evr-panel-2); }
 
@@ -274,22 +274,22 @@
 .evr-packet { display: grid; grid-template-columns: 132px 1fr; gap: 22px; align-items: center; border: 1px solid var(--evr-line-2); border-radius: 16px; background: var(--evr-panel); padding: 20px; margin: 18px 0 10px; max-width: 760px; }
 .evr-seal { width: 132px; height: 132px; display: block; }
 .evr-packet .body p { margin: 0 0 12px; }
-.evr-packet .body .fp { font-family: var(--evr-mono); font-size: .72rem; color: var(--evr-dim); }
+.evr-packet .body .fp { font-family: var(--evr-mono); font-size: 0.8rem; color: var(--evr-dim); }
 .evr-packet .body .fp code { color: var(--evr-teal); word-break: break-all; }
 .evr-packet .btnrow { display: flex; gap: 10px; flex-wrap: wrap; }
 @media (max-width: 560px) { .evr-packet { grid-template-columns: 1fr; justify-items: center; text-align: center; } .evr-packet .btnrow { justify-content: center; } }
 
 /* ---- method / fine print ---- */
-.evr-method summary { cursor: pointer; font-family: var(--evr-mono); font-size: .8rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--evr-faint); padding: 6px 0; }
+.evr-method summary { cursor: pointer; font-family: var(--evr-mono); font-size: 0.8rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--evr-faint); padding: 6px 0; }
 .evr-method[open] summary { color: var(--evr-teal); }
-.evr-method li { color: var(--evr-faint); font-size: .9rem; margin-bottom: 8px; }
-.evr-fine { border-top: 1px solid var(--evr-line); margin-top: 36px; padding: 18px 0 4px; font-size: .8rem; color: var(--evr-dim); line-height: 1.7; max-width: 880px; }
+.evr-method li { color: var(--evr-faint); font-size: 0.9375rem; margin-bottom: 8px; }
+.evr-fine { border-top: 1px solid var(--evr-line); margin-top: 36px; padding: 18px 0 4px; font-size: 0.8rem; color: var(--evr-dim); line-height: 1.7; max-width: 880px; }
 
 /* ---- mobile status chip ---- */
 .evr-chip {
   position: fixed; right: 14px; bottom: 14px; z-index: 60;
   display: inline-flex; align-items: center; gap: 8px; min-height: 44px;
-  font-family: var(--evr-mono); font-size: .72rem; font-weight: 700; letter-spacing: .06em;
+  font-family: var(--evr-mono); font-size: 0.8rem; font-weight: 700; letter-spacing: .06em;
   color: var(--evr-ink); background: var(--evr-panel); border: 1px solid var(--evr-line-2);
   border-radius: 999px; padding: 9px 15px; text-decoration: none;
   box-shadow: 0 8px 24px rgba(0,0,0,.45);
@@ -335,7 +335,7 @@
 <header role="banner">
   <div class="header-inner">
     <a href="/" class="logo" aria-label="Pocono AI Home">
-      <img src="/logo.svg?v=552" alt="" width="36" height="36" decoding="async" loading="eager" aria-hidden="true" style="display:inline-block;">
+      <img src="/logo.svg?v=553" alt="" width="36" height="36" decoding="async" loading="eager" aria-hidden="true" style="display:inline-block;">
       Pocono <span>AI</span>
     </a>
     <nav id="desktop-nav" aria-label="Main navigation">
@@ -560,7 +560,7 @@
       <h1 id="evr-title">The Evidence Room<br><span class="thin">Attack a working audit chain.</span></h1>
       <p class="evr-lede">Since the moment this page opened, it has been keeping a record of your visit &mdash; each act sealed with SHA-256 and chained to the act before it, entirely inside your own browser. Our whole company rests on the claim that a record like this can be trusted. So we will not ask you to believe it.</p>
       <div class="evr-claim" role="note">
-        <strong>We invite you to attack it.</strong> Rewrite history. Cover your tracks. Forge the entire chain. Each attack works a little &mdash; and each one is caught by a different layer of custody. <span class="evr-mono-t" style="font-size:.82em;color:var(--evr-dim);">Synthetic data only. No cookies, no storage, no transmission. The record below lives in this tab&rsquo;s memory and dies when you close it.</span>
+        <strong>We invite you to attack it.</strong> Rewrite history. Cover your tracks. Forge the entire chain. Each attack works a little &mdash; and each one is caught by a different layer of custody. <span class="evr-mono-t" style="font-size:0.875em;color:var(--evr-dim);">Synthetic data only. No cookies, no storage, no transmission. The record below lives in this tab&rsquo;s memory and dies when you close it.</span>
       </div>
       <div class="evr-hero-cta">
         <a class="evr-btn evr-btn-pri" href="#exhibit-a">Begin the demonstration</a>
@@ -657,7 +657,7 @@
           <div class="evr-panel" style="max-width:700px;">
             <div class="evr-panel-head">
               <span class="evr-panel-title">Witness ledger &mdash; anchored heads</span>
-              <span class="evr-mono-t" id="evr-witness-state" style="font-size:.7rem;color:var(--evr-dim);"></span>
+              <span class="evr-mono-t" id="evr-witness-state" style="font-size:0.75rem;color:var(--evr-dim);"></span>
             </div>
             <ul class="evr-anchors" id="evr-anchors"></ul>
           </div>
@@ -1711,24 +1711,24 @@ append('system', 'page_opened',
 <!-- INCLUDE:FOOTER -->
 <!-- v399 desktop-nav-normalization (2026-06-19) -->
 <!-- 2026-12-09: a Products column naming all 12 products; For Contractors opens /for-contractors.html -->
-<footer role="contentinfo" style="background:#051622;border-top:1px solid rgba(255,255,255,0.08);padding:40px 24px 28px;font-size:0.85em;color:#8899aa;">
+<footer role="contentinfo" style="background:#051622;border-top:1px solid rgba(255,255,255,0.08);padding:40px 24px 28px;font-size:0.875em;color:#8899aa;">
   <div style="max-width:1180px;margin:0 auto;">
 
     <div class="foot-pitch" style="display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;padding:0 0 28px;margin-bottom:28px;border-bottom:1px solid rgba(255,255,255,0.07);">
       <div style="max-width:560px;">
-        <p style="margin:0 0 6px;font-size:1.05em;font-weight:700;color:#fff;">Sentinel Node: local AI that stays in your building.</p>
-        <p style="margin:0;font-size:0.95em;line-height:1.5;">Drafts with citations. Human review required. Sensitive documents stay under practice control. Simple path, deep proof.</p>
+        <p style="margin:0 0 6px;font-size:1.0714em;font-weight:700;color:#fff;">Sentinel Node: local AI that stays in your building.</p>
+        <p style="margin:0;font-size:1em;line-height:1.5;">Drafts with citations. Human review required. Sensitive documents stay under practice control. Simple path, deep proof.</p>
       </div>
       <div style="display:flex;gap:10px;flex-wrap:wrap;">
-        <a href="/contact.html#pilot" style="display:inline-flex;align-items:center;padding:11px 22px;border-radius:999px;background:#00c2a8;color:#04111a !important;font-weight:700;text-decoration:none;font-size:0.95em;">Request Pilot</a>
-        <span class="sn-demo-soon" style="display:inline-flex;align-items:center;padding:11px 22px;border-radius:999px;border:1px solid rgba(212,175,106,0.6);color:#e6c98a;font-weight:700;text-decoration:none;font-size:0.95em;cursor:default;background:transparent;border:1px dashed rgba(201,214,224,0.45);color:#c9d6e0;box-shadow:none;" title="The live demonstrator is being set up">Live demo coming soon</span><!--sn-live-demo:PGEgaHJlZj0iaHR0cHM6Ly9kZW1vLnlvdXJsaXZpbmdlY2hvLmNvbS9nb2xkZW4tcGF0aHMiIHRhcmdldD0iX2JsYW5rIiByZWw9Im5vb3BlbmVyIiBkYXRhLWxpdmUtZGVtbz0iYWxsIiBzdHlsZT0iZGlzcGxheTppbmxpbmUtZmxleDthbGlnbi1pdGVtczpjZW50ZXI7cGFkZGluZzoxMXB4IDIycHg7Ym9yZGVyLXJhZGl1czo5OTlweDtib3JkZXI6MXB4IHNvbGlkIHJnYmEoMjEyLDE3NSwxMDYsMC42KTtjb2xvcjojZTZjOThhO2ZvbnQtd2VpZ2h0OjcwMDt0ZXh0LWRlY29yYXRpb246bm9uZTtmb250LXNpemU6MC45NWVtOyI+VHJ5IGl0IGxpdmU8c3BhbiBhcmlhLWhpZGRlbj0idHJ1ZSI+Jm5ic3A7JiM4NTk5Ozwvc3Bhbj48c3BhbiBzdHlsZT0icG9zaXRpb246YWJzb2x1dGU7d2lkdGg6MXB4O2hlaWdodDoxcHg7bWFyZ2luOi0xcHg7b3ZlcmZsb3c6aGlkZGVuO2NsaXA6cmVjdCgwIDAgMCAwKTt3aGl0ZS1zcGFjZTpub3dyYXA7Ym9yZGVyOjA7Ij4gKG9wZW5zIHlvdXJsaXZpbmdlY2hvLmNvbSBpbiBhIG5ldyB0YWIpPC9zcGFuPjwvYT4=-->
+        <a href="/contact.html#pilot" style="display:inline-flex;align-items:center;padding:11px 22px;border-radius:999px;background:#00c2a8;color:#04111a !important;font-weight:700;text-decoration:none;font-size:1em;">Request Pilot</a>
+        <span class="sn-demo-soon" style="display:inline-flex;align-items:center;padding:11px 22px;border-radius:999px;border:1px solid rgba(212,175,106,0.6);color:#e6c98a;font-weight:700;text-decoration:none;font-size:1em;cursor:default;background:transparent;border:1px dashed rgba(201,214,224,0.45);color:#c9d6e0;box-shadow:none;" title="The live demonstrator is being set up">Live demo coming soon</span><!--sn-live-demo:PGEgaHJlZj0iaHR0cHM6Ly9kZW1vLnlvdXJsaXZpbmdlY2hvLmNvbS9nb2xkZW4tcGF0aHMiIHRhcmdldD0iX2JsYW5rIiByZWw9Im5vb3BlbmVyIiBkYXRhLWxpdmUtZGVtbz0iYWxsIiBzdHlsZT0iZGlzcGxheTppbmxpbmUtZmxleDthbGlnbi1pdGVtczpjZW50ZXI7cGFkZGluZzoxMXB4IDIycHg7Ym9yZGVyLXJhZGl1czo5OTlweDtib3JkZXI6MXB4IHNvbGlkIHJnYmEoMjEyLDE3NSwxMDYsMC42KTtjb2xvcjojZTZjOThhO2ZvbnQtd2VpZ2h0OjcwMDt0ZXh0LWRlY29yYXRpb246bm9uZTtmb250LXNpemU6MC45NWVtOyI+VHJ5IGl0IGxpdmU8c3BhbiBhcmlhLWhpZGRlbj0idHJ1ZSI+Jm5ic3A7JiM4NTk5Ozwvc3Bhbj48c3BhbiBzdHlsZT0icG9zaXRpb246YWJzb2x1dGU7d2lkdGg6MXB4O2hlaWdodDoxcHg7bWFyZ2luOi0xcHg7b3ZlcmZsb3c6aGlkZGVuO2NsaXA6cmVjdCgwIDAgMCAwKTt3aGl0ZS1zcGFjZTpub3dyYXA7Ym9yZGVyOjA7Ij4gKG9wZW5zIHlvdXJsaXZpbmdlY2hvLmNvbSBpbiBhIG5ldyB0YWIpPC9zcGFuPjwvYT4=-->
       </div>
     </div>
 
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:24px 32px;margin-bottom:32px;text-align:left;">
 
       <div class="foot-products"><!-- FOOT-PRODUCTS -->
-        <p style="margin:0 0 10px;font-size:0.72em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.66);">Products</p>
+        <p style="margin:0 0 10px;font-size:0.857em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.66);">Products</p>
         <a href="/solutions.html#products" style="color:#00c2a8;text-decoration:none;font-weight:600;">All 35 Products</a>
         <div class="foot-groups">
          <div>
@@ -1783,7 +1783,7 @@ append('system', 'page_opened',
       <!-- /FOOT-PRODUCTS --></div>
 
       <div>
-        <p style="margin:0 0 10px;font-size:0.72em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.66);">For You</p>
+        <p style="margin:0 0 10px;font-size:0.857em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.66);">For You</p>
         <div style="display:flex;flex-direction:column;gap:6px;">
           <a href="/start-here.html" style="color:#00c2a8;text-decoration:none;font-weight:600;">Start Here (3 min)</a>
           <a href="/patients.html" style="color:#00c2a8;text-decoration:none;font-weight:600;">Patients &amp; Families</a>
@@ -1805,7 +1805,7 @@ append('system', 'page_opened',
       </div>
 
       <div>
-        <p style="margin:0 0 10px;font-size:0.72em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.66);">Documentation Hub</p>
+        <p style="margin:0 0 10px;font-size:0.857em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.66);">Documentation Hub</p>
         <div style="display:flex;flex-direction:column;gap:6px;">
           <a href="/documentation-hub/" style="color:#00c2a8;text-decoration:none;font-weight:600;">Hub Home &mdash; Deep Proof</a>
           <a href="/training.html" style="color:#a78bfa;text-decoration:none;font-weight:600;">Training Hub</a>
@@ -1823,7 +1823,7 @@ append('system', 'page_opened',
       </div>
 
       <div>
-        <p style="margin:0 0 10px;font-size:0.72em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.66);">Global Federated AI</p>
+        <p style="margin:0 0 10px;font-size:0.857em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.66);">Global Federated AI</p>
         <div style="display:flex;flex-direction:column;gap:6px;">
           <a href="/global/" style="color:#7af0dc;text-decoration:none;font-weight:600;">Global Federated Hub</a>
           <a href="/global/australia/" style="color:#00c2a8;text-decoration:none;font-weight:600;">Australia</a>
@@ -1835,7 +1835,7 @@ append('system', 'page_opened',
       </div>
 
       <div>
-        <p style="margin:0 0 10px;font-size:0.72em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.66);">Company</p>
+        <p style="margin:0 0 10px;font-size:0.857em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.66);">Company</p>
         <div style="display:flex;flex-direction:column;gap:6px;">
           <a href="/about.html" style="color:#8899aa;text-decoration:none;">About Pocono AI</a>
           <a href="/videos.html" style="color:#8899aa;text-decoration:none;">Films</a>
@@ -1852,7 +1852,7 @@ append('system', 'page_opened',
       </div>
 
       <div>
-        <p style="margin:0 0 10px;font-size:0.72em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.66);">Founder Projects</p>
+        <p style="margin:0 0 10px;font-size:0.857em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.66);">Founder Projects</p>
         <div style="display:flex;flex-direction:column;gap:6px;">
           <a href="/veteran-node/" style="color:#c9973f;text-decoration:none;font-weight:700;">Veteran Node &#x2605;</a>
           <a href="/rehability/" style="color:#a78bfa;text-decoration:none;font-weight:700;">Rehability &#x2605;</a>
@@ -1865,7 +1865,7 @@ append('system', 'page_opened',
       </div>
 
       <div>
-        <p style="margin:0 0 10px;font-size:0.72em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.66);">Resources &amp; Legal</p>
+        <p style="margin:0 0 10px;font-size:0.857em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.66);">Resources &amp; Legal</p>
         <div style="display:flex;flex-direction:column;gap:6px;">
           <a href="/sitemap.html" style="color:#8899aa;text-decoration:none;">All Pages (Sitemap)</a>
           <a href="/audit.html" style="color:#8899aa;text-decoration:none;">Transparency &amp; Audit Log</a>
@@ -1881,19 +1881,19 @@ append('system', 'page_opened',
     </div>
 
     <div style="border-top:1px solid rgba(255,255,255,0.07);padding-top:18px;margin-bottom:14px;">
-      <p style="margin:0;font-size:0.82em;line-height:1.6;color:#6f8295;max-width:1000px;">Pocono AI does not provide medical, legal, or engineering advice, does not practice medicine, law, or licensed engineering, and does not make clinical, legal, or engineering decisions. Outputs are drafts or support materials that require review by a qualified professional; final professional judgment remains with the licensed physician, attorney, or engineer. Tools and simulations on this site are educational and use synthetic data.</p>
+      <p style="margin:0;font-size:0.93em;line-height:1.6;color:#6f8295;max-width:1000px;">Pocono AI does not provide medical, legal, or engineering advice, does not practice medicine, law, or licensed engineering, and does not make clinical, legal, or engineering decisions. Outputs are drafts or support materials that require review by a qualified professional; final professional judgment remains with the licensed physician, attorney, or engineer. Tools and simulations on this site are educational and use synthetic data.</p>
     </div>
 
     <div style="border-top:1px solid rgba(255,255,255,0.07);padding-top:20px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;">
-      <p style="margin:0;font-size:0.9em;">&copy; 2026 Pocono AI, LLC &nbsp;&#183;&nbsp; Easton, PA &nbsp;&#183;&nbsp; <a href="mailto:marcus@poconoai.com" style="color:#8899aa;text-decoration:underline;">marcus@poconoai.com</a> &nbsp;&#183;&nbsp; <a href="tel:+15705340602" style="color:#8899aa;text-decoration:underline;">(570) 534-0602</a></p>
-      <p style="margin:0;font-size:0.88em;"><a href="/audit.html" style="color:#5dade2;text-decoration:none;">Transparency v552</a></p>
+      <p style="margin:0;font-size:0.93em;">&copy; 2026 Pocono AI, LLC &nbsp;&#183;&nbsp; Easton, PA &nbsp;&#183;&nbsp; <a href="mailto:marcus@poconoai.com" style="color:#8899aa;text-decoration:underline;">marcus@poconoai.com</a> &nbsp;&#183;&nbsp; <a href="tel:+15705340602" style="color:#8899aa;text-decoration:underline;">(570) 534-0602</a></p>
+      <p style="margin:0;font-size:0.93em;"><a href="/audit.html" style="color:#5dade2;text-decoration:none;">Transparency v553</a></p>
     </div>
   </div>
 </footer>
-<script src="/search.js?v=552" defer></script>
-<script src="/live-demo.js?v=552" defer></script>
+<script src="/search.js?v=553" defer></script>
+<script src="/live-demo.js?v=553" defer></script>
 <!-- /INCLUDE:FOOTER -->
-<script src="nav.js?v=552" defer></script>
-<script src="pilot-cta.js?v=552" defer></script>
+<script src="nav.js?v=553" defer></script>
+<script src="pilot-cta.js?v=553" defer></script>
 </body>
 </html>

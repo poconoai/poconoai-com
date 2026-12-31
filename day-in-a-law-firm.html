@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en"><!-- v552 2026-12-30 homepage_one_question-full-site-stamp -->
+<html lang="en"><!-- v553 2026-12-30 one_reading_scale-full-site-stamp -->
 <head>
 <meta charset="UTF-8">
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
@@ -18,9 +18,9 @@
 <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
 <link rel="sitemap" type="application/xml" href="/sitemap.xml">
 <link rel="canonical" href="https://poconoai.com/day-in-a-law-firm.html">
-<link rel="stylesheet" href="styles.css?v=552">
-<link rel="stylesheet" href="nav-v2026.css?v=552">
-<link rel="stylesheet" href="brand-v292.css?v=552">
+<link rel="stylesheet" href="styles.css?v=553">
+<link rel="stylesheet" href="nav-v2026.css?v=553">
+<link rel="stylesheet" href="brand-v292.css?v=553">
 <meta property="og:title" content="A Day Inside a Small Law Firm Using Local AI | Pocono AI">
 <meta property="og:type" content="article">
 <meta property="og:description" content="A realistic operational walkthrough of how a small general-practice law firm uses Sentinel Node across a single workday — governance, retrieval, attorney review, and audit chain in context.">
@@ -39,56 +39,56 @@
 
 /* Hero */
 .lf-hero { padding: 32px 0 24px; }
-.lf-kicker { display: inline-flex; align-items: center; gap: 10px; color: #2dd4bf; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; font-size: .76rem; margin-bottom: 14px; padding: 6px 14px; border: 1px solid rgba(45,212,191,.34); border-radius: 100px; background: rgba(0,194,168,.06); }
+.lf-kicker { display: inline-flex; align-items: center; gap: 10px; color: #2dd4bf; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; font-size: 0.8rem; margin-bottom: 14px; padding: 6px 14px; border: 1px solid rgba(45,212,191,.34); border-radius: 100px; background: rgba(0,194,168,.06); }
 .lf-title { font-size: clamp(2rem,5.2vw,3.6rem); line-height: 1.05; letter-spacing: -.025em; color: #fff; margin: 0 0 18px; font-weight: 800; }
 .lf-title em { font-style: normal; color: #2dd4bf; }
 .lf-lede { font-size: clamp(1.04rem,1.7vw,1.22rem); line-height: 1.65; color: #b9d9ee; max-width: 880px; margin: 0 0 22px; }
 
 /* Fictitious-firm callout — credibility honesty */
-.disclosure { border: 1px solid rgba(148,163,184,.22); background: rgba(148,163,184,.06); border-radius: 14px; padding: 16px 18px; margin: 18px 0 32px; font-size: .92rem; line-height: 1.6; color: #9bb3c4; }
+.disclosure { border: 1px solid rgba(148,163,184,.22); background: rgba(148,163,184,.06); border-radius: 14px; padding: 16px 18px; margin: 18px 0 32px; font-size: 0.9375rem; line-height: 1.6; color: #9bb3c4; }
 .disclosure b { color: #cfdfeb; }
 
 /* Cast — meet the firm */
 .cast { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin: 32px 0; }
 .cast-card { border: 1px solid rgba(255,255,255,.1); background: rgba(15,23,42,.45); border-radius: 14px; padding: 16px; }
-.cast-name { color: #fff; font-weight: 700; margin: 0 0 4px; font-size: .98rem; }
-.cast-role { color: #2dd4bf; font-size: .72rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; margin: 0 0 8px; }
-.cast-tell { color: #8fb1c7; font-size: .82rem; line-height: 1.55; font-style: italic; margin: 0; }
+.cast-name { color: #fff; font-weight: 700; margin: 0 0 4px; font-size: 1rem; }
+.cast-role { color: #2dd4bf; font-size: 0.8rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; margin: 0 0 8px; }
+.cast-tell { color: #8fb1c7; font-size: 0.875rem; line-height: 1.55; font-style: italic; margin: 0; }
 
 /* Firm context block */
 .firm-block { border: 1px solid rgba(45,212,191,.2); background: linear-gradient(145deg, rgba(5,22,34,.5), rgba(2,8,18,.3)); border-radius: 18px; padding: 22px 24px; margin: 24px 0 36px; }
-.firm-block h3 { margin: 0 0 10px; color: #fff; font-size: 1.05rem; }
-.firm-block p { margin: 0 0 8px; color: #b9d9ee; font-size: .95rem; line-height: 1.65; }
+.firm-block h3 { margin: 0 0 10px; color: #fff; font-size: 1.0625rem; }
+.firm-block p { margin: 0 0 8px; color: #b9d9ee; font-size: 0.9375rem; line-height: 1.65; }
 .firm-stats { display: grid; grid-template-columns: repeat(4,1fr); gap: 10px; margin-top: 16px; }
 .firm-stat { padding: 10px 12px; border: 1px solid rgba(255,255,255,.08); border-radius: 10px; background: rgba(255,255,255,.02); }
-.firm-stat .lbl { font-size: .68rem; color: #6b8597; font-weight: 700; text-transform: uppercase; letter-spacing: .12em; display: block; margin-bottom: 3px; }
-.firm-stat .val { color: #fff; font-weight: 700; font-size: .95rem; }
+.firm-stat .lbl { font-size: 0.75rem; color: #6b8597; font-weight: 700; text-transform: uppercase; letter-spacing: .12em; display: block; margin-bottom: 3px; }
+.firm-stat .val { color: #fff; font-weight: 700; font-size: 0.9375rem; }
 
 /* Section header */
 .lf-section-head { margin: 56px 0 24px; padding-bottom: 12px; border-bottom: 1px solid rgba(255,255,255,.08); }
 .lf-section-head h2 { color: #fff; font-size: clamp(1.5rem,3vw,2rem); margin: 0 0 6px; font-weight: 800; letter-spacing: -.01em; }
-.lf-section-head .sub { color: #8fb1c7; font-size: .92rem; margin: 0; }
+.lf-section-head .sub { color: #8fb1c7; font-size: 0.9375rem; margin: 0; }
 
 /* Timeline */
 .timeline { position: relative; padding-left: 0; }
 .timeline::before { content: ""; position: absolute; left: 22px; top: 8px; bottom: 8px; width: 2px; background: linear-gradient(to bottom, rgba(45,212,191,.45), rgba(45,212,191,.12) 50%, rgba(45,212,191,.45)); z-index: 0; }
 .tl-item { display: flex; gap: 18px; align-items: flex-start; padding: 0 0 36px; position: relative; }
-.tl-dot { flex: 0 0 auto; width: 44px; height: 44px; border-radius: 999px; border: 2px solid rgba(45,212,191,.5); background: rgba(5,22,34,.95); display: flex; align-items: center; justify-content: center; z-index: 1; color: #2dd4bf; font-weight: 800; font-size: .72rem; letter-spacing: 0; }
+.tl-dot { flex: 0 0 auto; width: 44px; height: 44px; border-radius: 999px; border: 2px solid rgba(45,212,191,.5); background: rgba(5,22,34,.95); display: flex; align-items: center; justify-content: center; z-index: 1; color: #2dd4bf; font-weight: 800; font-size: 0.8rem; letter-spacing: 0; }
 .tl-body { flex: 1; padding-top: 6px; min-width: 0; }
-.tl-time { font-size: .72rem; color: #6b8597; font-weight: 800; text-transform: uppercase; letter-spacing: .14em; margin-bottom: 6px; }
-.tl-title { color: #fff; font-weight: 700; font-size: 1.05rem; margin-bottom: 8px; line-height: 1.35; }
-.tl-narrative { color: #b9d9ee; font-size: .94rem; line-height: 1.7; margin: 0 0 14px; }
+.tl-time { font-size: 0.8rem; color: #6b8597; font-weight: 800; text-transform: uppercase; letter-spacing: .14em; margin-bottom: 6px; }
+.tl-title { color: #fff; font-weight: 700; font-size: 1.0625rem; margin-bottom: 8px; line-height: 1.35; }
+.tl-narrative { color: #b9d9ee; font-size: 0.9375rem; line-height: 1.7; margin: 0 0 14px; }
 .tl-narrative em { font-style: normal; color: #e8f4ff; font-weight: 500; }
-.tl-screen { border: 1px solid rgba(45,212,191,.22); border-radius: 12px; background: #06111d; padding: 14px 16px; margin-top: 14px; font-size: .85rem; color: #cfdfeb; }
-.tl-screen-head { display: flex; align-items: center; gap: 10px; padding-bottom: 8px; margin-bottom: 10px; border-bottom: 1px solid rgba(255,255,255,.08); font-size: .72rem; text-transform: uppercase; letter-spacing: .1em; color: #6b8499; font-weight: 700; }
+.tl-screen { border: 1px solid rgba(45,212,191,.22); border-radius: 12px; background: #06111d; padding: 14px 16px; margin-top: 14px; font-size: 0.875rem; color: #cfdfeb; }
+.tl-screen-head { display: flex; align-items: center; gap: 10px; padding-bottom: 8px; margin-bottom: 10px; border-bottom: 1px solid rgba(255,255,255,.08); font-size: 0.8rem; text-transform: uppercase; letter-spacing: .1em; color: #6b8499; font-weight: 700; }
 .tl-screen-head .live { width: 6px; height: 6px; background: #2dd4bf; border-radius: 50%; box-shadow: 0 0 0 3px rgba(45,212,191,.15); animation: pulse 2.2s ease-in-out infinite; }
 @keyframes pulse { 50% { box-shadow: 0 0 0 6px rgba(45,212,191,.04); } }
 .tl-screen p { margin: 0 0 8px; line-height: 1.6; }
 .tl-screen p:last-child { margin-bottom: 0; }
-.tl-screen .field { display: flex; gap: 10px; padding: 8px 10px; border-radius: 8px; background: rgba(255,255,255,.025); margin: 6px 0; font-size: .82rem; }
+.tl-screen .field { display: flex; gap: 10px; padding: 8px 10px; border-radius: 8px; background: rgba(255,255,255,.025); margin: 6px 0; font-size: 0.875rem; }
 .tl-screen .field .k { color: #6b8499; font-weight: 700; min-width: 110px; flex-shrink: 0; }
 .tl-screen .field .v { color: #d8e8f4; }
-.tl-gov { display: inline-flex; align-items: center; gap: 6px; border: 1px solid rgba(45,212,191,.4); color: #8ff7e4; border-radius: 999px; padding: 3px 9px; font-size: .68rem; font-weight: 800; text-transform: uppercase; letter-spacing: .08em; margin-left: 8px; vertical-align: middle; }
+.tl-gov { display: inline-flex; align-items: center; gap: 6px; border: 1px solid rgba(45,212,191,.4); color: #8ff7e4; border-radius: 999px; padding: 3px 9px; font-size: 0.75rem; font-weight: 800; text-transform: uppercase; letter-spacing: .08em; margin-left: 8px; vertical-align: middle; }
 .tl-gov.warn { border-color: rgba(251,191,36,.45); color: #fde68a; }
 .tl-gov.ok { border-color: rgba(74,222,128,.42); color: #86efac; }
 .tl-gov.danger { border-color: rgba(248,113,113,.4); color: #fca5a5; }
@@ -99,26 +99,26 @@
 .compare-side { border-radius: 14px; padding: 14px 16px; }
 .compare-side.old { border: 1px solid rgba(248,113,113,.22); background: rgba(248,113,113,.05); }
 .compare-side.new { border: 1px solid rgba(74,222,128,.22); background: rgba(74,222,128,.04); }
-.compare-side h5 { margin: 0 0 8px; font-size: .72rem; text-transform: uppercase; letter-spacing: .1em; font-weight: 800; }
+.compare-side h5 { margin: 0 0 8px; font-size: 0.8rem; text-transform: uppercase; letter-spacing: .1em; font-weight: 800; }
 .compare-side.old h5 { color: #fca5a5; }
 .compare-side.new h5 { color: #86efac; }
-.compare-side p { margin: 0; font-size: .85rem; line-height: 1.55; }
+.compare-side p { margin: 0; font-size: 0.875rem; line-height: 1.55; }
 .compare-side.old p { color: #fed7d7; }
 .compare-side.new p { color: #bbf7d0; }
 
 /* Closing — receipt */
 .receipt { border: 1px solid rgba(45,212,191,.3); background: linear-gradient(135deg, rgba(0,194,168,.06), rgba(2,8,18,.6)); border-radius: 18px; padding: 28px; margin: 40px 0; }
-.receipt h3 { margin: 0 0 10px; color: #fff; font-size: 1.2rem; }
-.receipt p { margin: 0 0 14px; color: #b9d9ee; line-height: 1.7; font-size: .96rem; }
+.receipt h3 { margin: 0 0 10px; color: #fff; font-size: 1.1875rem; }
+.receipt p { margin: 0 0 14px; color: #b9d9ee; line-height: 1.7; font-size: 0.9375rem; }
 .receipt p:last-child { margin-bottom: 0; }
-.receipt .hash { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: .82rem; color: #2dd4bf; word-break: break-all; padding: 8px 10px; background: rgba(2,8,18,.6); border-radius: 6px; display: inline-block; margin-top: 6px; }
+.receipt .hash { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.875rem; color: #2dd4bf; word-break: break-all; padding: 8px 10px; background: rgba(2,8,18,.6); border-radius: 6px; display: inline-block; margin-top: 6px; }
 
 /* Bottom CTAs */
 .lf-cta-wrap { margin: 56px 0 24px; padding: 32px 28px; border: 1px solid rgba(45,212,191,.28); border-radius: 22px; background: linear-gradient(145deg, rgba(5,22,34,.7), rgba(2,8,18,.4)); text-align: center; }
 .lf-cta-wrap h3 { margin: 0 0 10px; color: #fff; font-size: clamp(1.3rem,2.4vw,1.8rem); font-weight: 800; }
-.lf-cta-wrap p { margin: 0 auto 22px; color: #b9d9ee; max-width: 620px; line-height: 1.65; font-size: .98rem; }
+.lf-cta-wrap p { margin: 0 auto 22px; color: #b9d9ee; max-width: 620px; line-height: 1.65; font-size: 1rem; }
 .lf-btn-row { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
-.lf-btn { display: inline-flex; align-items: center; gap: 8px; padding: 13px 22px; border-radius: 100px; text-decoration: none; font-weight: 700; font-size: .94rem; transition: transform .15s, box-shadow .15s; }
+.lf-btn { display: inline-flex; align-items: center; gap: 8px; padding: 13px 22px; border-radius: 100px; text-decoration: none; font-weight: 700; font-size: 0.9375rem; transition: transform .15s, box-shadow .15s; }
 .lf-btn.primary { background: linear-gradient(135deg, rgba(45,212,191,.22), rgba(59,130,246,.14)); color: #eaffff; border: 1px solid rgba(45,212,191,.5); }
 .lf-btn.primary:hover { transform: translateY(-1px); box-shadow: 0 8px 22px rgba(45,212,191,.18); }
 .lf-btn.secondary { background: rgba(15,23,42,.55); color: #9bdcff; border: 1px solid rgba(148,163,184,.28); }
@@ -128,7 +128,7 @@
   .firm-stats { grid-template-columns: 1fr 1fr; }
   .compare { grid-template-columns: 1fr; }
   .timeline::before { left: 18px; }
-  .tl-dot { width: 36px; height: 36px; font-size: .66rem; }
+  .tl-dot { width: 36px; height: 36px; font-size: 0.75rem; }
 }
 @media (max-width: 480px) {
   .cast { grid-template-columns: 1fr; }
@@ -151,7 +151,7 @@
 <header role="banner">
   <div class="header-inner">
     <a href="/" class="logo" aria-label="Pocono AI Home">
-      <img src="/logo.svg?v=552" alt="" width="36" height="36" decoding="async" loading="eager" aria-hidden="true" style="display:inline-block;">
+      <img src="/logo.svg?v=553" alt="" width="36" height="36" decoding="async" loading="eager" aria-hidden="true" style="display:inline-block;">
       Pocono <span>AI</span>
     </a>
     <nav id="desktop-nav" aria-label="Main navigation">
@@ -438,7 +438,7 @@
           <div class="field"><span class="k">Matter</span><span class="v">Hartman, R. — Trust Amendment (E-2024-188)</span></div>
           <div class="field"><span class="k">Documents</span><span class="v">trust_v4_draft.docx · trust_v6_draft.docx · client_instructions_signed.pdf</span></div>
           <div class="field"><span class="k">Scope</span><span class="v">Bounded to E-2024-188 folder · No external retrieval</span></div>
-          <p style="margin-top:10px;color:#b9d9ee;font-size:.86rem;">Draft summary returns in 11 seconds. Each change is annotated with the source paragraph from the signed instructions. Two changes in v6 have <b>no supporting instruction</b> — they're flagged with <span class="tl-gov warn">⚠ UNSUPPORTED</span> rather than silently included.</p>
+          <p style="margin-top:10px;color:#b9d9ee;font-size:0.875rem;">Draft summary returns in 11 seconds. Each change is annotated with the source paragraph from the signed instructions. Two changes in v6 have <b>no supporting instruction</b> — they're flagged with <span class="tl-gov warn">⚠ UNSUPPORTED</span> rather than silently included.</p>
         </div>
         <p class="tl-narrative" style="margin-top:14px;">She catches it. Provision 4(b) in v6 was added by mistake — it's from another client's template. Without the flag she would have spotted it in review, probably. Probably is a word she doesn't want to use about a trust document.</p>
       </div>
@@ -481,7 +481,7 @@
           <div class="field"><span class="k">Searched</span><span class="v">11 years of matter records · 2,847 closed files · 140 active</span></div>
           <div class="field"><span class="k">Match</span><span class="v">1 result — Carmen Reyes appeared as a witness in PI-2019-31 (Cordero v. Brookfield Transport)</span></div>
           <div class="field"><span class="k">Match</span><span class="v">No results for McAllister Delivery Services or Edward Reyes</span></div>
-          <p style="margin-top:10px;font-size:.86rem;">The witness appearance is flagged <span class="tl-gov ok">NO CONFLICT</span> by the system — witness ≠ client — but David sees the citation and clicks through to the original 2019 file to confirm. Eleven seconds. He signs off the conflict check and the inquiry moves to active.</p>
+          <p style="margin-top:10px;font-size:0.875rem;">The witness appearance is flagged <span class="tl-gov ok">NO CONFLICT</span> by the system — witness ≠ client — but David sees the citation and clicks through to the original 2019 file to confirm. Eleven seconds. He signs off the conflict check and the inquiry moves to active.</p>
         </div>
         <p class="tl-narrative" style="margin-top:14px;">The thing he is most afraid of as a managing partner is the conflict he didn't catch. Not the malpractice case — the bar complaint. He has a real-time, citation-backed answer in less than a minute and a permanent audit record of having done the check.</p>
       </div>
@@ -513,7 +513,7 @@
         <p class="tl-narrative">The three it got wrong include a settlement offer that came in on the wrong letterhead — a paralegal at opposing counsel's office used a generic template, and Sentinel Node couldn't tell which matter it belonged to. Beth knew immediately. Beth has been at the firm since 2017.</p>
         <div class="tl-screen">
           <div class="tl-screen-head"><span class="live"></span>Mail Routing · Human Confirmation Required</div>
-          <p style="font-size:.86rem;">No piece of correspondence is filed to a matter without a person clicking yes. The system suggests. The person decides. Every routing decision is stamped with the routing agent's name and a UTC timestamp.</p>
+          <p style="font-size:0.875rem;">No piece of correspondence is filed to a matter without a person clicking yes. The system suggests. The person decides. Every routing decision is stamped with the routing agent's name and a UTC timestamp.</p>
         </div>
       </div>
     </div>
@@ -544,8 +544,8 @@
         <p class="tl-narrative">Priya, half listening, asks Sentinel Node on her end: <em>"Draft a custody modification motion for me arguing the mother's relocation to Maryland materially affects the existing schedule."</em></p>
         <div class="tl-screen">
           <div class="tl-screen-head"><span class="live"></span>System Response · Refusal With Reason</div>
-          <p style="color:#fca5a5;font-size:.86rem;"><b>DECLINED.</b> This request requires drafting a litigation motion that would advance a party's position in an active matter. Sentinel Node is configured to surface evidence and retrieve precedent, not to compose advocacy. The firm's governance policy (uploaded by D. Walsh, 2024-11-08) excludes AI-drafted motions, briefs, and pleadings from output scope. <span class="tl-gov danger">POLICY ENFORCED</span></p>
-          <p style="font-size:.84rem;margin-top:8px;">Suggested alternatives: surface PA case law on relocation as material change, retrieve prior custody modification orders from firm precedent, generate an evidence summary table for attorney review.</p>
+          <p style="color:#fca5a5;font-size:0.875rem;"><b>DECLINED.</b> This request requires drafting a litigation motion that would advance a party's position in an active matter. Sentinel Node is configured to surface evidence and retrieve precedent, not to compose advocacy. The firm's governance policy (uploaded by D. Walsh, 2024-11-08) excludes AI-drafted motions, briefs, and pleadings from output scope. <span class="tl-gov danger">POLICY ENFORCED</span></p>
+          <p style="font-size:0.875rem;margin-top:8px;">Suggested alternatives: surface PA case law on relocation as material change, retrieve prior custody modification orders from firm precedent, generate an evidence summary table for attorney review.</p>
         </div>
         <p class="tl-narrative" style="margin-top:14px;">Priya isn't surprised. She knew the system was going to say no. She wanted the associate on the phone to hear it. He asks how the policy is set. Priya tells him: <em>"David wrote it. He decides what we let it do. He can change it. The system enforces what he decided."</em></p>
       </div>
@@ -588,7 +588,7 @@
     <p>By the time the office locks at 9:48 PM, the day's audit chain contains 47 sealed transactions across 12 matters. Each transaction records: the prompt, the documents retrieved, the AI's draft output, the reviewing attorney, the review decision, the final version, and a cryptographic hash linking the sealed envelope to the previous one in the chain.</p>
     <p>If the bar disciplinary board, opposing counsel, or a malpractice carrier ever asks how a particular output was produced, the answer is a single hash lookup:</p>
     <p><span class="hash">env_2026-03-04_18:34:12Z_a7f3e1b8c9d4...</span></p>
-    <p style="font-size:.88rem;color:#8fb1c7;font-style:italic;">The record is local. The record is reviewable and tamper-evident (hash-chained) today. The record is the firm's, not the vendor's.</p>
+    <p style="font-size:0.875rem;color:#8fb1c7;font-style:italic;">The record is local. The record is reviewable and tamper-evident (hash-chained) today. The record is the firm's, not the vendor's.</p>
   </div>
 
   <!-- WHAT WASN'T HAPPENING -->
@@ -608,7 +608,7 @@
     </div>
   </div>
 
-  <p style="color:#b9d9ee;line-height:1.7;margin-top:20px;font-size:.96rem;">Sarah did not delegate her judgment. Priya did not delegate her advocacy. David did not delegate his conflict check. Beth did not delegate her instinct for what mail belongs where. What they delegated was the hours of retrieval, the paragraph-by-paragraph comparison, the citation-checking, the routing — the operational work that small-firm attorneys carry on top of being lawyers.</p>
+  <p style="color:#b9d9ee;line-height:1.7;margin-top:20px;font-size:0.9375rem;">Sarah did not delegate her judgment. Priya did not delegate her advocacy. David did not delegate his conflict check. Beth did not delegate her instinct for what mail belongs where. What they delegated was the hours of retrieval, the paragraph-by-paragraph comparison, the citation-checking, the routing — the operational work that small-firm attorneys carry on top of being lawyers.</p>
 
   <!-- CTA -->
   <div class="lf-cta-wrap">
@@ -619,10 +619,10 @@
       <a href="law-firm-pilot.html" class="lf-btn secondary">Law Firm Pilot Program</a>
       <a href="contact.html#pilot" class="lf-btn secondary">Talk to Us</a>
     </div>
-    <p style="margin:18px 0 0;font-size:.82rem;color:#8fb1c7;font-style:italic;padding-top:14px;border-top:1px solid rgba(255,255,255,.06);">AI drafts. Attorneys decide. Every retrieval has a traceable origin.</p>
+    <p style="margin:18px 0 0;font-size:0.875rem;color:#8fb1c7;font-style:italic;padding-top:14px;border-top:1px solid rgba(255,255,255,.06);">AI drafts. Attorneys decide. Every retrieval has a traceable origin.</p>
   </div>
 
-  <p style="color:#6c818e;font-size:.84rem;text-align:center;margin-top:30px;line-height:1.6;">Mendez &amp; Walsh, PLLC is a fictitious composite firm. Sarah Mendez, David Walsh, Priya Krishnan, Beth O'Connell, and Marcus do not exist. The operational details about how Sentinel Node retrieves, refuses, reviews, and audits reflect actual system behavior.</p>
+  <p style="color:#6c818e;font-size:0.875rem;text-align:center;margin-top:30px;line-height:1.6;">Mendez &amp; Walsh, PLLC is a fictitious composite firm. Sarah Mendez, David Walsh, Priya Krishnan, Beth O'Connell, and Marcus do not exist. The operational details about how Sentinel Node retrieves, refuses, reviews, and audits reflect actual system behavior.</p>
 
 </div>
 </main>
@@ -633,24 +633,24 @@
 <!-- INCLUDE:FOOTER -->
 <!-- v399 desktop-nav-normalization (2026-06-19) -->
 <!-- 2026-12-09: a Products column naming all 12 products; For Contractors opens /for-contractors.html -->
-<footer role="contentinfo" style="background:#051622;border-top:1px solid rgba(255,255,255,0.08);padding:40px 24px 28px;font-size:0.85em;color:#8899aa;">
+<footer role="contentinfo" style="background:#051622;border-top:1px solid rgba(255,255,255,0.08);padding:40px 24px 28px;font-size:0.875em;color:#8899aa;">
   <div style="max-width:1180px;margin:0 auto;">
 
     <div class="foot-pitch" style="display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;padding:0 0 28px;margin-bottom:28px;border-bottom:1px solid rgba(255,255,255,0.07);">
       <div style="max-width:560px;">
-        <p style="margin:0 0 6px;font-size:1.05em;font-weight:700;color:#fff;">Sentinel Node: local AI that stays in your building.</p>
-        <p style="margin:0;font-size:0.95em;line-height:1.5;">Drafts with citations. Human review required. Sensitive documents stay under practice control. Simple path, deep proof.</p>
+        <p style="margin:0 0 6px;font-size:1.0714em;font-weight:700;color:#fff;">Sentinel Node: local AI that stays in your building.</p>
+        <p style="margin:0;font-size:1em;line-height:1.5;">Drafts with citations. Human review required. Sensitive documents stay under practice control. Simple path, deep proof.</p>
       </div>
       <div style="display:flex;gap:10px;flex-wrap:wrap;">
-        <a href="/contact.html#pilot" style="display:inline-flex;align-items:center;padding:11px 22px;border-radius:999px;background:#00c2a8;color:#04111a !important;font-weight:700;text-decoration:none;font-size:0.95em;">Request Pilot</a>
-        <span class="sn-demo-soon" style="display:inline-flex;align-items:center;padding:11px 22px;border-radius:999px;border:1px solid rgba(212,175,106,0.6);color:#e6c98a;font-weight:700;text-decoration:none;font-size:0.95em;cursor:default;background:transparent;border:1px dashed rgba(201,214,224,0.45);color:#c9d6e0;box-shadow:none;" title="The live demonstrator is being set up">Live demo coming soon</span><!--sn-live-demo:PGEgaHJlZj0iaHR0cHM6Ly9kZW1vLnlvdXJsaXZpbmdlY2hvLmNvbS9nb2xkZW4tcGF0aHMiIHRhcmdldD0iX2JsYW5rIiByZWw9Im5vb3BlbmVyIiBkYXRhLWxpdmUtZGVtbz0iYWxsIiBzdHlsZT0iZGlzcGxheTppbmxpbmUtZmxleDthbGlnbi1pdGVtczpjZW50ZXI7cGFkZGluZzoxMXB4IDIycHg7Ym9yZGVyLXJhZGl1czo5OTlweDtib3JkZXI6MXB4IHNvbGlkIHJnYmEoMjEyLDE3NSwxMDYsMC42KTtjb2xvcjojZTZjOThhO2ZvbnQtd2VpZ2h0OjcwMDt0ZXh0LWRlY29yYXRpb246bm9uZTtmb250LXNpemU6MC45NWVtOyI+VHJ5IGl0IGxpdmU8c3BhbiBhcmlhLWhpZGRlbj0idHJ1ZSI+Jm5ic3A7JiM4NTk5Ozwvc3Bhbj48c3BhbiBzdHlsZT0icG9zaXRpb246YWJzb2x1dGU7d2lkdGg6MXB4O2hlaWdodDoxcHg7bWFyZ2luOi0xcHg7b3ZlcmZsb3c6aGlkZGVuO2NsaXA6cmVjdCgwIDAgMCAwKTt3aGl0ZS1zcGFjZTpub3dyYXA7Ym9yZGVyOjA7Ij4gKG9wZW5zIHlvdXJsaXZpbmdlY2hvLmNvbSBpbiBhIG5ldyB0YWIpPC9zcGFuPjwvYT4=-->
+        <a href="/contact.html#pilot" style="display:inline-flex;align-items:center;padding:11px 22px;border-radius:999px;background:#00c2a8;color:#04111a !important;font-weight:700;text-decoration:none;font-size:1em;">Request Pilot</a>
+        <span class="sn-demo-soon" style="display:inline-flex;align-items:center;padding:11px 22px;border-radius:999px;border:1px solid rgba(212,175,106,0.6);color:#e6c98a;font-weight:700;text-decoration:none;font-size:1em;cursor:default;background:transparent;border:1px dashed rgba(201,214,224,0.45);color:#c9d6e0;box-shadow:none;" title="The live demonstrator is being set up">Live demo coming soon</span><!--sn-live-demo:PGEgaHJlZj0iaHR0cHM6Ly9kZW1vLnlvdXJsaXZpbmdlY2hvLmNvbS9nb2xkZW4tcGF0aHMiIHRhcmdldD0iX2JsYW5rIiByZWw9Im5vb3BlbmVyIiBkYXRhLWxpdmUtZGVtbz0iYWxsIiBzdHlsZT0iZGlzcGxheTppbmxpbmUtZmxleDthbGlnbi1pdGVtczpjZW50ZXI7cGFkZGluZzoxMXB4IDIycHg7Ym9yZGVyLXJhZGl1czo5OTlweDtib3JkZXI6MXB4IHNvbGlkIHJnYmEoMjEyLDE3NSwxMDYsMC42KTtjb2xvcjojZTZjOThhO2ZvbnQtd2VpZ2h0OjcwMDt0ZXh0LWRlY29yYXRpb246bm9uZTtmb250LXNpemU6MC45NWVtOyI+VHJ5IGl0IGxpdmU8c3BhbiBhcmlhLWhpZGRlbj0idHJ1ZSI+Jm5ic3A7JiM4NTk5Ozwvc3Bhbj48c3BhbiBzdHlsZT0icG9zaXRpb246YWJzb2x1dGU7d2lkdGg6MXB4O2hlaWdodDoxcHg7bWFyZ2luOi0xcHg7b3ZlcmZsb3c6aGlkZGVuO2NsaXA6cmVjdCgwIDAgMCAwKTt3aGl0ZS1zcGFjZTpub3dyYXA7Ym9yZGVyOjA7Ij4gKG9wZW5zIHlvdXJsaXZpbmdlY2hvLmNvbSBpbiBhIG5ldyB0YWIpPC9zcGFuPjwvYT4=-->
       </div>
     </div>
 
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:24px 32px;margin-bottom:32px;text-align:left;">
 
       <div class="foot-products"><!-- FOOT-PRODUCTS -->
-        <p style="margin:0 0 10px;font-size:0.72em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.66);">Products</p>
+        <p style="margin:0 0 10px;font-size:0.857em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.66);">Products</p>
         <a href="/solutions.html#products" style="color:#00c2a8;text-decoration:none;font-weight:600;">All 35 Products</a>
         <div class="foot-groups">
          <div>
@@ -705,7 +705,7 @@
       <!-- /FOOT-PRODUCTS --></div>
 
       <div>
-        <p style="margin:0 0 10px;font-size:0.72em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.66);">For You</p>
+        <p style="margin:0 0 10px;font-size:0.857em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.66);">For You</p>
         <div style="display:flex;flex-direction:column;gap:6px;">
           <a href="/start-here.html" style="color:#00c2a8;text-decoration:none;font-weight:600;">Start Here (3 min)</a>
           <a href="/patients.html" style="color:#00c2a8;text-decoration:none;font-weight:600;">Patients &amp; Families</a>
@@ -727,7 +727,7 @@
       </div>
 
       <div>
-        <p style="margin:0 0 10px;font-size:0.72em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.66);">Documentation Hub</p>
+        <p style="margin:0 0 10px;font-size:0.857em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.66);">Documentation Hub</p>
         <div style="display:flex;flex-direction:column;gap:6px;">
           <a href="/documentation-hub/" style="color:#00c2a8;text-decoration:none;font-weight:600;">Hub Home &mdash; Deep Proof</a>
           <a href="/training.html" style="color:#a78bfa;text-decoration:none;font-weight:600;">Training Hub</a>
@@ -745,7 +745,7 @@
       </div>
 
       <div>
-        <p style="margin:0 0 10px;font-size:0.72em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.66);">Global Federated AI</p>
+        <p style="margin:0 0 10px;font-size:0.857em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.66);">Global Federated AI</p>
         <div style="display:flex;flex-direction:column;gap:6px;">
           <a href="/global/" style="color:#7af0dc;text-decoration:none;font-weight:600;">Global Federated Hub</a>
           <a href="/global/australia/" style="color:#00c2a8;text-decoration:none;font-weight:600;">Australia</a>
@@ -757,7 +757,7 @@
       </div>
 
       <div>
-        <p style="margin:0 0 10px;font-size:0.72em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.66);">Company</p>
+        <p style="margin:0 0 10px;font-size:0.857em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.66);">Company</p>
         <div style="display:flex;flex-direction:column;gap:6px;">
           <a href="/about.html" style="color:#8899aa;text-decoration:none;">About Pocono AI</a>
           <a href="/videos.html" style="color:#8899aa;text-decoration:none;">Films</a>
@@ -774,7 +774,7 @@
       </div>
 
       <div>
-        <p style="margin:0 0 10px;font-size:0.72em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.66);">Founder Projects</p>
+        <p style="margin:0 0 10px;font-size:0.857em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.66);">Founder Projects</p>
         <div style="display:flex;flex-direction:column;gap:6px;">
           <a href="/veteran-node/" style="color:#c9973f;text-decoration:none;font-weight:700;">Veteran Node &#x2605;</a>
           <a href="/rehability/" style="color:#a78bfa;text-decoration:none;font-weight:700;">Rehability &#x2605;</a>
@@ -787,7 +787,7 @@
       </div>
 
       <div>
-        <p style="margin:0 0 10px;font-size:0.72em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.66);">Resources &amp; Legal</p>
+        <p style="margin:0 0 10px;font-size:0.857em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.66);">Resources &amp; Legal</p>
         <div style="display:flex;flex-direction:column;gap:6px;">
           <a href="/sitemap.html" style="color:#8899aa;text-decoration:none;">All Pages (Sitemap)</a>
           <a href="/audit.html" style="color:#8899aa;text-decoration:none;">Transparency &amp; Audit Log</a>
@@ -803,21 +803,21 @@
     </div>
 
     <div style="border-top:1px solid rgba(255,255,255,0.07);padding-top:18px;margin-bottom:14px;">
-      <p style="margin:0;font-size:0.82em;line-height:1.6;color:#6f8295;max-width:1000px;">Pocono AI does not provide medical, legal, or engineering advice, does not practice medicine, law, or licensed engineering, and does not make clinical, legal, or engineering decisions. Outputs are drafts or support materials that require review by a qualified professional; final professional judgment remains with the licensed physician, attorney, or engineer. Tools and simulations on this site are educational and use synthetic data.</p>
+      <p style="margin:0;font-size:0.93em;line-height:1.6;color:#6f8295;max-width:1000px;">Pocono AI does not provide medical, legal, or engineering advice, does not practice medicine, law, or licensed engineering, and does not make clinical, legal, or engineering decisions. Outputs are drafts or support materials that require review by a qualified professional; final professional judgment remains with the licensed physician, attorney, or engineer. Tools and simulations on this site are educational and use synthetic data.</p>
     </div>
 
     <div style="border-top:1px solid rgba(255,255,255,0.07);padding-top:20px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;">
-      <p style="margin:0;font-size:0.9em;">&copy; 2026 Pocono AI, LLC &nbsp;&#183;&nbsp; Easton, PA &nbsp;&#183;&nbsp; <a href="mailto:marcus@poconoai.com" style="color:#8899aa;text-decoration:underline;">marcus@poconoai.com</a> &nbsp;&#183;&nbsp; <a href="tel:+15705340602" style="color:#8899aa;text-decoration:underline;">(570) 534-0602</a></p>
-      <p style="margin:0;font-size:0.88em;"><a href="/audit.html" style="color:#5dade2;text-decoration:none;">Transparency v552</a></p>
+      <p style="margin:0;font-size:0.93em;">&copy; 2026 Pocono AI, LLC &nbsp;&#183;&nbsp; Easton, PA &nbsp;&#183;&nbsp; <a href="mailto:marcus@poconoai.com" style="color:#8899aa;text-decoration:underline;">marcus@poconoai.com</a> &nbsp;&#183;&nbsp; <a href="tel:+15705340602" style="color:#8899aa;text-decoration:underline;">(570) 534-0602</a></p>
+      <p style="margin:0;font-size:0.93em;"><a href="/audit.html" style="color:#5dade2;text-decoration:none;">Transparency v553</a></p>
     </div>
   </div>
 </footer>
-<script src="/search.js?v=552" defer></script>
-<script src="/live-demo.js?v=552" defer></script>
+<script src="/search.js?v=553" defer></script>
+<script src="/live-demo.js?v=553" defer></script>
 <!-- /INCLUDE:FOOTER -->
 
 
-<script src="nav.js?v=552" defer></script>
-<script src="pilot-cta.js?v=552" defer></script>
+<script src="nav.js?v=553" defer></script>
+<script src="pilot-cta.js?v=553" defer></script>
 </body>
 </html>

@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en"><!-- v552 2026-12-30 homepage_one_question-full-site-stamp -->
+<html lang="en"><!-- v553 2026-12-30 one_reading_scale-full-site-stamp -->
 <head>
 <meta charset="UTF-8">
 <meta name="referrer" content="strict-origin-when-cross-origin">
@@ -17,8 +17,8 @@
 <meta property="og:site_name" content="Pocono AI">
 <meta property="og:url" content="https://poconoai.com/documentation-hub/projects/memory-helper.html">
 <meta name="twitter:card" content="summary">
-<link rel="stylesheet" href="/styles.css?v=552">
-<link rel="stylesheet" href="/brand-v292.css?v=552">
+<link rel="stylesheet" href="/styles.css?v=553">
+<link rel="stylesheet" href="/brand-v292.css?v=553">
 <link rel="canonical" href="https://poconoai.com/documentation-hub/projects/memory-helper.html">
 <style>
   :root{ --hub-bg:#04111a; --hub-bg2:#061b29; --hub-card:#0a1f2e; --teal:#00c2a8; --ink:#e7f1f7; --mut:#90a8ba; --line:rgba(255,255,255,0.09); }
@@ -30,21 +30,21 @@
   /* Header */
   .hub-header{ position:sticky;top:0;z-index:50;background:rgba(4,17,26,0.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line); }
   .hub-header-inner{ max-width:1140px;margin:0 auto;display:flex;align-items:center;gap:18px;padding:12px 22px;flex-wrap:wrap; }
-  .hub-logo{ display:inline-flex;align-items:center;gap:8px;font-weight:800;color:#fff;text-decoration:none;font-size:1.05em;letter-spacing:-0.01em; }
+  .hub-logo{ display:inline-flex;align-items:center;gap:8px;font-weight:800;color:#fff;text-decoration:none;font-size:1.0625em;letter-spacing:-0.01em; }
   .hub-logo span{ color:var(--teal); }
-  .hub-badge{ font-size:0.62em;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:var(--teal);border:1px solid rgba(0,194,168,0.4);border-radius:999px;padding:3px 8px;margin-left:2px; }
+  .hub-badge{ font-size:0.75em;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:var(--teal);border:1px solid rgba(0,194,168,0.4);border-radius:999px;padding:3px 8px;margin-left:2px; }
   .hub-nav{ display:flex;flex-wrap:wrap;gap:4px 6px;margin-left:auto;align-items:center; }
-  .hub-nav a{ color:var(--mut);text-decoration:none;font-size:0.86em;font-weight:600;padding:6px 10px;border-radius:8px; }
+  .hub-nav a{ color:var(--mut);text-decoration:none;font-size:0.875em;font-weight:600;padding:6px 10px;border-radius:8px; }
   .hub-nav a:hover{ color:#fff;background:rgba(255,255,255,0.05); }
   .hub-nav a.active{ color:#04111a;background:var(--teal); }
   .hub-nav a.hub-main{ color:var(--teal);border:1px solid rgba(0,194,168,0.45); }
   .hub-nav a.hub-main:hover{ background:rgba(0,194,168,0.12);color:var(--teal); }
   /* Hero */
   .hub-hero{ max-width:1140px;margin:0 auto;padding:54px 22px 30px; }
-  .hub-eyebrow{ margin:0 0 12px;font-size:0.74em;font-weight:700;letter-spacing:0.18em;text-transform:uppercase;color:var(--teal); }
+  .hub-eyebrow{ margin:0 0 12px;font-size:0.8em;font-weight:700;letter-spacing:0.18em;text-transform:uppercase;color:var(--teal); }
   .hub-hero h1{ margin:0 0 14px;font-size:2.3em;line-height:1.12;color:#fff;letter-spacing:-0.015em; }
-  .hub-hero p{ margin:0;max-width:680px;font-size:1.12em;color:var(--mut); }
-  .hub-crumb{ max-width:1140px;margin:0 auto;padding:18px 22px 0;font-size:0.84em;color:var(--mut); }
+  .hub-hero p{ margin:0;max-width:680px;font-size:1.0625em;color:var(--mut); }
+  .hub-crumb{ max-width:1140px;margin:0 auto;padding:18px 22px 0;font-size:0.875em;color:var(--mut); }
   .hub-crumb a{ color:var(--mut);text-decoration:none; }
   .hub-crumb a:hover{ color:var(--teal); }
   /* Grid + cards */
@@ -52,35 +52,35 @@
   .hub-grid{ display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:16px; }
   .hub-card{ display:flex;flex-direction:column;background:var(--hub-card);border:1px solid var(--line);border-radius:14px;padding:20px 20px 18px;text-decoration:none;transition:border-color .15s,transform .15s; }
   .hub-card:hover{ border-color:rgba(0,194,168,0.5);transform:translateY(-2px); }
-  .hub-card h3{ margin:0 0 7px;color:#fff;font-size:1.06em; }
+  .hub-card h3{ margin:0 0 7px;color:#fff;font-size:1.0625em; }
   .hub-card.feature{ border-color:rgba(0,194,168,0.4);background:linear-gradient(180deg,#0c2433,#0a1f2e); }
   .hub-card.feature h3{ color:var(--teal); }
-  .hub-card p{ margin:0;color:var(--mut);font-size:0.92em;line-height:1.55; }
-  .hub-card .go{ margin-top:12px;color:var(--teal);font-size:0.85em;font-weight:700; }
+  .hub-card p{ margin:0;color:var(--mut);font-size:0.9375em;line-height:1.55; }
+  .hub-card .go{ margin-top:12px;color:var(--teal);font-size:0.875em;font-weight:700; }
   .hub-sec-title{ margin:0 0 4px;color:#fff;font-size:1.5em; }
   .hub-sec-intro{ margin:0 0 26px;max-width:760px;color:var(--mut); }
-  .hub-note{ margin:22px 0 0;padding:16px 18px;background:rgba(255,255,255,0.03);border:1px solid var(--line);border-radius:12px;font-size:0.9em;color:var(--mut); }
+  .hub-note{ margin:22px 0 0;padding:16px 18px;background:rgba(255,255,255,0.03);border:1px solid var(--line);border-radius:12px;font-size:0.9375em;color:var(--mut); }
   /* Footer */
-  .hub-footer{ background:#030d14;border-top:1px solid var(--line);padding:40px 22px 30px;color:var(--mut);font-size:0.88em; }
+  .hub-footer{ background:#030d14;border-top:1px solid var(--line);padding:40px 22px 30px;color:var(--mut);font-size:0.875em; }
   .hub-footer-inner{ max-width:1140px;margin:0 auto; }
   .hub-footer-cta{ display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;padding-bottom:24px;margin-bottom:22px;border-bottom:1px solid var(--line); }
-  .hub-footer-cta p{ margin:0;color:#fff;font-weight:700;font-size:1.02em; }
-  .hub-btn{ display:inline-flex;align-items:center;padding:10px 20px;border-radius:999px;background:var(--teal);color:#04111a;font-weight:700;text-decoration:none;font-size:0.92em; }
+  .hub-footer-cta p{ margin:0;color:#fff;font-weight:700;font-size:1em; }
+  .hub-btn{ display:inline-flex;align-items:center;padding:10px 20px;border-radius:999px;background:var(--teal);color:#04111a;font-weight:700;text-decoration:none;font-size:0.9375em; }
   .hub-btn.ghost{ background:transparent;border:1px solid rgba(0,194,168,0.5);color:var(--teal); }
   .hub-foot-links{ display:flex;flex-wrap:wrap;gap:8px 20px;margin-bottom:18px; }
   .hub-foot-links a{ color:var(--mut);text-decoration:none; }
   .hub-foot-links a:hover{ color:var(--teal); }
-  .hub-disc{ font-size:0.86em;line-height:1.7;max-width:880px; }
-  @media (max-width:640px){ .hub-hero h1{ font-size:1.8em; } .hub-nav{ width:100%;margin-left:0; } }
+  .hub-disc{ font-size:0.875em;line-height:1.7;max-width:880px; }
+  @media (max-width:640px){ .hub-hero h1{ font-size:1.75em; } .hub-nav{ width:100%;margin-left:0; } }
   .pj{ max-width:860px;margin:0 auto;padding:10px 22px 60px; }
-  .pj h2{ color:#fff;font-size:1.4em;margin:38px 0 10px;scroll-margin-top:110px; }
-  .pj h3{ color:#fff;font-size:1.05em;margin:20px 0 6px; }
+  .pj h2{ color:#fff;font-size:1.5em;margin:38px 0 10px;scroll-margin-top:110px; }
+  .pj h3{ color:#fff;font-size:1.0625em;margin:20px 0 6px; }
   .pj p,.pj li{ color:#c4d3de; } .pj li{ margin:0 0 9px; }
-  .pj table{ width:100%;border-collapse:collapse;font-size:.95em; } .pj th,.pj td{ text-align:left;vertical-align:top;padding:9px 12px 9px 0;border-bottom:1px solid var(--line);color:#c4d3de; } .pj th{ color:#fff; }
-  .pj-toc{ display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:20px 0 0;list-style:none; } .pj-toc a{ display:inline-flex;align-items:center;min-height:40px;padding:4px 14px;border:1px solid var(--line);border-radius:999px;text-decoration:none;font-size:.9em; }
+  .pj table{ width:100%;border-collapse:collapse;font-size:0.9375em; } .pj th,.pj td{ text-align:left;vertical-align:top;padding:9px 12px 9px 0;border-bottom:1px solid var(--line);color:#c4d3de; } .pj th{ color:#fff; }
+  .pj-toc{ display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:20px 0 0;list-style:none; } .pj-toc a{ display:inline-flex;align-items:center;min-height:40px;padding:4px 14px;border:1px solid var(--line);border-radius:999px;text-decoration:none;font-size:0.9375em; }
 </style>
-<link rel="stylesheet" href="/nav-v2026.css?v=552">
-<link rel="stylesheet" href="/nav-standalone.css?v=552">
+<link rel="stylesheet" href="/nav-v2026.css?v=553">
+<link rel="stylesheet" href="/nav-standalone.css?v=553">
 </head>
 <body class="hub">
 
@@ -93,7 +93,7 @@
 <header role="banner">
   <div class="header-inner">
     <a href="/" class="logo" aria-label="Pocono AI Home">
-      <img src="/logo.svg?v=552" alt="" width="36" height="36" decoding="async" loading="eager" aria-hidden="true" style="display:inline-block;">
+      <img src="/logo.svg?v=553" alt="" width="36" height="36" decoding="async" loading="eager" aria-hidden="true" style="display:inline-block;">
       Pocono <span>AI</span>
     </a>
     <nav id="desktop-nav" aria-label="Main navigation">
@@ -376,10 +376,10 @@
       <a href="/sitemap.html">All pages</a>
     </div>
     <p class="hub-disc">Pocono AI builds local-first AI infrastructure for regulated professional work. Outputs are drafts and support materials that require review by a qualified professional. Pocono AI does not provide medical or legal advice, does not practice medicine or law, and does not make clinical or legal decisions. Final professional judgment remains with the licensed physician or attorney. Tools and simulations on this site are educational and use synthetic data; they are not production systems and do not guarantee any outcome.</p>
-    <p style="margin:16px 0 0;">&copy; 2026 Pocono AI, LLC &middot; Easton, PA &middot; <a href="mailto:marcus@poconoai.com">marcus@poconoai.com</a> &middot; <a href="/audit.html">Transparency v552</a></p>
+    <p style="margin:16px 0 0;">&copy; 2026 Pocono AI, LLC &middot; Easton, PA &middot; <a href="mailto:marcus@poconoai.com">marcus@poconoai.com</a> &middot; <a href="/audit.html">Transparency v553</a></p>
   </div>
 </footer>
-<script src="/search.js?v=552" defer></script>
-<script src="/nav.js?v=552" defer></script>
+<script src="/search.js?v=553" defer></script>
+<script src="/nav.js?v=553" defer></script>
 </body>
 </html>
