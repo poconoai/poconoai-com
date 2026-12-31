@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en"><!-- v559 2026-12-30 pilots_and_previews-full-site-stamp -->
+<html lang="en"><!-- v562 2026-12-30 contractors_decision-full-site-stamp -->
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -27,12 +27,12 @@
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
   <link rel="apple-touch-icon" sizes="180x180" href="/favicon-180x180.png">
-  <link rel="stylesheet" href="/styles.css?v=559">
-  <link rel="stylesheet" href="/nav-v2026.css?v=559">
-  <link rel="stylesheet" href="/brand-v292.css?v=559">
-  <link rel="stylesheet" href="/product-lanes.css?v=559">
-  <script src="/nav.js?v=559" defer></script>
-  <script src="/pilot-cta.js?v=559" defer></script>
+  <link rel="stylesheet" href="/styles.css?v=562">
+  <link rel="stylesheet" href="/nav-v2026.css?v=562">
+  <link rel="stylesheet" href="/brand-v292.css?v=562">
+  <link rel="stylesheet" href="/product-lanes.css?v=562">
+  <script src="/nav.js?v=562" defer></script>
+  <script src="/pilot-cta.js?v=562" defer></script>
   <style>
     .fc-trades { display:grid; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); gap:14px; margin-top:14px; }
     .fc-trade { background:var(--card-dark); border:1px solid var(--border); border-radius:12px; padding:16px 18px; }
@@ -192,7 +192,7 @@
 <header role="banner">
   <div class="header-inner">
     <a href="/" class="logo" aria-label="Pocono AI Home">
-      <img src="/logo.svg?v=559" alt="" width="36" height="36" decoding="async" loading="eager" aria-hidden="true" style="display:inline-block;">
+      <img src="/logo.svg?v=562" alt="" width="36" height="36" decoding="async" loading="eager" aria-hidden="true" style="display:inline-block;">
       Pocono <span>AI</span>
     </a>
     <nav id="desktop-nav" aria-label="Main navigation">
@@ -457,6 +457,40 @@
       <li><a href="#faq-heading">Questions</a></li>
     </ul>
   </section>
+<!-- W-562 (2026-12-30): the decision comes first. The practice job that ships with the program; the reviewer's choices were written by hand. -->
+<section class="dc" id="worked-example" aria-labelledby="worked-example-h">
+  <p class="dc-tag">The practice job that comes with the program. Made-up paperwork, not a customer&rsquo;s result, and not money recovered for anyone.</p>
+  <h2 id="worked-example-h">Three circuits are not on the invoice. Is that $555? Not yet.</h2>
+  <ol class="dc-steps">
+    <li>
+      <h3>1. What was done</h3>
+      <p class="dc-says">Three extra garage circuits, asked for, approved and installed. The final invoice has no line for them.</p>
+      <details><summary>Open the e-mail and the ticket</summary><div><p><strong>E-mail thread</strong><br>&ldquo;Can you add 3 circuits in the garage?&rdquo; &hellip; <mark>&ldquo;Go ahead.&rdquo;</mark></p><p><strong>Work ticket #2207</strong><br><mark>3 added circuits installed.</mark></p><p><strong>Final invoice #1047</strong><br>No line for them.</p></div></details>
+    </li>
+    <li class="dc-missed">
+      <h3>2. What the contract says</h3>
+      <p class="dc-says">$185 for each extra circuit, for runs up to 50 feet.</p>
+      <details><summary>Open the contract, page 2</summary><div><p><strong>Contract, page 2</strong><br>Extra circuits: $185.00 each, <mark>runs up to 50 ft</mark>.</p><p><strong>What is missing:</strong> no paper says how long these three runs were.</p></div></details>
+    </li>
+    <li>
+      <h3>3. What the office does</h3>
+      <p class="dc-stamp">Held: a length is missing</p>
+      <p><strong>On the bill list: $0.00.</strong><br>Held apart: 3 &times; $185.00 = $555.00, a possible charge.</p>
+      <p>She asks the electrician how long the runs were.</p>
+    </li>
+  </ol>
+  <h3 style="margin:0 0 10px;color:#fff;font-size:1.1875rem;">Then one of three things happens. Open each one.</h3>
+  <details class="dc-end"><summary>All three runs are 50 feet or less: approved</summary><div><p>She writes down who measured and when, and adds the charge. <strong>On the bill list: $555.00.</strong> The customer still has to pay it.</p></div></details>
+  <details class="dc-end"><summary>Nobody can say how long they were: held</summary><div><p>It stays held, and the reason stays with it. <strong>On the bill list: $0.00.</strong> It is in no total, not as billed and not as recovered.</p></div></details>
+  <details class="dc-end"><summary>The customer was promised them for free: rejected</summary><div><p>She rejects it and writes why. <strong>On the bill list: $0.00.</strong> The item and the reason stay in the job&rsquo;s record, so nobody chases it again.</p></div></details>
+  <dl class="dc-ask" style="margin-top:18px;">
+    <div><dt>What would change the decision?</dt><dd>One number: the length of the three runs.</dd></div>
+    <div><dt>Who checks it?</dt><dd>Somebody in your office. Nothing is billed by itself.</dd></div>
+    <div><dt>What is not proven?</dt><dd>What it would find in your jobs. And it can only find work that somebody wrote down.</dd></div>
+  </dl>
+  <p class="dc-more"><a href="/bill-what-you-built.html">How Bill What You Built works &rarr;</a> <a href="#limits">What it does not do &rarr;</a> <a href="#pilot">What the 30-day pilot covers &rarr;</a></p>
+</section>
+
 
   <div class="pl-wrap">
 
@@ -480,26 +514,6 @@
     <p class="pl-muted" style="margin-top:12px;">It also shows what it checked and left out, and why: the customer said no, it was already on an invoice, or the contract already included it.</p>
   </section>
 
-  <section class="pl-section" aria-labelledby="example-heading">
-    <h2 class="pl-h2" id="example-heading">What a finding looks like</h2>
-    <div class="pl-example">
-      <span class="pl-example-label">Synthetic example &mdash; the practice job that ships with the program</span>
-      <dl>
-        <dt>Request</dt><dd>The customer e-mailed asking for 3 extra garage circuits.</dd>
-        <dt>Approval</dt><dd>The customer said go ahead, in the same thread.</dd>
-        <dt>Work record</dt><dd>Work ticket #2207 shows them installed.</dd>
-        <dt>Invoice</dt><dd>Final invoice #1047 has no line for them.</dd>
-        <dt>Contract</dt><dd>Page 2 prices extra circuits at $185.00 each.</dd>
-        <dt>Result</dt><dd><strong>3 &times; $185.00 = $555.00, held as a conditional estimate.</strong> The contract price covers runs up to 50 ft and nothing says how long these runs were, so the $555 stays out of every total until a person confirms the runs and adds it to the bill list. Nothing is billed automatically.</dd>
-      </dl>
-    </div>
-    <p class="pl-muted" style="margin-top:10px;">Made-up paperwork from a made-up electrician. It shows how the program works; it says nothing about what it would find in your jobs.</p>
-    <div id="worked-example" style="margin:14px 0 0;color:#c8d8e4;line-height:1.65;scroll-margin-top:100px;">
-      <p style="margin:0 0 8px;"><strong style="color:#fff;">What the reviewer decides:</strong> she asks the electrician how long the runs were. If all three are within 50 feet, she adds the $555 to the bill list. If not, she prices them separately.</p>
-      <p style="margin:0 0 8px;"><strong style="color:#fff;">A limit:</strong> it can only find work that somebody wrote down. A circuit that is in no message, ticket or other record stays unbilled.</p>
-      <p style="margin:0;"><strong style="color:#fff;">Next step and cost:</strong> a 30-day paid pilot on 3 to 5 of your recent jobs. The fee is quoted in writing for your company before it starts. The paperwork is the practice job that comes with the program; the reviewer&rsquo;s decision was written for this page. It is not money recovered for a customer.</p>
-    </div>
-  </section>
 
   <section id="try-it-live" aria-labelledby="live-demo-bwyb" style="margin:0 0 8px;">
     <div style="background:linear-gradient(135deg,rgba(212,175,106,0.12),rgba(5,22,34,0.96));border:1px solid rgba(212,175,106,0.42);border-radius:14px;padding:28px 32px;text-align:left;">
@@ -783,12 +797,12 @@
 
     <div style="border-top:1px solid rgba(255,255,255,0.07);padding-top:20px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;">
       <p style="margin:0;font-size:0.93em;">&copy; 2026 Pocono AI, LLC &nbsp;&#183;&nbsp; Easton, PA &nbsp;&#183;&nbsp; <a href="mailto:marcus@poconoai.com" style="color:#8899aa;text-decoration:underline;">marcus@poconoai.com</a> &nbsp;&#183;&nbsp; <a href="tel:+15705340602" style="color:#8899aa;text-decoration:underline;">(570) 534-0602</a></p>
-      <p style="margin:0;font-size:0.93em;"><a href="/audit.html" style="color:#5dade2;text-decoration:none;">Transparency v559</a></p>
+      <p style="margin:0;font-size:0.93em;"><a href="/audit.html" style="color:#5dade2;text-decoration:none;">Transparency v562</a></p>
     </div>
   </div>
 </footer>
-<script src="/search.js?v=559" defer></script>
-<script src="/live-demo.js?v=559" defer></script>
+<script src="/search.js?v=562" defer></script>
+<script src="/live-demo.js?v=562" defer></script>
 <!-- /INCLUDE:FOOTER -->
 </body>
 </html>

@@ -541,6 +541,31 @@ def rescue(browser, base):
     ctx.close()
 
 
+DECISIONS = (("/for-contractors.html", ("#2207", "runs up to 50 ft", "On the bill list: $0.00", "On the bill list: $555.00", "rejects it", "not as recovered"), ("/bill-what-you-built.html", "#limits", "#pilot")),
+             ("/for-attorneys.html", ("June 2", "June 6", "Section 12", "Export held", "not liable"), ("/evidence-ledger.html", "#legal-limits", "/law-firm-pilot.html")),
+             ("/for-physicians.html", ("completed physical therapy", "not completed", "Not signed", "2 of 12"), ("/evidence-ledger.html", "#medical-limits", "/pricing.html#medical-pilot")),)
+
+
+def decisions(browser, base):
+    """W-560 and after: the first thing a buyer meets is a decision they can check. The two records open with a finger, also
+    without JavaScript; what was missed, who checks it and what is not proven is in words; and it is called made-up."""
+    for p, words, ways in DECISIONS:
+        for js in (True, False):
+            ctx, page, out = visitor(browser, base, 360, 740, js=js)
+            page.goto(base + p)
+            name = f"{p}, JavaScript {'on' if js else 'off'}"
+            first = page.evaluate("[...document.querySelectorAll('main section')].findIndex(s => s.id === 'worked-example')")
+            want(0 < first <= 1, f"{name}: the decision is the first thing after the headline ({first})")
+            for d in page.locator("#worked-example summary").all():
+                d.click()
+            t = page.inner_text("#worked-example")
+            want(all(w.lower() in t.lower() for w in words), f"{name}: the evidence can be read {[w for w in words if w.lower() not in t.lower()]}")
+            want("made-up" in t.lower() and all(q in t for q in ("Who checks it?", "What is not proven?")), f"{name}: it says made-up, who checks and what is not proven")
+            for w in ways:
+                want(page.locator(f'#worked-example a[href$="{w}"]').count() >= 1, f"{name}: leads to {w}")
+            ctx.close()
+
+
 def outages(browser, base):
     """Outside services do not answer in any of these visits (every request that leaves is refused)."""
     ctx, page, out = visitor(browser, base, 390, 844)
@@ -586,6 +611,7 @@ def main():
         read_aloud(b, base)
         light(b, base)
         rescue(b, base)
+        decisions(b, base)
         outages(b, base)
         b.close()
     srv.shutdown()

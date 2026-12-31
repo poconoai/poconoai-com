@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en"><!-- v559 2026-12-30 pilots_and_previews-full-site-stamp -->
+<html lang="en"><!-- v562 2026-12-30 contractors_decision-full-site-stamp -->
 <head>
     <meta charset="UTF-8">
     <meta name="referrer" content="strict-origin-when-cross-origin">
@@ -31,8 +31,8 @@
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
 <link rel="alternate icon" href="favicon.ico">
-    <link rel="stylesheet" href="styles.css?v=559">
-  <link rel="stylesheet" href="/site-components.css?v=559">
+    <link rel="stylesheet" href="styles.css?v=562">
+  <link rel="stylesheet" href="/site-components.css?v=562">
     <link rel="sitemap" type="application/xml" href="/sitemap.xml">
     <link rel="canonical" href="https://poconoai.com/for-physicians.html">
 
@@ -240,9 +240,9 @@
     .tco-summary-val   { font-size: 1.1875em; }
   }
 </style>
-<link rel="stylesheet" href="nav-v2026.css?v=559">
-<link rel="stylesheet" href="brand-v292.css?v=559">
-<link rel="stylesheet" href="product-lanes.css?v=559">
+<link rel="stylesheet" href="nav-v2026.css?v=562">
+<link rel="stylesheet" href="brand-v292.css?v=562">
+<link rel="stylesheet" href="product-lanes.css?v=562">
 <script>
 // Pocono AI v169 — Zero-flash banner dismissal.
 // Strategy: inject <style> tag synchronously BEFORE banner HTML parses,
@@ -393,8 +393,8 @@
 }
 </script>
 <style>/* v410 */ .stat-sources a, #quick-answers a, #home-answers a, .pl-faq details a, details > p > a[data-q] { color:#5eead4; text-decoration:underline; text-underline-offset:2px; }</style>
-<link rel="stylesheet" href="/edition-intro.css?v=559">
-<script src="/edition-intro.js?v=559" defer></script>
+<link rel="stylesheet" href="/edition-intro.css?v=562">
+<script src="/edition-intro.js?v=562" defer></script>
 <style>/* W-542 (stage 25): what a visitor can open stands out; what is coming soon does not */
 .hero-ctas .sn-demo-soon.cta-button{background:transparent!important;border:1px dashed rgba(201,214,224,0.5)!important;color:#c9d6e0!important;box-shadow:none!important}</style>
 </head>
@@ -413,7 +413,7 @@
 <header role="banner">
   <div class="header-inner">
     <a href="/" class="logo" aria-label="Pocono AI Home">
-      <img src="/logo.svg?v=559" alt="" width="36" height="36" decoding="async" loading="eager" aria-hidden="true" style="display:inline-block;">
+      <img src="/logo.svg?v=562" alt="" width="36" height="36" decoding="async" loading="eager" aria-hidden="true" style="display:inline-block;">
       Pocono <span>AI</span>
     </a>
     <nav id="desktop-nav" aria-label="Main navigation">
@@ -685,6 +685,41 @@
             <span class="trust-bar-badge">Pilot &middot; BAA provided during scoping</span>
         </div>
         <p style="font-size:1.0625em;color:var(--light-text);max-width:480px;margin:0 auto 12px;">Medical Edition pilot: 60 days, paid, on a managed Sentinel Node that Pocono AI owns &mdash; then month to month.</p>
+        <div class="hero-ctas">
+            <a href="#worked-example" class="cta-button">See a worked example</a>
+            <a href="contact.html?topic=medical#pilot" class="cta-button cta-button-light">Request a Physician Pilot Conversation</a>
+        </div>
+    </section>
+<!-- W-560 (2026-12-30): the decision comes first. Written by hand, made-up records. -->
+<section class="dc" id="worked-example" aria-labelledby="worked-example-h">
+  <p class="dc-tag">Made-up records, written by hand. Not output of the software, and not a customer&rsquo;s result.</p>
+  <h2 id="worked-example-h">The draft cites the chart, and it is still wrong. The physician does not sign.</h2>
+  <ol class="dc-steps">
+    <li>
+      <h3>1. The draft for the insurer</h3>
+      <p class="dc-says">&ldquo;The patient completed physical therapy.&rdquo; <span>[Source: visit note, March 3]</span></p>
+      <details><summary>Open the visit note</summary><div><p><strong>Visit note, March 3</strong><br>Knee pain, six weeks. Physical therapy ordered in January. <mark>Patient completed PT.</mark> Pain unchanged. Plan: MRI.</p></div></details>
+    </li>
+    <li class="dc-missed">
+      <h3>2. What the draft left out</h3>
+      <p class="dc-says">The Evidence Ledger lists a second record that was found and not used.</p>
+      <details><summary>Open the discharge summary</summary><div><p><strong>Therapy discharge summary, February 10</strong><br>Seen for 2 of 12 planned visits. <mark>Physical therapy was not completed.</mark> Patient stopped because of work.</p></div></details>
+    </li>
+    <li>
+      <h3>3. What the physician does</h3>
+      <p class="dc-stamp">Not signed</p>
+      <p>She puts the discharge summary back in, calls the therapist, and corrects the draft. Until she signs, nothing goes to the insurer.</p>
+    </li>
+  </ol>
+  <dl class="dc-ask">
+    <div><dt>What did the draft miss?</dt><dd>The discharge summary. In this case the insurer asks for finished therapy, so this one record decides the request.</dd></div>
+    <div><dt>Who checks it?</dt><dd>A named physician. Staff may prepare the packet. She clears the contradiction, and she signs.</dd></div>
+    <div><dt>What is not proven?</dt><dd>That it works in a real practice. It has been tested on made-up charts only. And it cannot find a record that nobody filed.</dd></div>
+  </dl>
+  <p class="dc-more"><a href="/evidence-ledger.html">Follow the source trail &rarr;</a> <a href="#medical-limits">What it does not do &rarr;</a> <a href="/pricing.html#medical-pilot">What the 60-day pilot covers &rarr;</a></p>
+</section>
+<section class="audience-hero" aria-label="Why practices ask for this" style="padding-top:12px;">
+        <h2 style="border:0;margin:0 0 12px;color:#fff;font-size:1.5rem;">Why practices ask for this</h2>
         <p class="audience-hero-sub">Primary-care physicians spend <strong>5.9 hours of an 11.4-hour workday</strong> in the EHR: more than half the day, much of it documentation instead of care. The Sentinel Node™ is a local AI for independent medical practices that runs inside your building, processes patient records privately with no routine cloud routing, and returns your time. It functions as a private AI scribe alternative for clinical documentation — drafting prior authorization packets, referral letters, and chart summaries — with every output requiring named physician review before it moves forward. HIPAA-sensitive workflows. A reviewable, hash-chained (tamper-evident) AI audit trail. By default, sensitive files stay inside your office.</p>
         <div class="audience-stats-row">
             <div class="audience-stat">
@@ -706,12 +741,10 @@
         </div>
         <p class="stat-sources" style="max-width:760px;margin:10px auto 0;font-size:0.8em;line-height:1.5;color:var(--light-text,#8899aa);">Sources: 5.9 hours, <a href="https://doi.org/10.1370/afm.2121" rel="noopener" target="_blank">Annals of Family Medicine, 2017</a> (Arndt et al.); 13 hours, <a href="https://www.ama-assn.org/system/files/prior-authorization-survey.pdf" rel="noopener" target="_blank">AMA survey, 2024</a>; $68k ($68,274), <a href="https://doi.org/10.1377/hlthaff.28.4.w533" rel="noopener" target="_blank">Health Affairs, 2009</a> (Casalino et al.). Industry figures, not Pocono AI results.</p>
         <div class="hero-ctas">
-                <a href="#worked-example" class="cta-button">See a worked example</a>
-            <a href="contact.html?topic=medical#pilot" class="cta-button cta-button-light">Request a Physician Pilot Conversation</a>
             <a href="pilot-program.html" class="cta-button cta-button-light">Review the Pilot Program</a>
             <a href="#medical-edition-today" class="cta-button cta-button-light">What it does today &rarr;</a>
-            <span class="sn-demo-soon cta-button" style="cursor:default;opacity:0.85;text-decoration:none;" title="The live demonstrator is being set up">Medical demo (coming soon)</span><!--sn-live-demo:PGEgaHJlZj0iaHR0cHM6Ly9kZW1vLnlvdXJsaXZpbmdlY2hvLmNvbS9tZWRpY2FsIiBjbGFzcz0iY3RhLWJ1dHRvbiIgdGFyZ2V0PSJfYmxhbmsiIHJlbD0ibm9vcGVuZXIiIGRhdGEtbGl2ZS1kZW1vPSJtZWRpY2FsIj5UcnkgdGhlIGxpdmUgTWVkaWNhbCBkZW1vPHNwYW4gYXJpYS1oaWRkZW49InRydWUiPiZuYnNwOyYjODU5OTs8L3NwYW4+PHNwYW4gc3R5bGU9InBvc2l0aW9uOmFic29sdXRlO3dpZHRoOjFweDtoZWlnaHQ6MXB4O21hcmdpbjotMXB4O292ZXJmbG93OmhpZGRlbjtjbGlwOnJlY3QoMCAwIDAgMCk7d2hpdGUtc3BhY2U6bm93cmFwO2JvcmRlcjowOyI+IChvcGVucyB5b3VybGl2aW5nZWNoby5jb20gaW4gYSBuZXcgdGFiKTwvc3Bhbj48L2E+-->
-            </div>
+        <span class="sn-demo-soon cta-button" style="cursor:default;opacity:0.85;text-decoration:none;" title="The live demonstrator is being set up">Medical demo (coming soon)</span><!--sn-live-demo:PGEgaHJlZj0iaHR0cHM6Ly9kZW1vLnlvdXJsaXZpbmdlY2hvLmNvbS9tZWRpY2FsIiBjbGFzcz0iY3RhLWJ1dHRvbiIgdGFyZ2V0PSJfYmxhbmsiIHJlbD0ibm9vcGVuZXIiIGRhdGEtbGl2ZS1kZW1vPSJtZWRpY2FsIj5UcnkgdGhlIGxpdmUgTWVkaWNhbCBkZW1vPHNwYW4gYXJpYS1oaWRkZW49InRydWUiPiZuYnNwOyYjODU5OTs8L3NwYW4+PHNwYW4gc3R5bGU9InBvc2l0aW9uOmFic29sdXRlO3dpZHRoOjFweDtoZWlnaHQ6MXB4O21hcmdpbjotMXB4O292ZXJmbG93OmhpZGRlbjtjbGlwOnJlY3QoMCAwIDAgMCk7d2hpdGUtc3BhY2U6bm93cmFwO2JvcmRlcjowOyI+IChvcGVucyB5b3VybGl2aW5nZWNoby5jb20gaW4gYSBuZXcgdGFiKTwvc3Bhbj48L2E+-->
+        </div>
         <p class="live-demo-quick" style="margin:10px auto 12px;font-size:1em;font-weight:700;"><span style="color:#d4af6a;"><!--sn-ldt:VHJ5IGl0IG5vdywgYXMgYSBmaWN0aW9uYWwgcGh5c2ljaWFuOg==:Q29taW5nIHNvb24sIGFzIGEgZmljdGlvbmFsIHBoeXNpY2lhbjo=-->Coming soon, as a fictional physician:</span> <span class="sn-demo-soon" style="color:#e6c98a;text-decoration:underline;text-underline-offset:3px;cursor:default;opacity:0.85;text-decoration:none;" title="The live demonstrator is being set up">the Medical demo</span><!--sn-live-demo:PGEgaHJlZj0iaHR0cHM6Ly9kZW1vLnlvdXJsaXZpbmdlY2hvLmNvbS9tZWRpY2FsIiB0YXJnZXQ9Il9ibGFuayIgcmVsPSJub29wZW5lciIgZGF0YS1saXZlLWRlbW89Im1lZGljYWwiIHN0eWxlPSJjb2xvcjojZTZjOThhO3RleHQtZGVjb3JhdGlvbjp1bmRlcmxpbmU7dGV4dC11bmRlcmxpbmUtb2Zmc2V0OjNweDsiPnRoZSBsaXZlIE1lZGljYWwgZGVtbzxzcGFuIGFyaWEtaGlkZGVuPSJ0cnVlIj4mbmJzcDsmIzg1OTk7PC9zcGFuPjxzcGFuIHN0eWxlPSJwb3NpdGlvbjphYnNvbHV0ZTt3aWR0aDoxcHg7aGVpZ2h0OjFweDttYXJnaW46LTFweDtvdmVyZmxvdzpoaWRkZW47Y2xpcDpyZWN0KDAgMCAwIDApO3doaXRlLXNwYWNlOm5vd3JhcDtib3JkZXI6MDsiPiAob3BlbnMgeW91cmxpdmluZ2VjaG8uY29tIGluIGEgbmV3IHRhYik8L3NwYW4+PC9hPg==--></p>
     </section>
 
@@ -771,22 +804,6 @@
   </section>
 
   <!-- v436 (2026-12-15, Marc 14:21): Medical Edition 4.23.211 and Epic -->
-  <!-- W-538 (2026-12-30): one worked example, written by hand -->
-  <section id="worked-example" aria-labelledby="worked-example-h" style="max-width:1100px;margin:0 auto 36px;padding:0 22px;scroll-margin-top:100px;">
-    <div style="background:#0a1f2e;border:1px solid rgba(0,194,168,0.4);border-radius:16px;padding:24px 26px;">
-      <p style="margin:0 0 8px;color:#e6c98a;font-weight:700;font-size:0.9375em;">Written example, made-up records. Not output of the software, and not a customer&rsquo;s result.</p>
-      <h2 id="worked-example-h" style="color:#fff;font-size:1.5em;line-height:1.25;margin:0 0 12px;border:0;">A prior-authorization draft, and the note that changes it.</h2>
-      <dl style="margin:0 0 6px;">
-        <div style="border-top:1px solid rgba(255,255,255,0.1);padding:12px 0;"><dt style="color:#fff;font-weight:700;margin:0 0 4px;">What goes in</dt><dd style="margin:0;color:#c8d8e4;line-height:1.65;">A fictional patient&rsquo;s chart. The first note says that she finished physical therapy. A later discharge summary says that she stopped after two sessions.</dd></div>
-        <div style="border-top:1px solid rgba(255,255,255,0.1);padding:12px 0;"><dt style="color:#fff;font-weight:700;margin:0 0 4px;">The draft, with its source</dt><dd style="margin:0;color:#c8d8e4;line-height:1.65;">&ldquo;The patient completed physical therapy.&rdquo; Source: the first note.</dd></div>
-        <div style="border-top:1px solid rgba(255,255,255,0.1);padding:12px 0;"><dt style="color:#fff;font-weight:700;margin:0 0 4px;">What the Evidence Ledger shows</dt><dd style="margin:0;color:#c8d8e4;line-height:1.65;">The discharge summary was found but left out of the draft: &ldquo;Physical therapy was not completed. The patient stopped after two sessions.&rdquo;</dd></div>
-        <div style="border-top:1px solid rgba(255,255,255,0.1);padding:12px 0;"><dt style="color:#fff;font-weight:700;margin:0 0 4px;">What the physician decides</dt><dd style="margin:0;color:#c8d8e4;line-height:1.65;">She does not sign. She puts the discharge summary back in, calls the therapist, and corrects the draft.</dd></div>
-        <div style="border-top:1px solid rgba(255,255,255,0.1);padding:12px 0;"><dt style="color:#fff;font-weight:700;margin:0 0 4px;">A limit</dt><dd style="margin:0;color:#c8d8e4;line-height:1.65;">It can only find what is in the records it was given. If nobody had filed the discharge summary, the ledger could not show it.</dd></div>
-      </dl>
-      <p style="margin:12px 0 6px;color:#c8d8e4;line-height:1.65;"><strong style="color:#fff;">Next step and cost:</strong> a 60-day paid pilot, then month to month if you continue. Pocono AI owns and maintains the appliance. All fees are quoted in writing before you sign.</p>
-      <p style="margin:0;"><a href="/evidence-ledger.html" style="display:inline-flex;align-items:center;min-height:44px;margin-right:18px;color:#5eead4;font-weight:700;">See the Evidence Ledger &rarr;</a> <a href="/pricing.html" style="display:inline-flex;align-items:center;min-height:44px;margin-right:18px;color:#5eead4;font-weight:700;">Pilot terms &rarr;</a></p>
-    </div>
-  </section>
 
   <section id="patients" aria-label="Patients and families" style="padding:28px 24px 0;">
     <p style="max-width:980px;margin:0 auto;color:#c8d8e4;line-height:1.65;"><strong style="color:#fff;">Patient or family member?</strong> <a href="/patients.html" style="color:#5dade2;">See how the patient portal works</a>, or <a href="/patient-demo/" style="color:#5dade2;">try a fictional one</a>. Real patient access is not open yet.</p>
@@ -870,7 +887,7 @@
             <li>Patients and guardians can write to the practice and ask for an appointment. The front desk books it on the schedule; nothing books itself, and each account sees only the conversations it started.</li>
           </ul>
         </div>
-        <div class="pl-panel pl-panel--limits">
+        <div class="pl-panel pl-panel--limits" id="medical-limits" style="scroll-margin-top:120px;">
           <h3>Plain limits</h3>
           <ul>
             <li>It has been tested on made-up patients only and has never held a real record. It is not the practice&rsquo;s legal medical record. It is not a certified EHR; Pocono AI is working toward ONC certification.</li>
@@ -1663,18 +1680,18 @@
 
     <div style="border-top:1px solid rgba(255,255,255,0.07);padding-top:20px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;">
       <p style="margin:0;font-size:0.93em;">&copy; 2026 Pocono AI, LLC &nbsp;&#183;&nbsp; Easton, PA &nbsp;&#183;&nbsp; <a href="mailto:marcus@poconoai.com" style="color:#8899aa;text-decoration:underline;">marcus@poconoai.com</a> &nbsp;&#183;&nbsp; <a href="tel:+15705340602" style="color:#8899aa;text-decoration:underline;">(570) 534-0602</a></p>
-      <p style="margin:0;font-size:0.93em;"><a href="/audit.html" style="color:#5dade2;text-decoration:none;">Transparency v559</a></p>
+      <p style="margin:0;font-size:0.93em;"><a href="/audit.html" style="color:#5dade2;text-decoration:none;">Transparency v562</a></p>
     </div>
   </div>
 </footer>
-<script src="/search.js?v=559" defer></script>
-<script src="/live-demo.js?v=559" defer></script>
+<script src="/search.js?v=562" defer></script>
+<script src="/live-demo.js?v=562" defer></script>
 <!-- /INCLUDE:FOOTER -->
 
-<script src="nav.js?v=559" defer></script>
-<script src="pilot-cta.js?v=559" defer></script>
+<script src="nav.js?v=562" defer></script>
+<script src="pilot-cta.js?v=562" defer></script>
 
-<div style="position:fixed;bottom:0;left:0;right:0;background:#12707a;color:white;text-align:center;padding:12px;z-index:9999;display:none;" class="mobile-cta">Email Marcus: marcus@poconoai.com</div>
+<div style="background:#12707a;color:white;text-align:center;padding:12px;display:none;" class="mobile-cta">Email Marcus: marcus@poconoai.com</div>
 
 <style>
 /* ===== v365 CTA BUTTONS — inline & !important so cache/load-order cannot break them ===== */
