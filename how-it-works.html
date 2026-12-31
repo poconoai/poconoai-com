@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en"><!-- v571 2026-12-31 practise_first-full-site-stamp -->
+<html lang="en"><!-- v576 2026-12-31 pilot_method-full-site-stamp -->
 <head>
 
 <meta charset="UTF-8">
@@ -29,9 +29,9 @@
 <meta name="twitter:description" content="Local-first AI for regulated practices. Drafts with citations. Human review required. Reviewable, tamper-evident (hash-chained) audit trail.">
 <meta name="twitter:image" content="https://poconoai.com/og-image.jpg">
 
-<link rel="stylesheet" href="styles.css?v=571">
-<link rel="stylesheet" href="nav-v2026.css?v=571">
-<link rel="stylesheet" href="brand-v292.css?v=571">
+<link rel="stylesheet" href="styles.css?v=576">
+<link rel="stylesheet" href="nav-v2026.css?v=576">
+<link rel="stylesheet" href="brand-v292.css?v=576">
 <link rel="canonical" href="https://poconoai.com/how-it-works.html">
 
 <script type="application/ld+json">
@@ -65,7 +65,7 @@
 <header role="banner">
   <div class="header-inner">
     <a href="/" class="logo" aria-label="Pocono AI Home">
-      <img src="/logo.svg?v=571" alt="" width="36" height="36" decoding="async" loading="eager" aria-hidden="true" style="display:inline-block;">
+      <img src="/logo.svg?v=576" alt="" width="36" height="36" decoding="async" loading="eager" aria-hidden="true" style="display:inline-block;">
       Pocono <span>AI</span>
     </a>
     <nav id="desktop-nav" aria-label="Main navigation">
@@ -344,7 +344,7 @@
         <li style="counter-increment:step;position:relative;background:#0a1f2e;border:1px solid rgba(255,255,255,0.08);border-radius:14px;padding:22px 24px 22px 76px;">
           <span aria-hidden="true" style="position:absolute;left:22px;top:22px;width:38px;height:38px;border-radius:50%;background:#00c2a8;color:#04111a;font-weight:800;display:flex;align-items:center;justify-content:center;">1</span>
           <h3 style="margin:0 0 6px;color:#fff;font-size:1.0625em;">Documents enter a controlled local environment</h3>
-          <p style="margin:0;color:var(--light-text,#aac4d8);line-height:1.6;">Sensitive files are loaded into the Sentinel Node appliance that sits inside your own network. They are not routed to a public cloud AI service as part of normal operation.</p>
+          <p style="margin:0;color:var(--light-text,#aac4d8);line-height:1.6;">Sensitive files are loaded into the Sentinel Node appliance that sits inside your own network. They are not sent to a public cloud AI service. <a href="#data-flow" style="color:#7fd6ff;">Every step, and every way out</a></p>
         </li>
 
         <li style="counter-increment:step;position:relative;background:#0a1f2e;border:1px solid rgba(255,255,255,0.08);border-radius:14px;padding:22px 24px 22px 76px;">
@@ -406,7 +406,52 @@
   </section>
 
   <!-- SAME WORKFLOW, DIFFERENT DOCUMENTS -->
-  <section style="padding:52px 24px;">
+  <style>
+.fl { max-width: 1040px; margin: 0 auto; padding: 28px 20px; color: #c8d8e4; line-height: 1.6; scroll-margin-top: 90px; }
+.fl h2 { margin: 0 0 10px; padding: 0; border: 0; color: #fff; font-size: 1.5rem; } .fl h3 { margin: 22px 0 8px; color: #fff; font-size: 1.1875rem; } .fl strong { color: #fff; } .fl a { color: #7fd6ff; }
+.fl table { width: 100%; border-collapse: collapse; } .fl th, .fl td { padding: 10px 12px 10px 0; border-top: 1px solid rgba(255,255,255,0.16); text-align: left; vertical-align: top; color: #c8d8e4; background: none; } .fl th { color: #fff; }
+.fl .in { color: #86efac; font-weight: 700; } .fl .out { color: #ffd79a; font-weight: 700; }
+@media (max-width: 760px) { main .fl table, .fl tbody, .fl tr, .fl td, .fl tbody th { display: block; } .fl thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); } .fl td { border-top: 0; padding: 2px 0 6px; } .fl td[data-l]::before { content: attr(data-l) ": "; color: #fff; font-weight: 700; } }
+</style>
+<!-- W-572 (2026-12-31): one record, step by step, and every way out -->
+<section class="fl" id="data-flow" aria-labelledby="data-flow-h">
+  <h2 id="data-flow-h">Follow one record: what stays, and what can leave</h2>
+  <p>Take one made-up visit note. Here is where it goes in normal work, and then every way in which something can leave the building.</p>
+  <h3>Normal work</h3>
+  <table><thead><tr><th scope="col">Step</th><th scope="col">Where it goes</th><th scope="col">Leaves the building?</th><th scope="col">What you decide</th></tr></thead><tbody>
+    <tr><th scope="row">A note is loaded</th><td data-l="Where it goes">From a folder in your office into the Sentinel Node</td><td data-l="Leaves the building?"><span class="in">No</span></td><td data-l="What you decide">Always this way</td></tr>
+    <tr><th scope="row">It is cut into passages and indexed</th><td data-l="Where it goes">Inside the box</td><td data-l="Leaves the building?"><span class="in">No</span></td><td data-l="What you decide">You choose the sources</td></tr>
+    <tr><th scope="row">Somebody asks a question</th><td data-l="Where it goes">The box searches and gives passages to its own model</td><td data-l="Leaves the building?"><span class="in">No</span></td><td data-l="What you decide">You choose which model runs</td></tr>
+    <tr><th scope="row">A draft appears, with its sources</th><td data-l="Where it goes">Inside the box, on a screen in your office</td><td data-l="Leaves the building?"><span class="in">No</span></td><td data-l="What you decide">&mdash;</td></tr>
+    <tr><th scope="row">A person reads it and decides</th><td data-l="Where it goes">The decision goes into the audit record on the box</td><td data-l="Leaves the building?"><span class="in">No</span></td><td data-l="What you decide">You name who may approve</td></tr>
+    <tr><th scope="row">The finished paper is exported</th><td data-l="Where it goes">A file on a computer in your office. <strong>What happens to it next is up to you:</strong> the box does not send it.</td><td data-l="Leaves the building?"><span class="out">When you send it</span></td><td data-l="What you decide">You choose who may export</td></tr>
+  </tbody></table>
+  <h3>The ways out</h3>
+  <p><strong>One switch stands above them all.</strong> As installed, the box can reach only itself and your office network. An administrator has to open the way to the internet at the box itself. While it is closed, none of the lines below that need the internet can work. The box shows this same list to its administrator, with the settings as they are that day.</p>
+  <table><thead><tr><th scope="col">What</th><th scope="col">What moves</th><th scope="col">Leaves the building?</th><th scope="col">Who switches it on</th><th scope="col">How far it is tested</th></tr></thead><tbody>
+    <tr><th scope="row">E-mail about an account</th><td data-l="What moves">A notice, such as a one-time code, through your own mailbox</td><td data-l="Leaves the building?"><span class="out">Yes</span></td><td data-l="Who switches it on">An administrator sets it up</td><td data-l="How far it is tested">Automatic tests, no real mailbox</td></tr>
+    <tr><th scope="row">Reminder texts (Bail &amp; PI Desk)</th><td data-l="What moves">The phone number and the words of the reminder, through your texting account at Twilio</td><td data-l="Leaves the building?"><span class="out">Yes</span></td><td data-l="Who switches it on">An administrator adds the account; a person sends each text</td><td data-l="How far it is tested">Automatic tests, no real carrier</td></tr>
+    <tr><th scope="row">Records from Epic</th><td data-l="What moves">A key, your app number, and a patient&rsquo;s Epic number or name and birth date go to the Epic server you name. Records come back.</td><td data-l="Leaves the building?"><span class="out">Yes</span></td><td data-l="Who switches it on">The practice&rsquo;s owner, and an administrator at the box</td><td data-l="How far it is tested">A stand-in server. Never a hospital.</td></tr>
+    <tr><th scope="row">Records from MyChart</th><td data-l="What moves">The patient signs in at Epic. Their record comes back. Nothing from your record is sent.</td><td data-l="Leaves the building?"><span class="out">Yes</span></td><td data-l="Who switches it on">A practice manager, and the patient each time</td><td data-l="How far it is tested">A made-up patient in Epic&rsquo;s public test area</td></tr>
+    <tr><th scope="row">Web search for the team assistant</th><td data-l="What moves">The words of the question go to a search service</td><td data-l="Leaves the building?"><span class="out">Yes</span></td><td data-l="Who switches it on">An administrator. <strong>Do not put a patient or client into such a question.</strong></td><td data-l="How far it is tested">Automatic tests</td></tr>
+    <tr><th scope="row">The research page of the team workspace</th><td data-l="What moves">It fetches web pages and lists every address it read</td><td data-l="Leaves the building?"><span class="out">Yes</span></td><td data-l="Who switches it on">It has no switch of its own. It works only while the way to the internet is open.</td><td data-l="How far it is tested">Automatic tests</td></tr>
+    <tr><th scope="row">Notices on a phone</th><td data-l="What moves">A code for the phone and a number, through Apple or Google. No names and no words.</td><td data-l="Leaves the building?"><span class="out">Yes</span></td><td data-l="Who switches it on">An administrator</td><td data-l="How far it is tested">Automatic tests, no real phone</td></tr>
+    <tr><th scope="row">Calls in the team workspace</th><td data-l="What moves">Sound and picture, through an outside relay</td><td data-l="Leaves the building?"><span class="out">Only with a relay</span></td><td data-l="Who switches it on">An administrator names one. Without it, calls stay in the office network.</td><td data-l="How far it is tested">Automatic tests</td></tr>
+    <tr><th scope="row">Payments for Your Living Echo</th><td data-l="What moves">A payment page at Stripe opens. The card never touches the box.</td><td data-l="Leaves the building?"><span class="out">Yes</span></td><td data-l="Who switches it on">An administrator</td><td data-l="How far it is tested">Automatic tests, no real payment</td></tr>
+    <tr><th scope="row">A computer elsewhere that runs the AI</th><td data-l="What moves">What the model reads, and recordings, go to one computer that you or we run, through an encrypted link</td><td data-l="Leaves the building?"><span class="out">Yes</span></td><td data-l="Who switches it on">An administrator</td><td data-l="How far it is tested">Automatic tests</td></tr>
+    <tr><th scope="row">Downloads</th><td data-l="What moves">An administrator asks for a model or a part, and it comes in</td><td data-l="Leaves the building?"><span class="out">The request does</span></td><td data-l="Who switches it on">An administrator</td><td data-l="How far it is tested">Automatic tests</td></tr>
+    <tr><th scope="row">Updates</th><td data-l="What moves">A signed package comes in. Nothing goes out.</td><td data-l="Leaves the building?"><span class="in">No</span></td><td data-l="Who switches it on">You load it</td><td data-l="How far it is tested">A wrong signature and an older version are refused, in automatic tests</td></tr>
+    <tr><th scope="row">Help from Pocono AI</th><td data-l="What moves">What is on the screen while you share it, or what a support sign-in may see</td><td data-l="Leaves the building?"><span class="out">Yes, what we see</span></td><td data-l="Who switches it on">You. A support sign-in needs a one-time code from the owner and ends after 1 to 24 hours. It opens no patient or client record unless the owner allows it.</td><td data-l="How far it is tested">Automatic tests of the sign-in</td></tr>
+    <tr><th scope="row">Backups</th><td data-l="What moves">A copy goes where you put it</td><td data-l="Leaves the building?"><span class="out">If you put it outside</span></td><td data-l="Who switches it on">You choose the place. Backups are your job.</td><td data-l="How far it is tested">Made and restored on a test box</td></tr>
+  </tbody></table>
+  <h3>What this does not promise</h3>
+  <ul>
+    <li>We control the box, not your network. A person who may read a record can photograph it or mail it.</li>
+    <li>&ldquo;By default&rdquo; means: as we deliver it. Your administrator can change the switches above.</li>
+    <li>Nobody outside Pocono AI has checked this yet. You can: watch the network traffic at your own firewall while the box answers a question. <a href="/trust-receipts.html">How to prove us wrong</a></li>
+  </ul>
+</section>
+<section style="padding:52px 24px;">
     <div style="max-width:880px;margin:0 auto;">
       <h2 style="text-align:center;color:#fff;margin:0 0 32px;">Same workflow, different documents</h2>
       <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;">
@@ -628,14 +673,14 @@
 
     <div style="border-top:1px solid rgba(255,255,255,0.07);padding-top:20px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;">
       <p style="margin:0;font-size:0.93em;">&copy; 2026 Pocono AI, LLC &nbsp;&#183;&nbsp; Easton, PA &nbsp;&#183;&nbsp; <a href="mailto:marcus@poconoai.com" style="color:#8899aa;text-decoration:underline;">marcus@poconoai.com</a> &nbsp;&#183;&nbsp; <a href="tel:+15705340602" style="color:#8899aa;text-decoration:underline;">(570) 534-0602</a></p>
-      <p style="margin:0;font-size:0.93em;"><a href="/audit.html" style="color:#5dade2;text-decoration:none;">Transparency v571</a></p>
+      <p style="margin:0;font-size:0.93em;"><a href="/audit.html" style="color:#5dade2;text-decoration:none;">Transparency v576</a></p>
     </div>
   </div>
 </footer>
-<script src="/search.js?v=571" defer></script>
-<script src="/live-demo.js?v=571" defer></script>
+<script src="/search.js?v=576" defer></script>
+<script src="/live-demo.js?v=576" defer></script>
 <!-- /INCLUDE:FOOTER -->
 
-<script src="nav.js?v=571" defer></script>
+<script src="nav.js?v=576" defer></script>
 </body>
 </html>

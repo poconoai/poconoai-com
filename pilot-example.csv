@@ -1,0 +1,21 @@
+draft,counts,minutes_before,minutes_prepare,minutes_check,reader_1,reader_2,note
+1,yes,48,12,4,kept,kept,
+2,yes,52,18,6,small,,
+3,yes,45,15,5,small,,
+4,yes,60,14,4,kept,small,
+5,yes,55,30,12,large,,two sources missing
+6,yes,41,16,5,small,,
+7,yes,50,22,9,rejected,rejected,wrong patient letter used as a source
+8,yes,47,11,4,kept,,
+9,yes,58,19,6,small,,
+10,yes,62,34,14,large,,dates mixed up
+11,yes,49,20,8,rejected,rejected,did not use the therapy discharge summary; it was on the left-out list
+12,yes,44,15,5,small,,
+13,no,,,,,,not a prior authorization
+14,yes,46,13,4,kept,kept,
+15,yes,,29,11,large,,dose copied from an old list
+16,no,53,,,,,"done by hand, urgent"
+17,yes,51,17,6,small,,
+18,yes,57,33,13,large,large,conclusion without a source
+19,yes,43,18,7,rejected,,cited a page that says the opposite
+20,no,,,,,,not a prior authorization

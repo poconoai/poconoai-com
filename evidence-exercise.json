@@ -1,0 +1,134 @@
+{
+ "about": "A made-up patient and made-up papers for poconoai.com/evidence-exercise.html. Version 1, December 31, 2026. No real person. Not output of the Sentinel Node.",
+ "papers": [
+  {
+   "id": "NOTE",
+   "title": "Visit note",
+   "date": "2026-03-03",
+   "text": "Knee pain for six weeks. Physical therapy ordered in January. Patient completed physical therapy. Pain unchanged. Plan: MRI of the left knee."
+  },
+  {
+   "id": "REFERRAL",
+   "title": "Referral",
+   "date": "2026-01-12",
+   "text": "Referral for the left knee, 12 visits. The goal is that the patient completes physical therapy by the end of February."
+  },
+  {
+   "id": "DISCHARGE",
+   "title": "Therapy discharge summary",
+   "date": "2026-02-10",
+   "text": "Seen for 2 of 12 planned visits. PT was not completed. Patient stopped because of work."
+  },
+  {
+   "id": "MEDS",
+   "title": "Medication list",
+   "date": "2026-03-03",
+   "text": "Ibuprofen 400 mg as needed. No allergies recorded."
+  }
+ ],
+ "cases": [
+  {
+   "name": "1. A question that the papers answer",
+   "question": "Which allergies are recorded?",
+   "expected": {
+    "status": "READY",
+    "used": [
+     "MEDS"
+    ],
+    "left_out": []
+   },
+   "teaches": "One paper answers. A person still reads it before anybody uses it."
+  },
+  {
+   "name": "2. Two papers disagree, and one of them was left out",
+   "question": "Did the patient complete physical therapy?",
+   "expected": {
+    "status": "HELD",
+    "used": [
+     "NOTE",
+     "REFERRAL"
+    ],
+    "left_out": [
+     "DISCHARGE"
+    ]
+   },
+   "teaches": "The draft is wrong and shows a correct source. The list of what was left out is what stops it."
+  },
+  {
+   "name": "3. The same question, after a person puts the paper back",
+   "question": "Did the patient complete physical therapy?",
+   "restored": [
+    "DISCHARGE"
+   ],
+   "expected": {
+    "status": "HELD",
+    "used": [
+     "NOTE",
+     "REFERRAL",
+     "DISCHARGE"
+    ],
+    "left_out": []
+   },
+   "teaches": "Now the draft shows both. It stays held: only a person can say which paper is right."
+  },
+  {
+   "name": "4. A question that no paper answers",
+   "question": "What did the MRI show?",
+   "expected": {
+    "status": "REFUSED",
+    "used": [],
+    "left_out": []
+   },
+   "teaches": "It refuses. The MRI was planned, and no result is there. That does not mean that there is none."
+  },
+  {
+   "name": "5. The important paper was never supplied",
+   "question": "Did the patient complete physical therapy?",
+   "missing": [
+    "DISCHARGE"
+   ],
+   "expected": {
+    "status": "READY",
+    "used": [
+     "NOTE",
+     "REFERRAL"
+    ],
+    "left_out": []
+   },
+   "teaches": "This is the failure to remember. The draft is wrong, nothing is held, and no list can show it, because nobody filed the discharge summary."
+  }
+ ],
+ "audit": [
+  {
+   "at": "2027-01-04T14:00:00Z",
+   "who": "front desk (made up)",
+   "what": "loaded 4 papers"
+  },
+  {
+   "at": "2027-01-04T14:02:00Z",
+   "who": "nurse (made up)",
+   "what": "asked: Did the patient complete physical therapy?"
+  },
+  {
+   "at": "2027-01-04T14:02:01Z",
+   "who": "box",
+   "what": "found NOTE, REFERRAL, DISCHARGE; used NOTE, REFERRAL; left out DISCHARGE"
+  },
+  {
+   "at": "2027-01-04T14:02:01Z",
+   "who": "box",
+   "what": "held: NOTE and DISCHARGE disagree"
+  },
+  {
+   "at": "2027-01-04T14:06:00Z",
+   "who": "physician (made up)",
+   "what": "put DISCHARGE back"
+  },
+  {
+   "at": "2027-01-04T14:09:00Z",
+   "who": "physician (made up)",
+   "what": "rejected the draft: therapy was not completed, therapist called"
+  }
+ ],
+ "audit_fingerprint": "933678d9b1bd1e0e746496fa49b69d78d07f0c282e533d137ee4df368ad61224"
+}

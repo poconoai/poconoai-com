@@ -696,6 +696,57 @@ def seller(browser, base):
     ctx.close()
 
 
+def engineering(browser, base):
+    """W-572 and after: a technical reader finds every way out, what was tested and what depends on settings."""
+    ctx, page, out = visitor(browser, base, 360, 740)
+    page.goto(base + "/how-it-works.html#data-flow")
+    t = page.inner_text("#data-flow")
+    want(page.locator("#data-flow tbody tr").count() == 20 and all(w in t for w in ("Epic", "MyChart", "Reminder texts", "Web search", "Notices on a phone", "Payments", "Help from Pocono AI", "Updates", "Backups", "exported", "One switch stands above them all")), "engineering: six steps of normal work and fourteen ways out, as the software itself lists them")
+    want(page.locator("#data-flow table").nth(1).locator("tbody tr").evaluate_all("r => r.every(x => x.querySelectorAll('td').length === 4 && [...x.querySelectorAll('td')].every(d => d.innerText.trim().length > 1))"), "engineering: each way out names what moves, who switches it on and how far it is tested")
+    want(page.evaluate("document.documentElement.scrollWidth - innerWidth") <= 1, "engineering: it fits a phone")
+    page.goto(base + "/trust.html")
+    t = page.inner_text("main")
+    bad = [w for w in ("structurally cannot receive", "No transmission to intercept", "No remote server to breach", "eliminates the transmission entirely", "Data Never Leaves", "hobby project", "24 Experts", "Simulated Verdict") if w.lower() in t.lower()]
+    want(not bad and page.locator('main a[href="/how-it-works.html#data-flow"]').count() >= 1, f"engineering: the trust page makes no absolute promise and leads to the list {bad}")
+    # W-573: the exercise gives the same results in the browser as on the command line, a changed line is noticed, and it says what it is not
+    ctx2, page2, out2 = visitor(browser, base, 360, 740)
+    page2.goto(base + "/evidence-exercise.html")
+    page2.click("#ex-run")
+    page2.wait_for_timeout(400)
+    want("5 of 5 came out as expected" in page2.inner_text("#ex-sum"), "exercise: five of five come out as expected")
+    t = page2.inner_text("main")
+    want(all(w in t for w in ("Refused: nothing answers this", "Held: two papers disagree", "it is not the Sentinel Node", "never supplied", "What this cannot prove")), "exercise: an answer, a refusal, a conflict, a missing paper, and what it is not")
+    page2.click("#ex-check")
+    page2.wait_for_timeout(300)
+    want("All 6 lines match" in page2.inner_text("#ex-chain"), "exercise: the fingerprints match the published one")
+    page2.click("#ex-cheat")
+    page2.wait_for_timeout(300)
+    want("do not match from line 6" in page2.inner_text("#ex-chain"), "exercise: a changed line is noticed")
+    ctx2.close()
+    import subprocess
+    r = subprocess.run(["node", str(SITE / "evidence-exercise.js")], capture_output=True, text=True)
+    want(r.returncode == 0 and r.stdout.count("as expected") == 6 and "DIFFERENT" not in r.stdout, "exercise: the same on the command line")
+    page.goto(base + "/medical-interoperability.html#how-far")
+    t = page.inner_text("#how-far")
+    want(page.locator("#how-far table").first.locator("tbody tr").count() == 5 and t.count("Not yet") >= 8 and "Not built" in t and "unverified" in t, "connections: stand-in, test area, practice and real use are kept apart, in both directions")
+    want("No hospital, practice or company has switched on access" in t, "connections: nobody is said to have access who has not confirmed it")
+    page.goto(base + "/deployment-guide.html#drills")
+    t = page.inner_text("#drills")
+    want(t.count("Planned") == 3 and "95 mg/dL" in t and "made-up practice" in t and "not appliance hardware" in t, "drills: what ran, on what, checked how, and three that are only planned")
+    want("did not notice" in t and "not released yet" in t, "drills: the mistake that the drill found is there")
+    import csv
+    rows = list(csv.DictReader(open(SITE / "pilot-example.csv", encoding="utf-8")))
+    counted = [r for r in rows if r["counts"] == "yes"]
+    usable = [r for r in counted if r["reader_1"] in ("kept", "small")]
+    page.goto(base + "/pilot-evidence-framework.html#method")
+    t = page.inner_text("#method")
+    share = f"{round(100 * len(usable) / len(counted))}%"
+    want(f"{len(usable)} of {len(counted)}" in t and share in t, f"method: the figure on the page is what the list gives ({len(usable)} of {len(counted)}, {share})")
+    want("discharge summary" in rows[10]["note"] and "draft 11" in t and "invented drafts" in t, "method: the failure can be found in the list, and the example is called invented")
+    # ENGINEERING
+    ctx.close()
+
+
 def outages(browser, base):
     """Outside services do not answer in any of these visits (every request that leaves is refused)."""
     ctx, page, out = visitor(browser, base, 390, 844)
@@ -746,6 +797,7 @@ def main():
         cost(b, base)
         writing(b, base)
         seller(b, base)
+        engineering(b, base)
         outages(b, base)
         b.close()
     srv.shutdown()

@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en"><!-- v571 2026-12-31 practise_first-full-site-stamp -->
+<html lang="en"><!-- v576 2026-12-31 pilot_method-full-site-stamp -->
 <head>
 <meta charset="UTF-8">
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
@@ -37,10 +37,10 @@
 <link rel="sitemap" type="application/xml" href="/sitemap.xml">
 <link rel="canonical" href="https://poconoai.com/deployment-guide.html">
 
-<link rel="stylesheet" href="styles.css?v=571">
-  <link rel="stylesheet" href="/site-components.css?v=571">
-<link rel="stylesheet" href="nav-v2026.css?v=571">
-<link rel="stylesheet" href="brand-v292.css?v=571">
+<link rel="stylesheet" href="styles.css?v=576">
+  <link rel="stylesheet" href="/site-components.css?v=576">
+<link rel="stylesheet" href="nav-v2026.css?v=576">
+<link rel="stylesheet" href="brand-v292.css?v=576">
 
 <script type="application/ld+json">
 {
@@ -294,7 +294,7 @@
 <header role="banner">
   <div class="header-inner">
     <a href="/" class="logo" aria-label="Pocono AI Home">
-      <img src="/logo.svg?v=571" alt="" width="36" height="36" decoding="async" loading="eager" aria-hidden="true" style="display:inline-block;">
+      <img src="/logo.svg?v=576" alt="" width="36" height="36" decoding="async" loading="eager" aria-hidden="true" style="display:inline-block;">
       Pocono <span>AI</span>
     </a>
     <nav id="desktop-nav" aria-label="Main navigation">
@@ -749,6 +749,30 @@
     </div>
   </section>
 
+<style>
+.fl { max-width: 1040px; margin: 0 auto; padding: 28px 20px; color: #c8d8e4; line-height: 1.6; scroll-margin-top: 90px; }
+.fl h2 { margin: 0 0 10px; padding: 0; border: 0; color: #fff; font-size: 1.5rem; } .fl h3 { margin: 22px 0 8px; color: #fff; font-size: 1.1875rem; } .fl strong { color: #fff; } .fl a { color: #7fd6ff; }
+.fl table { width: 100%; border-collapse: collapse; } .fl th, .fl td { padding: 10px 12px 10px 0; border-top: 1px solid rgba(255,255,255,0.16); text-align: left; vertical-align: top; color: #c8d8e4; background: none; } .fl th { color: #fff; } .fl .y { color: #86efac; font-weight: 700; } .fl .n { color: #ffd79a; font-weight: 700; }
+@media (max-width: 760px) { main .fl table, .fl tbody, .fl tr, .fl td, .fl tbody th { display: block; } .fl thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); } .fl td { border-top: 0; padding: 2px 0 6px; } .fl td[data-l]::before { content: attr(data-l) ": "; color: #fff; font-weight: 700; } }
+</style>
+<!-- W-575 (2026-12-31): drills, with what was not run -->
+<section class="fl" id="drills" aria-labelledby="drills-h">
+  <h2 id="drills-h">Drills: what we ran, and what we only plan</h2>
+  <p>Run on December 31, 2026, on a shared development computer, with a made-up practice: three members of staff, two patients, one guardian. It was not appliance hardware, the database was SQLite, and two software libraries were replaced by small stand-ins of our own. The times say something about this toy, not about your box.</p>
+<table><thead><tr><th scope="col">Drill</th><th scope="col">Result</th><th scope="col">Time</th><th scope="col">How it was checked</th></tr></thead><tbody>
+  <tr><th scope="row">Make a backup and restore it elsewhere</th><td data-l="Result"><span class="y">Passed, after a repair</span></td><td data-l="Time">Backup under 1 second; restored box answering in 3 seconds</td><td data-l="How it was checked">All 117 tables of the chart compared row by row: no difference. Then we opened the restored box, signed in as the made-up patient, and read the corrected result, 95 mg/dL. A result that the practice had not released stayed hidden.</td></tr>
+  <tr><th scope="row">A backup with a changed byte, or without the chart</th><td data-l="Result"><span class="y">Refused</span></td><td data-l="Time">&mdash;</td><td data-l="How it was checked">The check says &ldquo;fail&rdquo; and names what is missing</td></tr>
+  <tr><th scope="row">An update with a wrong signature, a wrong checksum, an unknown key or an older version</th><td data-l="Result"><span class="y">Refused</span></td><td data-l="Time">&mdash;</td><td data-l="How it was checked">Automatic tests of the signature check</td></tr>
+  <tr><th scope="row">Going back to the version before</th><td data-l="Result"><span class="y">Partly</span></td><td data-l="Time">&mdash;</td><td data-l="How it was checked">Automatic tests of the steps: the old package is kept, and a failure does not stop the box. Not run on a real installation.</td></tr>
+  <tr><th scope="row">Installing on a new box</th><td data-l="Result"><span class="n">Planned</span></td><td data-l="Time">Not measured</td><td data-l="How it was checked">&mdash;</td></tr>
+  <tr><th scope="row">Restore on appliance hardware, with PostgreSQL</th><td data-l="Result"><span class="n">Planned</span></td><td data-l="Time">Not measured</td><td data-l="How it was checked">&mdash;</td></tr>
+  <tr><th scope="row">Losing power in the middle of the work</th><td data-l="Result"><span class="n">Planned</span></td><td data-l="Time">Not measured</td><td data-l="How it was checked">&mdash;</td></tr>
+</tbody></table>
+  <h3>What the restore drill found</h3>
+  <p><strong>A gap of our own.</strong> The box has two ways to make a backup. One of them, a page for administrators, did not take every kind of record with it, and its own check did not notice. The other one, the command for scheduled backups, was not affected. No real record was involved. The repair is written and tested, and it waits for review. It is not released yet.</p>
+  <p><strong>Do you run a box today?</strong> Make your backup with the command <code>sudo sentinel-node backup</code>, and <a href="/contact.html">write to us</a>.</p>
+  <p>That is what a drill is for. A backup that nobody has restored is a hope.</p>
+</section>
 </main>
 
 
@@ -981,17 +1005,17 @@
 
     <div style="border-top:1px solid rgba(255,255,255,0.07);padding-top:20px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;">
       <p style="margin:0;font-size:0.93em;">&copy; 2026 Pocono AI, LLC &nbsp;&#183;&nbsp; Easton, PA &nbsp;&#183;&nbsp; <a href="mailto:marcus@poconoai.com" style="color:#8899aa;text-decoration:underline;">marcus@poconoai.com</a> &nbsp;&#183;&nbsp; <a href="tel:+15705340602" style="color:#8899aa;text-decoration:underline;">(570) 534-0602</a></p>
-      <p style="margin:0;font-size:0.93em;"><a href="/audit.html" style="color:#5dade2;text-decoration:none;">Transparency v571</a></p>
+      <p style="margin:0;font-size:0.93em;"><a href="/audit.html" style="color:#5dade2;text-decoration:none;">Transparency v576</a></p>
     </div>
   </div>
 </footer>
-<script src="/search.js?v=571" defer></script>
-<script src="/live-demo.js?v=571" defer></script>
+<script src="/search.js?v=576" defer></script>
+<script src="/live-demo.js?v=576" defer></script>
 <!-- /INCLUDE:FOOTER -->
 
 
-<script src="nav.js?v=571" defer></script>
-<script src="pilot-cta.js?v=571" defer></script>
+<script src="nav.js?v=576" defer></script>
+<script src="pilot-cta.js?v=576" defer></script>
 
 </body>
 </html>

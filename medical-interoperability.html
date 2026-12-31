@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en"><!-- v571 2026-12-31 practise_first-full-site-stamp --><!-- v438 2026-12-15 medical interoperability evidence (4.23.211); correction: approval scope fixed in 4.23.213 -->
+<html lang="en"><!-- v576 2026-12-31 pilot_method-full-site-stamp --><!-- v438 2026-12-15 medical interoperability evidence (4.23.211); correction: approval scope fixed in 4.23.213 -->
 <head>
 <meta charset="UTF-8">
 <meta name="referrer" content="strict-origin-when-cross-origin">
@@ -16,9 +16,9 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Medical Edition: records in, records out | Pocono AI">
 <meta name="twitter:description" content="Records in from Epic, records out over FHIR, tested on synthetic patients.">
-<link rel="stylesheet" href="styles.css?v=571">
-<link rel="stylesheet" href="nav-v2026.css?v=571">
-<link rel="stylesheet" href="brand-v292.css?v=571">
+<link rel="stylesheet" href="styles.css?v=576">
+<link rel="stylesheet" href="nav-v2026.css?v=576">
+<link rel="stylesheet" href="brand-v292.css?v=576">
 <link rel="canonical" href="https://poconoai.com/medical-interoperability.html">
 <script type="application/ld+json">
 {
@@ -168,7 +168,7 @@
 <header role="banner">
   <div class="header-inner">
     <a href="/" class="logo" aria-label="Pocono AI Home">
-      <img src="/logo.svg?v=571" alt="" width="36" height="36" decoding="async" loading="eager" aria-hidden="true" style="display:inline-block;">
+      <img src="/logo.svg?v=576" alt="" width="36" height="36" decoding="async" loading="eager" aria-hidden="true" style="display:inline-block;">
       Pocono <span>AI</span>
     </a>
     <nav id="desktop-nav" aria-label="Main navigation">
@@ -427,6 +427,7 @@
     <div class="er-cta-row">
       <a class="er-btn er-btn--primary" href="#mychart">See the MyChart test</a>
       <a class="er-btn er-btn--ghost" href="#evidence">Earlier test results</a>
+      <a class="er-btn er-btn--ghost" href="#how-far">How far each connection has come</a>
       <a class="er-btn er-btn--ghost" href="#not-yet">What is not done yet</a>
       <a class="er-btn er-btn--ghost" href="contact.html#pilot">Request a Pilot</a>
     </div>
@@ -505,6 +506,42 @@
   </div>
 </section>
 
+<style>
+.fl { max-width: 1040px; margin: 0 auto; padding: 28px 20px; color: #c8d8e4; line-height: 1.6; scroll-margin-top: 90px; }
+.fl h2 { margin: 0 0 10px; padding: 0; border: 0; color: #fff; font-size: 1.5rem; } .fl h3 { margin: 22px 0 8px; color: #fff; font-size: 1.1875rem; } .fl strong { color: #fff; } .fl a { color: #7fd6ff; }
+.fl table { width: 100%; border-collapse: collapse; } .fl th, .fl td { padding: 10px 12px 10px 0; border-top: 1px solid rgba(255,255,255,0.16); text-align: left; vertical-align: top; color: #c8d8e4; background: none; } .fl th { color: #fff; } .fl .y { color: #86efac; font-weight: 700; } .fl .n { color: #ffd79a; font-weight: 700; }
+@media (max-width: 760px) { main .fl table, .fl tbody, .fl tr, .fl td, .fl tbody th { display: block; } .fl thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); } .fl td { border-top: 0; padding: 2px 0 6px; } .fl td[data-l]::before { content: attr(data-l) ": "; color: #fff; font-weight: 700; } }
+</style>
+<!-- W-574 (2026-12-31): four steps that are easy to confuse -->
+<section class="fl" id="how-far" aria-labelledby="how-far-h">
+  <h2 id="how-far-h">How far each connection has come</h2>
+  <p>A test with a stand-in is not a test with Epic. A test in Epic&rsquo;s public test area is not a connection to your hospital. So we keep four steps apart.</p>
+<table><thead><tr><th scope="col"></th><th scope="col">1. Our own stand-in</th><th scope="col">2. Epic&rsquo;s public test area</th><th scope="col">3. Switched on in a practice</th><th scope="col">4. Seen working with real patients</th></tr></thead><tbody>
+  <tr><th scope="row">Records in, from a patient&rsquo;s MyChart</th><td data-l="1. Our own stand-in"><span class="y">Done</span></td><td data-l="2. Epic&rsquo;s public test area"><span class="y">Done</span>, December 25, 2026, one made-up patient</td><td data-l="3. Switched on in a practice"><span class="n">Not yet</span></td><td data-l="4. Seen working with real patients"><span class="n">Not yet</span></td></tr>
+  <tr><th scope="row">Records in, from a practice&rsquo;s Epic</th><td data-l="1. Our own stand-in"><span class="y">Done</span></td><td data-l="2. Epic&rsquo;s public test area"><span class="n">Not yet</span></td><td data-l="3. Switched on in a practice"><span class="n">Not yet</span></td><td data-l="4. Seen working with real patients"><span class="n">Not yet</span></td></tr>
+  <tr><th scope="row">Records out, to apps that the practice allows (FHIR)</th><td data-l="1. Our own stand-in"><span class="y">Done</span>, with made-up patients</td><td data-l="2. Epic&rsquo;s public test area"><span class="n">Not yet</span></td><td data-l="3. Switched on in a practice"><span class="n">Not yet</span></td><td data-l="4. Seen working with real patients"><span class="n">Not yet</span></td></tr>
+  <tr><th scope="row">Everything out at once (Bulk Data)</th><td data-l="1. Our own stand-in"><span class="y">Done</span>, with made-up patients</td><td data-l="2. Epic&rsquo;s public test area"><span class="n">Not yet</span></td><td data-l="3. Switched on in a practice"><span class="n">Not yet</span></td><td data-l="4. Seen working with real patients"><span class="n">Not yet</span></td></tr>
+  <tr><th scope="row">Records back into Epic</th><td data-l="1. Our own stand-in"><strong>Not built.</strong> The box writes nothing into Epic.</td><td data-l="2. Epic&rsquo;s public test area">&mdash;</td><td data-l="3. Switched on in a practice">&mdash;</td><td data-l="4. Seen working with real patients">&mdash;</td></tr>
+</tbody></table>
+  <h3>What it reads, and what it does with it</h3>
+<table><thead><tr><th scope="col">Kind of record</th><th scope="col">Comes in</th><th scope="col">What happens to it</th></tr></thead><tbody>
+  <tr><th scope="row">Allergies, problems, vaccinations, vital signs</th><td data-l="Comes in">Yes</td><td data-l="What happens to it">A person sees each one and approves it before it is filed</td></tr>
+  <tr><th scope="row">Lab results and reports</th><td data-l="Comes in">Yes, on a page of their own</td><td data-l="What happens to it">A clinician approves them. A value without a unit and an empty report are not filed, and the page says so.</td></tr>
+  <tr><th scope="row">Medication orders</th><td data-l="Comes in">They are shown</td><td data-l="What happens to it">They are not filed. A clinician compares them by hand.</td></tr>
+  <tr><th scope="row">Visit notes, letters, pictures</th><td data-l="Comes in">No</td><td data-l="What happens to it">They stay in the other system. Ask for them as PDF.</td></tr>
+</tbody></table>
+  <h3>When something goes wrong</h3>
+  <ul>
+    <li><strong>The way to the internet is closed, or nobody has connected it:</strong> nothing is asked for, and the page says why.</li>
+    <li><strong>The other server refuses or does not answer:</strong> the page says so in words. Nothing is filed.</li>
+    <li><strong>It breaks half-way through filing:</strong> nothing of that page is filed.</li>
+    <li><strong>The same record comes twice:</strong> it is marked &ldquo;already here&rdquo;.</li>
+  </ul>
+  <h3>One record in, one record out</h3>
+  <p><strong>In:</strong> on December 25, 2026, a made-up patient signed in at Epic&rsquo;s public test area. A problem, a medication, a vaccination and 338 vital signs came into a test chart. Of three lab reports, one could be filed, since A-452. The other two could not: one value had no unit, and one report was empty. <a href="#evidence">The tests</a></p>
+  <p><strong>Out:</strong> an app read a made-up patient&rsquo;s chart through FHIR in automatic tests. <strong>No outside app has read anything yet.</strong> That step is unverified.</p>
+  <p>No hospital, practice or company has switched on access with us. If one does, we will name it only when it says so itself.</p>
+</section>
 <section class="er-section" id="not-yet">
   <div class="er-wrap">
     <span class="er-label">Said plainly</span>
@@ -711,15 +748,15 @@
 
     <div style="border-top:1px solid rgba(255,255,255,0.07);padding-top:20px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;">
       <p style="margin:0;font-size:0.93em;">&copy; 2026 Pocono AI, LLC &nbsp;&#183;&nbsp; Easton, PA &nbsp;&#183;&nbsp; <a href="mailto:marcus@poconoai.com" style="color:#8899aa;text-decoration:underline;">marcus@poconoai.com</a> &nbsp;&#183;&nbsp; <a href="tel:+15705340602" style="color:#8899aa;text-decoration:underline;">(570) 534-0602</a></p>
-      <p style="margin:0;font-size:0.93em;"><a href="/audit.html" style="color:#5dade2;text-decoration:none;">Transparency v571</a></p>
+      <p style="margin:0;font-size:0.93em;"><a href="/audit.html" style="color:#5dade2;text-decoration:none;">Transparency v576</a></p>
     </div>
   </div>
 </footer>
-<script src="/search.js?v=571" defer></script>
-<script src="/live-demo.js?v=571" defer></script>
+<script src="/search.js?v=576" defer></script>
+<script src="/live-demo.js?v=576" defer></script>
 <!-- /INCLUDE:FOOTER -->
 
-<script src="nav.js?v=571" defer></script>
-<script src="pilot-cta.js?v=571" defer></script>
+<script src="nav.js?v=576" defer></script>
+<script src="pilot-cta.js?v=576" defer></script>
 </body>
 </html>
