@@ -109,7 +109,7 @@ def links():
             bad.setdefault(f"{h}: no such file", []).append(str(f.relative_to(SITE)))
         elif u.fragment and to.suffix == ".html" and not u.fragment.startswith(("/", ":~:")):
             text, ids = ids_of(to)
-            if unquote(u.fragment) not in ids and u.fragment != "top" and not re.search(r"""['"]%s['"]""" % re.escape(u.fragment), text):
+            if unquote(u.fragment) not in ids and u.fragment != "top" and not (re.fullmatch(r"t=[0-9.]+", u.fragment) and "#t=(" in text) and not re.search(r"""['"]%s['"]""" % re.escape(u.fragment), text):
                 bad.setdefault(f"{h}: no such place on that page", []).append(str(f.relative_to(SITE)))
     for k, v in sorted(bad.items()):
         trouble.append(f"{k} (from {len(v)}: {', '.join(v[:3])})")
@@ -769,6 +769,48 @@ def engineering(browser, base):
     rows = page.locator("#next tbody tr")
     want(rows.count() == 4 and all(all(c.strip() for c in rows.nth(i).locator("td").all_inner_texts()) for i in range(4)), "investors: four next steps, each with what it shows, its proof, a person and a way to fail")
     want("None of these has happened" in page.inner_text("#next") and "\u2713" not in page.inner_text(".uof-list"), "investors: nothing planned looks done")
+    # W-580: the patient film starts only when somebody presses play, and nothing is lost without it
+    ctx3, page3, out3 = visitor(browser, base, 360, 740)
+    media = []
+    page3.on("request", lambda r: media.append(r.url) if r.url.endswith(".mp4") else None)
+    page3.goto(base + "/patients.html#film")
+    page3.wait_for_timeout(500)
+    v = page3.locator("#film video")
+    want(not media and v.get_attribute("autoplay") is None and v.get_attribute("controls") is not None, "film: not a byte of it is loaded before somebody presses play")
+    page3.locator("#film summary").focus()
+    page3.keyboard.press("Enter")
+    t = page3.inner_text("#film")
+    vtt = (SITE / "assets/media/who-can-see-my-results-36s.vtt").read_text(encoding="utf-8")
+    said = " ".join(l for l in vtt.split("\n") if l and "-->" not in l and l != "WEBVTT")
+    plain = lambda x: "".join(c for c in x.lower() if c.isalnum())
+    want(all(plain(p) in plain(t) for p in said.split(". ")), "film: every sentence of the film stands on the page, opened by keyboard")
+    want(page3.locator("#film ol li").count() == 4 and all(i.get_attribute("alt") for i in page3.locator("#film ol img").all()), "film: four steps with pictures that have a description")
+    v.evaluate("v => { v.muted = true; return v.play(); }")
+    page3.wait_for_timeout(1500)
+    want(v.evaluate("v => v.currentTime > 0.3 && v.videoWidth === 720 && Math.round(v.duration) === 36"), "film: it plays, and it is 36 seconds long")
+    ctx3.close()
+    # W-581: the 20-second films are easy to find, and the long one opens at the job
+    page.goto(base + "/videos.html#twenty-seconds")
+    want(page.locator("#twenty-seconds video").count() == 2 and all(v.get_attribute("preload") == "none" and v.get_attribute("autoplay") is None for v in page.locator("#twenty-seconds video").all()), "films: two short ones on the films page, and none starts by itself")
+    for q in page.locator("#twenty-seconds summary").all():
+        q.click()
+    t = page.inner_text("#twenty-seconds")
+    want("discharge summary" in t and "physician" in t and "Section 12" in t and "attorney" in t, "films: what was missing and who decided can be read")
+    page.goto(base + "/for-physicians.html")
+    page.click('.dc-more a[href="#medical-video"]')
+    want("#medical-video" in page.url and page.locator("#medical-video").is_visible(), "films: the physician's example leads to its film")
+    page.goto(base + "/what-got-left-out.html#t=130")
+    want(page.evaluate("() => { const v = document.querySelector('#film video'); return v.controls && document.querySelector('.wg-cover').hidden; }"), "films: a link to a time takes the cover away and shows the player")
+    # W-582: nobody promises without "by default" that data can never leave
+    loose = []
+    for f in sorted(SITE.glob("*.html")):
+        if f.name in ("audit.html", "transparency.html") or "v38" in f.name:
+            continue
+        for m in re.finditer(r"(?i)(no (PHI|data|client data)|zero data|nothing|records never|data never) leaves? (your|the) (building|office|practice)", f.read_text(encoding="utf-8")):
+            near = f.read_text(encoding="utf-8")[max(0, m.start() - 90):m.end() + 60].lower()
+            if not any(w in near for w in ("default", "as installed", "while it", "at this step", "switches it on")):
+                loose.append((f.name, m.group(0)))
+    want(not loose, f"promises: nothing says without a condition that data never leaves ({loose[:4]})")
     # ENGINEERING
     ctx.close()
 
