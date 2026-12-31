@@ -475,6 +475,45 @@ def light(browser, base):
     ctx.close()
 
 
+LOST = (("/patient-portal-login.html", "/patients.html", "a patient with an old link"), ("/pricing-2025.html", "/pricing.html", "a buyer with a stale bookmark"),
+        ("/partner-program/msp.html", "/channel-partners.html", "a seller"), ("/technical-documentation", "/documentation-hub/technical/", "an engineer"),
+        ("/investor-deck.pdf", "/investors", "an investor"), ("/academic-partnerships", "/partners.html", "a researcher"))
+
+
+def rescue(browser, base):
+    """W-558: from a page that does not exist, a search without answers, and a computer without a mail program, each
+    visitor gets back to the task. Codes and names in a failed address go nowhere."""
+    for wrong, right, who in LOST:
+        ctx, page, out = visitor(browser, base, 360, 740)
+        page.route("**" + wrong + "*", lambda r: r.fulfill(status=404, content_type="text/html", body=(SITE / "404.html").read_text(encoding="utf-8")))
+        page.goto(base + wrong + "?code=ZX81-SECRET&name=Jane")
+        page.wait_for_timeout(700)
+        want("This page is not here" in page.inner_text("h1"), f"{who}: is told that the page is not here")
+        ways = page.locator("main .nh li a").evaluate_all("a => a.map(x => x.getAttribute('href'))")
+        want(any(w.startswith(right) for w in ways), f"{who}: finds {right} on that page ({ways[:4]})")
+        mail = page.get_attribute("#report-broken-link", "href")
+        want("SECRET" not in mail and "Jane" not in mail and "ZX81" not in mail, f"{who}: the message about the broken link carries no code and no name")
+        page.locator(f'main .nh li a[href^="{right}"]').first.click()
+        page.wait_for_timeout(400)
+        want(page.locator("h1").first.is_visible() and "not here" not in page.inner_text("h1"), f"{who}: is back on a real page")
+        ctx.close()
+    ctx, page, out = visitor(browser, base, 360, 740, js=False)
+    page.goto(base + "/404.html")
+    want(page.locator("main .nh li a:visible").count() == 8, "the page 'not here' offers eight ways on without JavaScript")
+    ctx.close()
+    ctx, page, out = visitor(browser, base, 360, 740)
+    page.goto(base + "/")
+    page.locator("[data-search-open]").first.click()
+    page.fill(".pa-search-input", "zzqqxx")
+    page.wait_for_timeout(300)
+    page.locator(".pa-search-empty a", has_text="Help for patients").click()
+    page.wait_for_timeout(400)
+    want(at(page, base).startswith("/patients.html"), "a search without answers leads on to help for patients")
+    page.goto(base + "/patients.html#an-old-part")
+    want(page.locator("h1").is_visible() and page.evaluate("scrollY") < 50, "a link to a part that is gone opens the top of the page")
+    ctx.close()
+
+
 def outages(browser, base):
     """Outside services do not answer in any of these visits (every request that leaves is refused)."""
     ctx, page, out = visitor(browser, base, 390, 844)
@@ -518,6 +557,7 @@ def main():
         low_vision(b, base)
         read_aloud(b, base)
         light(b, base)
+        rescue(b, base)
         outages(b, base)
         b.close()
     srv.shutdown()

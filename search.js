@@ -172,6 +172,12 @@
     return scored.slice(0,MAX_RESULTS).map(function(x){return x[1];});
   }
 
+  /* W-558: nobody is left at a dead end */
+  var ROUTES=[["/patients.html","Help for patients"],["/solutions.html#products","All products"],["/pricing.html","Pricing"],["/contact.html","Contact"],["/sitemap.html","Every page"]]
+    .map(function(r){ return '<a href="'+r[0]+'" style="color:#00c2a8;display:inline-block;padding:10px 8px;">'+r[1]+'</a>'; }).join(" ");
+  /* the page "Not here" asks for the pages that sound like the address that failed */
+  window.poconoFind=function(q,cb){ ensureIndex(function(){ cb(search(q).slice(0,3).map(function(it){ return {title:it.title,url:hrefFor(it.url)}; })); }); };
+
   /* ---------- suggested when empty ---------- */
   // 2026-12-09: the contractors page and Founder Mode join the suggestions shown before anything is typed.
   var SUGGEST = ["solutions.html","for-physicians.html","for-attorneys.html","for-contractors.html",
@@ -254,7 +260,7 @@
     var items=search(q);
     if(!items.length){
       resultsEl.innerHTML='<div class="pa-search-empty">No results for <strong>'+esc(q)+'</strong>.<br>'+
-        'Try fewer or different words \u2014 or browse the <a href="/documentation-hub/" style="color:#00c2a8;">Documentation Hub</a>.</div>';
+        'Try fewer or different words. Or go to:<br>'+ROUTES+'</div>';
       opts=[]; active=-1; announce("No results"); inputEl.setAttribute("aria-expanded","false"); return;
     }
     groupRows(items); inputEl.setAttribute("aria-expanded","true");

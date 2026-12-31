@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en"><!-- v557 2026-12-30 lighter_pages-full-site-stamp -->
+<html lang="en"><!-- v558 2026-12-30 no_dead_ends-full-site-stamp -->
 <head>
     <meta charset="UTF-8">
     <meta name="referrer" content="strict-origin-when-cross-origin">
@@ -31,11 +31,11 @@
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
-<link rel="alternate icon" href="/favicon.ico"><link rel="stylesheet" href="/styles.css?v=557">
-  <link rel="stylesheet" href="/site-components.css?v=557">
+<link rel="alternate icon" href="/favicon.ico"><link rel="stylesheet" href="/styles.css?v=558">
+  <link rel="stylesheet" href="/site-components.css?v=558">
     
-<link rel="stylesheet" href="/nav-v2026.css?v=557">
-<link rel="stylesheet" href="/brand-v292.css?v=557">
+<link rel="stylesheet" href="/nav-v2026.css?v=558">
+<link rel="stylesheet" href="/brand-v292.css?v=558">
 <script>
 // Pocono AI v169 — Zero-flash banner dismissal.
 // Strategy: inject <style> tag synchronously BEFORE banner HTML parses,
@@ -141,7 +141,7 @@
 <header role="banner">
   <div class="header-inner">
     <a href="/" class="logo" aria-label="Pocono AI Home">
-      <img src="/logo.svg?v=557" alt="" width="36" height="36" decoding="async" loading="eager" aria-hidden="true" style="display:inline-block;">
+      <img src="/logo.svg?v=558" alt="" width="36" height="36" decoding="async" loading="eager" aria-hidden="true" style="display:inline-block;">
       Pocono <span>AI</span>
     </a>
     <nav id="desktop-nav" aria-label="Main navigation">
@@ -412,60 +412,58 @@
 
 <main id="main-content" tabindex="-1">
 <span id="main" aria-hidden="true"></span>
-    <section class="page-hero" style="min-height:60vh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:60px 20px;">
-        <span style="color:var(--teal);font-size:5em;font-weight:800;line-height:1;display:block;margin-bottom:16px;">404</span>
-        <span class="page-eyebrow">Page Not Found</span>
-        <div class="sentinel-lockup" aria-label="Sentinel Node — Page Not Found" style="margin-bottom:18px;">
-  <svg class="sentinel-lockup-mark" viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
-          <!-- v311b: rotated diamond + C-curve loop + summit dot. Inherits currentColor from CSS context. -->
-          <g transform="rotate(45 32 32)">
-            <rect x="12" y="12" width="40" height="40" rx="8" ry="8"/>
-            <path d="M43 22 L26 22 A6 6 0 0 0 20 28 L20 36 A6 6 0 0 0 26 42 L41 42"/>
-          </g>
-          <circle cx="32" cy="9" r="3" fill="currentColor" stroke="none"/>
-        </svg>
-  <div class="sentinel-lockup-rule"></div>
-  <div class="sentinel-lockup-text">
-    <span class="sentinel-lockup-name">Sentinel Node</span>
-    <span class="sentinel-lockup-tag">Page Not Found</span>
+<style>
+  .nh { max-width: 760px; margin: 0 auto; padding: 44px 20px 56px; }
+  .nh h1 { margin: 0 0 12px; font-size: clamp(1.7rem, 5vw, 2.4rem); line-height: 1.2; color: #fff; }
+  .nh p { color: #c8d8e4; line-height: 1.6; }
+  .nh h2 { margin: 30px 0 12px; font-size: 1.3125rem; color: #fff; }
+  .nh ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); }
+  .nh li a { display: block; min-height: 48px; box-sizing: border-box; padding: 12px 16px; border: 1px solid rgba(0, 194, 168, 0.5); border-radius: 10px; background: #0a1f2e; color: #c8d8e4; line-height: 1.45; text-decoration: none; }
+  .nh li a:hover, .nh li a:focus-visible { background: #0f3040; }
+  .nh li strong { display: block; color: #fff; }
+</style>
+<div class="nh">
+  <h1>This page is not here.</h1>
+  <p>The address may be old, or have a typing mistake. Nothing is wrong with your computer.</p>
+  <div id="nh-guess" hidden>
+    <h2>Were you looking for one of these?</h2>
+    <ul id="nh-list"></ul>
   </div>
+  <h2>Where do you want to go?</h2>
+  <ul>
+      <li><a href="/patients.html"><strong>I am a patient or family member</strong> Records, results, and who to call. In an emergency, call 911.</a></li>
+      <li><a href="/solutions.html#products"><strong>I am looking for a product</strong> All 35, by kind of work.</a></li>
+      <li><a href="/pricing.html"><strong>I want to know what it costs</strong> Pilots and pricing.</a></li>
+      <li><a href="/channel-partners.html"><strong>I want to sell or install it</strong> For partners.</a></li>
+      <li><a href="/documentation-hub/technical/"><strong>I want to check the engineering</strong> Technical documents.</a></li>
+      <li><a href="/investors.html"><strong>I want to invest</strong> Where the company stands.</a></li>
+      <li><a href="/partners.html"><strong>I want to study it</strong> For universities.</a></li>
+      <li><a href="/"><strong>Take me home</strong> Start again at the first page.</a></li>
+  </ul>
+  <p style="margin-top:24px;"><a href="/sitemap.html">Every page of this site</a>. Or tell us that a link is broken: <a id="report-broken-link" href="mailto:marcus@poconoai.com?subject=Broken%20link%20on%20poconoai.com">marcus@poconoai.com</a>. Please leave out health information and invitation codes.</p>
 </div>
-<h1 style="font-size:clamp(1.6rem,5vw,2.4rem);margin:16px 0 14px;">This page doesn't exist on our server.</h1>
-        <p style="color:var(--light-text);max-width:500px;margin:0 auto 32px;line-height:1.8;font-size:1em;">Which, for a company that keeps everything local and off the cloud, feels oddly on-brand. But you still need to get somewhere useful.</p>
-
-        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;max-width:680px;width:100%;margin-bottom:36px;">
-            <a href="/index.html" class="cta-button" style="text-align:center;">&#8592; Home</a>
-            <a href="/start-here.html" class="cta-button" style="text-align:center;background:var(--ai-blue);">Start Here</a>
-            <a href="/contact.html" class="cta-button" style="text-align:center;">Request Pilot</a>
-            <a href="/sentinel-demo.html" class="cta-button" style="text-align:center;background:#d5a94f;">Sample answers</a>
-            <a href="/sitemap.html" class="cta-button cta-button-light" style="text-align:center;">All Pages</a>
-        </div>
-
-        <div style="background:var(--card-dark);border:1px solid rgba(255,255,255,0.07);border-radius:10px;padding:20px 28px;max-width:500px;width:100%;text-align:left;">
-            <p style="color:var(--muted);font-size:0.8em;text-transform:uppercase;letter-spacing:0.14em;font-weight:700;margin:0 0 10px;">Looking for something specific?</p>
-            <p style="color:var(--light-text);font-size:0.875em;margin:0 0 12px;line-height:1.7;">Email Marcus directly and he'll get you to the right place.</p>
-            <a id="report-broken-link" href="mailto:marcus@poconoai.com?subject=Broken%20Link%20on%20PoconoAI.com" style="color:var(--teal);font-weight:700;font-size:0.875em;text-decoration:none;">marcus@poconoai.com &rarr;</a>
-            <script>
-            (function(){
-              var a = document.getElementById('report-broken-link');
-              if (!a) return;
-              var body = 'Broken link report\n\nBroken URL: ' + window.location.href + '\nReferrer: ' + (document.referrer || '(direct / unknown)') + '\nTime: ' + new Date().toISOString();
-              a.href = 'mailto:marcus@poconoai.com?subject=Broken%20Link%20Report%20%E2%80%94%20PoconoAI.com&body=' + encodeURIComponent(body);
-            })();
-            </script>
-        </div>
-    </section>
-
-        <section class="trust-badges-section" aria-label="Built on enterprise infrastructure">
-            <p class="trust-badges-eyebrow">Built on enterprise infrastructure</p>
-            <div class="trust-badges-row">
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 32" width="120" height="32" role="img" aria-label="Dell" class="badge-svg"><text x="60" y="24" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Arial,sans-serif" font-weight="800" font-size="22" letter-spacing="3" fill="currentColor">DELL</text></svg>
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 32" width="150" height="32" role="img" aria-label="NVIDIA" class="badge-svg"><text x="75" y="24" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Arial,sans-serif" font-weight="800" font-size="22" letter-spacing="3" fill="currentColor">NVIDIA</text></svg>
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 32" width="150" height="32" role="img" aria-label="Qdrant" class="badge-svg"><text x="75" y="24" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Arial,sans-serif" font-weight="800" font-size="22" letter-spacing="2" fill="currentColor">Qdrant</text></svg>
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 32" width="150" height="32" role="img" aria-label="Ollama" class="badge-svg"><text x="75" y="24" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Arial,sans-serif" font-weight="800" font-size="22" letter-spacing="2" fill="currentColor">Ollama</text></svg>
-            </div>
-        </section>
-
+<script>
+(function () {
+  // Only the plain words of the address are used. Numbers, codes and everything after "?" or "#" stay out, also of the e-mail.
+  var words = decodeURIComponent(location.pathname.replace(/%(?![0-9a-f]{2})/gi, ' ')).replace(/\.(html?|php|aspx?)$/i, '').split('/').filter(Boolean).pop() || '';
+  words = words.split(/[^A-Za-z]+/).filter(function (w) { return w.length > 2 && w.length < 20; }).slice(0, 5).join(' ');
+  var a = document.getElementById('report-broken-link');
+  a.href = 'mailto:marcus@poconoai.com?subject=' + encodeURIComponent('Broken link on poconoai.com') + '&body=' + encodeURIComponent('A page is missing. Its address had the words: ' + (words || '(none)') + '\n\nI came from: ');
+  function guess() {
+    if (!words || !window.poconoFind) return;
+    window.poconoFind(words, function (found) {
+      if (!found.length) return;
+      var list = document.getElementById('nh-list');
+      found.forEach(function (f) {
+        var li = document.createElement('li'), l = document.createElement('a'), b = document.createElement('strong');
+        l.href = f.url; b.textContent = f.title; l.appendChild(b); li.appendChild(l); list.appendChild(li);
+      });
+      document.getElementById('nh-guess').hidden = false;
+    });
+  }
+  if (document.readyState === 'complete') guess(); else addEventListener('load', guess);
+})();
+</script>
 </main>
 
 <footer role="contentinfo" style="background:#051622;border-top:1px solid rgba(255,255,255,0.08);padding:40px 24px 28px;font-size:0.875em;color:#8899aa;">
@@ -562,13 +560,13 @@
     </div>
     <div style="border-top:1px solid rgba(255,255,255,0.07);padding-top:20px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;">
       <p style="margin:0;font-size:0.9375em;">&copy; 2026 Pocono AI, LLC &nbsp;&#183;&nbsp; Easton, PA &nbsp;&#183;&nbsp; <a href="mailto:marcus@poconoai.com" style="color:#8899aa;">marcus@poconoai.com</a> &nbsp;&#183;&nbsp; <a href="tel:+15705340602" style="color:#8899aa;">(570) 534-0602</a></p>
-      <p style="margin:0;font-size:0.875em;"><a href="/audit.html" style="color:#5dade2;text-decoration:none;">Transparency v557</a></p>
+      <p style="margin:0;font-size:0.875em;"><a href="/audit.html" style="color:#5dade2;text-decoration:none;">Transparency v558</a></p>
     </div>
   </div>
 </footer>
 
 
-<script src="/nav.js?v=557" defer></script>
-<script src="/search.js?v=557" defer></script>
+<script src="/nav.js?v=558" defer></script>
+<script src="/search.js?v=558" defer></script>
 </body>
 </html>
