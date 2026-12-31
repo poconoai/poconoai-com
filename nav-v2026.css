@@ -892,3 +892,22 @@ header[role="banner"] a, header[role="banner"] button { text-decoration: none !i
 
 /* W-540 (stage 22, 2026-12-30): readable contrast. Filled teal buttons carry dark lettering, whatever a page's own link colour is. */
 a.hub-btn:not(.ghost), a.intl-cta-btn { color: #04111a !important; }
+
+/* W-555 (2026-12-30): low energy and low vision.
+   A laptop at 400 percent zoom is a window of 320 by 256: there the bar scrolls away with the page instead of covering a quarter of it. */
+@media (max-height: 420px) {
+  header[role="banner"] { position: static !important; }
+  #reading-progress { display: none !important; }
+}
+/* whoever asks the computer for less motion gets none */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-delay: 0s !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; transition-delay: 0s !important; scroll-behavior: auto !important; }
+  .fade-in-section { opacity: 1 !important; transform: none !important; }
+}
+@media (forced-colors: active) {
+  *:focus-visible { outline: 3px solid Highlight !important; outline-offset: 2px !important; }
+  header[role="banner"] .logo img { forced-color-adjust: none; background: #0b0f13; border-radius: 6px; }
+}
+#mobile-nav-panel .mob-first a { display: flex; align-items: center; justify-content: center; min-height: 52px; padding: 6px 8px; box-sizing: border-box; border: 1px solid rgba(0, 194, 168, 0.5) !important; border-radius: 10px; background: #0a1f2e; color: #e6f1f5; font-weight: 700; text-align: center; text-decoration: none; }
+.menu-echo #mobile-nav-panel .mob-first a { background: #fffdf7; border-color: rgba(138, 102, 32, 0.5) !important; }
+.menu-echo #mobile-nav-panel p[style*="color:#c8d8e4"], .menu-echo #mobile-nav-panel p[style*="color: #c8d8e4"] { color: #433f38 !important; }

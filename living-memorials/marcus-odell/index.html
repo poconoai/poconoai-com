@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" class="menu-echo"><!-- v554 2026-12-30 menus_for_everyone-full-site-stamp --><!-- Living Echo — Marcus O’Dell prototype, v399 2026-06-19. Added interest-list CTA. Prior: Working in-browser echo (static/no-token), response set doubled & grounded in Marcus’s public writing; reorder: intro→echo→video desc→video→rest; green-button contrast verified. Self-contained; intentionally outside the main-site build (no partial markers). -->
+<html lang="en" class="menu-echo"><!-- v555 2026-12-30 low_energy_low_vision-full-site-stamp --><!-- Living Echo — Marcus O’Dell prototype, v399 2026-06-19. Added interest-list CTA. Prior: Working in-browser echo (static/no-token), response set doubled & grounded in Marcus’s public writing; reorder: intro→echo→video desc→video→rest; green-button contrast verified. Self-contained; intentionally outside the main-site build (no partial markers). -->
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -55,10 +55,10 @@ body.lm-body{margin:0;background:var(--lm-paper);color:var(--lm-ink);
   padding:clamp(72px,11vw,124px) 22px clamp(60px,9vw,98px);
   background:linear-gradient(180deg,#FFF6ED 0%,#FBE6DA 40%,#F6E2EA 72%,#EFE9F5 100%)}
 .lm-orb{position:absolute;border-radius:50%;filter:blur(46px);opacity:.45;pointer-events:none}
-.lm-orb--gold{width:360px;height:360px;background:radial-gradient(circle,#F2CE8F,transparent 70%);top:-80px;left:-60px;animation:lmFloat 24s ease-in-out infinite alternate}
-.lm-orb--rose{width:320px;height:320px;background:radial-gradient(circle,#EFB9C9,transparent 70%);top:14%;right:-90px;animation:lmFloat 28s 2s ease-in-out infinite alternate}
-.lm-orb--lav{width:330px;height:330px;background:radial-gradient(circle,#CFC4E8,transparent 70%);bottom:-110px;left:16%;animation:lmFloat 26s 1s ease-in-out infinite alternate}
-.lm-orb--sky{width:250px;height:250px;background:radial-gradient(circle,#BCDCEA,transparent 70%);bottom:-50px;right:18%;animation:lmFloat 30s 3s ease-in-out infinite alternate}
+.lm-orb--gold{width:360px;height:360px;background:radial-gradient(circle,#F2CE8F,transparent 70%);top:-80px;left:-60px;animation: none alternate}
+.lm-orb--rose{width:320px;height:320px;background:radial-gradient(circle,#EFB9C9,transparent 70%);top:14%;right:-90px;animation: none alternate}
+.lm-orb--lav{width:330px;height:330px;background:radial-gradient(circle,#CFC4E8,transparent 70%);bottom:-110px;left:16%;animation: none alternate}
+.lm-orb--sky{width:250px;height:250px;background:radial-gradient(circle,#BCDCEA,transparent 70%);bottom:-50px;right:18%;animation: none alternate}
 @keyframes lmFloat{from{transform:translate(0,0)}to{transform:translate(26px,-30px)}}
 @media (prefers-reduced-motion:reduce){.lm-orb{animation:none}}
 .lm-hero-inner{position:relative;max-width:760px;margin:0 auto;padding:clamp(34px,5vw,52px) clamp(18px,4vw,46px) 8px}
@@ -187,8 +187,8 @@ body.lm-body{margin:0;background:var(--lm-paper);color:var(--lm-ink);
 .lm-body a.interest-list-cta:hover,.lm-body a.interest-list-cta:visited,.lm-body a.interest-list-cta:active{color:#FFF9EC}
 .lm-body a.interest-list-cta:hover{background:#74551b}
 </style>
-<link rel="stylesheet" href="/nav-v2026.css?v=554">
-<link rel="stylesheet" href="/nav-standalone.css?v=554">
+<link rel="stylesheet" href="/nav-v2026.css?v=555">
+<link rel="stylesheet" href="/nav-standalone.css?v=555">
 <style>/* W-540, stage 22: readable contrast and visible keyboard focus */
 .lm-foot p,.lm-interest-note{opacity:1!important}
 </style>
@@ -204,7 +204,7 @@ body.lm-body{margin:0;background:var(--lm-paper);color:var(--lm-ink);
 <header role="banner">
   <div class="header-inner">
     <a href="/" class="logo" aria-label="Pocono AI Home">
-      <img src="/logo.svg?v=554" alt="" width="36" height="36" decoding="async" loading="eager" aria-hidden="true" style="display:inline-block;">
+      <img src="/logo.svg?v=555" alt="" width="36" height="36" decoding="async" loading="eager" aria-hidden="true" style="display:inline-block;">
       Pocono <span>AI</span>
     </a>
     <nav id="desktop-nav" aria-label="Main navigation">
@@ -341,10 +341,10 @@ body.lm-body{margin:0;background:var(--lm-paper);color:var(--lm-ink);
   <!-- W-554: the four things most people come for, then who they are -->
   <div class="mob-first" style="padding:14px 16px 12px;border-bottom:1px solid rgba(255,255,255,0.07);">
     <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">
-      <a href="/patients.html" style="display:flex;align-items:center;justify-content:center;min-height:52px;background:#0a1f2e;border:1px solid rgba(0,194,168,0.5);border-radius:10px;color:#e6f1f5;font-weight:700;text-decoration:none;padding:6px 8px;text-align:center;">Patients</a>
-      <a href="/solutions.html#products" style="display:flex;align-items:center;justify-content:center;min-height:52px;background:#0a1f2e;border:1px solid rgba(0,194,168,0.5);border-radius:10px;color:#e6f1f5;font-weight:700;text-decoration:none;padding:6px 8px;text-align:center;">Products</a>
-      <a href="/pricing.html" style="display:flex;align-items:center;justify-content:center;min-height:52px;background:#0a1f2e;border:1px solid rgba(0,194,168,0.5);border-radius:10px;color:#e6f1f5;font-weight:700;text-decoration:none;padding:6px 8px;text-align:center;">Pricing</a>
-      <a href="/contact.html" style="display:flex;align-items:center;justify-content:center;min-height:52px;background:#0a1f2e;border:1px solid rgba(0,194,168,0.5);border-radius:10px;color:#e6f1f5;font-weight:700;text-decoration:none;padding:6px 8px;text-align:center;">Contact</a>
+      <a href="/patients.html">Patients</a>
+      <a href="/solutions.html#products">Products</a>
+      <a href="/pricing.html">Pricing</a>
+      <a href="/contact.html">Contact</a>
     </div>
   </div>
   <div class="mob-static-links" aria-label="What brings you here">
@@ -664,7 +664,7 @@ body.lm-body{margin:0;background:var(--lm-paper);color:var(--lm-ink);
   </section>
 
 </main>
-<p class="site-stamp" style="margin:0;padding:18px 16px;text-align:center;font:400 13px/1.6 system-ui,-apple-system,sans-serif;color:#6e6659;"><a href="/transparency.html" style="color:#6e6659;text-decoration:underline;">Transparency v554</a> &middot; <a href="/where-we-are.html" style="color:#6e6659;text-decoration:underline;">Where the software stands</a> &middot; <a href="/privacy.html" style="color:#6e6659;text-decoration:underline;">Privacy</a> &middot; <a href="/terms.html" style="color:#6e6659;text-decoration:underline;">Terms</a></p>
+<p class="site-stamp" style="margin:0;padding:18px 16px;text-align:center;font:400 13px/1.6 system-ui,-apple-system,sans-serif;color:#6e6659;"><a href="/transparency.html" style="color:#6e6659;text-decoration:underline;">Transparency v555</a> &middot; <a href="/where-we-are.html" style="color:#6e6659;text-decoration:underline;">Where the software stands</a> &middot; <a href="/privacy.html" style="color:#6e6659;text-decoration:underline;">Privacy</a> &middot; <a href="/terms.html" style="color:#6e6659;text-decoration:underline;">Terms</a></p>
 
 
 <div class="lm-foot" role="contentinfo">
@@ -896,7 +896,7 @@ body.lm-body{margin:0;background:var(--lm-paper);color:var(--lm-ink);
 })();
 </script>
 
-<script src="/nav.js?v=554" defer></script>
-<script src="/search.js?v=554" defer></script>
+<script src="/nav.js?v=555" defer></script>
+<script src="/search.js?v=555" defer></script>
 </body>
 </html>

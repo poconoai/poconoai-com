@@ -523,6 +523,16 @@
       }
     });
 
+    /* W-555: "Print the short version" */
+    document.querySelectorAll('.in-short button[hidden]').forEach(function(b) {
+      b.hidden = false;
+      b.addEventListener('click', function() {
+        document.documentElement.classList.add('print-short');
+        window.print();
+        document.documentElement.classList.remove('print-short');
+      });
+    });
+
     /* ── RESIZE: reposition open dropdown ── */
     window.addEventListener('resize', function() {
       if (activeDropId) positionDrop(activeDropId);

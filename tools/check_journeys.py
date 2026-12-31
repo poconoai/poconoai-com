@@ -375,6 +375,52 @@ def menus(browser, base):
     ctx.close()
 
 
+def low_vision(browser, base):
+    """W-555: a laptop at 400 percent (320 by 256), after the late pilot card: help, a result and the way out can all be
+    reached with taps and keys alone, nothing runs sideways, and no bar covers the words. Then motion and paper."""
+    ctx = browser.new_context(viewport={"width": 320, "height": 256}, reduced_motion="reduce")
+    page = ctx.new_page()
+    page.route("**/*", lambda r: r.continue_() if r.request.url.startswith(base) else r.abort())
+    stuck = """() => [...document.querySelectorAll('body *')].filter(e => { const c = getComputedStyle(e), r = e.getBoundingClientRect();
+        return (c.position === 'fixed' || c.position === 'sticky') && c.visibility !== 'hidden' && !e.closest('[inert]') && r.height > 40 && r.width > 200 && r.top < 256 && r.bottom > 0; }).map(e => e.tagName + '#' + e.id + '.' + e.className)"""
+    page.goto(base + "/")
+    page.wait_for_timeout(6800)
+    for name, go in (("the patient guide", lambda: page.locator(".hm-also a").first.click()),
+                     ("the example", lambda: page.locator(".pt-ways a", has_text="Show me an example").click()),
+                     ("the portal", lambda: page.get_by_role("button", name="Enter as the fictional patient").click()),
+                     ("the results", lambda: page.get_by_role("link", name="Open results").click()),
+                     ("a result", lambda: page.get_by_role("link", name="Open the Hemoglobin A1c result").click())):
+        go()
+        page.wait_for_timeout(500)
+        page.evaluate("scrollTo(0, 500)")
+        page.wait_for_timeout(150)
+        want(page.evaluate("document.documentElement.scrollWidth - innerWidth") <= 1, f"400% zoom: {name} does not run sideways")
+        bars = page.evaluate(stuck)
+        want(not bars, f"400% zoom: no bar covers {name} ({bars[:2]})")
+    want("5.4%" in page.inner_text("body"), "400% zoom: the result can be read")
+    page.locator("#pd-exit").click()
+    page.wait_for_timeout(300)
+    want("5.4%" not in page.inner_text("body"), "400% zoom: the way out works, and the result is gone")
+    for p in ("/", "/living-memorials/", "/founding-commercial-leadership.html"):
+        page.goto(base + p)
+        page.wait_for_timeout(500)
+        moving = page.evaluate("document.getAnimations().filter(a => a.playState === 'running').length")
+        want(moving == 0, f"{p}: nothing moves when the visitor asked for no motion ({moving})")
+    ctx.close()
+    ctx, page, out = visitor(browser, base, 1000, 800)
+    for p in ("/patient-advocacy.html", "/rehability/", "/rehability/marcus-memory-helper/"):
+        page.goto(base + p)
+        page.evaluate("window.print = () => { window.shown = [...document.querySelectorAll('main h1, main .in-short')].length; window.cls = document.documentElement.className; }")
+        page.get_by_role("button", name="Print the short version").click()
+        want("print-short" in page.evaluate("window.cls || ''"), f"{p}: the short version can be printed")
+        page.emulate_media(media="print")
+        page.evaluate("document.documentElement.classList.add('print-short')")
+        words = len(page.inner_text("main").split())
+        want(20 < words < 140 and not page.locator("header:visible, footer:visible").count(), f"{p}: on paper the short version is short ({words} words), without the menus")
+        page.emulate_media(media="screen")
+    ctx.close()
+
+
 def outages(browser, base):
     """Outside services do not answer in any of these visits (every request that leaves is refused)."""
     ctx, page, out = visitor(browser, base, 390, 844)
@@ -415,6 +461,7 @@ def main():
         patients(b, base)
         first_choice(b, base)
         menus(b, base)
+        low_vision(b, base)
         outages(b, base)
         b.close()
     srv.shutdown()

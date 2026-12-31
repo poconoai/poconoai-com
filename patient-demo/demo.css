@@ -6,6 +6,7 @@ body { margin: 0; background: var(--page); color: var(--ink); font: 17px/1.55 sy
 .pd-wrap { max-width: 880px; margin: 0 auto; padding: 0 16px; }
 .pd-skip { position: absolute; left: -9999px; top: 0; background: #fff; color: var(--blue); padding: 10px 14px; z-index: 5; }
 .pd-skip:focus { left: 8px; top: 8px; }
+@media (max-height: 420px) { .pd-banner { position: static !important; } }
 .pd-banner { background: var(--warn-bg); color: var(--warn-ink); border-bottom: 2px solid var(--warn-line); padding: 10px 16px; text-align: center; font-size: 0.97em; position: sticky; top: 0; z-index: 4; }
 .pd-head { background: var(--card); border-bottom: 1px solid var(--line); padding: 2px 0 0; }
 .pd-home { margin: 0 0 4px; } .pd-home a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; white-space: pre; }

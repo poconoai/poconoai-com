@@ -496,3 +496,22 @@ main .arch-row{flex-wrap:wrap;row-gap:10px}
    page titles above that. A line of running text ends after about 85 letters; a page that sets its own width still wins. */
 :where(main) :where(p) { max-width: 44em; }
 main p[style*="text-align:center"], main p[style*="text-align: center"], main [style*="text-align:center"] p, main [style*="text-align: center"] p, main .center p, main .cta-band p, main .cta-container p, main .lp-cta-box p, main .inv-hero p, main .wp-principle p, main .wp-cta p, main .timeline-cta p, main .interest-strip p, main .sim-hero p, main .vn-cta-band p, main .fn-cta p, main .ca-hero p, main .wp-final-cta p, main .efn-cta p, main .pg-footer-note p, main .sh-formcta p, main .one-question p, main .trust-badges-eyebrow, main .eyebrow, main .hh-art-caption-flat, main .lfp-disclaimer, main .pbd-core-line, main .tco-foot, main .sbad-micro-trust, main .vd-formula-sub, main .vn-hero-subtitle, main .dep-infographic-caption, main .diagram-title, main .pg-sub { margin-left: auto !important; margin-right: auto !important; }
+
+/* W-555 (2026-12-30): paper. Black words on white, without the menus, the pilot card and the films. "Print the short version" prints only that box. */
+@media print {
+  html body #hitl-notice, html body header[role="banner"], #mobile-nav-panel, #nav-drop-root, .nav-dropdown, .skip-link, html body footer[role="contentinfo"], #reading-progress, #pilot-cohort-bar, main video, main iframe, main button, .hero-ctas { display: none !important; }
+  html, body, main, main *:not(svg):not(svg *):not(img) { background: transparent !important; color: #000 !important; box-shadow: none !important; text-shadow: none !important; -webkit-text-fill-color: currentColor; }
+  html, body { background: #fff !important; }
+  main svg { background: #061622 !important; }
+  .fade-in-section { opacity: 1 !important; transform: none !important; }
+  main h1, main h2, main h3 { break-after: avoid; }
+  main li, main tr, main blockquote { break-inside: avoid; }
+  html.print-short main *:not(.in-short):not(.in-short *):not(:has(.in-short)) { display: none !important; }
+  html.print-short .in-short::after { content: "From poconoai.com. The whole page is there."; }
+}
+.in-short { max-width: 720px; margin: 24px auto; padding: 20px 22px; border: 1px solid rgba(0, 194, 168, 0.55); border-radius: 14px; background: #0a1f2e; color: #e6f1f5; text-align: left; font-size: 1.0625rem; line-height: 1.6; }
+.in-short h2 { margin: 0 0 10px; font-size: 1.3125rem; color: #fff; }
+.in-short ul { margin: 0 0 14px; padding-left: 1.2em; }
+.in-short li { margin: 0 0 8px; }
+.in-short a { color: #7fd6ff; }
+.in-short button { min-height: 48px; padding: 8px 20px; border: 1px solid rgba(0, 194, 168, 0.6); border-radius: 999px; background: transparent; color: #5eead4; font: inherit; font-weight: 700; cursor: pointer; }
