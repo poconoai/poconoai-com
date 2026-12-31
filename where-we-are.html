@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en"><!-- v576 2026-12-31 pilot_method-full-site-stamp -->
+<html lang="en"><!-- v579 2026-12-31 next_steps-full-site-stamp -->
 <head>
 <meta charset="UTF-8">
 <meta name="referrer" content="strict-origin-when-cross-origin">
@@ -16,9 +16,9 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Where the software stands">
 <meta name="twitter:description" content="Released, being tested, planned.">
-<link rel="stylesheet" href="styles.css?v=576">
-<link rel="stylesheet" href="nav-v2026.css?v=576">
-<link rel="stylesheet" href="brand-v292.css?v=576">
+<link rel="stylesheet" href="styles.css?v=579">
+<link rel="stylesheet" href="nav-v2026.css?v=579">
+<link rel="stylesheet" href="brand-v292.css?v=579">
 <link rel="canonical" href="https://poconoai.com/where-we-are.html">
 <script type="application/ld+json">
 {
@@ -215,7 +215,7 @@
 <header role="banner">
   <div class="header-inner">
     <a href="/" class="logo" aria-label="Pocono AI Home">
-      <img src="/logo.svg?v=576" alt="" width="36" height="36" decoding="async" loading="eager" aria-hidden="true" style="display:inline-block;">
+      <img src="/logo.svg?v=579" alt="" width="36" height="36" decoding="async" loading="eager" aria-hidden="true" style="display:inline-block;">
       Pocono <span>AI</span>
     </a>
     <nav id="desktop-nav" aria-label="Main navigation">
@@ -467,10 +467,26 @@
   <div class="er-wrap">
     <div style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px;"><span class="er-tag er-tag--teal">As of December 30, 2026, after the main-line merge</span></div>
     <h1>Where the software stands.</h1>
-    <p class="er-sub">The current version of Sentinel Node is <strong>A-476</strong>. Its installation packages still have to be checked against the tested code. A-477 to A-795 are on our main line after the December 30 merge. They are not released, and no customer has them yet. A-796 and A-797 have passed their own tests and wait for our own review. A merge into the main line is not a release. This page says where we are and not where we would like to be.</p>
+    <p class="er-sub">The current version of Sentinel Node is <strong>A-476</strong>. Its installation packages still have to be checked against the tested code. A-477 to A-795 are on our main line after the December 30 merge. They are not released, and no customer has them. A-796 and A-797 have passed their own tests and wait for our own review. A merge into the main line is not a release. This page says where we are and not where we would like to be.</p>
   </div>
 </section>
 
+<style>
+.fl { max-width: 1040px; margin: 0 auto; padding: 28px 20px; color: #c8d8e4; line-height: 1.6; scroll-margin-top: 90px; }
+.fl h2 { margin: 0 0 10px; padding: 0; border: 0; color: #fff; font-size: 1.5rem; } .fl h3 { margin: 22px 0 8px; color: #fff; font-size: 1.1875rem; } .fl strong { color: #fff; } .fl a { color: #7fd6ff; }
+.fl table { width: 100%; border-collapse: collapse; } .fl th, .fl td { padding: 10px 12px 10px 0; border-top: 1px solid rgba(255,255,255,0.16); text-align: left; vertical-align: top; color: #c8d8e4; background: none; } .fl th { color: #fff; } .fl .y { color: #86efac; font-weight: 700; } .fl .n { color: #ffd79a; font-weight: 700; }
+@media (max-width: 760px) { main .fl table, .fl tbody, .fl tr, .fl td, .fl tbody th { display: block; } .fl thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); } .fl td { border-top: 0; padding: 2px 0 6px; } .fl td[data-l]::before { content: attr(data-l) ": "; color: #fff; font-weight: 700; } }
+</style>
+<section class="fl" id="four-places" aria-labelledby="four-h">
+  <h2 id="four-h">Four places where a version can be</h2>
+  <p>As of December 31, 2026. A higher number does not mean that a customer has it.</p>
+<table><thead><tr><th scope="col">Place</th><th scope="col">Which versions</th><th scope="col">What it means</th></tr></thead><tbody>
+  <tr><th scope="row">At a customer</th><td data-l="Which versions"><strong>None</strong></td><td data-l="What it means">No customer runs a Sentinel Node today</td></tr>
+  <tr><th scope="row">Released, with installation packages</th><td data-l="Which versions">Up to A-476</td><td data-l="What it means">The packages of A-476 still have to be checked against the tested code</td></tr>
+  <tr><th scope="row">On our main line</th><td data-l="Which versions">A-477 to A-795</td><td data-l="What it means">Taken in by somebody on our team other than the author. Not released.</td></tr>
+  <tr><th scope="row">Waiting for our own review</th><td data-l="Which versions">A-796, A-797, and A-1176 to A-1179</td><td data-l="What it means">Built, with their own quick tests. Nobody else has said yes.</td></tr>
+</tbody></table>
+</section>
 <section class="er-section">
   <div class="er-wrap">
     <span class="er-label">Released</span>
@@ -517,6 +533,7 @@
     <div class="ww-scroll" role="region" aria-label="Versions that are built and not released" tabindex="0"><table class="ww"><caption>Versions that are built and not released</caption>
       <thead><tr><th scope="col">Version</th><th scope="col">What it is</th><th scope="col">State</th><th scope="col">Tests</th></tr></thead><tbody>
       <tr><th scope="row">Coming next</th><td><strong>Tax Return: Colorado and Maine.</strong> Colorado&rsquo;s tax, with its forms filled in for practice. Maine&rsquo;s tax for one person, a couple or a family, with its credits for children, child care, property tax and rent, and the state&rsquo;s own Form 1040ME filled in for practice, and the last payment for 2026, due January 15, 2027.</td><td><span class="ww-s ww-s--building">Built, in testing</span></td><td>Their own quick tests pass. Longer tests are still running.</td></tr>
+      <tr><th scope="row">A-1176 to A-1179</th><td><strong>The practice portal, and backups.</strong> A guardian&rsquo;s access stops on its last day everywhere. A replaced lab result says so. &ldquo;Send&rdquo; sends once. When the portal breaks, the patient reads what to do. A tester of the demo can switch roles. A <a href="/deployment-guide.html#drills">backup page</a> takes every kind of record with it.</td><td><span class="ww-s ww-s--building">Waiting for review</span></td><td>Focused tests only, without PostgreSQL. The full run comes before a merge.</td></tr>
       <tr><th scope="row">A-798 to A-1172, A-1174 and A-1175</th><td><strong>Tax Return: built, waiting for their tests.</strong> More of each state, most of all Pennsylvania. A year with a move between states. Owners of a part of a business. Rental and business losses, the alternative minimum tax and the adoption credit. Colorado and Maine, with practice copies on last year&rsquo;s forms. Utah, a new state. Montana and Pennsylvania&rsquo;s business forms by their papers for 2026. The IRS&rsquo;s and Pennsylvania&rsquo;s forms for a farm. New York&rsquo;s forms, for practice.</td><td><span class="ww-s ww-s--building">Built, tests waiting</span></td><td>Each version is tested before it gets a branch of its own, one after the other, about 19 minutes each. A-798 to A-1151 are in line: about a week. Twenty-two more are built behind them.</td></tr>
       <tr><th scope="row">A-701 to A-797</th><td><strong>Tax Return: more of each state.</strong> Credits for another state&rsquo;s tax, itemized deductions by each state&rsquo;s own rules, child care, and people who work for themselves. The newest one, A-797, knows Maryland&rsquo;s child tax credit for an older child with a disability.</td><td><span class="ww-s ww-s--building">A-701 to A-795: on our main line, not released. A-796 and A-797: waiting for review</span></td><td>A-797: 1,495 passed, 0 failed. The last full run of the tax tests was with A-796: 5,543 passed, 0 failed.</td></tr>
       <tr><th scope="row">A-601 to A-700</th><td><strong>Tax Return: the other states.</strong> A state return worked out for state after state, by the state&rsquo;s own papers.</td><td><span class="ww-s ww-s--building">On our main line, not released</span></td><td>Every eighth version has a full run of the tax tests. A-700: 0 failed.</td></tr>
@@ -732,15 +749,15 @@
 
     <div style="border-top:1px solid rgba(255,255,255,0.07);padding-top:20px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;">
       <p style="margin:0;font-size:0.93em;">&copy; 2026 Pocono AI, LLC &nbsp;&#183;&nbsp; Easton, PA &nbsp;&#183;&nbsp; <a href="mailto:marcus@poconoai.com" style="color:#8899aa;text-decoration:underline;">marcus@poconoai.com</a> &nbsp;&#183;&nbsp; <a href="tel:+15705340602" style="color:#8899aa;text-decoration:underline;">(570) 534-0602</a></p>
-      <p style="margin:0;font-size:0.93em;"><a href="/audit.html" style="color:#5dade2;text-decoration:none;">Transparency v576</a></p>
+      <p style="margin:0;font-size:0.93em;"><a href="/audit.html" style="color:#5dade2;text-decoration:none;">Transparency v579</a></p>
     </div>
   </div>
 </footer>
-<script src="/search.js?v=576" defer></script>
-<script src="/live-demo.js?v=576" defer></script>
+<script src="/search.js?v=579" defer></script>
+<script src="/live-demo.js?v=579" defer></script>
 <!-- /INCLUDE:FOOTER -->
 
-<script src="nav.js?v=576" defer></script>
-<script src="pilot-cta.js?v=576" defer></script>
+<script src="nav.js?v=579" defer></script>
+<script src="pilot-cta.js?v=579" defer></script>
 </body>
 </html>

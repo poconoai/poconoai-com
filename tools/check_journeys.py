@@ -743,6 +743,32 @@ def engineering(browser, base):
     share = f"{round(100 * len(usable) / len(counted))}%"
     want(f"{len(usable)} of {len(counted)}" in t and share in t, f"method: the figure on the page is what the list gives ({len(usable)} of {len(counted)}, {share})")
     want("discharge summary" in rows[10]["note"] and "draft 11" in t and "invented drafts" in t, "method: the failure can be found in the list, and the example is called invented")
+    # W-577: the three investor pages give the same counts
+    page.goto(base + "/investors.html#status")
+    t = page.inner_text("#status")
+    want(all(w in t for w in ("Zero means we counted", "Unknown", "Not disclosed", "Modeled", "Not confirmed since")) and t.count("December 30, 2026") >= 7, "investors: zero, unknown, not disclosed and modeled are apart, and the counts have dates")
+    page.goto(base + "/investors-hub.html")
+    h = page.inner_text("#status")
+    want("revenue zero, paid accounts zero, pilots zero" in h and "One conversation" in h, "investors: the hub gives the same counts")
+    page.goto(base + "/where-we-are.html#four-places")
+    w = page.inner_text("#four-places")
+    want("No customer runs a Sentinel Node today" in w and "A-1176 to A-1179" in w and "Not released" in w, "investors: at a customer, released, main line and review are four places")
+    # W-578: the table is what the calculator gives, and a case that never pays is there
+    page.goto(base + "/installation-economics.html")
+    got = []
+    for i in range(4):
+        page.click(f".ie-b button >> nth={i}")
+        got.append(page.inner_text("#ie-out"))
+    want("after 8 months" in got[0] and "75%" in got[0] and "$12,000" in got[0], "economics: the example pays back after 8 months, with a margin of 75%")
+    want("after 18 months" in got[1] and "35%" in got[1] and "never comes back" in got[2] and "$1,500" in got[3], "economics: more help, a case that never pays, and a customer who leaves early")
+    page.fill("#ie-fee", "")
+    want("Please put a number" in page.inner_text("#ie-out"), "economics: an empty field is asked for, not counted as zero")
+    want("invented" in page.inner_text("main .say.no") and "No customer has shown it" in page.inner_text("main"), "economics: the numbers are called invented, and the 75% modeled")
+    # W-579: four steps, each with a proof, a person and a way to fail
+    page.goto(base + "/investors.html#next")
+    rows = page.locator("#next tbody tr")
+    want(rows.count() == 4 and all(all(c.strip() for c in rows.nth(i).locator("td").all_inner_texts()) for i in range(4)), "investors: four next steps, each with what it shows, its proof, a person and a way to fail")
+    want("None of these has happened" in page.inner_text("#next") and "\u2713" not in page.inner_text(".uof-list"), "investors: nothing planned looks done")
     # ENGINEERING
     ctx.close()
 

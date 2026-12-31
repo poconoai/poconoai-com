@@ -1,4 +1,4 @@
-/* POCONO AI — Search Index v576 | 256 entries. Every public page is in it; tools/whole_site.py checks that before every push.
+/* POCONO AI — Search Index v579 | 257 entries. Every public page is in it; tools/whole_site.py checks that before every push.
    search.js reads url, title, desc, headings and keywords of each entry; keywords are the words people type that the page itself does not use.
    A new page gets its entry with: python3 tools/whole_site.py --write */
 window.POCONO_SEARCH_INDEX = [
@@ -4320,6 +4320,22 @@ window.POCONO_SEARCH_INDEX = [
     ],
     "keywords": [
       "evidence exercise"
+    ]
+  },
+  {
+    "url": "installation-economics.html",
+    "title": "What One Installation Costs, and When the Money Comes Back | Pocono AI",
+    "desc": "Put in the cost of a machine, setup, travel, training and help, and see the margin and the month in which the money is back. Invented example numbers, with a case that never pays.",
+    "headings": [
+      "What one installation costs, and when the money comes back",
+      "Put in your numbers",
+      "Four cases to check it against",
+      "How it is worked out",
+      "What our 75% is",
+      "What this leaves out"
+    ],
+    "keywords": [
+      "installation economics"
     ]
   }
 ];
