@@ -1,4 +1,4 @@
-/* POCONO AI — Search Index v542 | 249 entries. Every public page is in it; tools/whole_site.py checks that before every push.
+/* POCONO AI — Search Index v551 | 254 entries. Every public page is in it; tools/whole_site.py checks that before every push.
    search.js reads url, title, desc, headings and keywords of each entry; keywords are the words people type that the page itself does not use.
    A new page gets its entry with: python3 tools/whole_site.py --write */
 window.POCONO_SEARCH_INDEX = [
@@ -1504,7 +1504,7 @@ window.POCONO_SEARCH_INDEX = [
   {
     "url": "compliance.html",
     "title": "AI Sovereignty Attestation Generator | Pocono AI",
-    "desc": "Generate a plain-language AI Sovereignty Attestation showing regulators, auditors, and patients that PHI never leaves your walls.",
+    "desc": "Generate a plain-language AI Sovereignty Attestation showing regulators, auditors, and patients how PHI is kept on your own premises.",
     "headings": [
       "Generate Your Attestation",
       "What the Attestation Covers",
@@ -3054,7 +3054,7 @@ window.POCONO_SEARCH_INDEX = [
     "headings": [
       "How privilege is preserved when AI is in the workflow.",
       "Four mechanisms",
-      "Privileged material never leaves the premises.",
+      "By default, privileged material stays on the premises.",
       "Privilege follows the document, not the user's whim.",
       "Every retrieval is recorded and reviewable today.",
       "An AI draft is never a filing.",
@@ -4173,23 +4173,109 @@ window.POCONO_SEARCH_INDEX = [
     "desc": "How a patient portal on Sentinel Node works, who can see a record, and a fictional portal you can try. Real patient access is not open yet.",
     "headings": [
       "Who can see what",
-      "My results",
-      "Guardian access",
       "Only by an invitation from your practice",
       "Help"
     ],
     "keywords": [
       "families",
       "patient portal",
-      "my results",
-      "guardian access",
-      "patient sign in",
-      "patient login",
+      "patient guide",
       "family",
-      "proxy",
-      "my record",
+      "patients",
+      "for patients"
+    ]
+  },
+  {
+    "url": "patients.html#who-sees",
+    "title": "Your Results: Released or Waiting",
+    "desc": "Your practice releases a result, and then you can see it. Pocono AI does not have your results.",
+    "headings": [
+      "Your practice releases it. Then you see it."
+    ],
+    "keywords": [
+      "my results",
       "test results",
-      "caregiver"
+      "my test results",
+      "lab results",
+      "my lab results",
+      "lab result",
+      "blood test results",
+      "pending results",
+      "see my results"
+    ]
+  },
+  {
+    "url": "patients.html#guardian",
+    "title": "Guardian Access",
+    "desc": "What a guardian or caregiver may see, who approves it, when it ends, and how to change it.",
+    "headings": [
+      "When somebody helps you with your record"
+    ],
+    "keywords": [
+      "guardian access",
+      "guardian",
+      "proxy",
+      "proxy access",
+      "caregiver",
+      "caregiver access",
+      "parent access",
+      "remove guardian",
+      "remove access",
+      "change who can see my record"
+    ]
+  },
+  {
+    "url": "patients.html#access",
+    "title": "Patient Sign-in: Ask Your Own Practice",
+    "desc": "There is no patient sign-in on this website. Your practice gives you its own sign-in, for example for MyChart.",
+    "headings": [
+      "Only by an invitation from your practice"
+    ],
+    "keywords": [
+      "patient login",
+      "patient sign in",
+      "patient portal login",
+      "portal login",
+      "mychart",
+      "my chart",
+      "mychart login",
+      "invitation"
+    ]
+  },
+  {
+    "url": "patients.html#records",
+    "title": "Ask for Your Records",
+    "desc": "Your practice holds your records. Ask your practice for a copy.",
+    "headings": [
+      "How to ask for a copy"
+    ],
+    "keywords": [
+      "my records",
+      "my record",
+      "patient records",
+      "medical records",
+      "my medical records",
+      "records request",
+      "request my records",
+      "request records",
+      "copy of my records"
+    ]
+  },
+  {
+    "url": "patients.html#correct",
+    "title": "A Mistake in Your Record",
+    "desc": "Something looks wrong? Ask your practice how to request a correction.",
+    "headings": [
+      "Something looks wrong? Tell your practice."
+    ],
+    "keywords": [
+      "correct my record",
+      "correct my records",
+      "wrong result",
+      "mistake in my record",
+      "error in my record",
+      "change my record",
+      "fix my record"
     ]
   },
   {

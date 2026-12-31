@@ -7,7 +7,11 @@ body { margin: 0; background: var(--page); color: var(--ink); font: 17px/1.55 sy
 .pd-skip { position: absolute; left: -9999px; top: 0; background: #fff; color: var(--blue); padding: 10px 14px; z-index: 5; }
 .pd-skip:focus { left: 8px; top: 8px; }
 .pd-banner { background: var(--warn-bg); color: var(--warn-ink); border-bottom: 2px solid var(--warn-line); padding: 10px 16px; text-align: center; font-size: 0.97em; position: sticky; top: 0; z-index: 4; }
-.pd-head { background: var(--card); border-bottom: 1px solid var(--line); padding: 12px 0 0; }
+.pd-head { background: var(--card); border-bottom: 1px solid var(--line); padding: 2px 0 0; }
+.pd-home { margin: 0 0 4px; } .pd-home a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; white-space: pre; }
+.pd-end { border-top: 1px solid var(--line); padding-top: 16px; }
+.pd-btn.pd-btn--exit { border-color: #174460; background: #174460; color: #fff; }
+.pd-btn.pd-btn--exit:hover { background: #0e2f44; }
 .pd-head-row { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
 .pd-brand { margin: 0; font-weight: 700; font-size: 1.12em; }
 .pd-brand span { font-weight: 400; color: var(--soft); }
@@ -33,6 +37,9 @@ a { color: var(--blue); }
 .pd-note { background: #eaf2fb; border: 1px solid #9dbfe6; border-radius: 12px; padding: 14px 16px; margin: 0 0 14px; }
 .pd-state { font-weight: 700; color: var(--green-dark); }
 .pd-card--waiting .pd-state { color: var(--warn-ink); }
+.pd-tag { display: inline-block; margin: 0 0 8px; padding: 3px 10px; border-radius: 6px; border: 1px solid var(--soft); font-weight: 700; font-size: 0.92em; background: #fff; }
+.pd-tag--released { border-color: var(--green); color: var(--green-dark); } .pd-tag--corrected { border-color: var(--blue); color: var(--blue); } .pd-tag--waiting { border-style: dashed; color: var(--warn-ink); }
+.pd-card--corrected { border: 2px solid var(--blue); }
 .pd-small { font-size: 0.9em; color: var(--soft); }
 .pd-row { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
 .pd-btn { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 9px 16px; border-radius: 10px; border: 1px solid var(--soft); background: #fff; color: var(--ink); font: inherit; font-weight: 600; cursor: pointer; text-decoration: none; text-align: center; }

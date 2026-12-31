@@ -33,6 +33,19 @@
       var next = fresh(); next.persona = who; return next;
     }
 
+    /* who else was given part of this record: a guardian learns only about their own access */
+    function access(state) {
+      var p = person(state), out = [], k, g;
+      if (!p) return out;
+      for (k in DATA.people) if (Object.prototype.hasOwnProperty.call(DATA.people, k)) {
+        g = DATA.people[k];
+        if (g.role !== 'guardian' || g.of !== subject(state) || (p.role === 'guardian' && g.id !== p.id)) continue;
+        out.push({ id: g.id, name: g.name, can: SECTIONS.filter(function (s) { return g.covers.indexOf(s) !== -1; }),
+                   cannot: SECTIONS.filter(function (s) { return g.covers.indexOf(s) === -1; }), grantedDaysAgo: g.grantedDaysAgo, endsInDays: g.endsInDays });
+      }
+      return out;
+    }
+
     function byId(list, id) {
       for (var i = 0; i < list.length; i++) if (list[i].id === id) return list[i];
       return null;
@@ -117,7 +130,7 @@
     }
     function keep(state) { return JSON.stringify(copy(state)); }
 
-    return { fresh: fresh, enter: enter, person: person, subject: subject, sections: sections, covers: covers, open: open,
+    return { fresh: fresh, enter: enter, person: person, subject: subject, access: access, sections: sections, covers: covers, open: open,
              results: results, notes: notes, messages: messages, send: send, request: request, withdraw: withdraw,
              openings: openings, restore: restore, keep: keep };
   }

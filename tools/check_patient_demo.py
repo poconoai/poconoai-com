@@ -11,6 +11,7 @@ It walks through the demonstration as the patient and as the guardian at six scr
   7. it can be used with the keyboard alone,
   8. after loading, the page asks no server for anything, and the browser refuses when it is asked to.
 Needs Python Playwright and Chrome (CHROME=/path/to/chrome). Ends with 1 when something is not right."""
+import re
 import os
 import sys
 import threading
@@ -96,6 +97,7 @@ def walk(browser, base, name, w, h, scale):
     page.wait_for_url("**#/home")
     body = look(page, "the patient's home", name)
     want("Alex Sample (fictional), patient" in body, f"{name}: the patient is not named as fictional")
+    want("Who else can see part of your record" in body and "Cannot open: results and messages." in body, f"{name}: the patient is not told who else has access")
     page.get_by_role("link", name="Open results").click()
     body = look(page, "results", name)
     want("Not released yet." in body and "Thyroid panel" in body, f"{name}: the waiting result is not explained")
@@ -104,6 +106,16 @@ def walk(browser, base, name, w, h, scale):
     want("5.4%" in body and "What your practice says" in body and "Who can see this result" in body, f"{name}: the released result or its explanation is missing")
     page.goto(base + "/patient-demo/#/results/r-thyroid")
     body = look(page, "the withheld result by its address", name)
+    want(not re.search(r"\d+(\.\d+)? ?(%|m?[IU]*U/|ng|mg|pmol)", page.inner_text("main")) and "good or bad" in body and "call your practice" in body, f"{name}: the waiting result shows a number, or does not say whom to ask")
+    page.goto(base + "/patient-demo/#/results/r-vitd")
+    body = look(page, "the corrected result", name)
+    want("This report replaces an earlier one" in body and re.search(r"Replaced: the report of [A-Z][a-z]+ \d+, 20\d\d\. It said 14 ng/mL\. That number was wrong\.", body) and "34 ng/mL" in body and "Who can answer a question?" in body, f"{name}: the corrected result does not name the report it replaces")
+    page.get_by_role("link", name="Back to portal home").click()
+    page.wait_for_url("**#/home")
+    look(page, "home again", name)
+    want(not page.get_by_role("link", name="Back to portal home").is_visible(), f"{name}: the home screen offers a way to itself")
+    page.goto(base + "/patient-demo/#/results/r-thyroid")
+    body = look(page, "the withheld result again", name)
     want("has not been released yet" in body, f"{name}: the withheld result is not refused by its address")
     for other in ("#/results/r-casey", "#/notes/n-casey", "#/results/zzz"):
         page.goto(base + "/patient-demo/" + other)
@@ -155,13 +167,13 @@ def walk(browser, base, name, w, h, scale):
     page.get_by_role("button", name="Enter as the fictional guardian").click()
     page.wait_for_url("**#/home")
     body = look(page, "the guardian's home", name)
-    want("guardian with limited access" in body and "Not included in your access" in body, f"{name}: the guardian's limits are not explained")
+    want("guardian with limited access" in body and "Cannot open: results and messages." in body and "Ends: " in body, f"{name}: the guardian's limits are not explained")
     links = page.locator(".pd-nav a").all_inner_texts()
     want(links == ["Home", "Visit notes", "Appointments"], f"{name}: the guardian's menu is {links}")
-    for refused in ("#/results", "#/results/r-a1c", "#/results/r-thyroid", "#/messages"):
+    for refused in ("#/results", "#/results/r-a1c", "#/results/r-vitd", "#/results/r-thyroid", "#/messages"):
         page.goto(base + "/patient-demo/" + refused)
         body = look(page, "guardian " + refused, name)
-        want("This is not included in your access" in body and "5.4%" not in body and "Thyroid" not in body, f"{name}: the guardian is not refused {refused}")
+        want("This is not included in your access" in body and "5.4%" not in body and "Thyroid" not in body and "ng/mL" not in body, f"{name}: the guardian is not refused {refused}")
     page.goto(base + "/patient-demo/#/notes/n-checkup")
     want("yearly check-up" in look(page, "the guardian's visit note", name), f"{name}: the guardian cannot open the visit note")
 
@@ -202,6 +214,77 @@ def second_visitor(browser, base):
     b.close()
 
 
+HEADING = "document.activeElement && document.activeElement.tagName === 'H1' && document.activeElement.textContent"
+
+
+def leaving(browser, base):
+    """W-549: a shared device. Exit, Reset and the way back to the guide clear the visit; Back and refresh show nothing of it;
+    a guardian after a patient sees nothing of the patient's visit; and it works when the browser refuses to keep anything."""
+    refuse = {"storage allowed": "",
+              "writing refused": "Storage.prototype.setItem = function () { throw new DOMException('refused', 'QuotaExceededError'); };",
+              "storage refused": "Object.defineProperty(window, 'sessionStorage', { get: function () { throw new DOMException('refused', 'SecurityError'); } });"}
+    kept = "(() => { try { return sessionStorage.length; } catch (e) { return 0; } })()"
+    for name, script in refuse.items():
+        for how in ("#pd-exit", "#pd-reset", "#pd-end [data-do=exit]", "#pd-end [data-do=reset]"):
+            ctx = browser.new_context(viewport={"width": 390, "height": 844})
+            if script:
+                ctx.add_init_script(script)
+            page = ctx.new_page()
+            page.goto(base + "/patient-demo/")
+            page.get_by_role("button", name="Enter as the fictional patient").click()
+            page.wait_for_url("**#/home")
+            page.get_by_role("link", name="Open appointments").click()
+            page.get_by_role("button", name="Request this visit").first.click()
+            page.get_by_role("link", name="Results", exact=True).click()
+            page.get_by_role("link", name="Open the Hemoglobin A1c result").click()
+            until(page, "document.body.getAttribute('data-shown') === '#/results/r-a1c'")
+            want("5.4%" in page.inner_text("main"), f"{name}: the visit is lost between two screens")
+            want(page.evaluate(HEADING) == "Hemoglobin A1c", f"{name}: the heading of a new screen does not have the focus")
+            page.locator(how).click()
+            end = "exit" in how
+            until(page, "document.body.getAttribute('data-shown') === '" + ("#/left" if end else "#/") + "'")
+            want(page.evaluate(HEADING) == ("You have left the demonstration." if end else "Try the patient portal"), f"{name}: after {how} the focus is not on the right heading")
+            want(page.evaluate(kept) == 0, f"{name}: {how} leaves something in the browser")
+            want(not page.locator("#pd-end").is_visible() and not page.locator("#pd-nav").is_visible(), f"{name}: after {how} the menu of the visit is still there")
+            for step in range(4):
+                page.go_back() if step < 3 else page.reload()
+                page.wait_for_timeout(120)
+                body = page.inner_text("body")
+                want("5.4%" not in body and AWAITING not in body and "Alex Sample (fictional), patient" not in body, f"{name}: Back or refresh after {how} shows the old visit (step {step + 1})")
+            # the next person at the same device is the guardian
+            page.goto(base + "/patient-demo/#/")
+            page.get_by_role("button", name="Enter as the fictional guardian").click()
+            page.wait_for_url("**#/home")
+            want(AWAITING not in page.inner_text("body"), f"{name}: the guardian sees the patient's request")
+            page.go_back(); page.go_back()
+            page.wait_for_timeout(120)
+            want("5.4%" not in page.inner_text("body"), f"{name}: the guardian sees the patient's result with Back")
+            ctx.close()
+    # the "You have left" page tells the truth when it is reached through the history instead of the button
+    ctx = browser.new_context(viewport={"width": 390, "height": 844})
+    page = ctx.new_page()
+    page.goto(base + "/patient-demo/")
+    page.get_by_role("button", name="Enter as the fictional patient").click()
+    page.goto(base + "/patient-demo/#/left")
+    until(page, "document.body.getAttribute('data-shown') === '#/left'")
+    want(page.evaluate(kept) == 0 and "Nobody has entered yet." in page.inner_text("body"), "the page that says everything is cleared does not clear it")
+    ctx.close()
+    # straight back to the guide, then Back into the portal
+    ctx = browser.new_context(viewport={"width": 390, "height": 844})
+    page = ctx.new_page()
+    page.goto(base + "/patient-demo/")
+    want(page.locator(".pd-home a").bounding_box()["y"] < 200, "the way back to the guide is not near the top")
+    page.get_by_role("button", name="Enter as the fictional patient").click()
+    page.goto(base + "/patient-demo/#/results/r-a1c")
+    page.locator(".pd-home a").click()
+    page.wait_for_url("**/patients.html")
+    want(page.evaluate(kept) == 0, "going back to the guide leaves the visit in the browser")
+    page.go_back()
+    page.wait_for_timeout(300)
+    want("5.4%" not in page.inner_text("body"), "Back from the guide shows the old result")
+    ctx.close()
+
+
 def keyboard_only(browser, base):
     ctx = browser.new_context(viewport={"width": 1280, "height": 900})
     page = ctx.new_page()
@@ -237,6 +320,7 @@ def main():
         for size in SIZES:
             walk(browser, base, *size)
         second_visitor(browser, base)
+        leaving(browser, base)
         keyboard_only(browser, base)
         browser.close()
     srv.shutdown()

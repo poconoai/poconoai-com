@@ -95,6 +95,12 @@ SEARCHES = [("patient portal", "/patients.html"), ("my results", "/patients.html
             ("contact", "/contact.html"), ("careers", "/careers.html"), ("bill what you built", "/for-contractors.html|/bill-what-you-built.html"),
             ("law firm pilot", "/law-firm-pilot.html"), ("privacy", "/privacy.html"), ("living echo", "/living-memorials/"),
             ("dentist", "/for-dentists.html"), ("where the software stands", "/where-we-are.html")]
+# W-544: twelve things a patient types, and four near neighbours that must stay where they belong.
+PATIENT = ["patient portal", "patient login", "guardian access", "my results", "test results", "my lab results", "lab results",
+           "my records", "mychart", "patient records", "records request", "correct my record"]
+SEARCHES += [(w, "/patients.html") for w in PATIENT if w not in dict(SEARCHES)]
+SEARCHES += [("My Lab-Results?", "/patients.html"), ("veterinary lab results", "/for-veterinarians.html"), ("bid requirements", "/bids.html"),
+             ("MyChart interoperability test", "/medical-interoperability.html")]
 SECRET = "Zebulon Quartermain 555-0142"
 
 
@@ -254,6 +260,39 @@ def searches(browser, base):
     ctx.close()
 
 
+def patients(browser, base):
+    """W-545: the patient guide on a narrow phone. What is available stands above three choices, all in the first screen;
+    nothing on the page sells anything; and all of it works with JavaScript switched off."""
+    for js in (True, False):
+        ctx, page, out = visitor(browser, base, 360, 800, js=js)
+        name = "JavaScript " + ("on" if js else "off")
+        page.goto(base + "/patients.html")
+        low = [a.bounding_box() for a in page.locator(".pt-ways a").all()]
+        want(len(low) == 3 and all(b and b["y"] + b["height"] <= 800 and b["height"] >= 44 for b in low), f"the three choices are in the first screen, {name}")
+        now = page.locator(".pt-now").bounding_box()
+        want(now and low and now["y"] < low[0]["y"], f"what is available today stands above the choices, {name}")
+        sells = [t for t in page.locator("a:visible, button:visible").all_inner_texts() if any(w in t.lower() for w in ("pilot", "pricing", "quote", "buy"))]
+        want(not page.locator(".nav-cta:visible, .mob-cta:visible, .foot-pitch:visible, main form, main input, main textarea").count() and not [t for t in sells if "request" in t.lower()], f"no sales button and no form on the patient guide, {name} ({sells[:4]})")
+        page.locator(".pt-ways a", has_text="question for my practice").click()
+        want(at(page, base).startswith("/patients.html#"), f"a question leads to a part of the same page, {name}")
+        want(page.evaluate("document.querySelector(location.hash).getBoundingClientRect().top") < 400 if js else True, f"that part is on the screen, {name}")
+        # W-546: "a result looks wrong" and "I want my records" both name the visitor's own practice, and nothing can be typed or uploaded
+        for part, says in (("#correct", ("your practice", "correction", "who will answer")), ("#records", ("your practice", "copy", "cost"))):
+            text = page.inner_text(part).lower()
+            want(all(w in text for w in says) and not page.locator(part + " input, " + part + " textarea, " + part + " form, " + part + " [href^='mailto:'], " + part + " [href*='contact.html']").count(), f"{part} sends the reader to the practice and takes nothing, {name}")
+        # W-547: a guardian can tell beforehand what will be missing, and where to change it
+        g = page.inner_text("#guardian")
+        want(all(w in g for w in ("Asking", "Approving", "Limits", "end date", "ending it")) and "test results" in g.split("Morgan cannot open")[1][:80] and "practice" in g.split("ended it?")[1], f"guardian access: grant, limits, end and help are explained, {name}")
+        page.emulate_media(media="print")
+        want(page.locator("#correct .pt-say").is_visible() and not page.locator("header:visible, footer:visible, .pt-ways:visible").count(), f"printed, the page is the words to say, without the menus, {name}")
+        page.emulate_media(media="screen")
+        page.goto(base + "/patients.html")
+        page.locator(".pt-ways a", has_text="Show me an example").click()
+        want(at(page, base).startswith("/patient-demo/"), f"the example opens, {name}")
+        want("fictional" in page.inner_text("body").lower(), f"the example says that it is fictional, {name}")
+        ctx.close()
+
+
 def outages(browser, base):
     """Outside services do not answer in any of these visits (every request that leaves is refused)."""
     ctx, page, out = visitor(browser, base, 390, 844)
@@ -291,6 +330,7 @@ def main():
             except Exception as e:                       # a visitor who gets stuck is a finding, not a crash
                 trouble.append(f"{size[0]}: a visitor got stuck: {str(e)[:220]}")
         searches(b, base)
+        patients(b, base)
         outages(b, base)
         b.close()
     srv.shutdown()

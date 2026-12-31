@@ -37,6 +37,7 @@ Run from the site root; each exits 1 with the page and the reason when something
 - `python3 tools/check_phone_layout.py` (v432; needs Python Playwright and Chrome) — no text runs past the side of
   a 320 or 360 px phone, a tablet or a 200%-zoom screen on the main pages.
 - `node tools/test_patient_demo.js` and `python3 tools/check_patient_demo.py` — the fictional patient portal in
+  `tools/practice_portals.py` keeps the list of practices with a patient portal on `patients.html` (empty today; `data/practice-portals.json`), and `tools/test_practice_portals.py` tests it.
   `patient-demo/`: its access rules, and a walk through it in a real browser. It is static and separate from the live demo.
 - `python3 tools/check_menu_bar.py` — the menu bar fits between the logo and the buttons at eight window widths.
 - `python3 tools/check_journeys.py` — a buyer, an investor, a patient and a curious visitor get from the home page to what

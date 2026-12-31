@@ -74,6 +74,7 @@
                ["/tools","Tools"],["/investors","Investors"],["/research","Research"],["/transparency","Transparency"]];
     for (var i=0;i<seg.length;i++){ if (u.indexOf("documentation-hub"+seg[i][0])>=0) return seg[i][1]; }
     if (u === "documentation-hub/") return "Documentation";
+    if (/^patient(s\.html|-demo\/)/.test(u)) return "Patients & Families";
     var m = [[/physician|nurse|clinic|medical|ehr|cardio|patient/,"Physicians"],
              [/attorney|legal|deposition|discovery|privilege|law/,"Attorneys"],
              [/pricing|pilot|roi/,"Pricing & Pilot"],
@@ -162,7 +163,8 @@
   }
   function search(q){
     var idx = window.POCONO_SEARCH_INDEX || [];
-    var qRaw=q.trim().toLowerCase(); if(!qRaw) return [];
+    // W-544: "My lab-results?" is the same question as "my lab results"
+    var qRaw=q.toLowerCase().replace(/[\u2018\u2019]/g,"'").replace(/[?!.,;:"()\-_\/]+/g," ").replace(/\s+/g," ").trim(); if(!qRaw) return [];
     var tokens=qRaw.split(/\s+/).filter(function(t){ return t && !/^(the|a|an|of|for|and|to|in|on|my|your|you|what|is|how|do|does|with)$/.test(t); });
     if (!tokens.length) tokens=qRaw.split(/\s+/).filter(Boolean);
     var scored=run(idx, tokens, qRaw, tokens.length);                       // every word

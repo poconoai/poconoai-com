@@ -8,7 +8,8 @@
     practice: { name: 'Harbor Street Practice', clinician: 'Dr. John Smith, MD' },
     people: {
       alex:   { id: 'alex',   name: 'Alex Sample',   role: 'patient' },
-      morgan: { id: 'morgan', name: 'Morgan Sample', role: 'guardian', of: 'alex', covers: ['notes', 'appointments'] },
+      morgan: { id: 'morgan', name: 'Morgan Sample', role: 'guardian', of: 'alex', covers: ['notes', 'appointments'],
+                grantedDaysAgo: 40, endsInDays: 140 },
       casey:  { id: 'casey',  name: 'Casey Example', role: 'patient' }
     },
     results: [
@@ -19,6 +20,14 @@
           'This test shows your average blood sugar over about three months.',
           'Your result is in the range the lab lists as usual. Nothing in your plan changes.',
           'We will check it again at your next yearly visit.'
+        ] },
+      { id: 'r-vitd', patient: 'alex', name: 'Vitamin D', status: 'released', daysAgo: 20,
+        value: '34 ng/mL', range: '20 to 50 ng/mL', reading: 'In the usual range',
+        releasedBy: 'Dr. John Smith, MD',
+        corrects: { daysAgo: 26, value: '14 ng/mL', why: 'The lab found that it had mixed up two samples, tested yours again and sent a new report.' },
+        explanation: [
+          'The lab corrected this report after it was first sent. Please read this one, not the first.',
+          'The first report was wrong. This one is in the range the lab lists as usual.'
         ] },
       { id: 'r-thyroid', patient: 'alex', name: 'Thyroid panel', status: 'withheld', daysAgo: 1 },
       { id: 'r-casey', patient: 'casey', name: 'A result in another chart', status: 'released', daysAgo: 5 }

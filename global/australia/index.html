@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en"><!-- v542 2026-12-30 the_example_comes_first-full-site-stamp -->
+<html lang="en"><!-- v551 2026-12-30 practice_link_rules-full-site-stamp -->
 <head>
 <meta charset="UTF-8">
 <meta name="referrer" content="strict-origin-when-cross-origin">
@@ -15,8 +15,8 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Pocono AI Australia — Repairing the Referral Bottleneck">
 <meta name="twitter:description" content="Governed local AI for GP-to-specialist referral packets. Human review. Audit trail. No black-box AI.">
-<link rel="stylesheet" href="/styles.css?v=542">
-<link rel="stylesheet" href="/brand-v292.css?v=542">
+<link rel="stylesheet" href="/styles.css?v=551">
+<link rel="stylesheet" href="/brand-v292.css?v=551">
 <link rel="canonical" href="https://poconoai.com/global/australia/">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="alternate icon" href="/favicon.ico">
@@ -86,8 +86,8 @@ ul.clean li{margin-bottom:2px;}
 .rel-card p{font-size:0.86em;color:var(--mut);margin:0;}
 @media(max-width:640px){.gl-nav{width:100%;margin-left:0;}}
 </style>
-<link rel="stylesheet" href="/nav-v2026.css?v=542">
-<link rel="stylesheet" href="/nav-standalone.css?v=542">
+<link rel="stylesheet" href="/nav-v2026.css?v=551">
+<link rel="stylesheet" href="/nav-standalone.css?v=551">
 </head>
 <body class="gl">
 
@@ -100,7 +100,7 @@ ul.clean li{margin-bottom:2px;}
 <header role="banner">
   <div class="header-inner">
     <a href="/" class="logo" aria-label="Pocono AI Home">
-      <img src="/logo.svg?v=542" alt="" width="36" height="36" decoding="async" loading="eager" aria-hidden="true" style="display:inline-block;">
+      <img src="/logo.svg?v=551" alt="" width="36" height="36" decoding="async" loading="eager" aria-hidden="true" style="display:inline-block;">
       Pocono <span>AI</span>
     </a>
     <nav id="desktop-nav" aria-label="Main navigation">
@@ -411,7 +411,7 @@ ul.clean li{margin-bottom:2px;}
         <div class="card"><h3>1. Define scope</h3><p>One GP practice. One referral type (e.g. specialist orthopaedic or cardiology referral). Approved clinical records in scope. Defined reviewer. Defined output format.</p></div>
         <div class="card"><h3>2. Local ingestion</h3><p>Approved patient records enter the local system. The ingestion path answers: what arrived, was it readable, was OCR needed, was it in scope, was it indexed or rejected?</p></div>
         <div class="card"><h3>3. Evidence retrieval</h3><p>When a referral is prepared, the system retrieves relevant chunks: diagnosis notes, medication history, imaging reports, prior treatment records, and payer or specialist intake criteria.</p></div>
-        <div class="card"><h3>4. Local LLM drafting</h3><p>The local model drafts a structured referral letter or intake packet from retrieved evidence only &mdash; no external data, no cloud inference, no invented facts.</p></div>
+        <div class="card"><h3>4. Local LLM drafting</h3><p>The local model drafts a structured referral letter or intake packet from retrieved evidence &mdash; no external data and no cloud inference. It can still make a mistake, so a clinician checks it.</p></div>
         <div class="card"><h3>5. Citation verification</h3><p>The draft is checked against its source records. Missing facts are flagged as &ldquo;not found.&rdquo; Citation mismatches are highlighted before the reviewer sees the draft.</p></div>
         <div class="card"><h3>6. Human review and approval</h3><p>The GP reviews, edits, approves, or rejects. No packet is submitted until a licensed professional authorises it. The audit chain records every decision.</p></div>
       </div>
@@ -589,14 +589,14 @@ ul.clean li{margin-bottom:2px;}
         <a href="/about.html">About</a>
         <a href="/contact.html">Contact</a>
         <a href="/sitemap.html">All Pages</a>
-        <a href="/audit.html">Transparency v542</a>
+        <a href="/audit.html">Transparency v551</a>
       </div>
     </div>
     <p class="disc" style="margin:0 0 14px;">This page is a market thesis and partner-invitation page. It is not a legal opinion, regulatory filing, clinical claim, or announcement of an active deployment in Australia. Pocono AI does not provide medical or legal advice, does not practice medicine or law, and does not make clinical or legal decisions. Outputs are drafts requiring qualified human review. Local counsel and local clinical validation are required before scale in any jurisdiction.</p>
     <p style="margin:0;">&copy; 2026 Pocono AI, LLC &middot; Easton, PA &middot; <a href="mailto:marcus@poconoai.com" style="display:inline;">marcus@poconoai.com</a></p>
   </div>
 </footer>
-<script src="/search.js?v=542" defer></script>
-<script src="/nav.js?v=542" defer></script>
+<script src="/search.js?v=551" defer></script>
+<script src="/nav.js?v=551" defer></script>
 </body>
 </html>

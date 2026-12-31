@@ -11,18 +11,22 @@
   var NAMES = { results: 'Results', notes: 'Visit notes', messages: 'Messages', appointments: 'Appointments' };
   var GUIDE = document.body.getAttribute('data-guide') || 'https://poconoai.com/patients.html';
 
+  /* When the browser refuses to keep anything for this tab, the page itself remembers, until it is closed. The page's
+     own memory counts first: some browsers let a page read the tab's storage but not write to it. */
   function load() {
+    if (memory) return core.restore(memory);
     try { var t = window.sessionStorage.getItem(KEY); return t ? core.restore(t) : core.fresh(); }
-    catch (e) { return memory ? core.restore(memory) : core.fresh(); }
+    catch (e) { return core.fresh(); }
   }
   function save(s) {
     var t = core.keep(s);
-    try { window.sessionStorage.setItem(KEY, t); } catch (e) { memory = t; }
+    try { window.sessionStorage.setItem(KEY, t); memory = null; }
+    catch (e) { memory = t; try { window.sessionStorage.removeItem(KEY); } catch (e2) { /* nothing kept */ } }
     state = s;
   }
   function clear() {
-    try { window.sessionStorage.removeItem(KEY); } catch (e) { /* nothing kept */ }
     memory = null; state = core.fresh();
+    try { window.sessionStorage.removeItem(KEY); } catch (e) { /* nothing kept */ }
   }
   var state = load();
 
@@ -51,6 +55,8 @@
     var d = new Date(); d.setHours(12, 0, 0, 0); d.setDate(d.getDate() + n);
     return weekday(d).toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric' });
   }
+  function day(n) { var d = new Date(); d.setHours(12, 0, 0, 0); d.setDate(d.getDate() + n); return d.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' }); }
+  function words(list) { return list.map(function (s) { return NAMES[s].toLowerCase(); }).join(' and '); }
   function ago(n) { return n <= 0 ? 'today' : n === 1 ? 'yesterday' : n + ' days ago'; }
   function fictional(name) { return name + ' (fictional)'; }
   var said = '';
@@ -78,6 +84,8 @@
       nav.appendChild(ul);
     }
     nav.hidden = !who;
+    document.getElementById('pd-end').hidden = !who;
+    document.getElementById('pd-tohome').hidden = !who || route().name === 'home';
   }
 
   /* ---------- screens ---------- */
@@ -85,11 +93,11 @@
     return [
       el('h1', { text: 'Try the patient portal', tabindex: '-1' }),
       p('This is a made-up practice with made-up people. Look around as a patient or as a guardian. You do not sign in, and you type nothing.'),
-      p('Nothing you do here is sent anywhere. It is forgotten when you close this tab or press Reset.'),
+      p('Nothing you do here is sent anywhere. Press Exit or Reset to clear it.'),
       el('div', { 'class': 'pd-grid' },
         el('section', { 'class': 'pd-card', 'aria-labelledby': 'pd-as-patient' },
           el('h2', { id: 'pd-as-patient', text: fictional('Alex Sample') + ', a patient' }),
-          p('See a released test result with the practice’s explanation, a result that is still waiting, a visit summary, messages and appointment openings.'),
+          p('See a released test result, a corrected one, one that is still waiting, a visit summary, messages and appointment openings.'),
           button('Enter as the fictional patient', function () { save(core.enter(state, 'alex')); say('You are now looking at the portal as Alex Sample, a fictional patient.'); go('home'); }, 'pd-btn pd-btn--main')),
         el('section', { 'class': 'pd-card', 'aria-labelledby': 'pd-as-guardian' },
           el('h2', { id: 'pd-as-guardian', text: fictional('Morgan Sample') + ', a guardian' }),
@@ -114,55 +122,92 @@
     if (core.covers(state, 'messages')) grid.appendChild(card('Messages', core.messages(state).length + ' in your inbox', 'messages'));
     if (core.covers(state, 'appointments')) grid.appendChild(card('Appointments', state.request ? CORE.AWAITING : DATA.openings.length + ' openings', 'appointments'));
     out.push(grid);
-    if (who.role === 'guardian') {
-      out.push(el('section', { 'class': 'pd-note', 'aria-labelledby': 'pd-not-yours' },
-        el('h2', { id: 'pd-not-yours', text: 'Not included in your access' }),
-        p('Test results and messages. The practice decides what a guardian may see. One staff member proposes it and a different one approves it.')));
-    }
+    core.access(state).forEach(function (g) {
+      var own = who.role === 'guardian';
+      out.push(el('section', { 'class': 'pd-note', 'aria-labelledby': 'pd-access' },
+        el('h2', { id: 'pd-access', text: own ? 'What you may see' : 'Who else can see part of your record' }),
+        own ? null : p(fictional(g.name) + ', your guardian.'),
+        el('ul', null,
+          el('li', null, el('strong', { text: 'Can open: ' }), words(g.can) + '.'),
+          el('li', null, el('strong', { text: 'Cannot open: ' }), words(g.cannot) + '.'),
+          el('li', null, el('strong', { text: 'Approved: ' }), day(-g.grantedDaysAgo) + '. One staff member proposed it and a different one approved it.'),
+          el('li', null, el('strong', { text: 'Ends: ' }), day(g.endsInDays) + '. After that day it stops.')),
+        p(own ? 'To ask for more, or to end it, call the practice. Nobody can change it here.'
+              : 'To change it or end it sooner, call the practice. If somebody can still see your record after that, call again and ask for the privacy contact.')));
+    });
     return out;
   }
   function card(title, line, to) {
     return el('section', { 'class': 'pd-card' }, el('h2', { text: title }), p(line), link('Open ' + title.toLowerCase(), '#/' + to, 'pd-btn pd-btn--link'));
   }
 
+  var STATE = { waiting: 'Waiting', released: 'Released', corrected: 'Corrected' };
+  function stateOf(r) { return r.status !== 'released' ? 'waiting' : r.corrects ? 'corrected' : 'released'; }
+  function badge(r) { var k = stateOf(r); return el('p', { 'class': 'pd-tag pd-tag--' + k, text: STATE[k] }); }
+  function whoAnswers() {
+    return el('section', { 'class': 'pd-note', 'aria-labelledby': 'pd-ask' },
+      el('h2', { id: 'pd-ask', text: 'Who can answer a question?' }),
+      p('Your own practice. Call it, or send it a message. If you feel ill or worried, call and do not wait for an answer here. In an emergency call 911.'));
+  }
+
   function results() {
-    var out = [el('h1', { text: 'Results', tabindex: '-1' })];
+    var out = [el('h1', { text: 'Results', tabindex: '-1' }), p('Made-up results for a made-up person. They say nothing about your own health.', 'pd-small')];
     core.results(state).forEach(function (r) {
-      if (r.status === 'released') {
-        out.push(el('section', { 'class': 'pd-card' }, el('h2', { text: r.name }),
-          p('Released ' + ago(r.daysAgo) + ' by ' + fictional(r.releasedBy) + '.'),
-          link('Open the ' + r.name + ' result', '#/results/' + r.id, 'pd-btn pd-btn--link')));
+      var k = stateOf(r);
+      if (k === 'waiting') {
+        out.push(el('section', { 'class': 'pd-card pd-card--waiting' }, el('h2', { text: r.name }), badge(r),
+          p('Not released yet. There is no number to read here.'),
+          link('Why can I not see the ' + r.name + ' result?', '#/results/' + r.id, 'pd-btn pd-btn--link')));
       } else {
-        out.push(el('section', { 'class': 'pd-card pd-card--waiting' }, el('h2', { text: r.name }),
-          p('Not released yet.', 'pd-state'),
-          p('Your clinician reviews a result before it is released to you. Nothing about this result is shown until then.')));
+        out.push(el('section', { 'class': 'pd-card' }, el('h2', { text: r.name }), badge(r),
+          p((k === 'corrected' ? 'Replaces the report of ' + day(-r.corrects.daysAgo) + '. ' : '') + 'Released ' + day(-r.daysAgo) + ' by ' + fictional(r.releasedBy) + '.'),
+          link('Open the ' + r.name + ' result', '#/results/' + r.id, 'pd-btn pd-btn--link')));
       }
     });
+    out.push(whoAnswers());
     return out;
+  }
+
+  function waiting(name) {
+    return [
+      el('h1', { text: 'This result has not been released yet', tabindex: '-1' }),
+      p(name + ' (fictional)', 'pd-state'),
+      p('There is no number here, because the practice has not released one. Two things come first:'),
+      el('ol', null, el('li', { text: 'The lab sends its final report to the practice.' }), el('li', { text: 'A clinician at the practice reads it and releases it to you.' })),
+      p('Waiting says nothing about whether a result is good or bad.'),
+      p('To ask when it will be ready, call your practice.'),
+      whoAnswers(),
+      el('p', { 'class': 'pd-row' }, link('Back to results', '#/results', 'pd-btn pd-btn--plain'))
+    ];
   }
 
   function result(id) {
     var got = core.open(state, 'results', id);
-    if (!got.ok) return refused(got, 'results');
-    var r = got.item;
+    if (!got.ok) return got.why === 'not-released' ? waiting(got.name) : refused(got, 'results');
+    var r = got.item, c = r.corrects;
     return [
-      el('h1', { text: r.name, tabindex: '-1' }),
-      p('Released ' + ago(r.daysAgo) + ' by ' + fictional(r.releasedBy) + ', ' + fictional(DATA.practice.name) + '.'),
+      el('h1', { text: r.name, tabindex: '-1' }), badge(r),
+      p('Released ' + day(-r.daysAgo) + ' by ' + fictional(r.releasedBy) + ', ' + fictional(DATA.practice.name) + '.'),
+      c ? el('section', { 'class': 'pd-card pd-card--corrected', 'aria-labelledby': 'pd-replaces' },
+        el('h2', { id: 'pd-replaces', text: 'This report replaces an earlier one' }),
+        p('Replaced: the report of ' + day(-c.daysAgo) + '. It said ' + c.value + '. That number was wrong.'),
+        p(c.why)) : null,
       el('dl', { 'class': 'pd-facts' },
-        el('dt', { text: 'Your result' }), el('dd', { text: r.value }),
+        el('dt', { text: c ? 'Your corrected result' : 'Your result' }), el('dd', { text: r.value }),
         el('dt', { text: 'The lab’s usual range' }), el('dd', { text: r.range }),
         el('dt', { text: 'Reading' }), el('dd', { text: r.reading })),
       el('section', { 'class': 'pd-card', 'aria-labelledby': 'pd-says' },
         el('h2', { id: 'pd-says', text: 'What your practice says' }),
         r.explanation.map(function (t) { return p(t); }),
         p('Signed: ' + fictional(r.releasedBy), 'pd-small')),
+      whoAnswers(),
       el('section', { 'class': 'pd-note', 'aria-labelledby': 'pd-sees' },
         el('h2', { id: 'pd-sees', text: 'Who can see this result' }),
         el('ul', null,
           el('li', { text: 'You.' }),
           el('li', { text: 'The staff of your practice who are involved in your care.' }),
           el('li', { text: 'A guardian, only if your practice has approved that. In this demonstration the guardian cannot see results.' }))),
-      p('A made-up result for a made-up person. It is not medical information.', 'pd-small'),
+      p('A made-up result for a made-up person. It is not medical information, and it says nothing about your own health.', 'pd-small'),
       el('p', { 'class': 'pd-row' }, link('Ask about this result', '#/messages', 'pd-btn pd-btn--link'), link('Back to results', '#/results', 'pd-btn pd-btn--plain'))
     ];
   }
@@ -246,7 +291,7 @@
 
   function how() {
     var rows = [
-      ['Alex Sample, patient', 'Own released result, own visit summary, own messages, appointments', 'A result that is not released; anybody else’s record'],
+      ['Alex Sample, patient', 'Own released and corrected results, own visit summary, own messages, appointments', 'A result that is not released; anybody else’s record'],
       ['Morgan Sample, guardian', 'Alex’s visit summary and appointments', 'Alex’s results and messages; anybody else’s record'],
       ['Casey Example, another patient', 'Cannot be entered as in this demonstration', 'Is never shown to Alex or Morgan']
     ];
@@ -261,7 +306,7 @@
         el('li', { text: 'Every person, record, date and message here is made up.' }),
         el('li', { text: 'You do not sign in, and there is nowhere to type.' }),
         el('li', { text: 'After this page has loaded it contacts no server. The page’s own security rules forbid it.' }),
-        el('li', { text: 'What you choose is remembered in this browser tab only. Reset, Exit or closing the tab clears it.' }),
+        el('li', { text: 'What you choose is remembered in this browser tab only. Reset and Exit clear it. Some browsers can reopen a closed tab, so press Exit on a shared computer.' }),
         el('li', { text: 'It shows the idea of a patient portal. It is not connected to any practice or to any real record.' })),
       el('div', { 'class': 'pd-scroll', role: 'region', 'aria-label': 'What each made-up person can open', tabindex: '0' }, table),
       el('section', { 'class': 'pd-note', 'aria-labelledby': 'pd-real' },
@@ -274,17 +319,16 @@
   function left() {
     return [
       el('h1', { text: 'You have left the demonstration.', tabindex: '-1' }),
-      p('Everything you chose here has been cleared from this tab.'),
-      el('p', { 'class': 'pd-row' }, link('Start again', '#/', 'pd-btn pd-btn--link'), link('Patients and families guide', GUIDE, 'pd-btn pd-btn--plain'))
+      p('Everything you chose here has been cleared from this tab. The Back button shows nothing of it.'),
+      p('For your own results or records, call your own practice.'),
+      el('p', { 'class': 'pd-row' }, link('Back to the patient guide', GUIDE, 'pd-btn pd-btn--main'), link('Start again', '#/', 'pd-btn pd-btn--link'))
     ];
   }
 
   function refused(got, back) {
-    var title = got.why === 'not-released' ? 'This result has not been released yet'
-      : got.why === 'not-covered' ? 'This is not included in your access'
+    var title = got.why === 'not-covered' ? 'This is not included in your access'
       : 'We could not find that in this record';
-    var text = got.why === 'not-released' ? 'Your clinician reviews a result before it is released to you. Nothing about it is shown until then.'
-      : got.why === 'not-covered' ? 'The practice decides what a guardian may see. This part of the record has not been approved for you.'
+    var text = got.why === 'not-covered' ? 'The practice decides what a guardian may see. This part of the record has not been approved for you.'
       : 'The address may be mistyped, or it may belong to a different record. Nothing from another record is ever shown here.';
     return [el('h1', { text: title, tabindex: '-1' }), p(text),
       el('p', { 'class': 'pd-row' }, link('Back', '#/' + (core.covers(state, back) ? back : 'home'), 'pd-btn pd-btn--plain'))];
@@ -304,6 +348,7 @@
 
   function render(focus) {
     var r = route(), view;
+    if (r.name === 'left' && core.person(state)) clear();      // the page that says everything is cleared makes it so, however it is reached
     var open = { start: 1, how: 1, left: 1 };
     if (!core.person(state) && !open[r.name]) { window.location.replace('#/'); return; }
     if (r.name === 'start') view = start();
@@ -327,14 +372,13 @@
     document.body.setAttribute('data-shown', window.location.hash || '#/');   // the screen for this address is complete
   }
 
-  document.getElementById('pd-reset').addEventListener('click', function () {
-    clear(); say('Reset. Everything you chose has been cleared.'); go('start');
-  });
-  document.getElementById('pd-exit').addEventListener('click', function () {
-    clear(); say('You have left the demonstration.'); go('left');
-  });
+  function each(what, fn) { Array.prototype.forEach.call(document.querySelectorAll(what), function (n) { n.addEventListener('click', fn); }); }
+  each('[data-do="reset"]', function () { clear(); say('Reset. Everything you chose has been cleared.'); go('start'); });
+  each('[data-do="exit"]', function () { clear(); say('You have left the demonstration.'); go('left'); });
+  each('.pd-leave', function () { clear(); });          // the way back to the guide leaves nothing behind either
   window.addEventListener('hashchange', function () { state = load(); render(true); });
   window.addEventListener('pageshow', function (e) { if (e.persisted) { state = load(); render(false); } });
+  document.getElementById('pd-tohome').appendChild(link('Back to portal home', '#/home', 'pd-btn pd-btn--link'));
   document.documentElement.className += ' pd-js';
   render(false);
 })();

@@ -26,6 +26,14 @@ ok('the refusal of a withheld result carries no value', !('item' in core.open(al
 ok('the list names the withheld result without values', core.results(alex).filter(r => r.status === 'withheld').every(r => !('value' in r) && !('range' in r) && !('explanation' in r)));
 ok('the patient opens the visit note', core.open(alex, 'notes', 'n-checkup').ok === true);
 
+// W-548: waiting, released, corrected
+const vitd = core.open(alex, 'results', 'r-vitd');
+ok('the patient opens the corrected result', vitd.ok === true && vitd.item.status === 'released');
+ok('a corrected result names the report it replaces, its date, its number and the reason', vitd.item.corrects.daysAgo > vitd.item.daysAgo && !!vitd.item.corrects.value && !!vitd.item.corrects.why && vitd.item.corrects.value !== vitd.item.value);
+ok('only the corrected result says that it replaces another', core.results(alex).filter(r => r.corrects).length === 1);
+ok('the refusal of a waiting result gives its name and nothing else', Object.keys(core.open(alex, 'results', 'r-thyroid')).sort().join() === 'name,ok,why');
+ok('the guardian is refused the corrected result', core.open(morgan, 'results', 'r-vitd').why === 'not-covered');
+
 // separation from another chart: the same answer as for something that does not exist
 ok('another patient’s result is "not found"', core.open(alex, 'results', 'r-casey').why === 'not-found');
 ok('another patient’s note is "not found"', core.open(alex, 'notes', 'n-casey').why === 'not-found');
@@ -44,6 +52,14 @@ ok('the guardian’s message list is empty', core.messages(morgan).length === 0)
 ok('the guardian opens the visit note of the patient', core.open(morgan, 'notes', 'n-checkup').ok === true);
 ok('the guardian cannot send a message', core.send(morgan, 'p-question') === morgan);
 ok('the guardian sees the openings', core.openings(morgan).length === DATA.openings.length);
+
+// W-547: the grant itself
+const g = core.access(alex);
+ok('the patient sees who else was given part of the record', g.length === 1 && g[0].id === 'morgan');
+ok('the grant names what the guardian can and cannot open, and that is what the rules do', g[0].can.join() === core.sections(morgan).join() && g[0].cannot.join() === 'results,messages');
+ok('the grant has a start in the past and an end in the future', g[0].grantedDaysAgo > 0 && g[0].endsInDays > 0);
+ok('the guardian sees only the own grant', core.access(morgan).length === 1 && core.access(morgan)[0].id === 'morgan');
+ok('nobody entered sees no grant', core.access(fresh).length === 0);
 
 // messages: only from the list, never twice
 const sent = core.send(alex, 'p-question');
@@ -88,6 +104,9 @@ ok('nothing is loaded from another website', !/(?:src|href)=["']https?:\/\/(?!po
 ok('nothing is written into the page as raw HTML', !/innerHTML|outerHTML|insertAdjacentHTML|document\.write/.test(files[4][1]));
 ok('nothing is kept beyond the tab', !/localStorage|indexedDB|document\.cookie/.test(all));
 ok('reset and exit are on the page', /id="pd-reset"/.test(html) && /id="pd-exit"/.test(html));
+ok('reset and exit stand at the end of a screen too', (html.match(/data-do="reset"/g) || []).length === 2 && (html.match(/data-do="exit"/g) || []).length === 2);
+ok('the way back to the guide stands before the portal and clears the visit', html.indexOf('class="pd-leave" href="/patients.html"') < html.indexOf('class="pd-brand"') && /each\('\.pd-leave', function \(\) \{ clear\(\); \}\)/.test(files[4][1]));
+ok('entering as another person starts clean', JSON.stringify(core.enter(core.send(asked, 'p-question'), 'morgan')) === JSON.stringify(morgan));
 ok('no real names of the company’s people are in the demonstration', !/Marcus|Micah|O.Dell|Kesarwani/.test(all));
 
 console.log(bad ? `${bad} of ${n} rules broken` : `all ${n} rules of the fictional patient portal hold`);
