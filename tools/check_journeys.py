@@ -746,7 +746,7 @@ def engineering(browser, base):
     # W-577: the three investor pages give the same counts
     page.goto(base + "/investors.html#status")
     t = page.inner_text("#status")
-    want(all(w in t for w in ("Zero means we counted", "Unknown", "Not disclosed", "Modeled", "Not confirmed since")) and t.count("December 30, 2026") >= 7, "investors: zero, unknown, not disclosed and modeled are apart, and the counts have dates")
+    want(all(w in t for w in ("Zero means we counted", "Unknown", "Not disclosed", "Modeled", "we counted 3")) and t.count("December 30, 2026") + t.count("December 31, 2026") >= 7, "investors: zero, unknown, not disclosed and modeled are apart, and the counts have dates")
     page.goto(base + "/investors-hub.html")
     h = page.inner_text("#status")
     want("revenue zero, paid accounts zero, pilots zero" in h and "One conversation" in h, "investors: the hub gives the same counts")
@@ -811,6 +811,14 @@ def engineering(browser, base):
             if not any(w in near for w in ("default", "as installed", "while it", "at this step", "switches it on")):
                 loose.append((f.name, m.group(0)))
     want(not loose, f"promises: nothing says without a condition that data never leaves ({loose[:4]})")
+    # W-583: the drives are wiped unless the office needs something else, and a destroyed drive is paid for
+    page.goto(base + "/pricing.html#ending")
+    t = page.inner_text("#ending")
+    want("wiped" in t and "Wiping is what we do unless you say otherwise" in t and "you pay for those drives" in t, "ending: wiped by default, other ways possible, destroyed drives are paid for")
+    # W-584: the box is sent, not brought: no page says anything else
+    came = [f.name for f in sorted(SITE.glob("*.html")) if f.name not in ("audit.html", "transparency.html") and "v38" not in f.name
+            and re.search(r"owns, installs and maintains|We install it in your|installs it in your office|We install the appliance", f.read_text(encoding="utf-8"))]
+    want(not came, f"arrival: no page says that we come and install it ({came[:3]})")
     # ENGINEERING
     ctx.close()
 
