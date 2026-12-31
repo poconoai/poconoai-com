@@ -1,4 +1,4 @@
-/* POCONO AI — Search Index v566 | 254 entries. Every public page is in it; tools/whole_site.py checks that before every push.
+/* POCONO AI — Search Index v571 | 255 entries. Every public page is in it; tools/whole_site.py checks that before every push.
    search.js reads url, title, desc, headings and keywords of each entry; keywords are the words people type that the page itself does not use.
    A new page gets its entry with: python3 tools/whole_site.py --write */
 window.POCONO_SEARCH_INDEX = [
@@ -4292,6 +4292,18 @@ window.POCONO_SEARCH_INDEX = [
       "patient portal demo",
       "portal demonstration",
       "fictional portal"
+    ]
+  },
+  {
+    "url": "seller-kit.html",
+    "title": "For People Who Sell or Introduce It | Pocono AI",
+    "desc": "Five questions that show whether an office fits a pilot, what to say no to, and what nobody may promise. Public, printable, and honest about what is not proven.",
+    "headings": [
+      "For people who sell or introduce Pocono AI",
+      "Five questions before you offer a pilot"
+    ],
+    "keywords": [
+      "seller kit"
     ]
   }
 ];

@@ -341,7 +341,7 @@ def first_choice(browser, base):
 
 
 PEOPLE = (("Patients", "/patients.html"), ("Products", "/solutions.html#products"), ("Pricing", "/pricing.html"), ("Contact", "/contact.html"),
-          ("Sell or install it", "/channel-partners.html"), ("Check the engineering", "/documentation-hub/technical/"), ("Invest", "/investors.html"), ("Study it", "/partners.html"))
+          ("Sell or introduce it", "/seller-kit.html"), ("Check the engineering", "/documentation-hub/technical/"), ("Invest", "/investors.html"), ("Study it", "/partners.html"))
 
 
 def menus(browser, base):
@@ -526,7 +526,7 @@ def rescue(browser, base):
         ctx.close()
     ctx, page, out = visitor(browser, base, 360, 740, js=False)
     page.goto(base + "/404.html")
-    want(page.locator("main .nh li a:visible").count() == 8, "the page 'not here' offers eight ways on without JavaScript")
+    want(page.locator("main .nh li a:visible").count() == 9, "the page 'not here' offers nine ways on without JavaScript")
     ctx.close()
     ctx, page, out = visitor(browser, base, 360, 740)
     page.goto(base + "/")
@@ -662,6 +662,40 @@ def writing(browser, base):
     ctx.close()
 
 
+def seller(browser, base):
+    """W-567 and after: a new seller can tell who fits, on a phone, and has the words to say no."""
+    ctx, page, out = visitor(browser, base, 360, 740)
+    page.goto(base + "/channel-partners.html")
+    page.locator('main a[href="/seller-kit.html"]').first.click()
+    page.wait_for_timeout(300)
+    t = page.inner_text("#qualify")
+    want(all(w in t for w in ("The work", "The people who decide", "The people who check", "The records", "What success is")), "seller: five questions, about the work, authority, checking, records and success")
+    want("approval without a person" in t and "How to say no" in t and "preview" in t, "seller: the reasons to decline are there, with words to use")
+    want("no customer results" in page.inner_text("main"), "seller: the page says first what we do not have")
+    want(page.locator("main form, main input, main textarea").count() == 0, "seller: the page collects nothing")
+    limits = (65, 195, 195, 130, 65)                      # what a calm speaker says in 30, 90, 90, 60 and 30 seconds, at 130 words a minute
+    for who in ("doctor", "lawyer", "contractor"):
+        rows = page.evaluate("id => [...document.getElementById('demo-' + id).nextElementSibling.nextElementSibling.querySelectorAll('td')].map(td => { const c = td.cloneNode(true); c.querySelectorAll('strong,em').forEach(e => e.remove()); return c.textContent.trim().split(/\\s+/).length; })", who)
+        want(len(rows) == 5 and all(n <= m for n, m in zip(rows, limits)), f"seller: the script for a {who} fits into five minutes when spoken {rows}")
+        link = page.evaluate("id => document.getElementById('demo-' + id).nextElementSibling.querySelector('a').getAttribute('href')", who)
+        shown = visitor(browser, base, 360, 740)
+        shown[1].goto(base + link)
+        want(shown[1].locator("#worked-example summary").count() >= 2 and shown[1].locator("main input[type=password]").count() == 0, f"seller: the page for the {who} opens without a sign-in and has papers to open")
+        shown[0].close()
+    rows = page.locator("#answers tbody tr")
+    want(rows.count() == 6 and all(r.locator("td").nth(1).locator("a").count() >= 1 and len(r.locator("td").nth(2).inner_text().split()) > 6 for r in rows.all()), "seller: six answers, each with a public source and a limit")
+    t = page.inner_text("#answers").lower()
+    want(not re.search(r"\b(guarantee|proven to|certified|our customers|saves you|hipaa compliant)\b", t), "seller: no answer invents a result, a customer or a certificate")
+    t = page.inner_text("#handoff")
+    want(all(w in t for w in ("The quote", "Installation", "Training the people", "broken, lost", "The review at the end")) and page.locator("#handoff tbody tr").count() == 8, "seller: quote, installation, training, incident and review each have an owner")
+    note = page.inner_text("#intro")
+    want("Next step: [" in note and "by [date]" in note and "promised no price" in note, "seller: an introduction names who does what by when")
+    want("lists none today" in t, "seller: interested people are not called partners")
+    t = page.inner_text("#practise")
+    want(page.locator("#practise tbody tr").count() == 3 and "One wrong promise means: once more" in t and "one step, one name and one day" in t, "seller: three exercises, and when somebody is ready")
+    ctx.close()
+
+
 def outages(browser, base):
     """Outside services do not answer in any of these visits (every request that leaves is refused)."""
     ctx, page, out = visitor(browser, base, 390, 844)
@@ -711,6 +745,7 @@ def main():
         terms(b, base)
         cost(b, base)
         writing(b, base)
+        seller(b, base)
         outages(b, base)
         b.close()
     srv.shutdown()
