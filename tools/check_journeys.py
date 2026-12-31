@@ -454,6 +454,27 @@ def read_aloud(browser, base):
     ctx.close()
 
 
+def light(browser, base):
+    """W-557: no whole picture is stored inside a page, and the four busiest task pages ask for no film until someone presses play."""
+    fat = []
+    for f in sorted(SITE.rglob("*.html")):
+        if "node_modules" in str(f) or "games" in f.parts:
+            continue
+        if re.search(r"base64,[A-Za-z0-9+/=]{40000,}", f.read_text(encoding="utf-8", errors="replace")):
+            fat.append(str(f.relative_to(SITE)))
+    want(not fat, f"no page carries a large picture inside its own text {fat[:3]}")
+    ctx, page, out = visitor(browser, base, 360, 740)
+    asked = []
+    page.on("request", lambda r: asked.append(r.url))
+    for p in ("/", "/patients.html", "/for-physicians.html", "/contact.html", "/patient-demo/"):
+        del asked[:]
+        page.goto(base + p)
+        page.wait_for_timeout(700)
+        films = [u for u in asked if re.search(r"\.(mp4|webm|mov)(\?|$)", u)]
+        want(not films, f"{p}: no film is loaded before anyone presses play {films[:2]}")
+    ctx.close()
+
+
 def outages(browser, base):
     """Outside services do not answer in any of these visits (every request that leaves is refused)."""
     ctx, page, out = visitor(browser, base, 390, 844)
@@ -496,6 +517,7 @@ def main():
         menus(b, base)
         low_vision(b, base)
         read_aloud(b, base)
+        light(b, base)
         outages(b, base)
         b.close()
     srv.shutdown()
