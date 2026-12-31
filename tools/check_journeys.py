@@ -421,6 +421,39 @@ def low_vision(browser, base):
     ctx.close()
 
 
+def read_aloud(browser, base):
+    """W-556: what the browser hands to a screen reader on the pages people need most. This is not a screen reader."""
+    ctx, page, out = visitor(browser, base, 1280, 800)
+    cdp = ctx.new_cdp_session(page)
+    def heard():
+        nodes = cdp.send("Accessibility.getFullAXTree")["nodes"]
+        return [((n.get("role") or {}).get("value", ""), ((n.get("name") or {}).get("value") or "").strip()) for n in nodes if not n.get("ignored")]
+    for p in ("/patients.html", "/patient-demo/", "/contact.html", "/for-physicians.html", "/investors.html", "/pricing.html"):
+        page.goto(base + p)
+        page.wait_for_timeout(300)
+        tree = heard()
+        bare = [r for r, n in tree if r in ("link", "button", "textbox", "combobox", "checkbox", "radio", "dialog", "form") and not n]
+        want(not bare, f"{p}: every control has a name when read aloud ({bare[:3]})")
+        want(sum(r == "main" for r, _ in tree) == 1 and next((n for r, n in tree if r == "heading"), "") != "", f"{p}: one main part, and it begins with a heading")
+        want(not page.locator("main [role=alert]:visible").count(), f"{p}: nothing interrupts the reader when the page opens")
+    page.goto(base + "/")
+    page.keyboard.press("Control+k")
+    page.wait_for_timeout(200)
+    page.fill(".pa-search-input", "zzqqxx")
+    page.wait_for_timeout(300)
+    want("No results" in " ".join(page.locator(".pa-search-overlay [aria-live]").all_inner_texts()), "search: 'No results' is announced")
+    seen = set()
+    for _ in range(8):
+        page.keyboard.press("Tab")
+        seen.add(page.evaluate("(document.activeElement.getAttribute('aria-label') || document.activeElement.textContent || '').trim()"))
+        want(page.evaluate("!!document.activeElement.closest('.pa-search-overlay')"), "search: Tab stays in the open window") if _ == 7 else None
+    want(any("lose" in s for s in seen) and len(seen) >= 3, f"search: Tab reaches the field, Close and the links ({sorted(seen)[:4]})")
+    page.keyboard.press("Escape")
+    page.wait_for_timeout(200)
+    want(not page.locator(".pa-search-overlay.pa-open").count(), "search: Escape closes it from anywhere inside")
+    ctx.close()
+
+
 def outages(browser, base):
     """Outside services do not answer in any of these visits (every request that leaves is refused)."""
     ctx, page, out = visitor(browser, base, 390, 844)
@@ -462,6 +495,7 @@ def main():
         first_choice(b, base)
         menus(b, base)
         low_vision(b, base)
+        read_aloud(b, base)
         outages(b, base)
         b.close()
     srv.shutdown()

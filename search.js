@@ -91,7 +91,7 @@
     tokens.forEach(function(tk){
       if (!tk) return;
       var re = new RegExp("("+tk.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")+")","ig");
-      out = out.replace(re, "<mark>$1</mark>");
+      out = out.replace(re, '<mark role="none">$1</mark>');
     });
     return out;
   }
@@ -218,6 +218,7 @@
     overlay.querySelector(".pa-search-esc").addEventListener("click", close);
     var deb; inputEl.addEventListener("input", function(){ clearTimeout(deb); deb=setTimeout(render, 90); });
     inputEl.addEventListener("keydown", onKey);
+    overlay.addEventListener("keydown", onTab);
   }
 
   function groupRows(items){
@@ -234,7 +235,7 @@
         var a=document.createElement("a"); a.className="pa-search-opt"; a.href=hrefFor(it.url);
         a.setAttribute("role","option"); a.id="pa-opt-"+(id++); a.setAttribute("aria-selected","false");
         a.innerHTML='<div class="pa-opt-title"><span>'+highlight(it.title||it.url,qTokens)+
-                    '</span><span class="pa-opt-tag">'+esc(cat)+'</span></div>'+
+                    '</span><span class="pa-opt-tag"><span class="pa-sr-only">. </span>'+esc(cat)+'<span class="pa-sr-only">. </span></span></div>'+
                     (it.desc?'<div class="pa-opt-desc">'+highlight(it.desc,qTokens)+'</div>':'');
         a.addEventListener("mouseenter", function(){ setActive(opts.indexOf(a)); });
         resultsEl.appendChild(a); opts.push(a);
@@ -294,7 +295,15 @@
     else if(e.key==="End"){ if(opts.length){ e.preventDefault(); setActive(opts.length-1); } }
     else if(e.key==="Enter"){ if(active>=0 && opts[active]){ e.preventDefault(); opts[active].click(); } }
     else if(e.key==="Escape"){ e.preventDefault(); close(); }
-    else if(e.key==="Tab"){ e.preventDefault(); /* trap: keep focus in input */ inputEl.focus(); }
+  }
+  /* W-556: Tab goes round the search window: the field, Close, and any plain links (an answer is chosen with the arrows) */
+  function onTab(e){
+    if(e.key==="Escape" && e.target!==inputEl){ e.preventDefault(); close(); return; }
+    if(e.key!=="Tab" || !overlay) return;
+    var stops=[].filter.call(overlay.querySelectorAll('input,button,a[href]:not([role="option"])'),function(x){ return x.getClientRects().length>0; });
+    if(!stops.length) return;
+    var to=stops.indexOf(document.activeElement)+(e.shiftKey?-1:1);
+    e.preventDefault(); stops[(to+stops.length)%stops.length].focus();
   }
 
   function open(){
