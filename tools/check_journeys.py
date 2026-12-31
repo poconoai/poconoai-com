@@ -293,6 +293,26 @@ def patients(browser, base):
         ctx.close()
 
 
+def first_choice(browser, base):
+    """W-552: on a phone and on a laptop, the first screen of the home page asks one question. Every answer, and help for
+    patients, is on it, big enough to press, with and without JavaScript, and still free after the pilot card arrives."""
+    for w, h in ((360, 800), (1363, 936)):
+        for js in (True, False):
+            ctx, page, out = visitor(browser, base, w, h, js=js)
+            page.goto(base + "/")
+            name = f"home page at {w} by {h}, JavaScript {'on' if js else 'off'}"
+            if js:
+                page.wait_for_timeout(6800)
+                want(page.locator("#pai-pilot-cta").count() == 1, f"{name}: the pilot card has arrived")
+            ways = page.locator(".hm-ways a, .hm-also a")
+            free = page.evaluate("""() => [...document.querySelectorAll('.hm-ways a, .hm-also a')].filter(a => { const r = a.getBoundingClientRect();
+                const top = document.elementFromPoint(r.left + r.width / 2, r.top + r.height / 2);
+                return r.top >= 0 && r.bottom <= innerHeight && r.height >= 44 && a.contains(top); }).length""")
+            want(ways.count() == 10 and free == 10, f"{name}: ten choices on the first screen, all free to press ({free} of {ways.count()})")
+            want(page.locator("main .hm h1").count() == 1 and not page.locator(".hm video, .hm iframe, .hm img").count(), f"{name}: no film or picture stands before the choice")
+            ctx.close()
+
+
 def outages(browser, base):
     """Outside services do not answer in any of these visits (every request that leaves is refused)."""
     ctx, page, out = visitor(browser, base, 390, 844)
@@ -331,6 +351,7 @@ def main():
                 trouble.append(f"{size[0]}: a visitor got stuck: {str(e)[:220]}")
         searches(b, base)
         patients(b, base)
+        first_choice(b, base)
         outages(b, base)
         b.close()
     srv.shutdown()

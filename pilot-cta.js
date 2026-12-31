@@ -16,6 +16,7 @@
    UX:
      * W-540: it never covers a choice. On a phone, tablet or zoomed screen the card stands in the page, after the
        content. On a wide screen it floats at the lower right and steps aside while a link, button, field or film is under it
+     * W-552: on the home page it stands in the page, after the content, at every width
      * Not shown to patients, families, investors or on policy pages
      * Appears 6 seconds after the page is ready
      * Respects prefers-reduced-motion (no slide)
@@ -77,6 +78,8 @@
     '#pai-pilot-cta.is-visible.is-aside{opacity:0;visibility:hidden;pointer-events:none;}' +
     '@media (max-width:1099px),(max-height:599px){#pai-pilot-cta{position:relative;right:auto;bottom:auto;width:auto;max-width:640px;margin:32px 16px;box-shadow:none;}}' +
     '@media (min-width:672px) and (max-width:1099px){#pai-pilot-cta{margin:32px auto;}}' +
+    '#pai-pilot-cta.is-in-page{position:relative;right:auto;bottom:auto;width:auto;max-width:640px;margin:32px auto;box-shadow:none;}' +
+    '@media (max-width:671px){#pai-pilot-cta.is-in-page{margin:32px 16px;}}' +
     '@media (prefers-reduced-motion:reduce){#pai-pilot-cta{transition:none;transform:none;}}' +
     '@media print{#pai-pilot-cta{display:none!important;}}';
 
@@ -97,6 +100,7 @@
 
     var card = document.createElement('aside');
     card.id = 'pai-pilot-cta';
+    if (!thisFile || path === '/index.html') card.className = 'is-in-page';
     card.setAttribute('role', 'region');
     card.setAttribute('aria-label', 'Pilot program invitation');
     card.innerHTML =
