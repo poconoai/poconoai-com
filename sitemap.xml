@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Pocono AI sitemap.xml: v562 2026-12-30 -->
+<!-- Pocono AI sitemap.xml: v564 2026-12-31 -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://poconoai.com/about.html</loc>
@@ -63,7 +63,7 @@
   </url>
   <url>
     <loc>https://poconoai.com/audit.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -291,7 +291,7 @@
   </url>
   <url>
     <loc>https://poconoai.com/for-physicians.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -387,7 +387,7 @@
   </url>
   <url>
     <loc>https://poconoai.com/investors.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -519,7 +519,7 @@
   </url>
   <url>
     <loc>https://poconoai.com/pilot-brief.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -543,7 +543,7 @@
   </url>
   <url>
     <loc>https://poconoai.com/pricing.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -633,7 +633,7 @@
   </url>
   <url>
     <loc>https://poconoai.com/sitemap.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1059,7 +1059,7 @@
   </url>
   <url>
     <loc>https://poconoai.com/pilot-program.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -1371,7 +1371,7 @@
   </url>
   <url>
     <loc>https://poconoai.com/transparency.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>

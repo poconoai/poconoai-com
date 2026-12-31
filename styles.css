@@ -535,3 +535,17 @@ main p[style*="text-align:center"], main p[style*="text-align: center"], main [s
 .dc-ask dt { color: #fff; font-weight: 700; } .dc-ask dd { margin: 2px 0 0; }
 .dc-more a { display: inline-flex; align-items: center; min-height: 44px; margin-right: 18px; color: #5eead4; font-weight: 700; }
 @media print { .dc details > div { display: block; } .dc-steps > li { break-inside: avoid; } }
+
+/* W-563 (2026-12-30): four pilots side by side; on a phone, one under the other */
+.in-short.in-short--wide { max-width: 1100px; background: transparent; border-color: rgba(255, 255, 255, 0.16); }
+.cmp { width: 100%; border-collapse: collapse; font-size: 0.9375rem; line-height: 1.5; }
+.cmp caption { text-align: left; margin: 0 0 12px; color: #c8d8e4; }
+.cmp th, .cmp td { padding: 10px 12px; border-top: 1px solid rgba(255, 255, 255, 0.14); text-align: left; vertical-align: top; color: #c8d8e4; background: transparent; }
+.cmp thead th { color: #fff; font-size: 1.0625rem; border-top: 0; } .cmp tbody th { color: #fff; width: 15%; }
+@media (max-width: 820px) {
+  main table.cmp, .cmp tbody, .cmp tr, .cmp td, .cmp tbody th, .cmp caption { display: block; width: auto; }
+  .cmp thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  .cmp tbody th { padding: 18px 0 4px; font-size: 1.0625rem; } .cmp td { padding: 6px 0 8px; border-top: 0; }
+  .cmp td::before { content: attr(data-for) ": "; color: #fff; font-weight: 700; }
+}
+@media print { .cmp th, .cmp td { border-color: #999; font-size: 9.5pt; padding: 5px 6px; } }

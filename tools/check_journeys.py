@@ -566,6 +566,36 @@ def decisions(browser, base):
             ctx.close()
 
 
+def terms(browser, base):
+    """W-563 and W-564: the four pilots can be compared and printed on one page, no price is invented, and the end of a pilot is explained."""
+    ctx, page, out = visitor(browser, base, 360, 740)
+    page.goto(base + "/pilot-program.html#compare")
+    t = page.inner_text("#compare")
+    want(all(w in t for w in ("What you pay", "How long", "Who you need", "The computer", "Included", "Optional", "After the pilot", "in writing before anything starts")), "the comparison answers what is paid, included, optional and agreed")
+    want(not re.search(r"\$\s?\d", t), "the comparison invents no price")
+    want(page.evaluate("document.documentElement.scrollWidth - innerWidth") <= 1, "the comparison fits a phone")
+    want(page.locator("#compare td[data-for]").count() == 32, "every pilot has an answer to every question")
+    ctx.close()
+    ctx = browser.new_context(viewport={"width": 1100, "height": 800})
+    page = ctx.new_page()
+    page.route("**/*", lambda r: r.continue_() if r.request.url.startswith(base) else r.abort())
+    page.goto(base + "/pilot-program.html")
+    page.evaluate("document.documentElement.classList.add('print-short')")
+    page.wait_for_timeout(200)
+    pages = page.pdf(format="Letter").count(b"/Type /Page\n") or page.pdf(format="Letter").count(b"/Type /Page")
+    page.goto(base + "/pricing.html#ending")
+    t = page.inner_text("#ending")
+    want(all(w in t for w in ("records first", "until you confirm", "wiped", "goes back to Pocono AI", "Not decided on this page")), "a buyer can read how a pilot ends without going on")
+    for p in ("/pricing.html", "/investors.html", "/pilot-program.html", "/pilot-brief.html", "/terms.html", "/sla.html", "/for-physicians.html", "/trust.html", "/deployment.html"):
+        page.goto(base + p)
+        t = page.inner_text("main") if page.locator("main").count() else page.inner_text("body")
+        bad = re.findall(r"[^.]*(?:50% of remaining|early termination[^.]*(?:fee|pay|%)|automatically renew|24-month (?:term|commitment)|12-month minimum)[^.]*", t, re.I)
+        bad = [b for b in bad if "no longer" not in b and "no " not in b.lower()]
+        want(not bad, f"{p}: no fee for leaving and no automatic renewal is implied {bad[:1]}")
+    want(pages <= 2, f"the comparison prints on one sheet of paper ({pages} sides)")
+    ctx.close()
+
+
 def outages(browser, base):
     """Outside services do not answer in any of these visits (every request that leaves is refused)."""
     ctx, page, out = visitor(browser, base, 390, 844)
@@ -612,6 +642,7 @@ def main():
         light(b, base)
         rescue(b, base)
         decisions(b, base)
+        terms(b, base)
         outages(b, base)
         b.close()
     srv.shutdown()
