@@ -32,7 +32,7 @@ with sync_playwright() as pw:
         page.goto(base + "/")
         page.wait_for_timeout(250)
         left, right, rows = page.evaluate("""() => {
-            const n = [...document.querySelectorAll('#desktop-nav .nav-item')].map(x => x.getBoundingClientRect());
+            const n = [...document.querySelectorAll('#desktop-nav .nav-item')].filter(x => x.offsetParent).map(x => x.getBoundingClientRect());
             const r = q => document.querySelector(q).getBoundingClientRect();
             return [n[0].left - r('.header-inner .logo').right, r('.header-actions').left - n[n.length - 1].right, new Set(n.map(x => Math.round(x.top))).size]; }""")
         if left < ROOM or right < ROOM or rows != 1:

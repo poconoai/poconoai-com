@@ -764,6 +764,9 @@ header[role="banner"] a, header[role="banner"] button { text-decoration: none !i
   #mobile-menu { display: none !important; }
   #mobile-nav-panel { display: none !important; }
 }
+/* W-554: Contact stands in the bar where it fits, and always at the top of More. Its room comes from the key hint beside Search. */
+#desktop-nav ~ .header-actions .pa-search-trigger kbd { display: none !important; }
+@media (max-width: 1279px) { #desktop-nav .nav-contact { display: none; } }
 @media (max-width: 1159px) {
   #desktop-nav, .nav-dropdown { display: none !important; }
   #mobile-menu { display: flex !important; }

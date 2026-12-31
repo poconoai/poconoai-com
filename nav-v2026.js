@@ -281,6 +281,8 @@
       hideBd();
     }
 
+    function stopsIn(box) { return Array.prototype.filter.call(box.querySelectorAll('a[href],button'), function(el) { return el.getClientRects().length > 0; }); }
+
     drops.forEach(function(d) {
       d.toggle.addEventListener('click', function(e) {
         e.stopPropagation();
@@ -308,11 +310,27 @@
           e.preventDefault();
           d.item.classList.contains('is-open') ? closeDrop(d) : openDrop(d);
         }
-        if (e.key === 'Escape') { closeDrop(d); d.toggle.focus(); }
+        if (e.key === 'Escape') { closeDrop(d); hideBd(); d.toggle.focus(); }
+        /* W-554: the menu stands elsewhere in the page, so Tab went past it. Now Tab and the down arrow go into it. */
+        if (e.key === 'ArrowDown' && !d.item.classList.contains('is-open')) openDrop(d);
+        if ((e.key === 'ArrowDown' || (e.key === 'Tab' && !e.shiftKey)) && d.item.classList.contains('is-open')) {
+          var first = stopsIn(d.menu)[0];
+          if (first) { e.preventDefault(); d.menu.style.transition = 'none'; first.focus(); d.menu.style.transition = ''; }
+        }
       });
       if (d.menu) {
         d.menu.addEventListener('keydown', function(e) {
-          if (e.key === 'Escape') { closeDrop(d); d.toggle.focus(); }
+          if (e.key === 'Escape') { e.stopPropagation(); closeDrop(d); hideBd(); d.toggle.focus(); return; }
+          var stops = stopsIn(d.menu), at = stops.indexOf(document.activeElement);
+          if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
+            e.preventDefault();
+            var to = stops[at + (e.key === 'ArrowDown' ? 1 : -1)]; (to || d.toggle).focus();
+          }
+          if (e.key === 'Tab' && ((e.shiftKey && at === 0) || (!e.shiftKey && at === stops.length - 1))) {
+            e.preventDefault(); closeDrop(d); hideBd();   // out at either end: back to the button, or on to what follows it
+            var bar = stopsIn(document.querySelector('header[role="banner"]') || document), next = bar[bar.indexOf(d.toggle) + 1];
+            (e.shiftKey ? d.toggle : (next || d.toggle)).focus();
+          }
         });
       }
     });
@@ -501,7 +519,7 @@
     document.addEventListener('keydown', function(e) {
       if (e.key === 'Escape') {
         if (searchOpen) { closeSearch(); hideBd(); return; }
-        if (activeDropId || mobileOpen) closeAll();
+        if (activeDropId || mobileOpen) { var from = activeDropId && activeDropId.toggle; closeAll(); if (from) from.focus(); }
       }
     });
 

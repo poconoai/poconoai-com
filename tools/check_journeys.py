@@ -313,6 +313,68 @@ def first_choice(browser, base):
             ctx.close()
 
 
+PEOPLE = (("Patients", "/patients.html"), ("Products", "/solutions.html#products"), ("Pricing", "/pricing.html"), ("Contact", "/contact.html"),
+          ("Sell or install it", "/channel-partners.html"), ("Check the engineering", "/documentation-hub/technical/"), ("Invest", "/investors.html"), ("Study it", "/partners.html"))
+
+
+def menus(browser, base):
+    """W-554: with a finger on a phone and with keys on a laptop, each audience gets from the menu to its page; Escape
+    closes a menu and gives the keyboard back to the button that opened it; an open menu stays on the screen."""
+    for words, to in PEOPLE:
+        ctx = browser.new_context(viewport={"width": 360, "height": 740}, has_touch=True, is_mobile=True)
+        page = ctx.new_page()
+        page.route("**/*", lambda r: r.continue_() if r.request.url.startswith(base) else r.abort())
+        page.goto(base + "/")
+        page.locator("#mobile-menu").tap()
+        page.wait_for_timeout(350)
+        link = page.locator("#mobile-nav-panel a", has_text=words).first
+        if not link.is_visible():
+            page.locator("#mobile-nav-panel summary", has_text="I am here to").tap()
+            page.wait_for_timeout(150)
+        box = link.bounding_box()
+        want(box and box["height"] >= 44 and box["y"] + box["height"] <= 740, f"phone menu: '{words}' is on the first screen of the menu, big enough for a finger")
+        link.tap()
+        page.wait_for_timeout(600)
+        want(at(page, base).startswith(to), f"phone menu: '{words}' opens {to} (got {at(page, base)})")
+        ctx.close()
+    ctx, page, out = visitor(browser, base, 360, 740)
+    page.goto(base + "/")
+    page.focus("#mobile-menu")
+    page.keyboard.press("Enter")
+    page.wait_for_timeout(350)
+    page.keyboard.press("Escape")
+    page.wait_for_timeout(350)
+    want(page.evaluate("document.activeElement.id") == "mobile-menu" and page.get_attribute("#mobile-menu", "aria-expanded") == "false", "phone menu: Escape closes it and returns to its button")
+    ctx.close()
+    ctx, page, out = visitor(browser, base, 1363, 760)
+    page.goto(base + "/")
+    for name, menu_id in (("Products", "menu-products"), ("More", "menu-more")):
+        b = page.locator("#desktop-nav button", has_text=name)
+        b.focus()
+        page.keyboard.press("Enter")
+        page.wait_for_timeout(250)
+        r = page.locator("#" + menu_id).bounding_box()
+        want(r and r["x"] >= 0 and r["x"] + r["width"] <= 1363 and r["y"] + r["height"] <= 760, f"{name} menu: all of it is on the screen, or it scrolls inside itself")
+        page.keyboard.press("Tab")
+        want(page.evaluate("!!document.activeElement.closest('#%s')" % menu_id), f"{name} menu: Tab goes into it")
+        page.keyboard.press("Escape")
+        page.wait_for_timeout(200)
+        want(page.evaluate("document.activeElement.textContent.trim().startsWith('%s')" % name) and b.get_attribute("aria-expanded") == "false", f"{name} menu: Escape closes it and returns to its button")
+    for words, to in PEOPLE[4:]:
+        page.goto(base + "/")
+        page.locator("#desktop-nav button", has_text="More").focus()
+        page.keyboard.press("Enter")
+        page.wait_for_timeout(200)
+        for _ in range(12):
+            page.keyboard.press("Tab")
+            if words in page.evaluate("document.activeElement.textContent"):
+                break
+        page.keyboard.press("Enter")
+        page.wait_for_timeout(600)
+        want(at(page, base).startswith(to), f"More menu, keys only: '{words}' opens {to} (got {at(page, base)})")
+    ctx.close()
+
+
 def outages(browser, base):
     """Outside services do not answer in any of these visits (every request that leaves is refused)."""
     ctx, page, out = visitor(browser, base, 390, 844)
@@ -352,6 +414,7 @@ def main():
         searches(b, base)
         patients(b, base)
         first_choice(b, base)
+        menus(b, base)
         outages(b, base)
         b.close()
     srv.shutdown()

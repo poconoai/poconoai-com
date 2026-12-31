@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en"><!-- v553 2026-12-30 one_reading_scale-full-site-stamp --><!-- Oil & Gas field guide | 4.23.223 | 2026-12-24 --><!-- 2026-12-23: Oil & Gas Industrial Edition preview page. Source: app plugin oil_gas (plugin.yaml: preview, no network, no cloud model, binding_actions_allowed false), sentinel/product_status.py oil_gas (claims_to_avoid), plugins/oil_gas/docs/TRACEABILITY.md (what was tested), catalog status preview, opt_in. -->
+<html lang="en"><!-- v554 2026-12-30 menus_for_everyone-full-site-stamp --><!-- Oil & Gas field guide | 4.23.223 | 2026-12-24 --><!-- 2026-12-23: Oil & Gas Industrial Edition preview page. Source: app plugin oil_gas (plugin.yaml: preview, no network, no cloud model, binding_actions_allowed false), sentinel/product_status.py oil_gas (claims_to_avoid), plugins/oil_gas/docs/TRACEABILITY.md (what was tested), catalog status preview, opt_in. -->
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -25,13 +25,13 @@
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
   <link rel="apple-touch-icon" sizes="180x180" href="/favicon-180x180.png">
-  <link rel="stylesheet" href="/styles.css?v=553">
-  <link rel="stylesheet" href="/nav-v2026.css?v=553">
-  <link rel="stylesheet" href="/brand-v292.css?v=553">
-  <link rel="stylesheet" href="/product-lanes.css?v=553">
-  <link rel="stylesheet" href="/oil-gas.css?v=553">
-  <script src="/nav.js?v=553" defer></script>
-  <script src="/oil-gas-demo.js?v=553" defer></script>
+  <link rel="stylesheet" href="/styles.css?v=554">
+  <link rel="stylesheet" href="/nav-v2026.css?v=554">
+  <link rel="stylesheet" href="/brand-v292.css?v=554">
+  <link rel="stylesheet" href="/product-lanes.css?v=554">
+  <link rel="stylesheet" href="/oil-gas.css?v=554">
+  <script src="/nav.js?v=554" defer></script>
+  <script src="/oil-gas-demo.js?v=554" defer></script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -164,7 +164,7 @@
 <header role="banner">
   <div class="header-inner">
     <a href="/" class="logo" aria-label="Pocono AI Home">
-      <img src="/logo.svg?v=553" alt="" width="36" height="36" decoding="async" loading="eager" aria-hidden="true" style="display:inline-block;">
+      <img src="/logo.svg?v=554" alt="" width="36" height="36" decoding="async" loading="eager" aria-hidden="true" style="display:inline-block;">
       Pocono <span>AI</span>
     </a>
     <nav id="desktop-nav" aria-label="Main navigation">
@@ -178,6 +178,7 @@
       <div class="nav-item"><a href="/pricing.html" class="nav-direct">Pricing</a></div>
       <div class="nav-item"><a href="/investors.html" class="nav-direct">Investors</a></div>
       <div class="nav-item"><a href="/living-memorials/" class="nav-direct">Living Echo</a></div>
+      <div class="nav-item nav-contact"><a href="/contact.html" class="nav-direct">Contact</a></div>
       <div class="nav-item" data-dropdown="menu-more">
         <button type="button" class="nav-toggle" aria-haspopup="true" aria-expanded="false" aria-controls="menu-more">More <span class="nav-chevron" aria-hidden="true">&#9662;</span></button>
       </div>
@@ -258,6 +259,14 @@
 
 <!-- "More" overflow dropdown — sibling of <header> so position:fixed escapes header's stacking context. Wired by nav.js via data-dropdown="menu-more". -->
 <div class="nav-dropdown" id="menu-more" aria-label="More navigation">
+  <p class="nav-dd-section">I am here to&hellip;</p>
+  <a href="/contact.html">Write to us</a>
+  <a href="/channel-partners.html">Sell or install it (partners)</a>
+  <a href="/founding-commercial-leadership.html">Join as a sales leader</a>
+  <a href="/documentation-hub/technical/">Check the engineering</a>
+  <a href="/investors.html">Invest</a>
+  <a href="/partners.html">Study it (universities)</a>
+  <a href="/careers.html">Find a job</a>
   <p class="nav-dd-section">Products</p>
   <a href="/sentinel-node.html">Sentinel Node, the appliance</a>
   <a href="/solutions.html#products" style="font-weight:700;">All 35 products &rarr;</a>
@@ -269,7 +278,6 @@
   <a href="/pilot-program.html">Pilot Program</a>
   <a href="/how-it-works.html">How It Works</a>
   <p class="nav-dd-section">Hubs &amp; Company</p>
-  <a href="/contact.html" style="font-weight:700;">Contact</a>
   <a href="/training.html">Training Hub</a>
   <a href="/documentation-hub/">Document Hub</a>
   <a href="/global/">Global Hub</a>
@@ -277,7 +285,6 @@
   <a href="/valuation-dashboard.html">Valuation Dashboard</a>
   <a href="/about.html">About</a>
   <a href="/videos.html">Films</a>
-  <a href="/careers.html">Careers &middot; We&rsquo;re hiring</a>
   <p class="nav-dd-section">Trust &amp; Legal</p>
   <a href="/where-we-are.html">Where the Software Stands</a>
   <a href="/transparency.html">Transparency</a>
@@ -291,20 +298,30 @@
 <!-- Mobile panel: full-screen slide-in. v396 nav — hub tiles + grouped links + Sentinel Node + Engineering. -->
 <nav id="mobile-nav-panel" aria-label="Mobile navigation" aria-hidden="true" inert role="dialog" aria-modal="true">
 
-  <!-- Hub tiles: Sentinel Node, Documentation Hub, Training Hub, Global Hub -->
-  <div style="padding:14px 16px 10px;border-bottom:1px solid rgba(255,255,255,0.07);">
-    <p style="font-size:0.65em;font-weight:700;text-transform:uppercase;letter-spacing:0.15em;color:rgba(255,255,255,0.6);margin:0 0 10px;padding:0 2px;">Hubs</p>
+  <!-- W-554: the four things most people come for, then who they are -->
+  <div class="mob-first" style="padding:14px 16px 12px;border-bottom:1px solid rgba(255,255,255,0.07);">
     <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">
-      <a href="/sentinel-node.html" style="display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:56px;background:rgba(213,169,79,0.1);border:1px solid rgba(213,169,79,0.35);border-radius:10px;color:#d5a94f;text-decoration:none;font-size:0.76em;font-weight:700;text-align:center;padding:8px 4px;line-height:1.3;">Sentinel Node</a>
-      <a href="/documentation-hub/" style="display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:56px;background:rgba(0,194,168,0.1);border:1px solid rgba(0,194,168,0.35);border-radius:10px;color:#00c2a8;text-decoration:none;font-size:0.76em;font-weight:700;text-align:center;padding:8px 4px;line-height:1.3;">Docs Hub</a>
-      <a href="/training.html" style="display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:56px;background:rgba(167,139,250,0.1);border:1px solid rgba(167,139,250,0.35);border-radius:10px;color:#a78bfa;text-decoration:none;font-size:0.76em;font-weight:700;text-align:center;padding:8px 4px;line-height:1.3;">Training Hub</a>
-      <a href="/global/" style="display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:56px;background:rgba(122,240,220,0.07);border:1px solid rgba(122,240,220,0.3);border-radius:10px;color:#7af0dc;text-decoration:none;font-size:0.76em;font-weight:700;text-align:center;padding:8px 4px;line-height:1.3;">Global Hub</a>
+      <a href="/patients.html" style="display:flex;align-items:center;justify-content:center;min-height:52px;background:#0a1f2e;border:1px solid rgba(0,194,168,0.5);border-radius:10px;color:#e6f1f5;font-weight:700;text-decoration:none;padding:6px 8px;text-align:center;">Patients</a>
+      <a href="/solutions.html#products" style="display:flex;align-items:center;justify-content:center;min-height:52px;background:#0a1f2e;border:1px solid rgba(0,194,168,0.5);border-radius:10px;color:#e6f1f5;font-weight:700;text-decoration:none;padding:6px 8px;text-align:center;">Products</a>
+      <a href="/pricing.html" style="display:flex;align-items:center;justify-content:center;min-height:52px;background:#0a1f2e;border:1px solid rgba(0,194,168,0.5);border-radius:10px;color:#e6f1f5;font-weight:700;text-decoration:none;padding:6px 8px;text-align:center;">Pricing</a>
+      <a href="/contact.html" style="display:flex;align-items:center;justify-content:center;min-height:52px;background:#0a1f2e;border:1px solid rgba(0,194,168,0.5);border-radius:10px;color:#e6f1f5;font-weight:700;text-decoration:none;padding:6px 8px;text-align:center;">Contact</a>
     </div>
+  </div>
+  <div class="mob-static-links" aria-label="What brings you here">
+    <details class="mob-group"><summary>I am here to&hellip; <span>7</span></summary>
+    <a href="/contact.html">Write to us</a>
+    <a href="/channel-partners.html">Sell or install it (partners)</a>
+    <a href="/founding-commercial-leadership.html">Join as a sales leader</a>
+    <a href="/documentation-hub/technical/">Check the engineering</a>
+    <a href="/investors.html">Invest</a>
+    <a href="/partners.html">Study it (universities)</a>
+    <a href="/careers.html">Find a job</a>
+    </details>
   </div>
 
   <!-- every product, by name (2026-12-09) -->
   <div class="mob-static-links" aria-label="Products">
-    <p style="font-size:0.65em;font-weight:700;text-transform:uppercase;letter-spacing:0.15em;color:rgba(255,255,255,0.6);margin:0;padding:14px 22px 4px;">Products</p>
+    <p style="font-size:0.8em;font-weight:700;color:#c8d8e4;margin:0;padding:14px 22px 4px;">Products</p>
     <a href="/solutions.html#products" style="font-weight:700;">All 35 products</a>
     <details class="mob-group"><summary>Regulated practices <span>10</span></summary>
     <a href="/for-physicians.html">Medical Edition</a>
@@ -355,6 +372,17 @@
   </div>
 
   <!-- Core paths -->
+  <!-- Hub tiles: Sentinel Node, Documentation Hub, Training Hub, Global Hub -->
+  <div style="padding:14px 16px 10px;border-bottom:1px solid rgba(255,255,255,0.07);">
+    <p style="font-size:0.8em;font-weight:700;text-transform:uppercase;letter-spacing:0.15em;color:rgba(255,255,255,0.6);margin:0 0 10px;padding:0 2px;">Hubs</p>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">
+      <a href="/sentinel-node.html" style="display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:56px;background:rgba(213,169,79,0.1);border:1px solid rgba(213,169,79,0.35);border-radius:10px;color:#d5a94f;text-decoration:none;font-size:0.76em;font-weight:700;text-align:center;padding:8px 4px;line-height:1.3;">Sentinel Node</a>
+      <a href="/documentation-hub/" style="display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:56px;background:rgba(0,194,168,0.1);border:1px solid rgba(0,194,168,0.35);border-radius:10px;color:#00c2a8;text-decoration:none;font-size:0.76em;font-weight:700;text-align:center;padding:8px 4px;line-height:1.3;">Docs Hub</a>
+      <a href="/training.html" style="display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:56px;background:rgba(167,139,250,0.1);border:1px solid rgba(167,139,250,0.35);border-radius:10px;color:#a78bfa;text-decoration:none;font-size:0.76em;font-weight:700;text-align:center;padding:8px 4px;line-height:1.3;">Training Hub</a>
+      <a href="/global/" style="display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:56px;background:rgba(122,240,220,0.07);border:1px solid rgba(122,240,220,0.3);border-radius:10px;color:#7af0dc;text-decoration:none;font-size:0.76em;font-weight:700;text-align:center;padding:8px 4px;line-height:1.3;">Global Hub</a>
+    </div>
+  </div>
+
   <div class="mob-static-links">
     <a href="/">Home</a>
     <a href="/patients.html">Patients &amp; Families</a>
@@ -507,7 +535,7 @@
         </ol>
       </details>
     <div class="og-pair">
-      <figure class="og-shot"><a href="/oil-gas-shot-before.webp?v=553" aria-label="On a phone, at the pump station: open the full screenshot"><img src="/oil-gas-shot-before.webp?v=553" width="780" height="2840" loading="lazy" decoding="async" alt="The product on a phone at a fictional pump station. A gas detector in test mode since 19 February, a relief valve tested only on a bench, a valve that closed by itself three times with no cause on record, and an alarm explained the same way three times."></a><figcaption><strong>On a phone, at the pump station.</strong> It comes before the menu. What is off or unchecked is said first.</figcaption></figure>
+      <figure class="og-shot"><a href="/oil-gas-shot-before.webp?v=554" aria-label="On a phone, at the pump station: open the full screenshot"><img src="/oil-gas-shot-before.webp?v=554" width="780" height="2840" loading="lazy" decoding="async" alt="The product on a phone at a fictional pump station. A gas detector in test mode since 19 February, a relief valve tested only on a bench, a valve that closed by itself three times with no cause on record, and an alarm explained the same way three times."></a><figcaption><strong>On a phone, at the pump station.</strong> It comes before the menu. What is off or unchecked is said first.</figcaption></figure>
       <div class="og-pair-text">
         <h3>Five plain rules, on the pages people already use</h3>
         <ul class="og-five">
@@ -540,8 +568,8 @@
       <article class="og-moment"><p class="og-where">Procedures</p><h3>&ldquo;The file was called Approved. It was a draft.&rdquo;</h3><p class="og-then">a copy counts as approved only after a qualified person has compared it with your controlled one. Your emergency reference stays at the top of every page and waits for none of this.</p></article>
     </div>
     <div class="og-shots" style="margin-top:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));">
-      <figure class="og-shot"><a href="/oil-gas-shot-both-readings.webp?v=553" aria-label="Record five, both copies: open the full screenshot"><img src="/oil-gas-shot-both-readings.webp?v=553" width="836" height="1143" loading="lazy" decoding="async" alt="The product on a fictional compressor station: two different records carry epoch 1 number 5. First copy suction 415, later copy suction 398, both at 14:25 UTC. No copy stands yet, and a form asks which record stands, with evidence and a reason."></a><figcaption><strong>Record five, both copies</strong>The two readings from our film. The software shows both and picks neither.</figcaption></figure>
-      <figure class="og-shot"><a href="/oil-gas-shot-reported-complete.webp?v=553" aria-label="Done, says the file: open the full screenshot"><img src="/oil-gas-shot-reported-complete.webp?v=553" width="880" height="572" loading="lazy" decoding="async" alt="The product on a fictional pipeline site: Dig down and look at mark C-12. Reported complete, verification pending. Nobody qualified has confirmed that here."></a><figcaption><strong>Done, says the file</strong>It stays on the list, with the day it was asked for and every time it was put off, until somebody has looked.</figcaption></figure>
+      <figure class="og-shot"><a href="/oil-gas-shot-both-readings.webp?v=554" aria-label="Record five, both copies: open the full screenshot"><img src="/oil-gas-shot-both-readings.webp?v=554" width="836" height="1143" loading="lazy" decoding="async" alt="The product on a fictional compressor station: two different records carry epoch 1 number 5. First copy suction 415, later copy suction 398, both at 14:25 UTC. No copy stands yet, and a form asks which record stands, with evidence and a reason."></a><figcaption><strong>Record five, both copies</strong>The two readings from our film. The software shows both and picks neither.</figcaption></figure>
+      <figure class="og-shot"><a href="/oil-gas-shot-reported-complete.webp?v=554" aria-label="Done, says the file: open the full screenshot"><img src="/oil-gas-shot-reported-complete.webp?v=554" width="880" height="572" loading="lazy" decoding="async" alt="The product on a fictional pipeline site: Dig down and look at mark C-12. Reported complete, verification pending. Nobody qualified has confirmed that here."></a><figcaption><strong>Done, says the file</strong>It stays on the list, with the day it was asked for and every time it was put off, until somebody has looked.</figcaption></figure>
     </div>
   </section>
 
@@ -581,7 +609,7 @@
     <h2 class="pl-h2" id="og-try-h">Try it: watch a comparison get pulled</h2>
     <p class="og-lede">This panel follows the product&rsquo;s own rule, with fictional numbers. Press what happens at the well and see what the page does about it.</p>
     <div class="og-demo" id="og-demo"></div>
-    <noscript><div class="og-noscript"><p>The try-it panel needs JavaScript. Here is the same page as a picture: the comparison for the choke that is fitted, as this build shows it.</p><img src="/oil-gas-shot-current.webp?v=553" width="1096" height="1075" alt="The product&rsquo;s Current comparison view for a fictional well: test separator pressure, baseline against the proposed change, largest difference plus 510 kPag at minute 10."></div></noscript>
+    <noscript><div class="og-noscript"><p>The try-it panel needs JavaScript. Here is the same page as a picture: the comparison for the choke that is fitted, as this build shows it.</p><img src="/oil-gas-shot-current.webp?v=554" width="1096" height="1075" alt="The product&rsquo;s Current comparison view for a fictional well: test separator pressure, baseline against the proposed change, largest difference plus 510 kPag at minute 10."></div></noscript>
     <p class="pl-muted og-demo-note">An illustration. It runs in your browser, sends nothing anywhere and keeps nothing. The sentences in the amber box are the product&rsquo;s own.</p>
   </section>
 
@@ -600,12 +628,12 @@
     <h2 class="pl-h2" id="og-screens-h">The product itself</h2>
     <p class="og-lede">These screenshots come from engineering previews running on a test system. Every site, tag and number is fictional. The field guide includes screen details from Oil &amp; Gas 0.3.0 in build 4.23.223. The <a href="#not-sure">two pictures further up</a> are from 0.4.0 in build 4.23.225.</p>
     <div class="og-shots">
-      <figure class="og-shot"><a href="/oil-gas-shot-withheld.webp?v=553" aria-label="Withheld, with the reason: open the full screenshot"><img src="/oil-gas-shot-withheld.webp?v=553" width="1096" height="1232" loading="lazy" decoding="async" alt="The product on a fictional well: Comparison withheld, because CHK-702 has been replaced or revised since the study. Evidence needed: a study of CHK-702 as it is now."></a><figcaption><strong>Withheld, with the reason</strong>The study is for a choke that is no longer on the well. The page says so, and says what evidence would change it.</figcaption></figure>
-      <figure class="og-shot"><a href="/oil-gas-shot-current.webp?v=553" aria-label="Current, for the choke that is fitted: open the full screenshot"><img src="/oil-gas-shot-current.webp?v=553" width="1096" height="1075" loading="lazy" decoding="async" alt="The product&rsquo;s Current comparison view: test separator pressure over 30 minutes, largest difference plus 510 kPag at minute 10."></a><figcaption><strong>Current, for the choke that is fitted</strong>A new study, its source confirmed by a second person. Baseline against the proposed change, with the largest difference marked.</figcaption></figure>
-      <figure class="og-shot"><a href="/oil-gas-shot-side-by-side.webp?v=553" aria-label="Old and new, side by side: open the full screenshot"><img src="/oil-gas-shot-side-by-side.webp?v=553" width="1216" height="1818" loading="lazy" decoding="async" alt="Two versions of one case side by side: version 1 superseded and withheld at plus 280 kPag, version 2 at plus 510 kPag."></a><figcaption><strong>Old and new, side by side</strong>The superseded study said +280 kPag. The one for the fitted choke says +510.</figcaption></figure>
-      <figure class="og-shot"><a href="/oil-gas-shot-closing-list.webp?v=553" aria-label="A bypass that ended on paper: open the full screenshot"><img src="/oil-gas-shot-closing-list.webp?v=553" width="1096" height="1592" loading="lazy" decoding="async" alt="The change register: temporary bypass TB-0612 has expired, which proves nothing about the equipment. A list offers the one field record that can close it."></a><figcaption><strong>A bypass that ended on paper</strong>It keeps withholding until a reviewer picks the field record that shows what was found, written by somebody else.</figcaption></figure>
-      <figure class="og-shot"><a href="/oil-gas-shot-exercise.webp?v=553" aria-label="One exercise for each job: open the full screenshot"><img src="/oil-gas-shot-exercise.webp?v=553" width="1096" height="953" loading="lazy" decoding="async" alt="A training exercise page for field or maintenance staff, marked Seen in the records."></a><figcaption><strong>One exercise for each job</strong>The field technician&rsquo;s task at the refinery. &ldquo;Seen in the records&rdquo; appears only when the records show it was done.</figcaption></figure>
-      <figure class="og-shot"><a href="/oil-gas-shot-founder.webp?v=553" aria-label="A follow-up, handed on: open the full screenshot"><img src="/oil-gas-shot-founder.webp?v=553" width="1086" height="1091" loading="lazy" decoding="async" alt="An item in the Founder Node: TRAINING EXAMPLE, NOT REAL, handed over from Oil and Gas, marked as an outside claim not yet checked."></a><figcaption><strong>A follow-up, handed on</strong>What arrives in the Founder Node: a title marked as a training example, a link back, and the words &ldquo;not yet checked&rdquo;. No record crosses.</figcaption></figure>
+      <figure class="og-shot"><a href="/oil-gas-shot-withheld.webp?v=554" aria-label="Withheld, with the reason: open the full screenshot"><img src="/oil-gas-shot-withheld.webp?v=554" width="1096" height="1232" loading="lazy" decoding="async" alt="The product on a fictional well: Comparison withheld, because CHK-702 has been replaced or revised since the study. Evidence needed: a study of CHK-702 as it is now."></a><figcaption><strong>Withheld, with the reason</strong>The study is for a choke that is no longer on the well. The page says so, and says what evidence would change it.</figcaption></figure>
+      <figure class="og-shot"><a href="/oil-gas-shot-current.webp?v=554" aria-label="Current, for the choke that is fitted: open the full screenshot"><img src="/oil-gas-shot-current.webp?v=554" width="1096" height="1075" loading="lazy" decoding="async" alt="The product&rsquo;s Current comparison view: test separator pressure over 30 minutes, largest difference plus 510 kPag at minute 10."></a><figcaption><strong>Current, for the choke that is fitted</strong>A new study, its source confirmed by a second person. Baseline against the proposed change, with the largest difference marked.</figcaption></figure>
+      <figure class="og-shot"><a href="/oil-gas-shot-side-by-side.webp?v=554" aria-label="Old and new, side by side: open the full screenshot"><img src="/oil-gas-shot-side-by-side.webp?v=554" width="1216" height="1818" loading="lazy" decoding="async" alt="Two versions of one case side by side: version 1 superseded and withheld at plus 280 kPag, version 2 at plus 510 kPag."></a><figcaption><strong>Old and new, side by side</strong>The superseded study said +280 kPag. The one for the fitted choke says +510.</figcaption></figure>
+      <figure class="og-shot"><a href="/oil-gas-shot-closing-list.webp?v=554" aria-label="A bypass that ended on paper: open the full screenshot"><img src="/oil-gas-shot-closing-list.webp?v=554" width="1096" height="1592" loading="lazy" decoding="async" alt="The change register: temporary bypass TB-0612 has expired, which proves nothing about the equipment. A list offers the one field record that can close it."></a><figcaption><strong>A bypass that ended on paper</strong>It keeps withholding until a reviewer picks the field record that shows what was found, written by somebody else.</figcaption></figure>
+      <figure class="og-shot"><a href="/oil-gas-shot-exercise.webp?v=554" aria-label="One exercise for each job: open the full screenshot"><img src="/oil-gas-shot-exercise.webp?v=554" width="1096" height="953" loading="lazy" decoding="async" alt="A training exercise page for field or maintenance staff, marked Seen in the records."></a><figcaption><strong>One exercise for each job</strong>The field technician&rsquo;s task at the refinery. &ldquo;Seen in the records&rdquo; appears only when the records show it was done.</figcaption></figure>
+      <figure class="og-shot"><a href="/oil-gas-shot-founder.webp?v=554" aria-label="A follow-up, handed on: open the full screenshot"><img src="/oil-gas-shot-founder.webp?v=554" width="1086" height="1091" loading="lazy" decoding="async" alt="An item in the Founder Node: TRAINING EXAMPLE, NOT REAL, handed over from Oil and Gas, marked as an outside claim not yet checked."></a><figcaption><strong>A follow-up, handed on</strong>What arrives in the Founder Node: a title marked as a training example, a link back, and the words &ldquo;not yet checked&rdquo;. No record crosses.</figcaption></figure>
     </div>
   </section>
 
@@ -753,7 +781,7 @@
       </div>
     </div>
 
-    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:24px 32px;margin-bottom:32px;text-align:left;">
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:24px 28px;margin-bottom:32px;text-align:left;">
 
       <div class="foot-products"><!-- FOOT-PRODUCTS -->
         <p style="margin:0 0 10px;font-size:0.857em;font-weight:700;text-transform:uppercase;letter-spacing:0.14em;color:rgba(255,255,255,0.66);">Products</p>
@@ -819,12 +847,12 @@
           <a href="/for-dentists.html" style="color:#00c2a8;text-decoration:none;font-weight:600;">For Dentists</a>
           <a href="/for-attorneys.html" style="color:#00c2a8;text-decoration:none;font-weight:600;">For Attorneys</a>
           <a href="/for-contractors.html" style="color:#00c2a8;text-decoration:none;font-weight:600;">For Contractors</a>
-          <a href="/solutions.html#products" style="color:#00c2a8;text-decoration:none;font-weight:600;">All Products</a>
-          <a href="/engineering-drafting/" style="color:#00c2a8;text-decoration:none;font-weight:600;">For Engineering &amp; Drafting Teams</a>
+          <a href="/engineering-drafting/" style="color:#00c2a8;text-decoration:none;font-weight:600;">For Drafting Teams</a>
+          <a href="/channel-partners.html" style="color:#00c2a8;text-decoration:none;font-weight:600;">For Sellers &amp; Installers</a>
+          <a href="/documentation-hub/technical/" style="color:#00c2a8;text-decoration:none;font-weight:600;">For Engineers</a>
+          <a href="/investors.html" style="color:#00c2a8;text-decoration:none;font-weight:600;">For Investors</a>
+          <a href="/partners.html" style="color:#00c2a8;text-decoration:none;font-weight:600;">For Researchers</a>
           <a href="/pilot-program.html" style="color:#00c2a8;text-decoration:none;font-weight:600;">Pilot Program</a>
-          <a href="/training.html" style="color:#a78bfa;text-decoration:none;font-weight:600;">Training Hub</a>
-          <a href="/customer-training.html" style="color:#8899aa;text-decoration:none;">&#8627; Customer Training</a>
-          <a href="/installer-training.html" style="color:#8899aa;text-decoration:none;">&#8627; Installer Training</a>
           <a href="/how-it-works.html" style="color:#8899aa;text-decoration:none;">How It Works</a>
           <a href="/trust.html" style="color:#8899aa;text-decoration:none;">Trust &amp; Audit</a>
           <a href="/pricing.html" style="color:#8899aa;text-decoration:none;">Pricing</a>
@@ -909,17 +937,17 @@
     </div>
 
     <div style="border-top:1px solid rgba(255,255,255,0.07);padding-top:18px;margin-bottom:14px;">
-      <p style="margin:0;font-size:0.93em;line-height:1.6;color:#6f8295;max-width:1000px;">Pocono AI does not provide medical, legal, or engineering advice, does not practice medicine, law, or licensed engineering, and does not make clinical, legal, or engineering decisions. Outputs are drafts or support materials that require review by a qualified professional; final professional judgment remains with the licensed physician, attorney, or engineer. Tools and simulations on this site are educational and use synthetic data.</p>
+      <p style="margin:0;font-size:0.93em;line-height:1.6;color:#9fb2c1;max-width:1000px;text-align:left;">Pocono AI does not provide medical, legal, or engineering advice, does not practice medicine, law, or licensed engineering, and does not make clinical, legal, or engineering decisions. Outputs are drafts or support materials that require review by a qualified professional; final professional judgment remains with the licensed physician, attorney, or engineer. Tools and simulations on this site are educational and use synthetic data.</p>
     </div>
 
     <div style="border-top:1px solid rgba(255,255,255,0.07);padding-top:20px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;">
       <p style="margin:0;font-size:0.93em;">&copy; 2026 Pocono AI, LLC &nbsp;&#183;&nbsp; Easton, PA &nbsp;&#183;&nbsp; <a href="mailto:marcus@poconoai.com" style="color:#8899aa;text-decoration:underline;">marcus@poconoai.com</a> &nbsp;&#183;&nbsp; <a href="tel:+15705340602" style="color:#8899aa;text-decoration:underline;">(570) 534-0602</a></p>
-      <p style="margin:0;font-size:0.93em;"><a href="/audit.html" style="color:#5dade2;text-decoration:none;">Transparency v553</a></p>
+      <p style="margin:0;font-size:0.93em;"><a href="/audit.html" style="color:#5dade2;text-decoration:none;">Transparency v554</a></p>
     </div>
   </div>
 </footer>
-<script src="/search.js?v=553" defer></script>
-<script src="/live-demo.js?v=553" defer></script>
+<script src="/search.js?v=554" defer></script>
+<script src="/live-demo.js?v=554" defer></script>
 <!-- /INCLUDE:FOOTER -->
 </body>
 </html>
