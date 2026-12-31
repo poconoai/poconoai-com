@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en"><!-- v564 2026-12-31 how_a_pilot_ends-full-site-stamp -->
+<html lang="en"><!-- v566 2026-12-31 the_last_step-full-site-stamp -->
 <head>
   <meta charset="UTF-8">
   <meta name="referrer" content="strict-origin-when-cross-origin">
@@ -30,8 +30,8 @@
   <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
   <link rel="alternate icon" href="favicon.ico">
-  <link rel="stylesheet" href="styles.css?v=564">
-  <link rel="stylesheet" href="nav-v2026.css?v=564">
+  <link rel="stylesheet" href="styles.css?v=566">
+  <link rel="stylesheet" href="nav-v2026.css?v=566">
   <link rel="sitemap" type="application/xml" href="/sitemap.xml">
   <link rel="canonical" href="https://poconoai.com/contact.html">
 
@@ -425,6 +425,8 @@
       transition: background 0.15s, transform 0.1s;
     }
 
+    .ct-submit-btn[hidden] { display: none; }
+
     .ct-submit-btn:hover {
       background: #00d4b8;
       transform: translateY(-1px);
@@ -650,7 +652,7 @@
 <header role="banner">
   <div class="header-inner">
     <a href="/" class="logo" aria-label="Pocono AI Home">
-      <img src="/logo.svg?v=564" alt="" width="36" height="36" decoding="async" loading="eager" aria-hidden="true" style="display:inline-block;">
+      <img src="/logo.svg?v=566" alt="" width="36" height="36" decoding="async" loading="eager" aria-hidden="true" style="display:inline-block;">
       Pocono <span>AI</span>
     </a>
     <nav id="desktop-nav" aria-label="Main navigation">
@@ -1090,6 +1092,7 @@
               <option value="walkthrough">Walkthrough: Enterprise, Engineering, Veteran Node, Estate Continuity, Founder Node</option>
               <option value="pricing">Current pilot terms / pricing</option>
               <option value="other">General / press / other</option>
+              <option value="patient">I am a patient or family member</option>
             </select>
           </div>
           <div class="ct-field ct-field--full">
@@ -1100,6 +1103,11 @@
           </div>
         </div>
 
+        <div id="ct-patient" role="status" aria-live="polite" hidden style="margin:0 0 18px;padding:16px 18px;border:2px solid #e6a34a;border-radius:10px;color:#e6f1f5;line-height:1.6;">
+          <p style="margin:0 0 8px;"><strong>Please call your own practice. This form cannot help you.</strong> We have no records, no results and no appointments, and we cannot pass a message on. In an emergency, call 911.</p>
+          <p style="margin:0;"><a href="/patients.html" style="display:inline-flex;align-items:center;min-height:44px;color:#7fd6ff;font-weight:700;">What you can say when you call &rarr;</a></p>
+        </div>
+        <p id="ct-who" style="margin:0 0 14px;color:#c8d8e4;line-height:1.6;"><strong style="color:#fff;">Who reads it:</strong> Marcus O&rsquo;Dell, the founder, at marcus@poconoai.com. The button writes the message in your own e-mail program. It is sent only when you press Send there, and this website cannot see whether it arrived.</p>
         <div class="ct-form-submit">
           <button type="submit" class="ct-submit-btn">Open my email to send &rarr;</button>
           <p class="ct-form-fallback" id="ct-required-note">Fields marked <span aria-hidden="true">*</span><span style="position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0;">with an asterisk</span> are needed so we can reply.</p>
@@ -1110,8 +1118,8 @@
 
       </form>
       <div class="ct-status" id="ct-status" role="status" aria-live="polite" tabindex="-1" hidden>
-        <p><strong>Your email app should now be open with this message filled in. Press Send there: nothing has been sent yet.</strong></p>
-        <p>If no email app opened, copy the message below and send it to <a href="mailto:marcus@poconoai.com">marcus@poconoai.com</a>, or call or text (570) 534-0602.</p>
+        <p><strong>Nothing has been sent yet.</strong> If your email program opened, press Send there.</p>
+        <p><strong>If nothing opened,</strong> copy the message below and send it to <a href="mailto:marcus@poconoai.com">marcus@poconoai.com</a>, or call or text (570) 534-0602.</p>
         <label class="ct-label" for="ct-status-text">Your message</label>
         <textarea id="ct-status-text" readonly></textarea>
         <div class="ct-status-actions">
@@ -1377,15 +1385,15 @@
 
     <div style="border-top:1px solid rgba(255,255,255,0.07);padding-top:20px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;">
       <p style="margin:0;font-size:0.93em;">&copy; 2026 Pocono AI, LLC &nbsp;&#183;&nbsp; Easton, PA &nbsp;&#183;&nbsp; <a href="mailto:marcus@poconoai.com" style="color:#8899aa;text-decoration:underline;">marcus@poconoai.com</a> &nbsp;&#183;&nbsp; <a href="tel:+15705340602" style="color:#8899aa;text-decoration:underline;">(570) 534-0602</a></p>
-      <p style="margin:0;font-size:0.93em;"><a href="/audit.html" style="color:#5dade2;text-decoration:none;">Transparency v564</a></p>
+      <p style="margin:0;font-size:0.93em;"><a href="/audit.html" style="color:#5dade2;text-decoration:none;">Transparency v566</a></p>
     </div>
   </div>
 </footer>
-<script src="/search.js?v=564" defer></script>
-<script src="/live-demo.js?v=564" defer></script>
+<script src="/search.js?v=566" defer></script>
+<script src="/live-demo.js?v=566" defer></script>
 <!-- /INCLUDE:FOOTER -->
 
-<script src="nav.js?v=564" defer></script>
+<script src="nav.js?v=566" defer></script>
 
 <script>
 /* ── contact.html v317 ── */
@@ -1466,8 +1474,17 @@
   // Build mailto href on form submit so fields populate subject/body
   var form = document.getElementById('ct-contact-form');
   if (form) {
+    var kind = document.getElementById('ct-inquiry-type'), pat = document.getElementById('ct-patient'), go = form.querySelector('.ct-submit-btn');
+    var route = function() {                      // W-566: a patient's question belongs to the practice, so there is nothing to send here
+      var p = kind.value === 'patient';
+      pat.hidden = !p; go.hidden = p; document.getElementById('ct-who').hidden = p;
+      document.getElementById('ct-message').disabled = p;
+      if (p) { document.getElementById('ct-message').value = ''; document.getElementById('ct-status').hidden = true; document.getElementById('ct-status-text').value = ''; }
+    };
+    kind.addEventListener('change', route); route();
     form.addEventListener('submit', function(e) {
       e.preventDefault();
+      if (kind.value === 'patient') { route(); pat.scrollIntoView({ block: 'center' }); return; }
       var emailVal = (document.getElementById('ct-email').value || '').trim();
       var msgVal = (document.getElementById('ct-message').value || '').trim();
       var bad = [];

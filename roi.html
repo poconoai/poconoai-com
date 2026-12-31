@@ -1,13 +1,13 @@
 <!DOCTYPE html>
-<html lang="en"><!-- v564 2026-12-31 how_a_pilot_ends-full-site-stamp -->
+<html lang="en"><!-- v566 2026-12-31 the_last_step-full-site-stamp -->
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<meta name="description" content="Model your return on a 60-day Sentinel Node pilot using EHR burden, prior auth overhead, and legal admin time data. Practice-specific ROI calculator.">
-<title>ROI Calculator | Pocono AI</title>
-<meta property="og:title" content="Sentinel Node ROI &amp; TCO Calculator | Pocono AI">
-<meta property="og:description" content="Calculate your 3-year return on the Sentinel Node. Compare HaaS cost against scribe spend, prior-auth overhead, and EHR documentation loss. Runs locally — no data sent.">
+<meta name="description" content="Put in your own numbers: time today, time to check, rework, fees. Plain arithmetic in your browser, with the case where nothing gets faster. No saving is assumed.">
+<title>What Would It Cost, and What Might It Save? | Pocono AI</title>
+<meta property="og:title" content="What would it cost, and what might it save?">
+<meta property="og:description" content="Put in your own numbers: time today, time to check, rework, fees. Plain arithmetic in your browser, with the case where nothing gets faster. No saving is assumed.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Pocono AI">
 <meta property="og:locale" content="en_US">
@@ -17,13 +17,13 @@
 <meta property="og:image:alt" content="Pocono AI — Sovereign on-premises AI">
 <meta property="og:url" content="https://poconoai.com/roi.html">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="ROI Calculator | Pocono AI">
-<meta name="twitter:description" content="Compare 3-year HaaS cost against scribe and prior-auth overhead. Runs in your browser — zero data transmitted.">
+<meta name="twitter:title" content="What would it cost, and what might it save?">
+<meta name="twitter:description" content="Put in your own numbers: time today, time to check, rework, fees. Plain arithmetic in your browser, with the case where nothing gets faster. No saving is assumed.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="alternate icon" href="favicon.ico">
-<link rel="stylesheet" href="styles.css?v=564">
-<link rel="stylesheet" href="nav-v2026.css?v=564">
-<link rel="stylesheet" href="brand-v292.css?v=564">
+<link rel="stylesheet" href="styles.css?v=566">
+<link rel="stylesheet" href="nav-v2026.css?v=566">
+<link rel="stylesheet" href="brand-v292.css?v=566">
 <link rel="canonical" href="https://poconoai.com/roi.html">
 
 <style>
@@ -251,50 +251,6 @@ input[type="range"] {
 </script>
 
 <!-- JSON-LD: WebApplication — v327 structured-data pass -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "WebApplication",
-      "@id": "https://poconoai.com/roi.html",
-      "url": "https://poconoai.com/roi.html",
-      "datePublished": "2026-06-01",
-      "dateModified": "2026-12-23"
-      ,
-      "name": "Sentinel Node ROI & TCO Calculator",
-      "description": "Browser-based calculator comparing 3-year total cost of ownership for Sentinel Node HaaS deployment against current scribe costs, prior authorization overhead, and EHR documentation loss. All calculations run locally — no data transmitted.",
-      "applicationCategory": "BusinessApplication",
-      "operatingSystem": "Any (browser-based)",
-      "isPartOf": { "@id": "https://poconoai.com/#website" },
-      "publisher": { "@id": "https://poconoai.com/#organization" },
-      "offers": {
-        "@type": "Offer",
-        "price": "0",
-        "priceCurrency": "USD",
-        "description": "Free to use — no registration required"
-      },
-      "featureList": [
-        "3-year TCO comparison: your written quote vs current spend, or the break-even monthly fee",
-        "Prior authorization overhead modeling (AMA 2024 / MGMA 2024 data)",
-        "EHR documentation time value calculation (Arndt 2017 baseline)",
-        "Scribe cost offset calculation",
-        "All computation client-side — zero data transmitted"
-      ],
-      "inLanguage": "en-US"
-    },
-    {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://poconoai.com/" },
-        { "@type": "ListItem", "position": 2, "name": "Pricing", "item": "https://poconoai.com/pricing.html" },
-        { "@type": "ListItem", "position": 3, "name": "ROI Calculator", "item": "https://poconoai.com/roi.html" }
-      ]
-    }
-  ]
-}
-</script>
-
 </head>
 <body>
 
@@ -312,7 +268,7 @@ input[type="range"] {
 <header role="banner">
   <div class="header-inner">
     <a href="/" class="logo" aria-label="Pocono AI Home">
-      <img src="/logo.svg?v=564" alt="" width="36" height="36" decoding="async" loading="eager" aria-hidden="true" style="display:inline-block;">
+      <img src="/logo.svg?v=566" alt="" width="36" height="36" decoding="async" loading="eager" aria-hidden="true" style="display:inline-block;">
       Pocono <span>AI</span>
     </a>
     <nav id="desktop-nav" aria-label="Main navigation">
@@ -559,145 +515,104 @@ input[type="range"] {
 
 <main id="main-content" tabindex="-1">
 <span id="main" aria-hidden="true"></span>
-<div class="roi-wrap">
-
-  <div class="sentinel-lockup" aria-label="Sentinel Node — ROI Calculator" style="margin-bottom:18px;">
-  <svg class="sentinel-lockup-mark" viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
-          <!-- v311b: rotated diamond + C-curve loop + summit dot. Inherits currentColor from CSS context. -->
-          <g transform="rotate(45 32 32)">
-            <rect x="12" y="12" width="40" height="40" rx="8" ry="8"/>
-            <path d="M43 22 L26 22 A6 6 0 0 0 20 28 L20 36 A6 6 0 0 0 26 42 L41 42"/>
-          </g>
-          <circle cx="32" cy="9" r="3" fill="currentColor" stroke="none"/>
-        </svg>
-  <div class="sentinel-lockup-rule"></div>
-  <div class="sentinel-lockup-text">
-    <span class="sentinel-lockup-name">Sentinel Node</span>
-    <span class="sentinel-lockup-tag">ROI Calculator</span>
-  </div>
+<style>
+  .cm { max-width: 980px; margin: 0 auto; padding: 40px 20px 56px; color: #c8d8e4; line-height: 1.6; }
+  .cm h1 { margin: 0 0 12px; color: #fff; font-size: clamp(1.7rem, 5vw, 2.4rem); line-height: 1.2; }
+  .cm fieldset { margin: 0 0 18px; padding: 16px 18px 18px; border: 1px solid rgba(255,255,255,0.18); border-radius: 12px; min-width: 0; }
+  .cm legend { padding: 0 8px; color: #fff; font-weight: 700; font-size: 1.1875rem; }
+  .cm-g { display: grid; gap: 14px 20px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); align-items: end; }
+  .cm label { display: block; color: #e6f1f5; font-weight: 600; } .cm-h { display: block; font-size: 0.875rem; }
+  .cm input { box-sizing: border-box; width: 100%; min-height: 48px; margin-top: 6px; padding: 8px 12px; border: 1px solid rgba(255,255,255,0.35); border-radius: 8px; background: #07131c; color: #fff; font: inherit; }
+  .cm button { min-height: 48px; margin: 0 10px 10px 0; padding: 8px 22px; border: 1px solid #00c2a8; border-radius: 999px; background: transparent; color: #5eead4; font: inherit; font-weight: 700; cursor: pointer; }
+  .cm button.cm-go { background: #00c2a8; color: #04111a; }
+  .cm-out { margin: 8px 0 26px; padding: 18px 20px; border: 2px solid rgba(0,194,168,0.6); border-radius: 14px; background: #0a1f2e; }
+  .cm-out h2, .cm h2 { margin: 0 0 10px; color: #fff; font-size: 1.5rem; border: 0; padding: 0; }
+  .cm-out p { margin: 0 0 8px; } .cm-out strong { color: #fff; }
+  .cm-out table { width: 100%; border-collapse: collapse; margin: 0 0 12px; } .cm-out th, .cm-out td { padding: 7px 8px 7px 0; border-top: 1px solid rgba(255,255,255,0.14); text-align: left; vertical-align: top; color: #c8d8e4; background: none; } .cm-out td:last-child { text-align: right; white-space: nowrap; color: #fff; }
+</style>
+<div class="cm">
+  <h1>What would it cost you, and what might it save?</h1>
+  <p>Put in your own numbers. This page does the arithmetic and nothing else. It assumes no saving, because we have not measured one yet. What you type stays in this browser window. It is not sent and not kept.</p>
+  <form id="cm-form" autocomplete="off" novalidate>
+    <fieldset><legend>Today</legend><div class="cm-g">
+        <div><label for="n">How many documents a month?</label><span class="cm-h" id="n-h">For example, prior-authorization packets.</span><input type="number" id="n" min="0" step="any" inputmode="decimal" aria-describedby="n-h"></div>
+        <div><label for="t0">Minutes of work for each one, today</label><input type="number" id="t0" min="0" step="any" inputmode="decimal"></div>
+        <div><label for="c1">What an hour of that person costs you ($)</label><span class="cm-h" id="c1-h">Pay and benefits.</span><input type="number" id="c1" min="0" step="any" inputmode="decimal" aria-describedby="c1-h"></div>
+        <div><label for="s0">What you pay today for a tool that would stop ($ a month)</label><span class="cm-h" id="s0-h">Leave it at 0 if nothing would stop.</span><input type="number" id="s0" min="0" step="any" inputmode="decimal" aria-describedby="s0-h"></div>
+    </div></fieldset>
+    <fieldset><legend>With drafts</legend><div class="cm-g">
+        <div><label for="t1">Minutes to prepare each one with a draft</label><span class="cm-h" id="t1-h">A guess is fine. A pilot measures it.</span><input type="number" id="t1" min="0" step="any" inputmode="decimal" aria-describedby="t1-h"></div>
+        <div><label for="r">Minutes for the professional to check and sign each one</label><span class="cm-h" id="r-h">Somebody always has to. Count it.</span><input type="number" id="r" min="0" step="any" inputmode="decimal" aria-describedby="r-h"></div>
+        <div><label for="c2">What an hour of the professional costs you ($)</label><input type="number" id="c2" min="0" step="any" inputmode="decimal"></div>
+        <div><label for="w">How many of 100 drafts have to be redone?</label><input type="number" id="w" min="0" step="any" inputmode="decimal"></div>
+        <div><label for="tw">Minutes to redo one</label><input type="number" id="tw" min="0" step="any" inputmode="decimal"></div>
+    </div></fieldset>
+    <fieldset><legend>The fees, and your start</legend><div class="cm-g">
+        <div><label for="m">Monthly fee from your written quote ($)</label><span class="cm-h" id="m-h">No quote yet? Leave it empty.</span><input type="number" id="m" min="0" step="any" inputmode="decimal" aria-describedby="m-h"></div>
+        <div><label for="f">Pilot fee from your written quote ($)</label><span class="cm-h" id="f-h">No quote yet? Leave it empty.</span><input type="number" id="f" min="0" step="any" inputmode="decimal" aria-describedby="f-h"></div>
+        <div><label for="h">Hours your team spends on set-up and training</label><input type="number" id="h" min="0" step="any" inputmode="decimal"></div>
+        <div><label for="k">How many months do you want to look at?</label><span class="cm-h" id="k-h">Empty means 12.</span><input type="number" id="k" min="0" step="any" inputmode="decimal" aria-describedby="k-h"></div>
+    </div></fieldset>
+    <button type="submit" class="cm-go">Work it out</button>
+    <button type="button" id="cm-ex">Fill in a made-up example</button>
+    <button type="reset" id="cm-clear">Clear everything</button>
+  </form>
+  <div class="cm-out" id="cm-out" role="status" aria-live="polite" tabindex="-1" hidden></div>
+  <noscript><p><strong>This page needs JavaScript to calculate.</strong> The arithmetic is written out below, so you can do it by hand.</p></noscript>
+  <h2>The arithmetic, by hand</h2>
+  <ol>
+    <li><strong style="color:#fff;">Today:</strong> documents &times; minutes &divide; 60 &times; the hourly cost, plus the tool that would stop.</li>
+    <li><strong style="color:#fff;">With drafts:</strong> the time to prepare, plus the professional&rsquo;s time to check, plus the time to redo what was wrong, plus the monthly fee.</li>
+    <li><strong style="color:#fff;">Once:</strong> the pilot fee, and your own hours for set-up and training.</li>
+    <li><strong style="color:#fff;">If nothing gets faster:</strong> the work takes as long as today, and the checking and the fees come on top. Look at this number before you sign.</li>
+  </ol>
+  <p><strong style="color:#fff;">The made-up example:</strong> 60 packets a month, 50 minutes each, at $32 an hour, cost $1,600 a month today. With drafts: 15 minutes to prepare ($480), 4 minutes for a physician at $150 an hour ($600), and 20 of 100 redone in 20 minutes ($128). That makes $1,208. So a monthly fee above $392 would cost more than it saves.</p>
+  <p>These are your numbers and plain arithmetic, not a result that anybody observed. Our own fees are quoted in writing. <a href="/pilot-program.html#compare">Compare the four pilots</a> &middot; <a href="/pricing.html#ending">What if you stop after 60 days?</a> &middot; <a href="/contact.html?topic=pricing#pilot">Ask for a quote</a></p>
 </div>
-<h1>Sentinel Node ROI Calculator</h1>
-  <p class="roi-intro">Compare your 3-year total cost against cloud AI and scribe spend. All calculations run locally in your browser &mdash; no data leaves your device.</p>
-
-  <!-- ROI Delta Infographic — v199 -->
-  <div style="max-width:540px;margin:0 auto 32px;" aria-label="Fixed Sovereignty vs Variable Cloud ROI comparison infographic">
-      <p style="text-align:center;margin:0 0 4px;font-size:0.75em;font-weight:700;letter-spacing:0.16em;text-transform:uppercase;color:var(--teal,#00c2a8);font-family:'DM Mono',monospace;">The ROI Delta: Fixed Sovereignty vs. Variable Cloud</p>
-      <div style="border:1px solid rgba(0,194,168,0.2);border-radius:10px;overflow:hidden;background:#040f1a;">
-          <a href="infographic-roi-ingest-v199.png" target="_blank" rel="noopener"
-             style="display:block;cursor:zoom-in;" aria-label="Click to view full-size ROI comparison infographic">
-              <img src="infographic-roi-ingest-v199.png"
-                   alt="Universal Sovereign Ingest ROI comparison: Cloud AI has variable token costs, unauthorized AI use, data leaks, hidden liability insurance, perpetual cost escalation, malpractice and HIPAA breach penalties. Pocono AI Sentinel Node offers predictable fixed subscription, sovereignty filter, sentinel node with physical reader and NVIDIA eGPU, zero-trust tunnels, human-in-the-loop, fixed hardware lease, proprietary data equity and private knowledge base. Long-term costs: cloud escalates; Pocono AI stays flat."
-                   width="768" height="1376"
-                   loading="lazy" decoding="async"
-                   style="width:100%;height:auto;display:block;">
-          </a>
-          <div style="padding:8px 14px;border-top:1px solid rgba(0,194,168,0.1);display:flex;justify-content:space-between;align-items:center;background:rgba(4,15,26,0.9);">
-              <span style="font-size:0.75em;color:#8899aa;font-style:italic;">Predictable Fixed Cost vs. Cloud Token Inflation</span>
-              <a href="infographic-roi-ingest-v199.png" target="_blank" rel="noopener" style="font-size:0.8em;color:var(--teal,#00c2a8);font-weight:700;text-decoration:none;">&#128269; Full size</a>
-          </div>
-      </div>
-  </div>
-
-  <!-- v404 2026-12 refresh (S18): the Phase I/II buttons ($5,000 + $950/$1,495 a month) were replaced. Fees are quoted
-       in writing for each practice (D03/D04/D06); the visitor may enter the figures from their own quote. -->
-  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:0 0 10px;">
-    <label for="qMonthly" style="font-weight:600;">Monthly fee from your written quote ($, optional)
-      <input type="number" id="qMonthly" min="0" step="1" inputmode="numeric" placeholder="from your quote" style="display:block;width:100%;margin-top:6px;padding:10px 12px;min-height:44px;border-radius:8px;border:1px solid rgba(255,255,255,.2);background:rgba(0,0,0,.25);color:inherit;font:inherit;"></label>
-    <label for="qSetup" style="font-weight:600;">Pilot / setup fee from your quote ($, optional)
-      <input type="number" id="qSetup" min="0" step="1" inputmode="numeric" placeholder="from your quote" style="display:block;width:100%;margin-top:6px;padding:10px 12px;min-height:44px;border-radius:8px;border:1px solid rgba(255,255,255,.2);background:rgba(0,0,0,.25);color:inherit;font:inherit;"></label>
-  </div>
-  <p style="font-size:0.9375em;opacity:0.8;margin:0 0 18px;">Sentinel Node fees are quoted in writing for each practice. Leave these blank to see the monthly fee at which a Sentinel Node breaks even for your numbers.</p>
-
-  <!-- Sliders -->
-  <div class="slider-group">
-    <label>Monthly cloud AI / scribe spend: $<span id="cloudVal">1200</span></label>
-    <input type="range" id="cloud" min="0" max="5000" value="1200" step="100" aria-label="Cloud">
-  </div>
-
-  <div class="slider-group">
-    <label>Physicians in practice: <span id="physVal">4</span></label>
-    <input type="range" id="phys" min="1" max="10" value="4" step="1" aria-label="Phys">
-  </div>
-
-  <div class="slider-group">
-    <label>Hours per physician per day on EHR and admin: <span id="ehrVal">5.9</span></label>
-    <input type="range" id="ehr" min="1" max="8" value="5.9" step="0.1" aria-label="Ehr">
-  </div>
-
-  <div class="slider-group">
-    <label>Nurse hours per week on prior auth: <span id="nurseVal">13</span></label>
-    <input type="range" id="nurse" min="0" max="40" value="13" step="1" aria-label="Nurse">
-  </div>
-
-  <div class="slider-group">
-    <label>Physician fully-loaded hourly cost: $<span id="physCostVal">150</span></label>
-    <input type="range" id="physCost" min="75" max="300" value="150" step="5" aria-label="Physcost">
-  </div>
-
-  <div class="slider-group">
-    <label>Nurse hourly cost: $<span id="nurseCostVal">45</span></label>
-    <input type="range" id="nurseCost" min="30" max="80" value="45" step="1" aria-label="Nursecost">
-  </div>
-
-  <!-- Results -->
-  <div class="result-grid">
-    <div class="result-card">
-      <span class="result-label">3-yr Sentinel Node TCO</span>
-      <p class="result-value" id="sentinelTCO">--</p>
-      <p class="result-sub" id="sentinelBreakdown">--</p>
-    </div>
-    <div class="result-card">
-      <span class="result-label">3-yr Status Quo Cost</span>
-      <p class="result-value" id="statusQuoTCO">--</p>
-      <p class="result-sub">Cloud / scribe + admin burden</p>
-    </div>
-    <div class="result-card highlight">
-      <span class="result-label">3-yr Estimated Savings</span>
-      <p class="result-value" id="savings">--</p>
-      <p class="result-sub">vs. continuing current spend</p>
-    </div>
-    <div class="result-card">
-      <span class="result-label">Break-even</span>
-      <p class="result-value" id="breakeven">--</p>
-      <p class="result-sub">months to recover investment</p>
-    </div>
-    <div class="result-card">
-      <span class="result-label">Hours back per week</span>
-      <p class="result-value" id="hoursBack">--</p>
-      <p class="result-sub">across physician + nursing team</p>
-    </div>
-    <div class="result-card">
-      <span class="result-label">Monthly value recovered</span>
-      <p class="result-value" id="monthlyValue">--</p>
-      <p class="result-sub">labor + cloud savings</p>
-    </div>
-  </div>
-
-  <div class="calc-warning orange" id="warnPayback">Payback over 24 months at current inputs. May not fit your budget cycle. Adjust spend or provider count.</div>
-  <div class="calc-warning red"    id="warnScale">Sentinel Node is built for 2 to 10 providers. Contact us for larger practice options.</div>
-
-  <!-- Assumptions -->
-  <div class="assumptions">
-    <h3 aria-level="2">What the calculator assumes</h3>
-    <ul>
-      <li><strong>30% physician time reduction</strong> on EHR and admin tasks (conservative; pilot modeling basis)</li>
-      <li><strong>50% nurse time reduction</strong> on prior auth processing (conservative; pilot modeling basis)</li>
-      <li><strong>260 working days/year</strong> for physician cost basis</li>
-      <li><strong>52 weeks/year</strong> for nurse prior auth basis</li>
-      <li>Status quo cost includes your current cloud/scribe spend plus the dollar value of physician and nurse time currently lost to admin burden</li>
-      <li>Sentinel Node cost here is the setup fee and monthly fee from your own written quote, over a 36-month comparison period. That period is this calculator's assumption, not a contract term: Medical Edition runs month to month after the pilot.</li>
-    </ul>
-  </div>
-
-  <!-- Disclaimer -->
-  <div class="disclaimer">
-    <p><strong>Estimate, not guarantee.</strong> Based on published research: 5.9 hrs/day EHR work [Arndt et al., <em>Annals of Family Medicine</em>, 2017 (PMC5593724)]; 13+ nurse-hours/week on prior auth [AMA Prior Authorization Survey, 2024]; $82,975/yr physician admin cost [Casalino et al., <em>Health Affairs</em>, 2009]. Time-reduction assumptions (30% physician, 50% nurse) are conservative estimates from workflow modeling. Actual results vary by EHR system, specialty, and practice size.</p>
-    <p>Pilot data will be published with partner permission once our first deployment is active. Until then, all figures are research-backed estimates, not measured pilot results.</p>
-    <p><strong>Human-in-the-loop required:</strong> Licensed professionals verify all outputs before clinical or legal action. The Sentinel Node is a research assistant, not a decision-maker.</p>
-    <p>Questions? <a href="mailto:marcus@poconoai.com?subject=ROI Calculator Question" style="color:var(--teal,#00c2a8);">Email Marcus directly.</a></p>
-  </div>
-
-</div>
+<script>
+(function () {
+  var F = ['n','t0','c1','s0','t1','r','c2','w','tw','m','f','h','k'];
+  var EXAMPLE = {n:60,t0:50,c1:32,s0:0,t1:15,r:4,c2:150,w:20,tw:20,m:'',f:'',h:10,k:12};
+  var NEED = {n:'the number of documents', t0:'the minutes today', c1:'the cost of an hour', t1:'the minutes with a draft', r:'the minutes to check', c2:'the professional\u2019s hourly cost'};
+  function el(i) { return document.getElementById(i); }
+  function num(i) { var v = el(i).value.trim(); if (v === '') return null; v = Number(v); return isFinite(v) && v >= 0 ? v : NaN; }
+  function usd(x) { return (x < 0 ? '\u2212$' : '$') + Math.abs(Math.round(x)).toLocaleString('en-US'); }
+  /* all money a month unless it says "once"; a missing fee stays missing and is never taken as zero */
+  function work(v) {
+    var a = { today: v.n * v.t0 / 60 * v.c1 + (v.s0 || 0), prepare: v.n * v.t1 / 60 * v.c1, check: v.n * v.r / 60 * v.c2, redo: v.n * (v.w || 0) / 100 * (v.tw || 0) / 60 * v.c1, months: v.k || 12, hours: (v.h || 0) * v.c1 };
+    a.work = a.prepare + a.check + a.redo; a.room = a.today - a.work;
+    a.fee = v.m; a.pilot = v.f;
+    if (v.m !== null) { a.monthly = a.room - v.m; a.none = -(a.check + v.m); }
+    if (v.m !== null && v.f !== null) { a.total = a.monthly * a.months - v.f - a.hours; a.noneTotal = a.none * a.months - v.f - a.hours; }
+    return a;
+  }
+  window.poconoCost = work;
+  function row(a, b) { return '<tr><th scope="row">' + a + '</th><td>' + b + '</td></tr>'; }
+  function saves(x) { return x > 0.5 ? 'saves ' + usd(x) : x < -0.5 ? 'costs ' + usd(-x) + ' more' : 'comes out even'; }
+  function show(e) {
+    if (e) e.preventDefault();
+    var v = {}, bad = [], miss = [], out = el('cm-out');
+    F.forEach(function (i) { v[i] = num(i); el(i).removeAttribute('aria-invalid'); if (v[i] !== v[i] || (i === 'w' && v[i] > 100)) { bad.push(i); el(i).setAttribute('aria-invalid', 'true'); } });
+    Object.keys(NEED).forEach(function (i) { if (v[i] === null) miss.push(i); });
+    out.hidden = false;
+    if (bad.length || miss.length) {
+      out.innerHTML = '<h2>Something is missing</h2><p>' + (bad.length ? 'Please use numbers from 0 up' + (bad.indexOf('w') >= 0 ? ', and at most 100 of 100 drafts' : '') + '. ' : '') + (miss.length ? 'Still needed: ' + miss.map(function (i) { return NEED[i]; }).join(', ') + '. If it is nothing, write 0.' : '') + '</p>';
+      el((bad[0] || miss[0])).focus(); return;
+    }
+    if (v.n === 0) { out.innerHTML = '<h2>No documents, no saving</h2><p>With 0 documents a month there is nothing to save. You would pay ' + (v.m === null ? 'the monthly fee' : usd(v.m) + ' a month') + ' for nothing.</p>'; out.focus(); return; }
+    var a = work(v), h = '<h2>' + (a.fee === null ? (a.room > 0 ? 'It can only pay off below ' + usd(a.room) + ' a month' : 'It would cost more, even without a fee') : 'On your numbers, a month ' + saves(a.monthly)) + '</h2>';
+    h += '<table><caption class="visually-hidden">Your numbers, a month</caption><tbody>' + row('Today', usd(a.today)) + row('Preparing with drafts', usd(a.prepare)) + row('A professional checks and signs', usd(a.check)) + row('Redoing what was wrong', usd(a.redo)) + row('The monthly fee', a.fee === null ? 'not known yet' : usd(a.fee)) + '</tbody></table>';
+    if (a.fee === null) h += '<p><strong>The monthly fee is missing, so this is not finished.</strong> ' + (a.room > 0 ? 'Before any fee, a month saves ' + usd(a.room) + '. A higher fee would cost more than it saves. The pilot fee and your ' + usd(a.hours) + ' for set-up and training come on top.' : 'Before any fee, a month already ' + saves(a.room) + '.') + '</p><p><strong>If nothing gets faster:</strong> the checking alone costs ' + usd(a.check) + ' more a month, plus the fee.</p>';
+    else if (a.pilot === null) h += '<p><strong>The pilot fee is missing, so the total is not finished.</strong> A month ' + saves(a.monthly) + '.</p><p><strong>If nothing gets faster:</strong> a month ' + saves(a.none) + '.</p>';
+    else h += '<p><strong>Over ' + a.months + ' months,</strong> with the pilot fee and ' + usd(a.hours) + ' of your own time to start, it ' + saves(a.total) + '.</p><p><strong>If nothing gets faster,</strong> it ' + saves(a.noneTotal) + ' over the same time.</p>';
+    h += '<p>This is your guess and our arithmetic. Nobody has observed it. A pilot measures the minutes.</p>';
+    out.innerHTML = h; out.focus();
+  }
+  el('cm-form').addEventListener('submit', show);
+  el('cm-ex').addEventListener('click', function () { F.forEach(function (i) { el(i).value = EXAMPLE[i]; }); show(); var p = document.createElement('p'); p.innerHTML = '<strong>Made-up numbers.</strong> Change any of them, then press \u201cWork it out\u201d.'; el('cm-out').insertBefore(p, el('cm-out').firstChild); });
+  el('cm-form').addEventListener('reset', function () { var o = el('cm-out'); o.hidden = true; o.innerHTML = ''; F.forEach(function (i) { el(i).removeAttribute('aria-invalid'); }); el('n').focus(); });
+})();
+</script>
 </main>
 
 <!-- v385 root-relative nav fix (2026-06-17) -->
@@ -882,102 +797,18 @@ input[type="range"] {
 
     <div style="border-top:1px solid rgba(255,255,255,0.07);padding-top:20px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;">
       <p style="margin:0;font-size:0.93em;">&copy; 2026 Pocono AI, LLC &nbsp;&#183;&nbsp; Easton, PA &nbsp;&#183;&nbsp; <a href="mailto:marcus@poconoai.com" style="color:#8899aa;text-decoration:underline;">marcus@poconoai.com</a> &nbsp;&#183;&nbsp; <a href="tel:+15705340602" style="color:#8899aa;text-decoration:underline;">(570) 534-0602</a></p>
-      <p style="margin:0;font-size:0.93em;"><a href="/audit.html" style="color:#5dade2;text-decoration:none;">Transparency v564</a></p>
+      <p style="margin:0;font-size:0.93em;"><a href="/audit.html" style="color:#5dade2;text-decoration:none;">Transparency v566</a></p>
     </div>
   </div>
 </footer>
-<script src="/search.js?v=564" defer></script>
-<script src="/live-demo.js?v=564" defer></script>
+<script src="/search.js?v=566" defer></script>
+<script src="/live-demo.js?v=566" defer></script>
 <!-- /INCLUDE:FOOTER -->
 
-<script>
-// All math runs client-side. No network calls. No data collection.
-(function() {
-  'use strict';
-
-  var MONTHS     = 36;
-
-  // v404 (S18): fees come from the visitor's own written quote (optional).
-  function quoted(id) {
-    var el = document.getElementById(id);
-    if (!el || el.value === '') return null;
-    var v = parseFloat(el.value);
-    return (isFinite(v) && v >= 0) ? v : null;
-  }
-
-  function fmt(n) {
-    return '$' + Math.round(n).toLocaleString();
-  }
-
-  function calc() {
-    var cloud     = parseInt(document.getElementById('cloud').value,    10) || 0;
-    var phys      = parseInt(document.getElementById('phys').value,     10) || 1;
-    var ehr       = parseFloat(document.getElementById('ehr').value)        || 0;
-    var nurse     = parseInt(document.getElementById('nurse').value,    10) || 0;
-    var physCost  = parseInt(document.getElementById('physCost').value, 10) || 150;
-    var nurseCost = parseInt(document.getElementById('nurseCost').value,10) || 45;
-
-    // Update display values
-    document.getElementById('cloudVal').textContent    = cloud;
-    document.getElementById('physVal').textContent     = phys;
-    document.getElementById('ehrVal').textContent      = ehr.toFixed(1);
-    document.getElementById('nurseVal').textContent    = nurse;
-    document.getElementById('physCostVal').textContent = physCost;
-    document.getElementById('nurseCostVal').textContent= nurseCost;
-
-    // Labour value currently lost per year
-    var physBurdenYr  = phys  * ehr   * 260  * physCost  * 0.30; // 30% reduction target
-    var nurseBurdenYr = nurse * 52    * nurseCost         * 0.50; // 50% reduction target
-    var laborSavingsYr = physBurdenYr + nurseBurdenYr;
-
-    // 3-year totals
-    var cloud3yr     = cloud * MONTHS;
-    var laborValue3yr= laborSavingsYr * 3;
-    var statusQuoCost= cloud3yr + laborValue3yr; // what you keep spending + value of lost time
-
-    var qMonthly     = quoted('qMonthly');
-    var qSetup       = quoted('qSetup') || 0;
-    var hasQuote     = qMonthly !== null;
-    var snCost       = hasQuote ? qSetup + qMonthly * MONTHS : 0;
-    var savings      = Math.round(statusQuoCost - snCost);
-    var breakEvenFee = Math.max(0, (statusQuoCost - qSetup) / MONTHS);
-
-    // Monthly value recovered (cloud savings + monthly labour value recovered)
-    var monthlyValue = cloud + (laborSavingsYr / 12);
-    var breakeven    = (hasQuote && monthlyValue > 0) ? Math.ceil((snCost / monthlyValue) * 10) / 10 : 999;
-
-    // Hours back per week (physician + nurse)
-    var physHrsWk  = phys  * ehr   * 5   * 0.30;  // 5-day week
-    var nurseHrsWk = nurse * 0.50;
-    var hoursBack  = Math.round((physHrsWk + nurseHrsWk) * 10) / 10;
-
-    document.getElementById('sentinelTCO').textContent     = hasQuote ? fmt(snCost) : 'Enter your quote';
-    document.getElementById('sentinelBreakdown').textContent = hasQuote
-      ? fmt(qSetup) + ' + ' + fmt(qMonthly) + '/mo \u00d7 36 (your quote)'
-      : 'Breaks even below ' + fmt(breakEvenFee) + '/mo over 3 years';
-    document.getElementById('statusQuoTCO').textContent    = fmt(statusQuoCost);
-    document.getElementById('savings').textContent         = hasQuote ? ((savings >= 0 ? '' : '-') + fmt(Math.abs(savings))) : '\u2014';
-    document.getElementById('breakeven').textContent       = !hasQuote ? '\u2014' : (breakeven < 999 ? breakeven + ' mo' : '>5 yrs');
-    document.getElementById('hoursBack').textContent       = hoursBack + ' hrs';
-    document.getElementById('monthlyValue').textContent    = fmt(monthlyValue);
-
-    // Warnings
-    var warnP = document.getElementById('warnPayback');
-    var warnS = document.getElementById('warnScale');
-    warnP.classList.toggle('show', breakeven > 24 && breakeven < 999);
-    warnS.classList.toggle('show', phys > 10);
-  }
-
-  document.querySelectorAll('input[type="range"], #qMonthly, #qSetup').forEach(function(el) {
-    el.addEventListener('input', calc);
-  });
-
-  calc();
-})();
-</script>
 
 
-<script src="nav.js?v=564" defer></script>
-<script src="pilot-cta.js?v=564" defer></script>
+
+<script src="nav.js?v=566" defer></script>
+<script src="pilot-cta.js?v=566" defer></script>
 </body>
 </html>

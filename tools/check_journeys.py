@@ -596,6 +596,72 @@ def terms(browser, base):
     ctx.close()
 
 
+def cost(browser, base):
+    """W-565: the cost page against an example worked out by hand, no documents, a missing price, and a result below zero."""
+    ctx, page, out = visitor(browser, base, 360, 740)
+    page.goto(base + "/roi.html")
+    def fill(**v):
+        page.locator("#cm-clear").click()
+        for k, x in v.items():
+            page.fill("#" + k, str(x))
+        page.locator(".cm-go").click()
+        return page.inner_text("#cm-out")
+    a = page.evaluate("poconoCost({n:60,t0:50,c1:32,s0:0,t1:15,r:4,c2:150,w:20,tw:20,m:300,f:1000,h:10,k:12})")
+    want([round(a[k], 2) for k in ("today", "prepare", "check", "redo", "room", "monthly", "total", "noneTotal")] == [1600, 480, 600, 128, 392, 92, -216, -12120], f"cost: the example worked out by hand agrees {a}")
+    base_v = dict(n=60, t0=50, c1=32, t1=15, r=4, c2=150, w=20, tw=20)
+    t = fill(**base_v, m=300, f=1000, h=10, k=12)
+    want("saves $92" in t and "costs $216 more" in t and "costs $12,120 more" in t, "cost: a month that saves, a year that costs more, and the case where nothing gets faster")
+    t = fill(**base_v)
+    want("below $392 a month" in t and "monthly fee is missing" in t and "not known yet" in t, "cost: a missing price stays missing and is not taken as zero")
+    want("costs" in fill(**{**base_v, "t1": 60}, m=300, f=0) and "more" in page.inner_text("#cm-out h2"), "cost: a result below zero is said plainly")
+    want("No documents" in fill(**{**base_v, "n": 0}, m=300), "cost: no documents, no saving")
+    want("Something is missing" in fill(n=5), "cost: an unfinished form says what is missing")
+    page.locator("#cm-ex").click()
+    want("Made-up numbers" in page.inner_text("#cm-out"), "cost: the example is called made-up")
+    page.locator("#cm-clear").click()
+    want(not page.locator("#cm-out").is_visible() and page.input_value("#n") == "", "cost: Clear empties the page")
+    page.reload()
+    want(page.input_value("#n") == "" and page.evaluate("localStorage.length + sessionStorage.length + document.cookie.length") == 0, "cost: nothing is kept")
+    ctx.close()
+
+
+def writing(browser, base):
+    """W-566: the last step, for a buyer, a partner, an investor and a patient, by keyboard on a phone screen, with no mail program. Nothing is sent."""
+    for topic, word in (("medical", "Medical practice pilot"), ("partner", "Technical partner"), ("investor", "Investor")):
+        ctx, page, out = visitor(browser, base, 360, 740)
+        page.add_init_script("window.__left = []; document.addEventListener('click', () => {}, true);")
+        page.goto(base + f"/contact.html?topic={topic}#pilot")
+        want(word in page.evaluate("(() => { const s = document.getElementById('ct-inquiry-type'); return s.options[s.selectedIndex].text; })()"), f"{topic}: the right kind of message is chosen")
+        want("Marcus" in page.inner_text("#ct-who") and "only when you press Send" in page.inner_text("#ct-who"), f"{topic}: it says who reads it and when it is sent")
+        page.focus("#ct-email")
+        page.keyboard.type("someone@example.com")
+        for _ in range(4):
+            page.keyboard.press("Tab")
+            if page.evaluate("document.activeElement.id") == "ct-message":
+                break
+        page.keyboard.type("We would like to talk about one workflow.")
+        page.keyboard.press("Tab")
+        page.keyboard.press("Enter")
+        page.wait_for_timeout(300)
+        t = page.inner_text("#ct-status")
+        want(page.locator("#ct-status").is_visible() and "Nothing has been sent yet" in t and "If nothing opened" in t, f"{topic}: without a mail program the message is there to copy, and nothing claims that it was sent")
+        want("We would like to talk" in page.input_value("#ct-status-text") and "To: marcus@poconoai.com" in page.input_value("#ct-status-text"), f"{topic}: the copy carries the address and the words")
+        want(not re.search(r"\b(thank you|received|submitted|we got)\b", t, re.I), f"{topic}: no receipt that nobody can give")
+        want(not out or not any("example.com" in u + (d or "") for _, u, d in out), f"{topic}: nothing typed goes to another site")
+        ctx.close()
+    ctx, page, out = visitor(browser, base, 360, 740)
+    page.goto(base + "/contact.html")
+    page.fill("#ct-message", "my result")
+    page.select_option("#ct-inquiry-type", "patient")
+    want("call your own practice" in page.inner_text("#ct-patient") and not page.locator(".ct-submit-btn").is_visible() and page.input_value("#ct-message") == "", "patient: the form steps aside, empties the message and names the practice")
+    page.locator("#ct-patient a").click()
+    page.wait_for_timeout(300)
+    want(at(page, base).startswith("/patients.html"), "patient: the way leads to the patient guide")
+    page.goto(base + "/contact.html?topic=patient")
+    want(page.locator("#ct-patient").is_visible(), "patient: a link that says patient opens the same words")
+    ctx.close()
+
+
 def outages(browser, base):
     """Outside services do not answer in any of these visits (every request that leaves is refused)."""
     ctx, page, out = visitor(browser, base, 390, 844)
@@ -643,6 +709,8 @@ def main():
         rescue(b, base)
         decisions(b, base)
         terms(b, base)
+        cost(b, base)
+        writing(b, base)
         outages(b, base)
         b.close()
     srv.shutdown()

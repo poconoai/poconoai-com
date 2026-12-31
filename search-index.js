@@ -1,4 +1,4 @@
-/* POCONO AI — Search Index v564 | 254 entries. Every public page is in it; tools/whole_site.py checks that before every push.
+/* POCONO AI — Search Index v566 | 254 entries. Every public page is in it; tools/whole_site.py checks that before every push.
    search.js reads url, title, desc, headings and keywords of each entry; keywords are the words people type that the page itself does not use.
    A new page gets its entry with: python3 tools/whole_site.py --write */
 window.POCONO_SEARCH_INDEX = [
@@ -2393,10 +2393,11 @@ window.POCONO_SEARCH_INDEX = [
   },
   {
     "url": "roi.html",
-    "title": "ROI Calculator",
-    "desc": "Model your return on a 60-day Sentinel Node pilot using EHR burden, prior auth overhead, and legal admin time data. Practice-specific ROI calculator.",
+    "title": "Cost Calculator: Your Own Numbers",
+    "desc": "Put in your own numbers: time today, time to check, rework, fees. Plain arithmetic in your browser, with the case where nothing gets faster. No saving is assumed.",
     "headings": [
-      "Sentinel Node ROI Calculator"
+      "What would it cost you, and what might it save?",
+      "If nothing gets faster"
     ],
     "keywords": [
       "roi",
