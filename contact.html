@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en"><!-- v584 2026-12-31 box_is_sent-full-site-stamp -->
+<html lang="en"><!-- v585 2027-01-02 veteran_page_and_gift_year-full-site-stamp -->
 <head>
   <meta charset="UTF-8">
   <meta name="referrer" content="strict-origin-when-cross-origin">
@@ -30,8 +30,8 @@
   <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
   <link rel="alternate icon" href="favicon.ico">
-  <link rel="stylesheet" href="styles.css?v=584">
-  <link rel="stylesheet" href="nav-v2026.css?v=584">
+  <link rel="stylesheet" href="styles.css?v=585">
+  <link rel="stylesheet" href="nav-v2026.css?v=585">
   <link rel="sitemap" type="application/xml" href="/sitemap.xml">
   <link rel="canonical" href="https://poconoai.com/contact.html">
 
@@ -652,7 +652,7 @@
 <header role="banner">
   <div class="header-inner">
     <a href="/" class="logo" aria-label="Pocono AI Home">
-      <img src="/logo.svg?v=584" alt="" width="36" height="36" decoding="async" loading="eager" aria-hidden="true" style="display:inline-block;">
+      <img src="/logo.svg?v=585" alt="" width="36" height="36" decoding="async" loading="eager" aria-hidden="true" style="display:inline-block;">
       Pocono <span>AI</span>
     </a>
     <nav id="desktop-nav" aria-label="Main navigation">
@@ -1387,15 +1387,15 @@
 
     <div style="border-top:1px solid rgba(255,255,255,0.07);padding-top:20px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;">
       <p style="margin:0;font-size:0.93em;">&copy; 2026 Pocono AI, LLC &nbsp;&#183;&nbsp; Easton, PA &nbsp;&#183;&nbsp; <a href="mailto:marcus@poconoai.com" style="color:#8899aa;text-decoration:underline;">marcus@poconoai.com</a> &nbsp;&#183;&nbsp; <a href="tel:+15705340602" style="color:#8899aa;text-decoration:underline;">(570) 534-0602</a></p>
-      <p style="margin:0;font-size:0.93em;"><a href="/audit.html" style="color:#5dade2;text-decoration:none;">Transparency v584</a></p>
+      <p style="margin:0;font-size:0.93em;"><a href="/audit.html" style="color:#5dade2;text-decoration:none;">Transparency v585</a></p>
     </div>
   </div>
 </footer>
-<script src="/search.js?v=584" defer></script>
-<script src="/live-demo.js?v=584" defer></script>
+<script src="/search.js?v=585" defer></script>
+<script src="/live-demo.js?v=585" defer></script>
 <!-- /INCLUDE:FOOTER -->
 
-<script src="nav.js?v=584" defer></script>
+<script src="nav.js?v=585" defer></script>
 
 <script>
 /* ── contact.html v317 ── */
@@ -1445,6 +1445,8 @@
         if (sel.options[oi].value === want) { sel.selectedIndex = oi; break; }
       }
     }
+    // 2027-01-01: a veteran's request stays a veteran's request: in the form, the subject and the message
+    window.ctVeteran = topic === 'veteran';
   } catch (err) { /* older browsers: the visitor picks the topic */ }
 
   // v409 (session 2, packet 3): contractor wording, inline validation, and an honest "nothing sent yet" status
@@ -1454,6 +1456,8 @@
   };
   TOPIC_COPY.investor = { orgLabel: 'Fund or organization (if any)', org: 'Leave empty if you invest for yourself', role: 'Investor, advisor, family office…',
                           email: 'you@example.com', msg: 'What you would like to see: the deck, the financial model, the round documents, or a call.' };
+  TOPIC_COPY.veteran = { orgLabel: 'Organization (only if you have one)', org: 'Leave empty if you write for yourself', role: 'Veteran, service member, family, helper… or leave empty',
+                         email: 'you@example.com', msg: 'What you would like to see, and times that suit you. Please leave out personal records and service details.' };
   var DEFAULT_COPY = null;
   function applyTopicCopy() {
     var sel = document.getElementById('ct-inquiry-type'); if (!sel) return;
@@ -1461,7 +1465,7 @@
               email: document.getElementById('ct-email'), msg: document.getElementById('ct-message') };
     if (!f.orgLabel || !f.org || !f.role || !f.email || !f.msg) return;
     if (!DEFAULT_COPY) DEFAULT_COPY = { orgLabel: f.orgLabel.textContent, org: f.org.placeholder, role: f.role.placeholder, email: f.email.placeholder, msg: f.msg.placeholder };
-    var c = TOPIC_COPY[sel.value] || DEFAULT_COPY;
+    var c = TOPIC_COPY[window.ctVeteran && sel.value === 'walkthrough' ? 'veteran' : sel.value] || DEFAULT_COPY;
     f.orgLabel.textContent = c.orgLabel; f.org.placeholder = c.org; f.role.placeholder = c.role; f.email.placeholder = c.email; f.msg.placeholder = c.msg;
   }
   var topicSel = document.getElementById('ct-inquiry-type');
@@ -1502,6 +1506,7 @@
       var email= document.getElementById('ct-email').value || '(not provided)';
       var typeSel = document.getElementById('ct-inquiry-type');
       var type = (typeSel && typeSel.value) ? typeSel.options[typeSel.selectedIndex].text : '(not provided)';
+      if (window.ctVeteran && typeSel.value === 'walkthrough') type = 'Veteran Node walkthrough';
       var msg  = document.getElementById('ct-message').value || '(no message)';
 
       var subject = encodeURIComponent('Pocono AI Inquiry — ' + type + ' — ' + name);

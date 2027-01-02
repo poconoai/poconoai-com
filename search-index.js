@@ -1,4 +1,4 @@
-/* POCONO AI — Search Index v584 | 257 entries. Every public page is in it; tools/whole_site.py checks that before every push.
+/* POCONO AI — Search Index v585 | 257 entries. Every public page is in it; tools/whole_site.py checks that before every push.
    search.js reads url, title, desc, headings and keywords of each entry; keywords are the words people type that the page itself does not use.
    A new page gets its entry with: python3 tools/whole_site.py --write */
 window.POCONO_SEARCH_INDEX = [
@@ -415,17 +415,17 @@ window.POCONO_SEARCH_INDEX = [
   },
   {
     "url": "veteran-node/",
-    "title": "Veteran Node | Consent-First Coordination for the Veteran Ecosystem",
-    "desc": "Veteran Node helps veterans, families, advocates, nonprofits, employers and trusted partners coordinate their next steps with Action Cards.",
+    "title": "Veteran Node | Your papers and dates in one place",
+    "desc": "A binder for a veteran’s papers and dates, with drafts that show where each point came from. A beta with made-up records, for veterans and the people who help them.",
     "headings": [
       "Veteran Node",
       "Your records, your binders, your approval.",
       "Quick answers",
-      "Veteran Node — Live Workflow Demo",
-      "A fragmented ecosystem leaving too much on the veteran.",
+      "Watch the recorded example",
+      "What’s due next? What should I bring?",
       "Eight capabilities. One working slice. All governed.",
       "Five principles that are not policy — they are enforcement.",
-      "What Veteran Node is not."
+      "What it does not do"
     ],
     "keywords": [
       "veteran",

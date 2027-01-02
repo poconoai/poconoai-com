@@ -1,15 +1,15 @@
 <!DOCTYPE html>
-<html lang="en"><!-- v584 2026-12-31 box_is_sent-full-site-stamp -->
+<html lang="en"><!-- v585 2027-01-02 veteran_page_and_gift_year-full-site-stamp -->
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<meta name="description" content="Veteran Node helps veterans, families, advocates, nonprofits, employers and trusted partners coordinate their next steps with Action Cards.">
+<meta name="description" content="A binder for a veteran’s papers and dates, with drafts that show where each point came from. A beta with made-up records, for veterans and the people who help them.">
 <meta name="keywords" content="veteran coordination AI, veteran support technology, VSO software, veteran services coordination, consent-first veteran AI, local AI veteran support, nonprofit veteran coordination, veteran ecosystem, Pocono AI Veteran Node">
-<title>Veteran Node | Consent-First Coordination for the Veteran Ecosystem</title>
+<title>Veteran Node | Your papers and dates in one place</title>
 
-<meta property="og:title" content="Veteran Node — Consent-First Coordination for the Veteran Ecosystem | Pocono AI">
-<meta property="og:description" content="Veteran Node helps veterans, families, VSOs, nonprofits, employers, and trusted partners coordinate next steps with consent, transparency, and human review always in the loop.">
+<meta property="og:title" content="Veteran Node: what is due next, and what should I bring?">
+<meta property="og:description" content="A binder for a veteran’s papers and dates, with drafts that show where each point came from. A beta with made-up records, for veterans and the people who help them.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Pocono AI">
 <meta property="og:url" content="https://poconoai.com/veteran-node/">
@@ -22,9 +22,9 @@
 <link rel="apple-touch-icon" sizes="180x180" href="/favicon-180x180.png">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
-<link rel="stylesheet" href="/styles.css?v=584">
-<link rel="stylesheet" href="/nav-v2026.css?v=584">
-<link rel="stylesheet" href="/brand-v292.css?v=584">
+<link rel="stylesheet" href="/styles.css?v=585">
+<link rel="stylesheet" href="/nav-v2026.css?v=585">
+<link rel="stylesheet" href="/brand-v292.css?v=585">
 <link rel="canonical" href="https://poconoai.com/veteran-node/">
 <link rel="sitemap" type="application/xml" href="/sitemap.xml">
 
@@ -32,13 +32,21 @@
 {
   "@context": "https://schema.org",
   "@type": "WebPage",
-  "name": "Veteran Node — Consent-First Coordination for the Veteran Ecosystem",
-  "description": "Veteran Node helps veterans, families, VSOs, nonprofits, employers, and trusted partners coordinate next steps with consent, transparency, and human review always in the loop.",
+  "name": "Veteran Node",
+  "description": "A binder for a veteran’s papers and dates, with drafts that show where each point came from. A beta with made-up records, for veterans and the people who help them.",
   "url": "https://poconoai.com/veteran-node/",
-  "isPartOf": { "@type": "WebSite", "url": "https://poconoai.com", "name": "Pocono AI, LLC" },
-  "publisher": { "@type": "Organization", "name": "Pocono AI, LLC", "url": "https://poconoai.com" },
+  "isPartOf": {
+    "@type": "WebSite",
+    "url": "https://poconoai.com",
+    "name": "Pocono AI, LLC"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Pocono AI, LLC",
+    "url": "https://poconoai.com"
+  },
   "datePublished": "2026-06-27",
-  "dateModified": "2026-12-23"
+  "dateModified": "2027-01-01"
 }
 </script>
 
@@ -362,6 +370,22 @@ body.vn-body{
   .vn-cards{grid-template-columns:1fr}
   .vn-notlist{grid-template-columns:1fr}
 }
+
+/* 2027-01-01: the page for the person who served */
+.vn-hero--plain{text-align:left;padding-top:clamp(56px,8vw,92px)}.vn-hero--plain>*{max-width:780px;margin-left:auto;margin-right:auto}.vn-hero--plain .vn-eyebrow{display:block}.vn-hero--plain .vn-btn-row{justify-content:flex-start;margin-bottom:18px}
+.vn-wrap .vn-eyebrow,.vn-wrap--wide .vn-eyebrow{display:block}
+.vn-body .vn-section{padding-top:clamp(40px,6vw,72px);padding-bottom:clamp(40px,6vw,72px)}@media(max-width:560px){.vn-topbar-badge{display:none}.vn-topbar-cta,.vn-topbar-left a{white-space:nowrap}}
+.vn-small{font-size:.9375rem;color:#a9bac8;max-width:66ch}.vn-section a:not(.vn-btn){color:#e0b964;text-underline-offset:3px}
+.vn-btn{min-height:48px;justify-content:center;cursor:pointer;font-family:inherit}button.vn-btn{border:0}button.vn-btn--outline{border:1px solid rgba(201,151,63,.6)}.vn-btn:focus-visible,.vn-section a:focus-visible{outline:3px solid #f2d79a;outline-offset:3px}
+.vn-steps{list-style:none;margin:28px 0 14px;padding:0;display:grid;gap:22px}.vn-step{border:1px solid var(--vn-border);border-radius:16px;background:var(--vn-card);padding:24px}.vn-step-n{font-weight:800;font-size:1.5rem;color:var(--vn-gold-bright);margin:0 0 4px}.vn-step .vn-h3{font-size:1.25rem}.vn-step p{margin:0 0 6px}
+.vn-shot{border-radius:14px;overflow:hidden;border:1px solid rgba(255,255,255,.16);background:#efe9dc;max-width:400px;margin-top:16px}.vn-shot img{display:block;width:100%;height:auto}
+@media(min-width:820px){.vn-step--pic{display:grid;grid-template-columns:1fr 360px;gap:32px;align-items:center}.vn-step--pic .vn-shot{margin-top:0}}
+.vn-plain{list-style:none;margin:14px 0 0;padding:0}.vn-plain li{padding:12px 0;border-top:1px solid var(--vn-border)}.vn-plain strong{color:var(--vn-text-bright)}
+.vn-where{margin:16px 0 0}.vn-where div{padding:14px 0;border-top:1px solid var(--vn-border)}.vn-where dt{font-weight:700;color:var(--vn-text-bright)}.vn-where dd{margin:4px 0 0}
+.vn-load,.vn-copy{border:1px solid var(--vn-border);border-radius:14px;background:var(--vn-card);padding:20px;margin-top:16px}.vn-load iframe{width:100%;border:0;border-radius:10px;background:#1a1f27}.vn-copy p{overflow-wrap:anywhere}
+.vn-body .sr-only{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.vn-help{border-top:1px solid var(--vn-border-gold)}.vn-help-row{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center}
+/* end of 2027-01-01 */
 </style>
 <script type="application/ld+json">
 {
@@ -373,7 +397,7 @@ body.vn-body{
       "name": "What is Veteran Node?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Veteran Node keeps a veteran’s own binders on a Sentinel Node: papers come in, drafts from eight templates cite them, helpers the veteran names can prepare drafts, and only the veteran approves. It is a beta tested on fictional binders."
+        "text": "A binder for a veteran’s papers and dates. It writes drafts that show which paper each point came from, and a draft is finished only when the veteran approves it. It is a beta: a few veterans have tried it, and our own tests use made-up papers."
       }
     },
     {
@@ -381,13 +405,13 @@ body.vn-body{
       "name": "Does Veteran Node connect to the VA?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. It has no connection to VA systems or any outside service, and it never decides eligibility or what the VA will do. Veterans Crisis Line: call or text 988, press 1, or text 838255."
+        "text": "No. It is not part of the VA and not connected to it. It files nothing and decides nothing about benefits. Veterans Crisis Line: call 988, then press 1. Or text 838255."
       }
     }
   ]
 }
 </script>
-<link rel="stylesheet" href="/nav-standalone.css?v=584">
+<link rel="stylesheet" href="/nav-standalone.css?v=585">
 <style>/* W-540, stage 22: readable contrast and visible keyboard focus */
 a.vn-topbar-cta{color:#04111a!important}
 </style>
@@ -402,7 +426,7 @@ a.vn-topbar-cta{color:#04111a!important}
 <header role="banner">
   <div class="header-inner">
     <a href="/" class="logo" aria-label="Pocono AI Home">
-      <img src="/logo.svg?v=584" alt="" width="36" height="36" decoding="async" loading="eager" aria-hidden="true" style="display:inline-block;">
+      <img src="/logo.svg?v=585" alt="" width="36" height="36" decoding="async" loading="eager" aria-hidden="true" style="display:inline-block;">
       Pocono <span>AI</span>
     </a>
     <nav id="desktop-nav" aria-label="Main navigation">
@@ -653,7 +677,7 @@ a.vn-topbar-cta{color:#04111a!important}
 <div class="vn-topbar" role="banner">
   <div class="vn-topbar-left">
     <a href="/" style="display:flex;align-items:center;gap:7px;">
-      <img src="/logo.svg?v=584" alt="" width="28" height="28" aria-hidden="true" style="display:block;flex-shrink:0;">
+      <img src="/logo.svg?v=585" alt="" width="28" height="28" aria-hidden="true" style="display:block;flex-shrink:0;">
       &larr; Pocono AI
     </a>
     <span class="vn-topbar-badge">Veteran Node &mdash; Beta</span>
@@ -666,454 +690,107 @@ a.vn-topbar-cta{color:#04111a!important}
 ═══════════════════════════════════════════ -->
 <main id="main">
 
-  <!-- ── HERO ── -->
-  <section class="vn-hero" aria-labelledby="vn-hero-title">
-    <span class="vn-hero-star" aria-hidden="true">★</span>
-    <p class="vn-eyebrow">Pocono AI &mdash; Sentinel Node</p>
-    <h1 class="vn-h1" id="vn-hero-title">Veteran Node</h1>
-    <p class="vn-hero-subtitle">Consent-first coordination infrastructure for the veteran ecosystem</p>
-    <p class="vn-hero-lede">
-      The veteran ecosystem is full of people and organizations trying to help —
-      VSOs, nonprofits, employers, churches, housing partners, funders, and more.
-      But the ecosystem is fragmented. Handoffs break. Referrals go stale. Opportunities
-      are missed. Veterans are often left carrying the whole map alone.
-      Veteran Node helps organize the situation, surface next steps, and coordinate
-      trusted handoffs — with consent, transparency, and human review at every step.
-    </p>
-    <div class="vn-consent-banner" role="note" aria-label="Core commitment">
-      <span class="vn-lock" aria-hidden="true">🔒</span>
-      <span>
-        <strong>The right help. The right connection. Only with consent.</strong><br>
-        We are not building AI that acts on veterans.
-        We are building consent-first infrastructure that helps trusted people coordinate <em>with</em> veterans.
-      </span>
-    </div>
+  <!-- 2027-01-01: written for the person who served. Each promise is in docs/VETERAN_CLAIMS in the review branch, with the test behind it. -->
+  <section class="vn-hero vn-hero--plain" aria-labelledby="vn-hero-title">
+    <p class="vn-eyebrow">Veteran Node &middot; beta</p>
+    <h1 class="vn-h1" id="vn-hero-title">What&rsquo;s due next? What should I bring?</h1>
+    <p class="vn-hero-lede">Keep your papers and dates together. Prepare questions for an appointment and check the passages behind a draft. Try the process with Jordan&rsquo;s fictional records and tell us where it gets in your way.</p>
     <div class="vn-btn-row">
-      <a href="#your-binders" class="vn-btn vn-btn--gold">See What It Does</a>
-      <a href="#for-who" class="vn-btn vn-btn--outline">Who It Serves</a>
-      <a href="/contact.html?topic=veteran#pilot" class="vn-btn vn-btn--teal-outline">Connect With Us</a>
+      <a href="/contact.html?topic=veteran#pilot" class="vn-btn vn-btn--gold">Request a walkthrough</a>
+      <a href="#recorded" class="vn-btn vn-btn--outline">Watch the recorded example</a>
     </div>
-
-    <!-- Infographic -->
-    <div class="vn-infographic">
-      <a href="/assets/veteran-node-infographic.png" target="_blank" rel="noopener"
-         aria-label="Open full-size Veteran Node infographic in a new tab">
-        <img src="/assets/veteran-node-infographic.png"
-             alt="Veteran Node infographic: A veteran stands at center, surrounded by a trusted support network — VSOs and nonprofits, employers, training and education, churches and community groups, housing and support, funders and grants, and local businesses — connected through a consent-first, human-review-always lock. Features listed: Action Cards, Governance Receipts, Trusted Handoffs, Veteran Situation Picture, and Ecosystem Intelligence. Bottom band: Not surveillance, not automated, not autonomous. Human review, human decisions, human oversight. Privacy by default, data with purpose, access with consent. Built for veterans, built with integrity, built to make a difference."
-             loading="eager" decoding="async" width="1400" height="933"
-             style="display:block;width:100%;height:auto;">
-      </a>
-    </div>
+    <p class="vn-small">Veterans, service members preparing to leave active duty and people who help them are welcome. Please leave personal records and service details out of your message.</p>
   </section>
 
-  <!-- ── v404 2026-12 refresh (S16): YOUR BINDERS — what Veteran Node does today ──
-       Evidence: app core 4.23.163 — sentinel/product_lanes.py VETERAN / VETERAN_PAGE / VETERAN_BOUNDARY,
-       workflow_templates/veteran_*.yaml, product_status.py veteran_node (beta since 2026-11-14);
-       tests/test_z200_veteran_node_product_lane.py (28 passed). Claims V01–V02. -->
-  <section class="vn-section" id="your-binders" aria-labelledby="vn-binders-h" style="scroll-margin-top:90px;">
+  <section class="vn-section" id="how" aria-labelledby="how-h" style="scroll-margin-top:90px;">
     <div class="vn-wrap--wide">
-      <p class="vn-eyebrow">Available as a beta &middot; fictional binders so far</p>
-      <h2 class="vn-h2" id="vn-binders-h">Your records, your binders, your approval.</h2>
-      <p class="vn-lede">Veteran Node keeps a veteran&rsquo;s own binders on a Sentinel Node: papers in, drafts that cite them, and nothing finished until the veteran approves it.</p>
-      <div class="vn-cards" role="list">
-        <div class="vn-card" role="listitem"><h3 class="vn-h3">Bring in your papers</h3><p>PDF, Word, e-mail, text, spreadsheets and photos of paper go into a binder. Dates are kept in the binder.</p></div>
-        <div class="vn-card" role="listitem"><h3 class="vn-h3">Draft from a template</h3><p>Eight templates: a daily brief, a 30-day continuity check, appointment preparation, benefits and records readiness, opportunities, risks, a role map and a safer-day plan &mdash; each citing your papers.</p></div>
-        <div class="vn-card" role="listitem"><h3 class="vn-h3">Only you approve</h3><p>Helpers you name, such as a transition coach, can see the binder and prepare drafts. Only the veteran approves. Then export and download; every step is in the audit record.</p></div>
-      </div>
-      <p class="vn-lede" style="margin-top:18px;font-size:0.9375rem;"><strong>Plain limits:</strong> a beta, tested on fictional binders; no veteran has used it for real yet. It never decides eligibility or what the VA will do, and it has no connection to VA systems or any outside service. Veterans Crisis Line: call or text 988, press 1, or text 838255.</p>
-      <div class="vn-btn-row" style="margin-top:18px;">
-        <a href="/contact.html?topic=veteran#pilot" class="vn-btn vn-btn--gold">Request a walkthrough</a>
-        <a href="/solutions.html#products" class="vn-btn vn-btn--outline">All products</a>
-      </div>
+      <p class="vn-eyebrow">How it goes</p>
+      <h2 class="vn-h2" id="how-h">Three steps, one at a time</h2>
+      <ol class="vn-steps"><li class="vn-step"><div><p class="vn-step-n" aria-hidden="true">1</p><h3 class="vn-h3">Put your papers in</h3><p>A PDF, a Word file, an e-mail or a photo of paper. They stay in the binder.</p></div></li><li class="vn-step"><div><p class="vn-step-n" aria-hidden="true">2</p><h3 class="vn-h3">Ask for a draft</h3><p>A page to take to an appointment, or a list of questions. Every point shows the paper it came from.</p></div></li><li class="vn-step"><div><p class="vn-step-n" aria-hidden="true">3</p><h3 class="vn-h3">Approve it, or don&rsquo;t</h3><p>A draft stays a draft until the veteran approves it.</p></div></li></ol>
+      <p class="vn-small">Jordan Hale, the clinic and the letter are made up.</p>
     </div>
   </section>
 
-  <!-- quick-answers -->
-  <section id="quick-answers" aria-labelledby="qa-h" style="max-width:860px;margin:0 auto;padding:28px 20px 12px;scroll-margin-top:110px;">
-    <h2 id="qa-h" style="margin:0 0 4px;">Quick answers</h2>
-    <h3 style="font-size:1.0625em;margin:18px 0 6px;">What is Veteran Node?</h3>
-    <p style="margin:0 0 6px;line-height:1.65;">Veteran Node keeps a veteran’s own binders on a Sentinel Node: papers come in, drafts from eight templates cite them, helpers the veteran names can prepare drafts, and only the veteran approves. It is a beta tested on fictional binders.</p>
-    <h3 style="font-size:1.0625em;margin:18px 0 6px;">Does Veteran Node connect to the VA?</h3>
-    <p style="margin:0 0 6px;line-height:1.65;">No. It has no connection to VA systems or any outside service, and it never decides eligibility or what the VA will do. Veterans Crisis Line: call or text 988, press 1, or text 838255.</p>
-  </section>
-
-  <!-- ── LIVE DEMO VIDEO (v403) ── -->
-  <section class="vn-section" aria-labelledby="vn-demo-video-h" style="padding-top:clamp(40px,6vw,72px);padding-bottom:clamp(40px,6vw,72px);text-align:center;">
-    <div class="vn-wrap" style="max-width:840px;">
-      <p class="vn-eyebrow">See it in action</p>
-      <h2 id="vn-demo-video-h" class="vn-h2" style="margin-bottom:12px;">Veteran Node — Live Workflow Demo</h2>
-      <p style="color:var(--vn-smoke,#c9d4e0);font-size:1rem;line-height:1.7;margin-bottom:24px;max-width:640px;margin-left:auto;margin-right:auto;">
-        Narrated screen-share demonstration of the Veteran Node running on local Pocono AI hardware.
-        Consent-first coordination, Action Cards, Trusted Handoffs, and the Veteran Situation Picture
-        — shown live, no cloud, no telemetry.
-      </p>
-      <div style="background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.12);border-left:3px solid rgba(250,200,80,0.6);border-radius:0 8px 8px 0;padding:9px 14px;margin-bottom:12px;font-size:0.875em;color:#a0a8b0;line-height:1.5;text-align:left;">
-        <strong style="color:#f0d47d;">&#9658; Third-party content.</strong>
-        This post is hosted on LinkedIn (Microsoft). Loading this area requests content from LinkedIn&rsquo;s servers.
-        LinkedIn and YouTube are the only third-party dependencies on this site &mdash; no analytics, trackers, or ad scripts.
-        <a href="/audit.html" style="color:#5dade2;">See transparency disclosure.</a>
-      </div>
-      <div style="border-radius:14px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.55);border:1px solid rgba(255,255,255,.09);background:#1a1f27;">
-        <iframe
-          src="https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7476876079815864320"
-          width="100%"
-          height="590"
-          frameborder="0"
-          allowfullscreen
-          loading="lazy"
-          referrerpolicy="strict-origin-when-cross-origin"
-          title="Pocono AI Veteran Node — live workflow demo (LinkedIn)">
-        </iframe>
-      </div>
-      <p style="margin-top:14px;color:var(--vn-smoke,#aab4c0);font-size:0.8rem;line-height:1.6;">
-        Recorded on local Pocono AI hardware. Synthetic demo data only. No public cloud AI API calls.
-      </p>
-    </div>
-  </section>
-
-  <!-- ── WHY THIS MATTERS ── -->
-  <section class="vn-section vn-band" id="why-it-matters" aria-labelledby="vn-why-h">
+  <section class="vn-section vn-band" id="yours" aria-labelledby="yours-h" style="scroll-margin-top:90px;">
     <div class="vn-wrap">
-      <p class="vn-eyebrow">Why this matters</p>
-      <h2 class="vn-h2" id="vn-why-h">A fragmented ecosystem leaving too much on the veteran.</h2>
-      <p>
-        Transition from service is complex. So is navigating VA processes, disability claims,
-        employment, housing, education benefits, community support, and the financial and
-        health decisions that come with all of it. The organizations that want to help —
-        VSOs, nonprofits, churches, employers, training programs, local businesses, and
-        community groups — often don't know each other and can't coordinate.
-      </p>
-      <p>
-        Referrals happen on paper or over the phone, then disappear. Deadlines get missed
-        because no one had a clear picture of what was due. Volunteers don't know where
-        they're needed. Veterans who deserve introductions never get them because the
-        right person didn't know to ask.
-      </p>
-      <p>
-        Veteran Node's job is not to solve this with automation.
-        Its job is to help the <em>humans</em> in the ecosystem — veterans, advocates,
-        VSO staff, coaches, and partners — see the situation clearly, identify next steps,
-        and make introductions they've agreed to make, with full transparency about why.
-      </p>
+      <p class="vn-eyebrow">Your binder</p>
+      <h2 class="vn-h2" id="yours-h">The veteran approves</h2>
+      <p>A draft is finished only when the veteran approves it. Drafts cite the papers in the binder. Every approval is written in the record of the box.</p>
+      <p>This is a beta, and our own tests use made-up papers. Please do not put real records in it.</p>
     </div>
   </section>
 
-  <!-- ── WHAT IT DOES ── -->
-  <section class="vn-section" id="what-it-does" aria-labelledby="vn-what-h">
-    <div class="vn-wrap--wide">
-      <div class="vn-center">
-        <p class="vn-eyebrow">What it does</p>
-        <h2 class="vn-h2" id="vn-what-h">Eight capabilities. One working slice. All governed.</h2>
-        <p class="vn-lede">
-          Alongside your binders, the ecosystem view works out action cards and signals by fixed rules &mdash;
-          no AI model, no web search, no live connection &mdash; using fictional demonstration data.
-          All recommendations are drafts. All introductions require consent. Human review is required on every Action Card.
-        </p>
-      </div>
-
-      <div class="vn-cards" role="list">
-
-        <div class="vn-card" role="listitem">
-          <div class="vn-card-icon" aria-hidden="true">🎯</div>
-          <div class="vn-card-tag">Action Cards</div>
-          <h3 class="vn-h3">One clear next step at a time</h3>
-          <p>The system reviews available information — notes, open needs, funding deadlines, stale referrals — and surfaces one proposed next step. Every card shows why it matters, how urgent it is, how confident the system is, and exactly which records it's based on. Every card is a draft. Every card asks for human review before anything happens.</p>
-        </div>
-
-        <div class="vn-card" role="listitem">
-          <div class="vn-card-icon" aria-hidden="true">📋</div>
-          <div class="vn-card-tag">Governance Receipts</div>
-          <h3 class="vn-h3">Transparency in every match and decision</h3>
-          <p>Every Action Card comes with a receipt: what was matched and why, what boundaries apply, whether consent is required and whether it's been confirmed, and whether human review is still pending. Nothing is hidden behind the recommendation. What you see is what the system did.</p>
-        </div>
-
-        <div class="vn-card" role="listitem">
-          <div class="vn-card-icon" aria-hidden="true">🤝</div>
-          <div class="vn-card-tag">Trusted Handoffs</div>
-          <h3 class="vn-h3">Eight-state auditable introduction workflow</h3>
-          <p>When an Action Card involves introducing a veteran to an organization, it becomes a Trusted Handoff — an auditable workflow with eight states: draft &rarr; consent needed &rarr; ready for review &rarr; introduced &rarr; in progress &rarr; follow-up needed &rarr; complete / closed. <strong>An introduction cannot happen without confirmed consent. This is enforced in code, not just policy.</strong></p>
-        </div>
-
-        <div class="vn-card" role="listitem">
-          <div class="vn-card-icon" aria-hidden="true">🗺️</div>
-          <div class="vn-card-tag">Veteran Situation Picture</div>
-          <h3 class="vn-h3">Goals, needs, and next actions in one view</h3>
-          <p>A single view covering goals, open needs, upcoming deadlines, trusted contacts, active handoffs, and gaps in the profile — plus an Opportunity Radar surfacing relevant funding, employment and training opportunities, local organizations, trusted businesses, and accessibility programs.</p>
-        </div>
-
-        <div class="vn-card" role="listitem">
-          <div class="vn-card-icon" aria-hidden="true">📡</div>
-          <div class="vn-card-tag">Opportunity Radar</div>
-          <h3 class="vn-h3">Ranked next-best-action feed</h3>
-          <p>Part of the Situation Picture: a ranked feed of Action Cards, each with its Governance Receipt one click away. The radar covers funding opportunities, employment and training paths, local organizations, trusted businesses, and accessibility programs — all flagged as "worth human review," never as determined or approved.</p>
-        </div>
-
-        <div class="vn-card" role="listitem">
-          <div class="vn-card-icon" aria-hidden="true">🏢</div>
-          <div class="vn-card-tag">Organization Ecosystem View</div>
-          <h3 class="vn-h3">The same intelligence from the other side</h3>
-          <p>VSOs, nonprofits, employers, and partners see open needs by category, stuck and consent-blocked handoffs, suggested partnerships between organizations that don't yet know each other, volunteer shortages, and synthetic outcome metrics. <strong>Individual veteran detail is hidden by default everywhere in this view</strong> — shown only where consent has been explicitly confirmed.</p>
-        </div>
-
-        <div class="vn-card" role="listitem">
-          <div class="vn-card-icon" aria-hidden="true">🔬</div>
-          <div class="vn-card-tag">Synthetic Demo Ecosystem</div>
-          <h3 class="vn-h3">Fully fictional, clearly marked, testable end-to-end</h3>
-          <p>The current build includes a complete synthetic ecosystem: Jordan Hale's demo profile plus two additional veteran personas, six organizations (VSO, transition-support nonprofit, employment partner, housing partner, a church volunteer group, a veteran-business network), four trusted businesses, four funding opportunities, four volunteer needs, and six referral handoffs in different states. All fictional. All clearly marked. No real veteran data.</p>
-        </div>
-
-        <div class="vn-card" role="listitem">
-          <div class="vn-card-icon" aria-hidden="true">⚡</div>
-          <div class="vn-card-tag">Next Best Actions</div>
-          <h3 class="vn-h3">Deterministic, explainable, conservative by design</h3>
-          <p>Matching is rule-based — region, category, keyword, and eligibility-tag overlap — deliberately deterministic and explainable rather than a semantic or LLM match. Thin or oddly-phrased data produces a low-confidence card, not a confident one. The system says "worth human review," never "determined" or "endorsed."</p>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- ── CONSENT-FIRST BY DESIGN ── -->
-  <section class="vn-section vn-band--gold" id="consent-first" aria-labelledby="vn-consent-h">
+  <section class="vn-section" id="where" aria-labelledby="where-h" style="scroll-margin-top:90px;">
     <div class="vn-wrap">
-      <p class="vn-eyebrow">Consent-first by design</p>
-      <h2 class="vn-h2" id="vn-consent-h">Five principles that are not policy — they are enforcement.</h2>
-      <p>
-        "Consent-first" is easy to write on a website. These are the specific,
-        technical, verifiable ways Veteran Node implements it.
-      </p>
-      <ul class="vn-principles" role="list">
+      <p class="vn-eyebrow">Where things are</p>
+      <h2 class="vn-h2" id="where-h">On the box, made up, or on the internet</h2>
+      <dl class="vn-where">
+        <div><dt>On the box</dt><dd>The papers, the dates and the drafts. They stay on the computer the program runs on. It does not need the internet to read them.</dd></div>
+        <div><dt>Made up</dt><dd>Jordan Hale, every paper in Jordan&rsquo;s binder, and the sample organizations, referrals and matches.</dd></div>
+        <div><dt>On the internet</dt><dd>Links to official pages, and the recording below. They open outside the program.</dd></div>
+      </dl>
+    </div>
+  </section>
 
-        <li>
-          <span class="vn-bullet" aria-hidden="true">1</span>
-          <p><strong>Every recommendation is a draft.</strong> No Action Card, match, or referral takes effect on its own. The system surfaces options; a human decides what happens next.</p>
-        </li>
-
-        <li>
-          <span class="vn-bullet" aria-hidden="true">2</span>
-          <p><strong>Every Action Card has a Governance Receipt.</strong> The receipt shows exactly what the system matched, why, what boundaries apply, whether consent has been confirmed, and whether human review is pending. Nothing is hidden.</p>
-        </li>
-
-        <li>
-          <span class="vn-bullet" aria-hidden="true">3</span>
-          <p><strong>Every introduction requires human review.</strong> A Trusted Handoff cannot advance from "ready for review" to "introduced" without a human making that call. The workflow enforces it.</p>
-        </li>
-
-        <li>
-          <span class="vn-bullet" aria-hidden="true">4</span>
-          <p><strong>An introduction cannot happen without confirmed consent.</strong> This is enforced in code. The system will reject the attempt to introduce without consent being recorded. It is not a guideline — it is a gate.</p>
-        </li>
-
-        <li>
-          <span class="vn-bullet" aria-hidden="true">5</span>
-          <p><strong>Organization views hide individual veteran detail by default.</strong> In the Organization Ecosystem View, a veteran's personal details are not shown unless consent has been explicitly confirmed for that specific relationship. Organizations see patterns and needs — not exposed profiles.</p>
-        </li>
-
+  <section class="vn-section vn-band" id="not" aria-labelledby="not-h" style="scroll-margin-top:90px;">
+    <div class="vn-wrap">
+      <p class="vn-eyebrow">Plain limits</p>
+      <h2 class="vn-h2" id="not-h">What it does not do</h2>
+      <ul class="vn-plain">
+        <li>It does not file claims. It can help you get ready to talk to an accredited representative.</li>
+        <li>It does not decide what you can get, and does not guess what the VA will do. It is not part of the VA and not connected to it.</li>
+        <li>It gives no medical, legal or financial advice.</li>
+        <li>It contacts nobody. </li>
+        <li>It is still a beta. A few veterans have tried it so far, and our own tests use made-up papers.</li>
       </ul>
     </div>
   </section>
 
-  <!-- ── WHAT THIS IS NOT ── -->
-  <section class="vn-section" id="what-it-is-not" aria-labelledby="vn-not-h">
-    <div class="vn-wrap--wide">
-      <div class="vn-center">
-        <p class="vn-eyebrow">Explicit boundaries</p>
-        <h2 class="vn-h2" id="vn-not-h">What Veteran Node is not.</h2>
-        <p class="vn-lede" style="max-width:58ch;">
-          The framing of this product invites the question directly.
-          Here are the boundaries, stated plainly and without hedging.
-        </p>
-      </div>
-
-      <div class="vn-notlist" role="list">
-
-        <div class="vn-notcard" role="listitem">
-          <span class="vn-x" aria-hidden="true">✕</span>
-          <p><strong>Not surveillance.</strong> Veteran Node does not monitor, track, or observe veterans without their knowledge or involvement.</p>
-        </div>
-
-        <div class="vn-notcard" role="listitem">
-          <span class="vn-x" aria-hidden="true">✕</span>
-          <p><strong>Not background checking.</strong> It does not access, query, or report on criminal, financial, employment, or government records.</p>
-        </div>
-
-        <div class="vn-notcard" role="listitem">
-          <span class="vn-x" aria-hidden="true">✕</span>
-          <p><strong>Not covert collection.</strong> It reasons over local and imported data only. No scraping, no covert aggregation, no third-party data brokers.</p>
-        </div>
-
-        <div class="vn-notcard" role="listitem">
-          <span class="vn-x" aria-hidden="true">✕</span>
-          <p><strong>Not a VA benefits determination.</strong> Veteran Node has no affiliation with the Department of Veterans Affairs and makes no determination about benefit eligibility, claims status, or entitlement.</p>
-        </div>
-
-        <div class="vn-notcard" role="listitem">
-          <span class="vn-x" aria-hidden="true">✕</span>
-          <p><strong>Not legal, medical, or financial advice.</strong> Nothing produced by Veteran Node constitutes legal counsel, medical guidance, financial planning, or professional advice of any kind.</p>
-        </div>
-
-        <div class="vn-notcard" role="listitem">
-          <span class="vn-x" aria-hidden="true">✕</span>
-          <p><strong>Not a crisis or emergency response system.</strong> If you or someone you know is in crisis, please contact the Veterans Crisis Line: call or text 988, then press 1.</p>
-        </div>
-
-        <div class="vn-notcard" role="listitem">
-          <span class="vn-x" aria-hidden="true">✕</span>
-          <p><strong>Not a live web crawler.</strong> It does not browse the internet, pull live data feeds, or query external services autonomously.</p>
-        </div>
-
-        <div class="vn-notcard" role="listitem">
-          <span class="vn-x" aria-hidden="true">✕</span>
-          <p><strong>Not an autonomous agent.</strong> It never contacts a veteran, organization, employer, or anyone else on its own. Every recommendation is a draft. Every introduction requires a human and confirmed consent.</p>
-        </div>
-
-        <div class="vn-notcard" role="listitem">
-          <span class="vn-x" aria-hidden="true">✕</span>
-          <p><strong>Not an endorsement engine.</strong> Organization and business matches are surfaced as "worth human review" — never as guaranteed, approved, recommended, or endorsed partners.</p>
-        </div>
-
-      </div>
-
-      <p style="margin-top:22px;font-size:0.875rem;color:var(--vn-text-soft);text-align:center;">
-        <strong style="color:var(--vn-text);">Veterans Crisis Line:</strong>
-        Call or text <a href="tel:988" style="color:var(--vn-gold);">988</a>, then press 1.
-        Chat at <a href="https://www.veteranscrisisline.net" target="_blank" rel="noopener noreferrer" style="color:var(--vn-gold);">veteranscrisisline.net</a>. Free, confidential, 24/7.
-      </p>
-    </div>
-  </section>
-
-  <!-- ── WHO IT IS FOR ── -->
-  <section class="vn-section vn-band" id="for-who" aria-labelledby="vn-for-h">
-    <div class="vn-wrap--wide">
-      <div class="vn-center">
-        <p class="vn-eyebrow">Who it serves</p>
-        <h2 class="vn-h2" id="vn-for-h">The veteran ecosystem is a network. This serves all of it.</h2>
-        <p class="vn-lede">
-          Veteran Node is designed for everyone in the coordination chain —
-          not just veterans themselves, but the full network of people
-          and organizations trying to help.
-        </p>
-      </div>
-
-      <div class="vn-audience" role="list" aria-label="Intended audiences">
-        <span class="vn-aud-pill" role="listitem">🎖️ Veterans</span>
-        <span class="vn-aud-pill" role="listitem">♿ Disabled veterans</span>
-        <span class="vn-aud-pill" role="listitem">👨‍👩‍👧 Families and caregivers</span>
-        <span class="vn-aud-pill" role="listitem">🏛️ VSOs and veteran service organizations</span>
-        <span class="vn-aud-pill" role="listitem">💼 Nonprofits</span>
-        <span class="vn-aud-pill" role="listitem">🧭 Transition coaches</span>
-        <span class="vn-aud-pill" role="listitem">⛪ Churches and community groups</span>
-        <span class="vn-aud-pill" role="listitem">🏢 Employers</span>
-        <span class="vn-aud-pill" role="listitem">🏠 Housing and support partners</span>
-        <span class="vn-aud-pill" role="listitem">🎓 Training and education programs</span>
-        <span class="vn-aud-pill" role="listitem">🏪 Local businesses</span>
-        <span class="vn-aud-pill" role="listitem">🤝 Veteran-business networks</span>
-        <span class="vn-aud-pill" role="listitem">💰 Funders and grant programs</span>
-        <span class="vn-aud-pill" role="listitem">♿ Accessibility programs</span>
-        <span class="vn-aud-pill" role="listitem">🛠️ Advisors and implementation partners</span>
-        <span class="vn-aud-pill" role="listitem">📈 Investors</span>
-      </div>
-
-      <div style="margin-top:40px;background:var(--vn-card);border:1px solid var(--vn-border-gold);border-radius:14px;padding:24px 26px;">
-        <h3 class="vn-h3" style="color:var(--vn-gold);margin-bottom:10px;">For VSOs and nonprofit operators specifically</h3>
-        <p style="margin:0;font-size:0.9375rem;color:var(--vn-text);line-height:1.6;">
-          Veteran Node's Organization Ecosystem View gives VSO staff and nonprofit coordinators
-          visibility into open needs by category, volunteer shortages, and partnership opportunities
-          with peer organizations — without exposing individual veteran profiles. It surfaces stuck
-          handoffs and consent-blocked introductions so your team knows where attention is needed.
-          It is a coordination tool for your existing team, not a replacement for human relationships.
-        </p>
-      </div>
-    </div>
-  </section>
-
-  <!-- ── CURRENT RELEASE STATUS ── -->
-  <section class="vn-section" id="release-status" aria-labelledby="vn-status-h">
+  <section class="vn-section" id="recorded" aria-labelledby="recorded-h" style="scroll-margin-top:90px;">
     <div class="vn-wrap">
-      <p class="vn-eyebrow">Current state &mdash; December 2026</p>
-      <h2 class="vn-h2" id="vn-status-h">What exists now. Stated plainly.</h2>
-      <p>
-        Pocono AI publishes what it has and what it doesn't claim.
-        Here is the honest state of Veteran Node as of December 2026.
-      </p>
-
-      <div class="vn-status-box">
-        <h3>What is working now</h3>
-        <ul class="vn-status-list">
-          <li>The veteran&rsquo;s own binders (beta): papers in, eight drafting templates citing them, approval by the veteran only, export, every step audited.</li>
-          <li>Action Cards, Governance Receipts, and Trusted Handoffs are built and running end-to-end on demonstration data.</li>
-          <li>Veteran Situation Picture, Opportunity Radar, and Next Best Actions feed are functional.</li>
-          <li>Organization Ecosystem View is active with default-hidden veteran detail and consent gating.</li>
-          <li>Synthetic demo ecosystem: Jordan Hale + 2 veteran personas, 6 organizations, 4 trusted businesses, 4 funding opportunities, 4 volunteer needs, 6 referral handoffs in various states.</li>
-          <li>All data in the current build is synthetic and fictional. No real veteran data is present.</li>
-          <li>No veteran has used Veteran Node for real, and no pilot has started.</li>
-        </ul>
+      <p class="vn-eyebrow">Recorded in 2026</p>
+      <h2 class="vn-h2" id="recorded-h">Watch the recorded example</h2>
+      <p>A recording of an earlier version, on our own hardware, with made-up people. The screens look different now. It is a narrated screen recording of the sample views for organizations: suggested next steps, introductions that wait for a veteran&rsquo;s consent, and one page about a made-up veteran.</p>
+      <div class="vn-load" id="vn-load">
+        <p>The recording is on LinkedIn. Nothing is loaded from there until you press the button. LinkedIn then sees your visit.</p>
+        <button type="button" class="vn-btn vn-btn--gold" id="vn-load-go">Load the recording from LinkedIn</button>
+        <p class="vn-small"><a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:7476876079815864320" rel="noopener noreferrer" target="_blank">Or open it on LinkedIn<span class="sr-only"> (in a new tab)</span></a></p>
       </div>
-
-      <div class="vn-status-box" style="margin-top:16px;border-color:rgba(255,255,255,0.14);">
-        <h3 style="color:var(--vn-text-soft);">Known limitations (honest disclosures)</h3>
-        <ul class="vn-status-list">
-          <li>Trusted Handoffs currently live in memory for the running session. A restart resets any handoff created during the session back to its synthetic starting state. Persistent storage is the recommended next step.</li>
-          <li>Matching is rule-based (region, category, keyword, eligibility-tag overlap) — deliberately deterministic and explainable. Thin or ambiguous data produces a low-confidence card, not a confident one. No LLM-based semantic matching yet.</li>
-          <li>Consent is currently a single flag plus a handoff's state history — not yet a dedicated, append-only consent ledger. A formal ledger is the recommended next step.</li>
-        </ul>
-      </div>
-
-      <div class="vn-status-box" style="margin-top:16px;border-color:rgba(0,194,168,0.25);">
-        <h3 style="color:var(--vn-teal);">Recommended next steps (engineering roadmap)</h3>
-        <ul class="vn-status-list">
-          <li>Persistent handoff and receipt storage (database-backed, not session memory).</li>
-          <li>Dedicated append-only consent ledger.</li>
-          <li>Authorized connectors for calendar, email, and documents — only behind the same explicit-approval pattern already used throughout Sentinel Node.</li>
-          <li>Real veteran and ecosystem data import (behind onboarding consent flows, not synthetic defaults).</li>
-        </ul>
-      </div>
+      <script>document.getElementById('vn-load-go').addEventListener('click',function(){var f=document.createElement('iframe');f.src='https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7476876079815864320';f.title='Recorded example of Veteran Node (LinkedIn)';f.height='590';f.setAttribute('allowfullscreen','');f.setAttribute('referrerpolicy','strict-origin-when-cross-origin');var b=document.getElementById('vn-load');b.textContent='';b.appendChild(f);f.focus()});</script>
     </div>
   </section>
 
-  <!-- ── TECHNICAL / GOVERNANCE NOTE ── -->
-  <section style="padding:0 clamp(20px,5vw,40px) 56px;" aria-label="Technical and governance note">
-    <div class="vn-tech-note" role="note">
-      <strong>Technical and governance pattern:</strong>
-      Veteran Node follows Pocono AI's broader Sentinel Node pattern — local and imported data, role-specific situation picture, next-best-action draft, Governance Receipt, human review, consent-gated handoff, and auditable outcome. The product language throughout is deliberate: <em>opportunity radar</em>, <em>trusted handoff</em>, <em>possible match</em>, <em>worth human review</em> — never <em>determined</em>, <em>approved</em>, or <em>endorsed</em>.
-    </div>
-  </section>
-
-  <!-- ── CALL TO ACTION ── -->
-  <section class="vn-cta-band" id="connect" aria-labelledby="vn-cta-h">
+  <section class="vn-section vn-band" id="for-who" aria-labelledby="for-who-h" style="scroll-margin-top:90px;">
     <div class="vn-wrap">
-      <span class="vn-hero-star" aria-hidden="true">★</span>
-      <h2 class="vn-h2" id="vn-cta-h">Building this carefully.<br>Interested in being part of it?</h2>
-      <p class="vn-lede" style="margin-bottom:28px;">
-        If you are a veteran, VSO leader, nonprofit operator, employer,
-        local business owner, church leader, funder, accessibility advocate,
-        technologist, or advisor who cares about this mission —
-        Pocono AI would be grateful to connect.
-      </p>
-      <p style="font-size:1.0625rem;font-weight:700;color:var(--vn-gold);margin:0 0 28px;letter-spacing:.02em;">
-        Consent first. Human review always. Built to serve.
-      </p>
-      <div class="vn-btn-row">
-        <a href="/contact.html?topic=veteran#pilot" class="vn-btn vn-btn--gold">
-          Connect With Pocono AI
-        </a>
-        <a href="https://forms.gle/VQahnkjMfY6QNEMy8" target="_blank" rel="noopener noreferrer"
-           class="vn-btn vn-btn--outline">
-          Join the Interest List &#8599;
-        </a>
-        <a href="/" class="vn-btn vn-btn--teal-outline">
-          &larr; Back to Pocono AI
-        </a>
-      </div>
+      <p class="vn-eyebrow">For people who help</p>
+      <h2 class="vn-h2" id="for-who-h">If you help a veteran</h2>
+      <p>The program also has <strong>sample views for organizations</strong>: open needs, stalled referrals and possible partners. They run on made-up organizations and people only. They show how it could work, not a service you can join.</p>
+      <p>If you run a veterans service organization, a nonprofit or a transition program and would like to look at it with us, <a href="/contact.html?topic=veteran#pilot">ask for a walkthrough</a>.</p>
+    </div>
+  </section>
 
-      <div class="vn-cta-proof" role="list" aria-label="Core commitments">
-        <span class="vn-proof-item" role="listitem">No VA affiliation or implication</span>
-        <span class="vn-proof-item" role="listitem">Consent enforced in code</span>
-        <span class="vn-proof-item" role="listitem">Human review on every action</span>
-        <span class="vn-proof-item" role="listitem">Synthetic demo data, clearly marked</span>
-        <span class="vn-proof-item" role="listitem">Local-first infrastructure</span>
-        <span class="vn-proof-item" role="listitem">No autonomous outreach</span>
-      </div>
+  <section class="vn-section" id="ask" aria-labelledby="ask-h" style="scroll-margin-top:90px;">
+    <div class="vn-wrap">
+      <p class="vn-eyebrow">Talk to us</p>
+      <h2 class="vn-h2" id="ask-h">Request a walkthrough</h2>
+      <p>We show you Jordan&rsquo;s binder and you tell us where it gets in your way. You need no company and no job title.</p>
+      <div class="vn-btn-row" style="justify-content:flex-start"><a href="/contact.html?topic=veteran#pilot" class="vn-btn vn-btn--gold">Request a walkthrough</a></div>
+      <p class="vn-small">The form opens your own mail program, and you send the message there. Nothing is sent until you do. No mail program? Copy this, and send it from wherever you write mail:</p>
+      <div class="vn-copy"><p><strong>To:</strong> <span id="vn-to">marcus@poconoai.com</span><br><strong>Subject:</strong> Veteran Node walkthrough</p><p id="vn-msg">Hello, I would like a walkthrough of Veteran Node with the made-up binder. These times suit me: </p><button type="button" class="vn-btn vn-btn--outline" id="vn-copy-go">Copy the address and the message</button> <span role="status" id="vn-copied"></span></div>
+      <script>document.getElementById('vn-copy-go').addEventListener('click',function(){var t='To: '+document.getElementById('vn-to').textContent+'\nSubject: Veteran Node walkthrough\n\n'+document.getElementById('vn-msg').textContent,s=document.getElementById('vn-copied');(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){s.textContent='Copied. It is not sent yet.'},function(){s.textContent='Please select the words above and copy them.'})});</script>
+    </div>
+  </section>
+
+  <!-- quick-answers -->
+  <section id="quick-answers" aria-labelledby="qa-h" class="vn-section">
+    <div class="vn-wrap"><h2 class="vn-h2" id="qa-h">Quick answers</h2><h3 class="vn-h3">What is Veteran Node?</h3><p>A binder for a veteran&rsquo;s papers and dates. It writes drafts that show which paper each point came from, and a draft is finished only when the veteran approves it. It is a beta: a few veterans have tried it, and our own tests use made-up papers.</p><h3 class="vn-h3">Does Veteran Node connect to the VA?</h3><p>No. It is not part of the VA and not connected to it. It files nothing and decides nothing about benefits. Veterans Crisis Line: call 988, then press 1. Or text 838255.</p></div>
+  </section>
+  <section class="vn-section vn-help" id="hard-time" aria-labelledby="vn-crisis-h">
+    <div class="vn-wrap">
+      <h2 class="vn-h2" id="vn-crisis-h">Having a hard time?</h2>
+      <p>You can reach the Veterans Crisis Line at any hour. It is free, and you need no account here.</p>
+      <p class="vn-help-row"><a class="vn-btn vn-btn--gold" href="tel:988">Call 988, then press 1</a> <a class="vn-btn vn-btn--outline" href="sms:838255">Text 838255</a> <a href="https://www.veteranscrisisline.net/get-help-now/chat/" rel="noopener noreferrer" target="_blank">Chat online<span class="sr-only"> (opens the Veterans Crisis Line in a new tab)</span></a></p>
+      <p class="vn-small">If someone is in danger right now, call your local emergency number. Veteran Node is not an emergency service. It does not watch over anyone and cannot call for you.</p>
     </div>
   </section>
 
@@ -1299,12 +976,12 @@ a.vn-topbar-cta{color:#04111a!important}
 
     <div style="border-top:1px solid rgba(255,255,255,0.07);padding-top:20px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;">
       <p style="margin:0;font-size:0.9em;">&copy; 2026 Pocono AI, LLC &nbsp;&#183;&nbsp; Easton, PA &nbsp;&#183;&nbsp; <a href="mailto:marcus@poconoai.com" style="color:#8899aa;text-decoration:underline;">marcus@poconoai.com</a> &nbsp;&#183;&nbsp; <a href="tel:+15705340602" style="color:#8899aa;text-decoration:underline;">(570) 534-0602</a></p>
-      <p style="margin:0;font-size:0.88em;"><a href="/audit.html" style="color:#5dade2;text-decoration:none;">Transparency v584</a></p>
+      <p style="margin:0;font-size:0.88em;"><a href="/audit.html" style="color:#5dade2;text-decoration:none;">Transparency v585</a></p>
     </div>
   </div>
 </footer>
-<script src="/search.js?v=584" defer></script>
-<script src="/live-demo.js?v=584" defer></script>
+<script src="/search.js?v=585" defer></script>
+<script src="/live-demo.js?v=585" defer></script>
 <!-- /INCLUDE:FOOTER -->
 
 <div class="vn-disclosure" role="note">
@@ -1315,6 +992,6 @@ a.vn-topbar-cta{color:#04111a!important}
   If you are in crisis, contact the Veterans Crisis Line: call or text 988, press 1.
 </div>
 
-<script src="/nav.js?v=584" defer></script>
+<script src="/nav.js?v=585" defer></script>
 </body>
 </html>
